@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "courses": [
+    {
+      "id": "n5_01_tatoeba_phrases",
+      "level": "N5",
+      "category": "真人极短句",
+      "titleJa": "ネイティブの基本フレーズ8選",
+      "titleTranslated": "N5 真人高频日常短句（第 1 课）",
+      "summary": "母语者真实发音的 8 句高频极短句，训练语尾升调疑问、日常问候与简短请求。",
+      "sentenceCount": 8,
+      "durationMs": 10121,
+      "audioBytes": 81264,
+      "attribution": {
+        "author": "fal",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://tatoeba.org/en/sentences/show/88248"
+      }
+    },
+    {
+      "id": "n5_02_daily_life",
+      "level": "N5",
+      "category": "日常起居",
+      "titleJa": "毎日の天気と暮らし",
+      "titleTranslated": "N5 日常天气与生活会话（第 2 课）",
+      "summary": "精选 Common Voice 多位日本母语者真人录音，涵盖天气、饮食、交通与感谢表达。",
+      "sentenceCount": 8,
+      "durationMs": 22616,
+      "audioBytes": 185101,
+      "attribution": {
+        "author": "Mozilla Common Voice Japanese Contributors",
+        "license": "CC0 1.0 Public Domain",
+        "sourceUrl": "https://commonvoice.mozilla.org/ja"
+      }
+    },
+    {
+      "id": "n4_01_giving_receiving",
+      "level": "N4",
+      "category": "授受与互动",
+      "titleJa": "人とのやり取り・授受表現",
+      "titleTranslated": "N4 授受动词与日常互动（第 1 课）",
+      "summary": "攻克日语初学者最易混淆的「〜てくれる / 〜てもらう」以及连体修饰句的真实听感。",
+      "sentenceCount": 7,
+      "durationMs": 29492,
+      "audioBytes": 240867,
+      "attribution": {
+        "author": "Mozilla Common Voice Japanese Contributors",
+        "license": "CC0 1.0 Public Domain",
+        "sourceUrl": "https://commonvoice.mozilla.org/ja"
+      }
+    },
+    {
+      "id": "n4_02_plans_seasons",
+      "level": "N4",
+      "category": "出行与生活",
+      "titleJa": "生活の習慣とできごと",
+      "titleTranslated": "N4 出行习惯与生活变化（第 2 课）",
+      "summary": "练习原因理由「〜ので」、完了遗憾「〜てしまいました」以及能力可能态的真人自然语速。",
+      "sentenceCount": 8,
+      "durationMs": 27300,
+      "audioBytes": 223197,
+      "attribution": {
+        "author": "Mozilla Common Voice Japanese Contributors",
+        "license": "CC0 1.0 Public Domain",
+        "sourceUrl": "https://commonvoice.mozilla.org/ja"
+      }
+    },
+    {
+      "id": "n3_01_natural_scenes",
+      "level": "N3",
+      "category": "自然表达",
+      "titleJa": "日常の描写と自然な語り",
+      "titleTranslated": "N3 日常叙述与地道感叹（第 1 课）",
+      "summary": "过渡到更长、更地道的日本母语者自然语句，体会停顿节奏、意志形与书面表达衔接。",
+      "sentenceCount": 7,
+      "durationMs": 37768,
+      "audioBytes": 305834,
+      "attribution": {
+        "author": "Mozilla Common Voice Japanese Contributors",
+        "license": "CC0 1.0 Public Domain",
+        "sourceUrl": "https://commonvoice.mozilla.org/ja"
+      }
+    },
+    {
+      "id": "n3_02_practical_notes",
+      "level": "N3",
+      "category": "实用信息",
+      "titleJa": "旅行・生活のアドバイス",
+      "titleTranslated": "N3 出行建议与社会常识（第 2 课）",
+      "summary": "结合 Common Voice 与 Google FLEURS 真人录音，贴近 JLPT N3 听力实用说明文语境。",
+      "sentenceCount": 6,
+      "durationMs": 46640,
+      "audioBytes": 376253,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp) / Mozilla Common Voice Japanese Contributors",
+        "license": "CC BY 4.0 & CC0 1.0 Public Domain",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+      }
+    },
+    {
+      "id": "n2_01_science_nature",
+      "level": "N2",
+      "category": "自然与科普",
+      "titleJa": "地球・宇宙・自然現象",
+      "titleTranslated": "N2 自然地理与宇宙科普（第 1 课）",
+      "summary": "Google FLEURS 真人播音级日语录音，专攻 N2 常见的科普说明文、被动句与数字信息听辨。",
+      "sentenceCount": 6,
+      "durationMs": 59860,
+      "audioBytes": 476397,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+      }
+    },
+    {
+      "id": "n2_02_world_travel",
+      "level": "N2",
+      "category": "文化与社会",
+      "titleJa": "歴史・文化・国際社会",
+      "titleTranslated": "N2 历史文化与国际观察（第 2 课）",
+      "summary": "涵盖古代文明、跨文化学习、贸易关税与新闻播报句型，锻炼 N2 听力快速抓取主干。",
+      "sentenceCount": 6,
+      "durationMs": 59400,
+      "audioBytes": 470303,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+      }
+    },
+    {
+      "id": "n1_01_science_inquiry",
+      "level": "N1",
+      "category": "科研与自然",
+      "titleJa": "科学的方法と生態研究",
+      "titleTranslated": "N1 科学方法与生命演化（第 1 课）",
+      "summary": "高密度 N1 书面学术口播训练，涵盖「〜にもかかわらず」「〜を示唆する」「〜が挙げられる」等高频核心结构。",
+      "sentenceCount": 6,
+      "durationMs": 73080,
+      "audioBytes": 585859,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+      }
+    },
+    {
+      "id": "n1_02_society_culture",
+      "level": "N1",
+      "category": "人文思辨",
+      "titleJa": "思想・文化・政策論述",
+      "titleTranslated": "N1 人文哲学与社会评论（第 2 课）",
+      "summary": "挑战 N1 级别抽象概念、长定语从句与新闻深度评论，适合高阶影子跟读与口译热身。",
+      "sentenceCount": 6,
+      "durationMs": 67000,
+      "audioBytes": 531495,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+      }
+    }
+  ]
+}

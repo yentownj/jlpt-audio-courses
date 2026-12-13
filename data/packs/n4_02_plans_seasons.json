@@ -1,0 +1,110 @@
+{
+  "id": "n4_02_plans_seasons",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "category": "出行与生活",
+  "date": "真人原声",
+  "titleJa": "生活の習慣とできごと",
+  "titleTranslated": "N4 出行习惯与生活变化（第 2 课）",
+  "summary": "练习原因理由「〜ので」、完了遗憾「〜てしまいました」以及能力可能态的真人自然语速。",
+  "audioPath": "audio/n4_02_plans_seasons.m4a",
+  "audioBytes": 223197,
+  "durationMs": 27300,
+  "attribution": {
+    "author": "Mozilla Common Voice Japanese Contributors",
+    "license": "CC0 1.0 Public Domain",
+    "sourceUrl": "https://commonvoice.mozilla.org/ja"
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 2584,
+      "ja": "わたしは静かできれいな所に住みたいです。",
+      "rubyHtml": "わたしは<ruby>静<rt>しず</rt></ruby>かできれいな<ruby>所<rt>ところ</rt></ruby>に<ruby>住<rt>す</rt></ruby>みたいです。",
+      "translation": "我想住在安静又干净的地方。"
+    },
+    {
+      "index": 1,
+      "startMs": 3084,
+      "endMs": 5980,
+      "ja": "一年に一回海外へ行きます。",
+      "rubyHtml": "<ruby>一年<rt>いちねん</rt></ruby>に<ruby>一回<rt>いっかい</rt></ruby><ruby>海外<rt>かいがい</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+      "translation": "我一年去一次国外。"
+    },
+    {
+      "index": 2,
+      "startMs": 6480,
+      "endMs": 8844,
+      "ja": "先月隣の町にデパートができました。",
+      "rubyHtml": "<ruby>先月<rt>せんげつ</rt></ruby><ruby>隣<rt>となり</rt></ruby>の<ruby>町<rt>まち</rt></ruby>にデパートができました。",
+      "translation": "上个月隔壁镇新开了一家百货商场。"
+    },
+    {
+      "index": 3,
+      "startMs": 9344,
+      "endMs": 12140,
+      "ja": "夕方公園へ散歩に行きました。",
+      "rubyHtml": "<ruby>夕方<rt>ゆうがた</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>へ<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。",
+      "translation": "傍晚我去公园散步了。"
+    },
+    {
+      "index": 4,
+      "startMs": 12640,
+      "endMs": 16336,
+      "ja": "大人になったら、お酒を飲むことができます。",
+      "rubyHtml": "<ruby>大人<rt>おとな</rt></ruby>になったら、お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>むことができます。",
+      "translation": "长大成人之后就可以喝酒了。"
+    },
+    {
+      "index": 5,
+      "startMs": 16836,
+      "endMs": 20168,
+      "ja": "来月わたしの弟は二十歳になります。",
+      "rubyHtml": "<ruby>来月<rt>らいげつ</rt></ruby>わたしの<ruby>弟<rt>おとうと</rt></ruby>は<ruby>二十歳<rt>はたち</rt></ruby>になります。",
+      "translation": "下个月我弟弟就满二十岁了。"
+    },
+    {
+      "index": 6,
+      "startMs": 20668,
+      "endMs": 24116,
+      "ja": "きのうは疲れていたので、すぐ寝てしまいました。",
+      "rubyHtml": "きのうは<ruby>疲<rt>つか</rt></ruby>れていたので、すぐ<ruby>寝<rt>ね</rt></ruby>てしまいました。",
+      "translation": "昨天太累了，很快就睡着了。"
+    },
+    {
+      "index": 7,
+      "startMs": 24616,
+      "endMs": 27300,
+      "ja": "わたしの部屋は南側にあるので、明るいです。",
+      "rubyHtml": "わたしの<ruby>部屋<rt>へや</rt></ruby>は<ruby>南側<rt>みなみがわ</rt></ruby>にあるので、<ruby>明<rt>あか</rt></ruby>るいです。",
+      "translation": "我的房间朝南，所以很明亮。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "海外",
+      "reading": "かいがい",
+      "meaning": "海外，国外",
+      "level": "N4"
+    },
+    {
+      "word": "散歩",
+      "reading": "さんぽ",
+      "meaning": "散步",
+      "level": "N5"
+    },
+    {
+      "word": "二十歳",
+      "reading": "はたち",
+      "meaning": "二十岁（特殊读音）",
+      "level": "N5"
+    },
+    {
+      "word": "南側",
+      "reading": "みなみがわ",
+      "meaning": "南侧，朝南",
+      "level": "N4"
+    }
+  ]
+}

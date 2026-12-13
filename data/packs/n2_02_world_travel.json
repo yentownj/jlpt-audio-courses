@@ -1,0 +1,94 @@
+{
+  "id": "n2_02_world_travel",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "category": "文化与社会",
+  "date": "真人原声",
+  "titleJa": "歴史・文化・国際社会",
+  "titleTranslated": "N2 历史文化与国际观察（第 2 课）",
+  "summary": "涵盖古代文明、跨文化学习、贸易关税与新闻播报句型，锻炼 N2 听力快速抓取主干。",
+  "audioPath": "audio/n2_02_world_travel.m4a",
+  "audioBytes": 470303,
+  "durationMs": 59400,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 9080,
+      "ja": "ギャップイヤーを計画している学生の間で、旅行して学ぶという選択肢はますます人気です。",
+      "rubyHtml": "ギャップイヤーを<ruby>計画<rt>けいかく</rt></ruby>している<ruby>学生<rt>がくせい</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で、<ruby>旅行<rt>りょこう</rt></ruby>して<ruby>学<rt>まな</rt></ruby>ぶという<ruby>選択肢<rt>せんたくし</rt></ruby>はますます<ruby>人気<rt>にんき</rt></ruby>です。",
+      "translation": "在计划间隔年的学生中间，边旅行边学习这一选择正变得越来越受欢迎。"
+    },
+    {
+      "index": 1,
+      "startMs": 9580,
+      "endMs": 19300,
+      "ja": "暗闇の中にピラミッドが見え、開演前には沈黙の中でピラミッドを見学できます。",
+      "rubyHtml": "<ruby>暗闇<rt>くらやみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にピラミッドが<ruby>見<rt>み</rt></ruby>え、<ruby>開演前<rt>かいえんまえ</rt></ruby>には<ruby>沈黙<rt>ちんもく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でピラミッドを<ruby>見学<rt>けんがく</rt></ruby>できます。",
+      "translation": "在夜色中可以望见金字塔，开演前还能在静谧之中参观金字塔。"
+    },
+    {
+      "index": 2,
+      "startMs": 19800,
+      "endMs": 29780,
+      "ja": "新王国の古代エジプト人たちは、当時千年以上前に建てられた前身のモニュメントに驚嘆しました。",
+      "rubyHtml": "<ruby>新王国<rt>しんおうこく</rt></ruby>の<ruby>古代<rt>こだい</rt></ruby>エジプト<ruby>人<rt>じん</rt></ruby>たちは、<ruby>当時<rt>とうじ</rt></ruby><ruby>千年以上前<rt>せんねんいじょうまえ</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられた<ruby>前身<rt>ぜんしん</rt></ruby>のモニュメントに<ruby>驚嘆<rt>きょうたん</rt></ruby>しました。",
+      "translation": "新王国时期的古埃及人对当时已建成一千多年以上的前代纪念碑惊叹不已。"
+    },
+    {
+      "index": 3,
+      "startMs": 30280,
+      "endMs": 40160,
+      "ja": "カナンの地には大規模な森林が存在しなかったので木材は非常に高価で貴重なものでした。",
+      "rubyHtml": "カナンの<ruby>地<rt>ち</rt></ruby>には<ruby>大規模<rt>だいきぼ</rt></ruby>な<ruby>森林<rt>しんりん</rt></ruby>が<ruby>存在<rt>そんざい</rt></ruby>しなかったので<ruby>木材<rt>もくざい</rt></ruby>は<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>高価<rt>こうか</rt></ruby>で<ruby>貴重<rt>きちょう</rt></ruby>なものでした。",
+      "translation": "由于迦南地区没有大规模森林，木材在当地是非常昂贵且珍贵的资源。"
+    },
+    {
+      "index": 4,
+      "startMs": 40660,
+      "endMs": 49900,
+      "ja": "しかし、こちらの商品の80%は中米諸国で関税をかけられていました。",
+      "rubyHtml": "しかし、こちらの<ruby>商品<rt>しょうひん</rt></ruby>の80%は<ruby>中米諸国<rt>ちゅうべいしょこく</rt></ruby>で<ruby>関税<rt>かんぜい</rt></ruby>をかけられていました。",
+      "translation": "不过，这类商品中有 80% 在中美洲各国被征收了关税。"
+    },
+    {
+      "index": 5,
+      "startMs": 50400,
+      "endMs": 59400,
+      "ja": "そういったものは、実生活の問題解決に焦点を当てた別の分野になっています。",
+      "rubyHtml": "そういったものは、<ruby>実生活<rt>じっせいかつ</rt></ruby>の<ruby>問題解決<rt>もんだいかいけつ</rt></ruby>に<ruby>焦点<rt>しょうてん</rt></ruby>を<ruby>当<rt>あ</rt></ruby>てた<ruby>別<rt>べつ</rt></ruby>の<ruby>分野<rt>ぶんや</rt></ruby>になっています。",
+      "translation": "这些内容已经发展成了聚焦于解决现实生活问题的另一门领域。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "選択肢",
+      "reading": "せんたくし",
+      "meaning": "选项，选择",
+      "level": "N2"
+    },
+    {
+      "word": "関税",
+      "reading": "かんぜい",
+      "meaning": "关税",
+      "level": "N1"
+    },
+    {
+      "word": "驚嘆",
+      "reading": "きょうたん",
+      "meaning": "惊叹",
+      "level": "N1"
+    },
+    {
+      "word": "焦点",
+      "reading": "しょうてん",
+      "meaning": "焦点",
+      "level": "N2"
+    }
+  ]
+}

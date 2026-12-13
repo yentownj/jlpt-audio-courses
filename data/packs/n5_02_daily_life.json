@@ -1,0 +1,110 @@
+{
+  "id": "n5_02_daily_life",
+  "sourceType": "librivoxStory",
+  "level": "N5",
+  "category": "日常起居",
+  "date": "真人原声",
+  "titleJa": "毎日の天気と暮らし",
+  "titleTranslated": "N5 日常天气与生活会话（第 2 课）",
+  "summary": "精选 Common Voice 多位日本母语者真人录音，涵盖天气、饮食、交通与感谢表达。",
+  "audioPath": "audio/n5_02_daily_life.m4a",
+  "audioBytes": 185101,
+  "durationMs": 22616,
+  "attribution": {
+    "author": "Mozilla Common Voice Japanese Contributors",
+    "license": "CC0 1.0 Public Domain",
+    "sourceUrl": "https://commonvoice.mozilla.org/ja"
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 2696,
+      "ja": "きのうは八時間寝ました。",
+      "rubyHtml": "きのうは<ruby>八時間<rt>はちじかん</rt></ruby><ruby>寝<rt>ね</rt></ruby>ました。",
+      "translation": "昨天睡了八个小时。"
+    },
+    {
+      "index": 1,
+      "startMs": 3196,
+      "endMs": 4460,
+      "ja": "東京は晴れでした。",
+      "rubyHtml": "<ruby>東京<rt>とうきょう</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れでした。",
+      "translation": "东京是晴天。"
+    },
+    {
+      "index": 2,
+      "startMs": 4960,
+      "endMs": 6564,
+      "ja": "わたしはバスを待っています。",
+      "rubyHtml": "わたしはバスを<ruby>待<rt>ま</rt></ruby>っています。",
+      "translation": "我正在等公交车。"
+    },
+    {
+      "index": 3,
+      "startMs": 7064,
+      "endMs": 10524,
+      "ja": "熱いお茶が飲みたいです。",
+      "rubyHtml": "<ruby>熱<rt>あつ</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>が<ruby>飲<rt>の</rt></ruby>みたいです。",
+      "translation": "我想喝杯热茶。"
+    },
+    {
+      "index": 4,
+      "startMs": 11024,
+      "endMs": 13676,
+      "ja": "コーヒーはいかがですか。",
+      "rubyHtml": "コーヒーはいかがですか。",
+      "translation": "要来杯咖啡吗？"
+    },
+    {
+      "index": 5,
+      "startMs": 14176,
+      "endMs": 15512,
+      "ja": "秋は涼しいです。",
+      "rubyHtml": "<ruby>秋<rt>あき</rt></ruby>は<ruby>涼<rt>すず</rt></ruby>しいです。",
+      "translation": "秋天很凉爽。"
+    },
+    {
+      "index": 6,
+      "startMs": 16012,
+      "endMs": 18272,
+      "ja": "きょうは大変楽しかったです。",
+      "rubyHtml": "きょうは<ruby>大変<rt>たいへん</rt></ruby><ruby>楽<rt>たの</rt></ruby>しかったです。",
+      "translation": "今天非常开心。"
+    },
+    {
+      "index": 7,
+      "startMs": 18772,
+      "endMs": 22616,
+      "ja": "どうもありがとうございました。",
+      "rubyHtml": "どうもありがとうございました。",
+      "translation": "非常感谢您。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "晴れ",
+      "reading": "はれ",
+      "meaning": "晴天",
+      "level": "N5"
+    },
+    {
+      "word": "熱い",
+      "reading": "あつい",
+      "meaning": "烫的，热的（饮品/物体）",
+      "level": "N5"
+    },
+    {
+      "word": "大変",
+      "reading": "たいへん",
+      "meaning": "非常；辛苦",
+      "level": "N5"
+    },
+    {
+      "word": "涼しい",
+      "reading": "すずしい",
+      "meaning": "凉爽的",
+      "level": "N5"
+    }
+  ]
+}

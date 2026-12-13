@@ -1,0 +1,94 @@
+{
+  "id": "n1_02_society_culture",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "category": "人文思辨",
+  "date": "真人原声",
+  "titleJa": "思想・文化・政策論述",
+  "titleTranslated": "N1 人文哲学与社会评论（第 2 课）",
+  "summary": "挑战 N1 级别抽象概念、长定语从句与新闻深度评论，适合高阶影子跟读与口译热身。",
+  "audioPath": "audio/n1_02_society_culture.m4a",
+  "audioBytes": 531495,
+  "durationMs": 67000,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12500,
+      "ja": "サブカルチャーのメンバーはしばしば、ファッション、マンネリズム、隠語を含む象徴的な独特のスタイルで、自分がその一員であることを示します。",
+      "rubyHtml": "サブカルチャーのメンバーはしばしば、ファッション、マンネリズム、<ruby>隠語<rt>いんご</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む<ruby>象徴的<rt>しょうちょうてき</rt></ruby>な<ruby>独特<rt>どくとく</rt></ruby>のスタイルで、<ruby>自分<rt>じぶん</rt></ruby>がその<ruby>一員<rt>いちいん</rt></ruby>であることを<ruby>示<rt>しめ</rt></ruby>します。",
+      "translation": "亚文化群体的成员常常通过包含服饰、习惯动作和内部行话在内的象征性独特风格，来表明自己的成员身份。"
+    },
+    {
+      "index": 1,
+      "startMs": 13000,
+      "endMs": 22580,
+      "ja": "自然主義者や哲学者たちは、古典書、特にラテン語で書かれた聖書に注目していました。",
+      "rubyHtml": "<ruby>自然主義者<rt>しぜんしゅぎしゃ</rt></ruby>や<ruby>哲学者<rt>てつがくしゃ</rt></ruby>たちは、<ruby>古典書<rt>こてんしょ</rt></ruby>、<ruby>特<rt>とく</rt></ruby>にラテン<ruby>語<rt>ご</rt></ruby>で<ruby>書<rt>か</rt></ruby>かれた<ruby>聖書<rt>せいしょ</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>していました。",
+      "translation": "自然主义者和哲学家们非常关注古典文献，尤其是用拉丁语写成的圣经。"
+    },
+    {
+      "index": 2,
+      "startMs": 23080,
+      "endMs": 34460,
+      "ja": "報告書の冒頭は、公開討論と中東政策について米国内のコンセンサス形成を嘆願する一節で始まっています。",
+      "rubyHtml": "<ruby>報告書<rt>ほうこくしょ</rt></ruby>の<ruby>冒頭<rt>ぼうとう</rt></ruby>は、<ruby>公開討論<rt>こうかいとうろん</rt></ruby>と<ruby>中東政策<rt>ちゅうとうせいさく</rt></ruby>について<ruby>米国内<rt>べいこくない</rt></ruby>のコンセンサス<ruby>形成<rt>けいせい</rt></ruby>を<ruby>嘆願<rt>たんがん</rt></ruby>する<ruby>一節<rt>いっせつ</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まっています。",
+      "translation": "报告的开篇以一段呼吁展开公开讨论、并在美国国内就中东政策形成共识的文字拉开序幕。"
+    },
+    {
+      "index": 3,
+      "startMs": 34960,
+      "endMs": 46040,
+      "ja": "多くの場合、海外のギャップイヤーコースに入学することで、帰国後に実際に大学に進学しやすくなります。",
+      "rubyHtml": "<ruby>多<rt>おお</rt></ruby>くの<ruby>場合<rt>ばあい</rt></ruby>、<ruby>海外<rt>かいがい</rt></ruby>のギャップイヤーコースに<ruby>入学<rt>にゅうがく</rt></ruby>することで、<ruby>帰国後<rt>きこくご</rt></ruby>に<ruby>実際<rt>じっさい</rt></ruby>に<ruby>大学<rt>だいがく</rt></ruby>に<ruby>進学<rt>しんがく</rt></ruby>しやすくなります。",
+      "translation": "在许多情况下，参加海外间隔年课程能让学生回国后更容易顺利升入大学。"
+    },
+    {
+      "index": 4,
+      "startMs": 46540,
+      "endMs": 58920,
+      "ja": "教会の墓地では、興味深い大理石製の鳩の彫刻が一部の墓に飾られています。",
+      "rubyHtml": "<ruby>教会<rt>きょうかい</rt></ruby>の<ruby>墓地<rt>ぼち</rt></ruby>では、<ruby>興味深<rt>きょうみぶか</rt></ruby>い<ruby>大理石製<rt>だいりせきせい</rt></ruby>の<ruby>鳩<rt>はと</rt></ruby>の<ruby>彫刻<rt>ちょうこく</rt></ruby>が<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>墓<rt>はか</rt></ruby>に<ruby>飾<rt>かざ</rt></ruby>られています。",
+      "translation": "在教堂墓地里，一些墓碑上装饰着颇具特色的白色大理石鸽子雕像。"
+    },
+    {
+      "index": 5,
+      "startMs": 59420,
+      "endMs": 67000,
+      "ja": "当初の装いは東方のビザンチン文化の影響を強く受けたものでした。",
+      "rubyHtml": "<ruby>当初<rt>とうしょ</rt></ruby>の<ruby>装<rt>よそお</rt></ruby>いは<ruby>東方<rt>とうほう</rt></ruby>のビザンチン<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>く<ruby>受<rt>う</rt></ruby>けたものでした。",
+      "translation": "最初的服饰风格深受东方拜占庭文化的强烈影响。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "象徴的",
+      "reading": "しょうちょうてき",
+      "meaning": "象征性的",
+      "level": "N1"
+    },
+    {
+      "word": "隠語",
+      "reading": "いんご",
+      "meaning": "黑话，行话，隐语",
+      "level": "N1"
+    },
+    {
+      "word": "冒頭",
+      "reading": "ぼうとう",
+      "meaning": "开头，开篇",
+      "level": "N1"
+    },
+    {
+      "word": "形成",
+      "reading": "けいせい",
+      "meaning": "形成",
+      "level": "N1"
+    }
+  ]
+}

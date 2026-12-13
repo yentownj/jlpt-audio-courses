@@ -1,0 +1,102 @@
+{
+  "id": "n4_01_giving_receiving",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "category": "授受与互动",
+  "date": "真人原声",
+  "titleJa": "人とのやり取り・授受表現",
+  "titleTranslated": "N4 授受动词与日常互动（第 1 课）",
+  "summary": "攻克日语初学者最易混淆的「〜てくれる / 〜てもらう」以及连体修饰句的真实听感。",
+  "audioPath": "audio/n4_01_giving_receiving.m4a",
+  "audioBytes": 240867,
+  "durationMs": 29492,
+  "attribution": {
+    "author": "Mozilla Common Voice Japanese Contributors",
+    "license": "CC0 1.0 Public Domain",
+    "sourceUrl": "https://commonvoice.mozilla.org/ja"
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 5544,
+      "ja": "木村さんはわたしに写真を見せてくれました。",
+      "rubyHtml": "<ruby>木村<rt>きむら</rt></ruby>さんはわたしに<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>せてくれました。",
+      "translation": "木村先生把照片给我看了。"
+    },
+    {
+      "index": 1,
+      "startMs": 6044,
+      "endMs": 10088,
+      "ja": "田中さんの奥さんは大学の先生です。",
+      "rubyHtml": "<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>奥<rt>おく</rt></ruby>さんは<ruby>大学<rt>だいがく</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+      "translation": "田中先生的太太是大学老师。"
+    },
+    {
+      "index": 2,
+      "startMs": 10588,
+      "endMs": 14424,
+      "ja": "わたしは松井さんが書いた作文を読みました。",
+      "rubyHtml": "わたしは<ruby>松井<rt>まつい</rt></ruby>さんが<ruby>書<rt>か</rt></ruby>いた<ruby>作文<rt>さくぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。",
+      "translation": "我读了松井写的作文。"
+    },
+    {
+      "index": 3,
+      "startMs": 14924,
+      "endMs": 18040,
+      "ja": "木村さんに電話を貸してもらいました。",
+      "rubyHtml": "<ruby>木村<rt>きむら</rt></ruby>さんに<ruby>電話<rt>でんわ</rt></ruby>を<ruby>貸<rt>か</rt></ruby>してもらいました。",
+      "translation": "我向木村先生借了电话用。"
+    },
+    {
+      "index": 4,
+      "startMs": 18540,
+      "endMs": 22300,
+      "ja": "小林さんの弟さんはサッカーをしています。",
+      "rubyHtml": "<ruby>小林<rt>こばやし</rt></ruby>さんの<ruby>弟<rt>おとうと</rt></ruby>さんはサッカーをしています。",
+      "translation": "小林的弟弟正在踢足球。"
+    },
+    {
+      "index": 5,
+      "startMs": 22800,
+      "endMs": 26344,
+      "ja": "あした忘れないで、本を返します。",
+      "rubyHtml": "あした<ruby>忘<rt>わす</rt></ruby>れないで、<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>します。",
+      "translation": "明天别忘了，我要把书还回去。"
+    },
+    {
+      "index": 6,
+      "startMs": 26844,
+      "endMs": 29492,
+      "ja": "田中さんはテニスができます。",
+      "rubyHtml": "<ruby>田中<rt>たなか</rt></ruby>さんはテニスができます。",
+      "translation": "田中先生会打网球。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "見せる",
+      "reading": "みせる",
+      "meaning": "给……看",
+      "level": "N5"
+    },
+    {
+      "word": "奥さん",
+      "reading": "おくさん",
+      "meaning": "（别人的）太太，夫人",
+      "level": "N5"
+    },
+    {
+      "word": "作文",
+      "reading": "さくぶん",
+      "meaning": "作文",
+      "level": "N5"
+    },
+    {
+      "word": "貸す",
+      "reading": "かす",
+      "meaning": "借出",
+      "level": "N5"
+    }
+  ]
+}
