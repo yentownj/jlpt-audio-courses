@@ -1,0 +1,109 @@
+{
+  "id": "n2_17_fleurs_topic_09",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "世界名胜",
+    "历史科学",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "オーロラ・元素・世界の名所と修復",
+  "titleTranslated": "N2 极光元素、世界名胜与古迹修复（第 17 课）",
+  "summary": "介绍极夜极光观测、历史文献初印、金属元素分类、摩尔多瓦首都语言、香港九龙观景及马丘比丘修复进程。",
+  "audioPath": "audio/n2_17_fleurs_topic_09.m4a",
+  "audioBytes": 471991,
+  "durationMs": 67190,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 9260,
+      "ja": "この現象によってほぼ24時間空が暗くなるので、オーロラを見るには良い機会となります。",
+      "rubyHtml": "この<ruby>現象<rt>げんしょう</rt></ruby>によってほぼ24<ruby>時間<rt>じかん</rt></ruby><ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなるので、オーロラを<ruby>見<rt>み</rt></ruby>るには<ruby>良<rt>よ</rt></ruby>い<ruby>機会<rt>きかい</rt></ruby>となります。",
+      "translation": "受此现象影响，天空几乎全天24小时处于黑暗之中，因此是观赏极光的好机会。"
+    },
+    {
+      "index": 1,
+      "startMs": 9710,
+      "endMs": 21460,
+      "ja": "一晩で150～200枚が複製され、現在では「ダンラップ・ブロードサイド」と呼ばれています。",
+      "rubyHtml": "<ruby>一晩<rt>ひとばん</rt></ruby>で150～200<ruby>枚<rt>まい</rt></ruby>が<ruby>複製<rt>ふくせい</rt></ruby>され、<ruby>現在<rt>げんざい</rt></ruby>では「ダンラップ・ブロードサイド」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+      "translation": "一夜之间印制了150至200份，如今被称为“邓拉普宽幅印本”。"
+    },
+    {
+      "index": 2,
+      "startMs": 21910,
+      "endMs": 31820,
+      "ja": "カルシウムやカリウムなどの元素は金属とされています。もちろん、銀や金などの金属もあります。",
+      "rubyHtml": "カルシウムやカリウムなどの<ruby>元素<rt>げんそ</rt></ruby>は<ruby>金属<rt>きんぞく</rt></ruby>とされています。もちろん、<ruby>銀<rt>ぎん</rt></ruby>や<ruby>金<rt>きん</rt></ruby>などの<ruby>金属<rt>きんぞく</rt></ruby>もあります。",
+      "translation": "钙和钾等元素都属于金属。当然，还有银、金之类的常见金属。"
+    },
+    {
+      "index": 3,
+      "startMs": 32270,
+      "endMs": 41600,
+      "ja": "モルドバの首都はチインウです。現地語はルーマニア語ですが、ロシア語が広く使われています。",
+      "rubyHtml": "モルドバの<ruby>首都<rt>しゅと</rt></ruby>はチインウです。<ruby>現地語<rt>げんちご</rt></ruby>はルーマニア<ruby>語<rt>ご</rt></ruby>ですが、ロシア<ruby>語<rt>ご</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>く<ruby>使<rt>つか</rt></ruby>われています。",
+      "translation": "摩尔多瓦的首都是基希讷乌。当地官方语言为罗马尼亚语，但俄语也被广泛使用。"
+    },
+    {
+      "index": 4,
+      "startMs": 42050,
+      "endMs": 51620,
+      "ja": "香港の最高の景色を見るには、島から出て九龍のウォーターフロントに向かいましょう。",
+      "rubyHtml": "<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>最高<rt>さいこう</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>を<ruby>見<rt>み</rt></ruby>るには、<ruby>島<rt>しま</rt></ruby>から<ruby>出<rt>で</rt></ruby>て<ruby>九龍<rt>きゅうりゅう</rt></ruby>のウォーターフロントに<ruby>向<rt>む</rt></ruby>かいましょう。",
+      "translation": "想要欣赏香港最迷人的景致，就离开香港岛，前往九龙海滨吧。"
+    },
+    {
+      "index": 5,
+      "startMs": 52070,
+      "endMs": 67190,
+      "ja": "マチュピチュは1976年の時点で30%まで修復され、現在も引き続き修復されています。",
+      "rubyHtml": "マチュピチュは1976<ruby>年<rt>ねん</rt></ruby>の<ruby>時点<rt>じてん</rt></ruby>で30%まで<ruby>修復<rt>しゅうふく</rt></ruby>され、<ruby>現在<rt>げんざい</rt></ruby>も<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>き<ruby>修復<rt>しゅうふく</rt></ruby>されています。",
+      "translation": "马丘比丘截至1976年已修复了30%，至今仍在持续修缮之中。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "現象",
+      "reading": "げんしょう",
+      "meaning": "现象",
+      "level": "N2"
+    },
+    {
+      "word": "複製",
+      "reading": "ふくせい",
+      "meaning": "复制，翻印",
+      "level": "N2"
+    },
+    {
+      "word": "元素",
+      "reading": "げんそ",
+      "meaning": "元素",
+      "level": "N2"
+    },
+    {
+      "word": "時点",
+      "reading": "じてん",
+      "meaning": "时间点，当时",
+      "level": "N2"
+    },
+    {
+      "word": "修復",
+      "reading": "しゅうふく",
+      "meaning": "修复，修缮",
+      "level": "N1"
+    }
+  ]
+}

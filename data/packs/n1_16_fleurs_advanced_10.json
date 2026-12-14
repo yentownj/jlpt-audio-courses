@@ -1,0 +1,109 @@
+{
+  "id": "n1_16_fleurs_advanced_10",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "科学分析",
+    "社会评论",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "防災推定・科学史・分光分析",
+  "titleTranslated": "N1 堤防风险、西方科学史与光谱分析（第 16 课）",
+  "summary": "囊括美军工兵团防洪评估、非洲草原狩猎旅行、华硕 EeePC 先驱发布、希腊哲科渊源断层与红外光谱结晶成分比对。",
+  "audioPath": "audio/n1_16_fleurs_advanced_10.m4a",
+  "audioBytes": 502040,
+  "durationMs": 71580,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8880,
+      "ja": "米工兵隊は、以前に決壊した堤防が6インチの降水量で再び決壊する可能性があると推定しています。",
+      "rubyHtml": "<ruby>米工兵隊<rt>べいこうへいたい</rt></ruby>は、<ruby>以前<rt>いぜん</rt></ruby>に<ruby>決壊<rt>けっかい</rt></ruby>した<ruby>堤防<rt>ていぼう</rt></ruby>が6インチの<ruby>降水量<rt>こうすいりょう</rt></ruby>で<ruby>再<rt>ふたた</rt></ruby>び<ruby>決壊<rt>けっかい</rt></ruby>する<ruby>可能性<rt>かのうせい</rt></ruby>があると<ruby>推定<rt>すいてい</rt></ruby>しています。",
+      "translation": "美国陆军工兵部队估算，此前曾溃决的堤防在遭遇 6 英寸降雨量时有可能再次决口。"
+    },
+    {
+      "index": 1,
+      "startMs": 9330,
+      "endMs": 19610,
+      "ja": "サファリとは、アフリカの野生動物、特にサバンナにいる野生動物の観察を目的とした陸路での旅行を指します。",
+      "rubyHtml": "サファリとは、アフリカの<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>、<ruby>特<rt>とく</rt></ruby>にサバンナにいる<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>の<ruby>観察<rt>かんさつ</rt></ruby>を<ruby>目的<rt>もくてき</rt></ruby>とした<ruby>陸路<rt>りくろ</rt></ruby>での<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>指<rt>さ</rt></ruby>します。",
+      "translation": "所谓“萨法里”，是指以观察非洲野生动物——尤其是热带草原野生动物——为目的的陆路旅行。"
+    },
+    {
+      "index": 2,
+      "startMs": 20060,
+      "endMs": 33510,
+      "ja": "ASUSのEeePCは、コスト面と機能面で世界に先駆けて発売され、2007TaipeiITMonthで話題となりました。",
+      "rubyHtml": "ASUSのEeePCは、コスト<ruby>面<rt>めん</rt></ruby>と<ruby>機能面<rt>きのうめん</rt></ruby>で<ruby>世界<rt>せかい</rt></ruby>に<ruby>先駆<rt>さきが</rt></ruby>けて<ruby>発売<rt>はつばい</rt></ruby>され、2007TaipeiITMonthで<ruby>話題<rt>わだい</rt></ruby>となりました。",
+      "translation": "华硕 EeePC 凭借成本与功能优势率先在全球上市，并在 2007 年台北资讯月引发热议。"
+    },
+    {
+      "index": 3,
+      "startMs": 33960,
+      "endMs": 44380,
+      "ja": "社会生活を営む人は誰でも交通機関を利用します。そのほとんど全員が交通システムに不満を抱いています。",
+      "rubyHtml": "<ruby>社会生活<rt>しゃかいせいかつ</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>でも<ruby>交通機関<rt>こうつうきかん</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>します。そのほとんど<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>交通<rt>こうつう</rt></ruby>システムに<ruby>不満<rt>ふまん</rt></ruby>を<ruby>抱<rt>いだ</rt></ruby>いています。",
+      "translation": "凡是在社会中生活的人都会使用交通工具，而其中几乎所有人都对交通系统心存不满。"
+    },
+    {
+      "index": 4,
+      "startMs": 44830,
+      "endMs": 57060,
+      "ja": "ギリシャの知識が衰退するにつれて、西洋諸国はギリシャの哲学や科学のルーツから切り離されていることに気づきました。",
+      "rubyHtml": "ギリシャの<ruby>知識<rt>ちしき</rt></ruby>が<ruby>衰退<rt>すいたい</rt></ruby>するにつれて、<ruby>西洋諸国<rt>せいようしょこく</rt></ruby>はギリシャの<ruby>哲学<rt>てつがく</rt></ruby>や<ruby>科学<rt>かがく</rt></ruby>のルーツから<ruby>切<rt>き</rt></ruby>り<ruby>離<rt>はな</rt></ruby>されていることに<ruby>気<rt>き</rt></ruby>づきました。",
+      "translation": "随着古希腊知识体系的式微，西方各国逐渐意识到自己已与希腊哲学和科学的源头割裂。"
+    },
+    {
+      "index": 5,
+      "startMs": 57510,
+      "endMs": 71580,
+      "ja": "これらの結晶の組成は、赤外分光法（FTIR）で比較すると、患部のペットの尿中に見られるものと一致します。",
+      "rubyHtml": "これらの<ruby>結晶<rt>けっしょう</rt></ruby>の<ruby>組成<rt>そせい</rt></ruby>は、<ruby>赤外分光法<rt>せきがいぶんこうほう</rt></ruby>（FTIR）で<ruby>比較<rt>ひかく</rt></ruby>すると、<ruby>患部<rt>かんぶ</rt></ruby>のペットの<ruby>尿中<rt>にょうちゅう</rt></ruby>に<ruby>見<rt>み</rt></ruby>られるものと<ruby>一致<rt>いっち</rt></ruby>します。",
+      "translation": "通过傅里叶变换红外光谱法（FTIR）比对，这些结晶的成分与患病宠物尿液中检出的物质完全一致。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "決壊",
+      "reading": "けっかい",
+      "meaning": "决口，溃堤",
+      "level": "N1"
+    },
+    {
+      "word": "先駆ける",
+      "reading": "さきがける",
+      "meaning": "领先，率先",
+      "level": "N1"
+    },
+    {
+      "word": "衰退",
+      "reading": "すいたい",
+      "meaning": "衰退，衰落",
+      "level": "N1"
+    },
+    {
+      "word": "切り離す",
+      "reading": "きりはなす",
+      "meaning": "割裂，分离，切断联系",
+      "level": "N1"
+    },
+    {
+      "word": "組成",
+      "reading": "そせい",
+      "meaning": "组成，成分结构",
+      "level": "N1"
+    }
+  ]
+}

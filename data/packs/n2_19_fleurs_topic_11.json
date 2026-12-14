@@ -1,0 +1,109 @@
+{
+  "id": "n2_19_fleurs_topic_11",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "医学自然",
+    "文化史实",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "医療研究・自然形成・文化伝播",
+  "titleTranslated": "N2 医学研究、自然地貌与历史传播（第 19 课）",
+  "summary": "涵盖早产医学研究、史前动物羽毛色泽、歌手献唱圣歌、河口泥沙生境、西欧风尚滞后及马车车轮磨损史实。",
+  "audioPath": "audio/n2_19_fleurs_topic_11.m4a",
+  "audioBytes": 466435,
+  "durationMs": 67050,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 9280,
+      "ja": "その病院に勤務しながら、リギンズは余暇を利用して早産についての研究を始めました。",
+      "rubyHtml": "その<ruby>病院<rt>びょういん</rt></ruby>に<ruby>勤務<rt>きんむ</rt></ruby>しながら、リギンズは<ruby>余暇<rt>よか</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>して<ruby>早産<rt>そうざん</rt></ruby>についての<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+      "translation": "在该医院工作期间，利金斯利用业余时间开始了关于早产的研究。"
+    },
+    {
+      "index": 1,
+      "startMs": 9730,
+      "endMs": 23350,
+      "ja": ".科学者によると、この動物の羽毛は外側が栗色で内側が暖色系の色でした。",
+      "rubyHtml": ".<ruby>科学者<rt>かがくしゃ</rt></ruby>によると、この<ruby>動物<rt>どうぶつ</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>は<ruby>外側<rt>そとがわ</rt></ruby>が<ruby>栗色<rt>くりいろ</rt></ruby>で<ruby>内側<rt>うちがわ</rt></ruby>が<ruby>暖色系<rt>だんしょくけい</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>でした。",
+      "translation": "据科学家称，这种动物的羽毛外侧呈栗色，内侧呈暖色调。"
+    },
+    {
+      "index": 2,
+      "startMs": 23800,
+      "endMs": 33650,
+      "ja": "全国から集まった有名な歌手たちがシュリーシャムの足元にバジャン（聖歌）を捧げました。",
+      "rubyHtml": "<ruby>全国<rt>ぜんこく</rt></ruby>から<ruby>集<rt>あつ</rt></ruby>まった<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>歌手<rt>かしゅ</rt></ruby>たちがシュリーシャムの<ruby>足元<rt>あしもと</rt></ruby>にバジャン（<ruby>聖歌<rt>せいか</rt></ruby>）を<ruby>捧<rt>ささ</rt></ruby>げました。",
+      "translation": "来自全国各地的知名歌手齐聚一堂，在什里·希亚姆脚下敬献巴赞圣歌。"
+    },
+    {
+      "index": 3,
+      "startMs": 34100,
+      "endMs": 44970,
+      "ja": "この土砂は、野生生物の生息地となる砂州や海岸の形成に必要なものでした。",
+      "rubyHtml": "この<ruby>土砂<rt>どしゃ</rt></ruby>は、<ruby>野生生物<rt>やせいせいぶつ</rt></ruby>の<ruby>生息地<rt>せいそくち</rt></ruby>となる<ruby>砂州<rt>さす</rt></ruby>や<ruby>海岸<rt>かいがん</rt></ruby>の<ruby>形成<rt>けいせい</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>なものでした。",
+      "translation": "这些泥沙对于形成作为野生生物栖息地的沙洲和海岸至关重要。"
+    },
+    {
+      "index": 4,
+      "startMs": 45420,
+      "endMs": 56310,
+      "ja": "しかし、通信経路が遅いため、西欧のスタイルは25～30年遅れている可能性があります。",
+      "rubyHtml": "しかし、<ruby>通信経路<rt>つうしんけいろ</rt></ruby>が<ruby>遅<rt>おそ</rt></ruby>いため、<ruby>西欧<rt>せいおう</rt></ruby>のスタイルは25～30<ruby>年<rt>ねん</rt></ruby><ruby>遅<rt>おく</rt></ruby>れている<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+      "translation": "然而由于通信渠道缓慢，西欧的风格传到这里可能晚了25至30年。"
+    },
+    {
+      "index": 5,
+      "startMs": 56760,
+      "endMs": 67050,
+      "ja": "これが一般的になりましたが、鉄は馬車の木製車輪の摩耗が進む原因になりました。",
+      "rubyHtml": "これが<ruby>一般的<rt>いっぱんてき</rt></ruby>になりましたが、<ruby>鉄<rt>てつ</rt></ruby>は<ruby>馬車<rt>ばしゃ</rt></ruby>の<ruby>木製<rt>もくせい</rt></ruby><ruby>車輪<rt>しゃりん</rt></ruby>の<ruby>摩耗<rt>まもう</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む<ruby>原因<rt>げんいん</rt></ruby>になりました。",
+      "translation": "这种做法后来变得普遍，但铁质部件却加剧了马车木制车轮的磨损。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "余暇",
+      "reading": "よか",
+      "meaning": "业余时间，闲暇",
+      "level": "N2"
+    },
+    {
+      "word": "捧げる",
+      "reading": "ささげる",
+      "meaning": "奉献，敬献",
+      "level": "N1"
+    },
+    {
+      "word": "土砂",
+      "reading": "どしゃ",
+      "meaning": "泥沙，土石",
+      "level": "N1"
+    },
+    {
+      "word": "経路",
+      "reading": "けいろ",
+      "meaning": "路径，渠道，路线",
+      "level": "N2"
+    },
+    {
+      "word": "摩耗",
+      "reading": "まもう",
+      "meaning": "磨损，消耗",
+      "level": "N1"
+    }
+  ]
+}

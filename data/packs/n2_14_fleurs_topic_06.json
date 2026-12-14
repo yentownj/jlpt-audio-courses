@@ -1,0 +1,109 @@
+{
+  "id": "n2_14_fleurs_topic_06",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "生命科学",
+    "旅游礼仪",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "生命科学・社会観・観光マナー",
+  "titleTranslated": "N2 生命科学、社会影响与文明游览（第 14 课）",
+  "summary": "探讨植物光合作用、脑病理与行为关联、群体适应需求、普遍力量影响、金字塔声光秀与古迹保护倡议。",
+  "audioPath": "audio/n2_14_fleurs_topic_06.m4a",
+  "audioBytes": 436835,
+  "durationMs": 62780,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8830,
+      "ja": "植物は光合成によって太陽から養分を作りだします。日陰も作ってくれます。",
+      "rubyHtml": "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>光合成<rt>こうごうせい</rt></ruby>によって<ruby>太陽<rt>たいよう</rt></ruby>から<ruby>養分<rt>ようぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りだします。<ruby>日陰<rt>ひかげ</rt></ruby>も<ruby>作<rt>つく</rt></ruby>ってくれます。",
+      "translation": "植物通过光合作用从太阳获取能量制造养分，同时还能为我们提供阴凉。"
+    },
+    {
+      "index": 1,
+      "startMs": 9280,
+      "endMs": 20710,
+      "ja": "脳病理と行動の相関関係は、科学者たちの研究を裏付けるものです。",
+      "rubyHtml": "<ruby>脳病理<rt>のうびょうり</rt></ruby>と<ruby>行動<rt>こうどう</rt></ruby>の<ruby>相関関係<rt>そうかんかんけい</rt></ruby>は、<ruby>科学者<rt>かがくしゃ</rt></ruby>たちの<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>裏付<rt>うらづ</rt></ruby>けるものです。",
+      "translation": "脑部病理与行为之间的相关性佐证了科学家们的研究。"
+    },
+    {
+      "index": 2,
+      "startMs": 21160,
+      "endMs": 34060,
+      "ja": "元の集団は全く変わっておらず、今でも昔と同じように適応を必要としています。",
+      "rubyHtml": "<ruby>元<rt>もと</rt></ruby>の<ruby>集団<rt>しゅうだん</rt></ruby>は<ruby>全<rt>まった</rt></ruby>く<ruby>変<rt>か</rt></ruby>わっておらず、<ruby>今<rt>いま</rt></ruby>でも<ruby>昔<rt>むかし</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じように<ruby>適応<rt>てきおう</rt></ruby>を<ruby>必要<rt>ひつよう</rt></ruby>としています。",
+      "translation": "原本的群体完全没有改变，至今仍和过去一样需要不断适应环境。"
+    },
+    {
+      "index": 3,
+      "startMs": 34510,
+      "endMs": 43680,
+      "ja": "その普遍的な力は、王から平民に至るまで、すべての人に影響を与えていました。",
+      "rubyHtml": "その<ruby>普遍的<rt>ふへんてき</rt></ruby>な<ruby>力<rt>ちから</rt></ruby>は、<ruby>王<rt>おう</rt></ruby>から<ruby>平民<rt>へいみん</rt></ruby>に<ruby>至<rt>いた</rt></ruby>るまで、すべての<ruby>人<rt>ひと</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えていました。",
+      "translation": "那股普遍的力量上至君王下至平民，影响着每一个人。"
+    },
+    {
+      "index": 4,
+      "startMs": 44130,
+      "endMs": 52920,
+      "ja": "ピラミッドの音と光のショーは、この観光地で特に子供たちが楽しめる催しの1つです。",
+      "rubyHtml": "ピラミッドの<ruby>音<rt>おと</rt></ruby>と<ruby>光<rt>ひかり</rt></ruby>のショーは、この<ruby>観光地<rt>かんこうち</rt></ruby>で<ruby>特<rt>とく</rt></ruby>に<ruby>子供<rt>こども</rt></ruby>たちが<ruby>楽<rt>たの</rt></ruby>しめる<ruby>催<rt>もよお</rt></ruby>しの1つです。",
+      "translation": "金字塔声光秀是这个旅游景点中尤其受孩子们喜爱的活动之一。"
+    },
+    {
+      "index": 5,
+      "startMs": 53370,
+      "endMs": 62780,
+      "ja": "建造物に塗料や刃物で落書きするような名所を汚す行為を慎みましょう。",
+      "rubyHtml": "<ruby>建造物<rt>けんぞうぶつ</rt></ruby>に<ruby>塗料<rt>とりょう</rt></ruby>や<ruby>刃物<rt>はもの</rt></ruby>で<ruby>落書<rt>らくが</rt></ruby>きするような<ruby>名所<rt>めいしょ</rt></ruby>を<ruby>汚<rt>よご</rt></ruby>す<ruby>行為<rt>こうい</rt></ruby>を<ruby>慎<rt>つつし</rt></ruby>みましょう。",
+      "translation": "请杜绝用颜料或刀具在建筑物上乱涂乱刻等玷污名胜古迹的行为。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "光合成",
+      "reading": "こうごうせい",
+      "meaning": "光合作用",
+      "level": "N2"
+    },
+    {
+      "word": "相関関係",
+      "reading": "そうかんかんけい",
+      "meaning": "相关关系，关联性",
+      "level": "N1"
+    },
+    {
+      "word": "裏付ける",
+      "reading": "うらづける",
+      "meaning": "证实，佐证",
+      "level": "N1"
+    },
+    {
+      "word": "普遍的",
+      "reading": "ふへんてき",
+      "meaning": "普遍的",
+      "level": "N1"
+    },
+    {
+      "word": "慎む",
+      "reading": "つつしむ",
+      "meaning": "克制，谨慎避免",
+      "level": "N1"
+    }
+  ]
+}

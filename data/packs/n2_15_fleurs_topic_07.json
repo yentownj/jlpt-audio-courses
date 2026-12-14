@@ -1,0 +1,109 @@
+{
+  "id": "n2_15_fleurs_topic_07",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "历史战争",
+    "文体奇闻",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "歴史・戦争・音楽とレース速報",
+  "titleTranslated": "N2 近代战史、演艺合作与赛车新闻（第 15 课）",
+  "summary": "覆盖战后冷战爆发、英国海上封锁、宗教音乐共演、F1车手退赛、中东古居气候及藏宝图传闻辨析。",
+  "audioPath": "audio/n2_15_fleurs_topic_07.m4a",
+  "audioBytes": 447736,
+  "durationMs": 64500,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12470,
+      "ja": "終戦から2年でかつての同盟国は敵国同士となり、やがて冷戦が始まりました。",
+      "rubyHtml": "<ruby>終戦<rt>しゅうせん</rt></ruby>から2<ruby>年<rt>ねん</rt></ruby>でかつての<ruby>同盟国<rt>どうめいこく</rt></ruby>は<ruby>敵国<rt>てきこく</rt></ruby><ruby>同士<rt>どうし</rt></ruby>となり、やがて<ruby>冷戦<rt>れいせん</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+      "translation": "战争结束两年后，昔日的同盟国反目成仇，冷战随之拉开序幕。"
+    },
+    {
+      "index": 1,
+      "startMs": 12920,
+      "endMs": 22390,
+      "ja": "ラッカ・シンがチャッパン・ボグ・バジャンを披露し、歌手のラジュ・カンデルワルが共演しました。",
+      "rubyHtml": "ラッカ・シンがチャッパン・ボグ・バジャンを<ruby>披露<rt>ひろう</rt></ruby>し、<ruby>歌手<rt>かしゅ</rt></ruby>のラジュ・カンデルワルが<ruby>共演<rt>きょうえん</rt></ruby>しました。",
+      "translation": "拉卡·辛献唱了查潘·博格圣歌，并与歌手拉朱·坎德尔瓦尔同台合作。"
+    },
+    {
+      "index": 2,
+      "startMs": 22840,
+      "endMs": 36120,
+      "ja": "ジャンカルロ・フィジケラがマシンをコントロールできなくなり、スタート直後にレースから脱落しました。",
+      "rubyHtml": "ジャンカルロ・フィジケラがマシンをコントロールできなくなり、スタート<ruby>直後<rt>ちょくご</rt></ruby>にレースから<ruby>脱落<rt>だつらく</rt></ruby>しました。",
+      "translation": "詹卡洛·费斯切拉赛车失控，发车后不久便退出比赛。"
+    },
+    {
+      "index": 3,
+      "startMs": 36570,
+      "endMs": 44670,
+      "ja": "中東の温暖な気候に暮らす人々にとって家屋はそれほど重要ではありませんでした。",
+      "rubyHtml": "<ruby>中東<rt>ちゅうとう</rt></ruby>の<ruby>温暖<rt>おんだん</rt></ruby>な<ruby>気候<rt>きこう</rt></ruby>に<ruby>暮<rt>く</rt></ruby>らす<ruby>人々<rt>ひとびと</rt></ruby>にとって<ruby>家屋<rt>かおく</rt></ruby>はそれほど<ruby>重要<rt>じゅうよう</rt></ruby>ではありませんでした。",
+      "translation": "对于生活在中东温暖气候中的人们来说，房屋并没有那么重要。"
+    },
+    {
+      "index": 4,
+      "startMs": 45120,
+      "endMs": 54720,
+      "ja": "敵対行為が始まってまもなく、イギリスはドイツに対する海上封鎖を開始しました。",
+      "rubyHtml": "<ruby>敵対行為<rt>てきたいこうい</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まってまもなく、イギリスはドイツに<ruby>対<rt>たい</rt></ruby>する<ruby>海上封鎖<rt>かいじょうふうさ</rt></ruby>を<ruby>開始<rt>かいし</rt></ruby>しました。",
+      "translation": "敌对行动开始不久，英国便对德国实施了海上封锁。"
+    },
+    {
+      "index": 5,
+      "startMs": 55170,
+      "endMs": 64500,
+      "ja": "しかし、そうではありませんでした。裏面に何か書かれていますが宝の地図ではありませんでした。",
+      "rubyHtml": "しかし、そうではありませんでした。<ruby>裏面<rt>うらめん</rt></ruby>に<ruby>何<rt>なに</rt></ruby>か<ruby>書<rt>か</rt></ruby>かれていますが<ruby>宝<rt>たから</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>ではありませんでした。",
+      "translation": "然而事实并非如此。虽然背面写着一些内容，但那并不是藏宝图。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "同盟国",
+      "reading": "どうめいこく",
+      "meaning": "同盟国，盟国",
+      "level": "N2"
+    },
+    {
+      "word": "共演",
+      "reading": "きょうえん",
+      "meaning": "同台演出，合作演出",
+      "level": "N2"
+    },
+    {
+      "word": "脱落",
+      "reading": "だつらく",
+      "meaning": "退出，掉队，淘汰",
+      "level": "N1"
+    },
+    {
+      "word": "温暖",
+      "reading": "おんだん",
+      "meaning": "温暖",
+      "level": "N2"
+    },
+    {
+      "word": "封鎖",
+      "reading": "ふうさ",
+      "meaning": "封锁",
+      "level": "N1"
+    }
+  ]
+}

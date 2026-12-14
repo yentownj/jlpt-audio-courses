@@ -1,0 +1,109 @@
+{
+  "id": "n4_11_jvnv_life_surprises",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M2/F1/M1",
+  "category": "现代口语",
+  "tags": [
+    "生活惊喜",
+    "职场趣闻",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "思いがけない出来事とうわさ話",
+  "titleTranslated": "N4 生活中的意外与趣闻（第 11 课）",
+  "summary": "围绕社长突访、娱乐八卦、副业高薪与职场趣事，体味「〜てきた」「〜かしら」「〜すぎて」的口语语感。",
+  "audioPath": "audio/n4_11_jvnv_life_surprises.m4a",
+  "audioBytes": 220108,
+  "durationMs": 30459,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 4589,
+      "ja": "あの人エキストラ出演してたんですか？全然気が付きませんでした。",
+      "rubyHtml": "あの<ruby>人<rt>ひと</rt></ruby>エキストラ<ruby>出演<rt>しゅつえん</rt></ruby>してたんですか？<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>気<rt>き</rt></ruby>が<ruby>付<rt>つ</rt></ruby>きませんでした。",
+      "translation": "那个人当时作为群演出镜了吗？我完全没注意到。"
+    },
+    {
+      "index": 1,
+      "startMs": 5039,
+      "endMs": 9382,
+      "ja": "今日、社長が突然うちに訪問してきたんです！ビックリしました。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>、<ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>突然<rt>とつぜん</rt></ruby>うちに<ruby>訪問<rt>ほうもん</rt></ruby>してきたんです！ビックリしました。",
+      "translation": "今天社长突然来我家拜访了！真是吓了我一跳。"
+    },
+    {
+      "index": 2,
+      "startMs": 9832,
+      "endMs": 16854,
+      "ja": "その小説の主人公は犬だと？こんな斬新なアイデアがあるなんて。",
+      "rubyHtml": "その<ruby>小説<rt>しょうせつ</rt></ruby>の<ruby>主人公<rt>しゅじんこう</rt></ruby>は<ruby>犬<rt>いぬ</rt></ruby>だと？こんな<ruby>斬新<rt>ざんしん</rt></ruby>なアイデアがあるなんて。",
+      "translation": "那部小说的主角居然是一只狗？竟然还有这么新颖的创意。"
+    },
+    {
+      "index": 3,
+      "startMs": 17304,
+      "endMs": 21616,
+      "ja": "あの有名人が結婚したってうわさを聞いたけど、本当なのかしら？",
+      "rubyHtml": "あの<ruby>有名人<rt>ゆうめいじん</rt></ruby>が<ruby>結婚<rt>けっこん</rt></ruby>したってうわさを<ruby>聞<rt>き</rt></ruby>いたけど、<ruby>本当<rt>ほんとう</rt></ruby>なのかしら？",
+      "translation": "我听说那位名人结婚的传闻了，不知道是不是真的呢？"
+    },
+    {
+      "index": 4,
+      "startMs": 22066,
+      "endMs": 25881,
+      "ja": "副収入で年収1000万円も稼いでいるなんて信じられません！",
+      "rubyHtml": "<ruby>副収入<rt>ふくしゅうにゅう</rt></ruby>で<ruby>年収<rt>ねんしゅう</rt></ruby>1000<ruby>万円<rt>まんえん</rt></ruby>も<ruby>稼<rt>かせ</rt></ruby>いでいるなんて<ruby>信<rt>しん</rt></ruby>じられません！",
+      "translation": "仅靠副业收入一年就能赚到1000万日元，真是难以置信！"
+    },
+    {
+      "index": 5,
+      "startMs": 26331,
+      "endMs": 30459,
+      "ja": "今朝読んだ記事が面白すぎて、仕事中もずっと笑ってたよ！",
+      "rubyHtml": "<ruby>今朝<rt>けさ</rt></ruby><ruby>読<rt>よ</rt></ruby>んだ<ruby>記事<rt>きじ</rt></ruby>が<ruby>面白<rt>おもしろ</rt></ruby>すぎて、<ruby>仕事中<rt>しごとちゅう</rt></ruby>もずっと<ruby>笑<rt>わら</rt></ruby>ってたよ！",
+      "translation": "今天早上看的文章太好笑了，我上班的时候一直在笑呢！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "突然",
+      "reading": "とつぜん",
+      "meaning": "突然",
+      "level": "N4"
+    },
+    {
+      "word": "小説",
+      "reading": "しょうせつ",
+      "meaning": "小说",
+      "level": "N4"
+    },
+    {
+      "word": "結婚",
+      "reading": "けっこん",
+      "meaning": "结婚",
+      "level": "N5"
+    },
+    {
+      "word": "稼ぐ",
+      "reading": "かせぐ",
+      "meaning": "赚钱，挣钱",
+      "level": "N3"
+    },
+    {
+      "word": "記事",
+      "reading": "きじ",
+      "meaning": "报道，文章",
+      "level": "N3"
+    }
+  ]
+}

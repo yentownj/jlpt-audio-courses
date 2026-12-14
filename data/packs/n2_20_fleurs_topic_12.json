@@ -1,0 +1,109 @@
+{
+  "id": "n2_20_fleurs_topic_12",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "自然地理",
+    "传媒生活",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "遺伝・地形・ネットと乗馬装備",
+  "titleTranslated": "N2 基因重组、自然地理与社会生活（第 20 课）",
+  "summary": "涉及遗传分异与重组、月球熔岩地貌、北方原生荒野、互联网双重传播特性、狮群习性及马术靴结构细节。",
+  "audioPath": "audio/n2_20_fleurs_topic_12.m4a",
+  "audioBytes": 443122,
+  "durationMs": 63520,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 10440,
+      "ja": "棲み分けと組み換えは、世代ごとに2つのプールの間を行き来しながら変異をシャッフルします。",
+      "rubyHtml": "<ruby>棲<rt>す</rt></ruby>み<ruby>分<rt>わ</rt></ruby>けと<ruby>組<rt>く</rt></ruby>み<ruby>換<rt>か</rt></ruby>えは、<ruby>世代<rt>せだい</rt></ruby>ごとに2つのプールの<ruby>間<rt>あいだ</rt></ruby>を<ruby>行<rt>い</rt></ruby>き<ruby>来<rt>き</rt></ruby>しながら<ruby>変異<rt>へんい</rt></ruby>をシャッフルします。",
+      "translation": "分异与重组会在每一代中于两个基因库之间往返，从而不断重新洗牌各种变异。"
+    },
+    {
+      "index": 1,
+      "startMs": 10890,
+      "endMs": 21600,
+      "ja": "地殻が薄いため、近い方には海が多くなることがあります。溶岩が浮上しやすくなっていました。",
+      "rubyHtml": "<ruby>地殻<rt>ちかく</rt></ruby>が<ruby>薄<rt>うす</rt></ruby>いため、<ruby>近<rt>ちか</rt></ruby>い<ruby>方<rt>ほう</rt></ruby>には<ruby>海<rt>うみ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなることがあります。<ruby>溶岩<rt>ようがん</rt></ruby>が<ruby>浮上<rt>ふじょう</rt></ruby>しやすくなっていました。",
+      "translation": "由于地壳较薄，近侧有时会形成更多的月海，熔岩也更容易上涌。"
+    },
+    {
+      "index": 2,
+      "startMs": 22050,
+      "endMs": 31340,
+      "ja": "さらに北方の広い地域は人口が少なく、ほとんど人が住んでいない原生地域もあります。",
+      "rubyHtml": "さらに<ruby>北方<rt>ほっぽう</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>い<ruby>地域<rt>ちいき</rt></ruby>は<ruby>人口<rt>じんこう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なく、ほとんど<ruby>人<rt>ひと</rt></ruby>が<ruby>住<rt>す</rt></ruby>んでいない<ruby>原生地域<rt>げんせいちいき</rt></ruby>もあります。",
+      "translation": "再往北的广阔区域人烟稀少，甚至还有几乎无人居住的原始荒野地带。"
+    },
+    {
+      "index": 3,
+      "startMs": 31790,
+      "endMs": 39370,
+      "ja": "インターネットは、マスコミュニケーションと対人コミュニケーションの両要素を兼ね備えた環境です。",
+      "rubyHtml": "インターネットは、マスコミュニケーションと<ruby>対人<rt>たいじん</rt></ruby>コミュニケーションの<ruby>両要素<rt>りょうようそ</rt></ruby>を<ruby>兼<rt>か</rt></ruby>ね<ruby>備<rt>そな</rt></ruby>えた<ruby>環境<rt>かんきょう</rt></ruby>です。",
+      "translation": "互联网是一个兼具大众传播与人际传播双重要素的环境。"
+    },
+    {
+      "index": 4,
+      "startMs": 39820,
+      "endMs": 52000,
+      "ja": "ライオンは最も社交的なネコ科の動物であり、プライドと呼ばれる大集団で生活しています。",
+      "rubyHtml": "ライオンは<ruby>最<rt>もっと</rt></ruby>も<ruby>社交的<rt>しゃこうてき</rt></ruby>なネコ<ruby>科<rt>か</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>であり、プライドと<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>大集団<rt>だいしゅうだん</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>しています。",
+      "translation": "狮子是最具社交性的猫科动物，生活在被称为“狮群”的大型群体中。"
+    },
+    {
+      "index": 5,
+      "startMs": 52450,
+      "endMs": 63520,
+      "ja": "まず、ほとんどの乗り手は、踵と滑らかでかなり狭目の靴底が付いた乗馬靴を履いています。",
+      "rubyHtml": "まず、ほとんどの<ruby>乗<rt>の</rt></ruby>り<ruby>手<rt>て</rt></ruby>は、<ruby>踵<rt>かかと</rt></ruby>と<ruby>滑<rt>なめ</rt></ruby>らかでかなり<ruby>狭目<rt>せまめ</rt></ruby>の<ruby>靴底<rt>くつぞこ</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いた<ruby>乗馬靴<rt>じょうばぐつ</rt></ruby>を<ruby>履<rt>は</rt></ruby>いています。",
+      "translation": "首先，大多数骑手都会穿着带鞋跟、鞋底光滑且偏窄的马术靴。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "変異",
+      "reading": "へんい",
+      "meaning": "变异",
+      "level": "N1"
+    },
+    {
+      "word": "溶岩",
+      "reading": "ようがん",
+      "meaning": "熔岩",
+      "level": "N2"
+    },
+    {
+      "word": "兼ね備える",
+      "reading": "かねそなえる",
+      "meaning": "兼具，同时具备",
+      "level": "N1"
+    },
+    {
+      "word": "社交的",
+      "reading": "しゃこうてき",
+      "meaning": "善于交际的，群居社交的",
+      "level": "N2"
+    },
+    {
+      "word": "滑らか",
+      "reading": "なめらか",
+      "meaning": "光滑，顺滑",
+      "level": "N2"
+    }
+  ]
+}

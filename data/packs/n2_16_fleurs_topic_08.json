@@ -1,0 +1,109 @@
+{
+  "id": "n2_16_fleurs_topic_08",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "化学医学",
+    "语言交通",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "言語・交通・化学と神経医学",
+  "titleTranslated": "N2 语言交通、化学酸碱与神经医学（第 16 课）",
+  "summary": "涵盖罗曼语系与葡语学习、葡萄牙罗卡角公交、科摩罗宗教传播、紫甘蓝pH试纸与中枢神经疾病科普。",
+  "audioPath": "audio/n2_16_fleurs_topic_08.m4a",
+  "audioBytes": 423348,
+  "durationMs": 60590,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 9060,
+      "ja": "言うまでもないことですが、ロマンス語のいずれかを知っていれば、ポルトガル語を学びやすいはずです。",
+      "rubyHtml": "<ruby>言<rt>い</rt></ruby>うまでもないことですが、ロマンス<ruby>語<rt>ご</rt></ruby>のいずれかを<ruby>知<rt>し</rt></ruby>っていれば、ポルトガル<ruby>語<rt>ご</rt></ruby>を<ruby>学<rt>まな</rt></ruby>びやすいはずです。",
+      "translation": "不言而喻，只要懂任意一种罗曼语，学习葡萄牙语都会容易得多。"
+    },
+    {
+      "index": 1,
+      "startMs": 9510,
+      "endMs": 21290,
+      "ja": "シントラ行きのスコッターブバス403が定期的に運行しており、カボ・ダ・ロカに停車します。",
+      "rubyHtml": "シントラ<ruby>行<rt>い</rt></ruby>きのスコッターブバス403が<ruby>定期的<rt>ていきてき</rt></ruby>に<ruby>運行<rt>うんこう</rt></ruby>しており、カボ・ダ・ロカに<ruby>停車<rt>ていしゃ</rt></ruby>します。",
+      "translation": "开往辛特拉的斯科特布403路巴士定时发车，并在罗卡角停靠。"
+    },
+    {
+      "index": 2,
+      "startMs": 21740,
+      "endMs": 31920,
+      "ja": "また、アラブ人はこの地にイスラム教をもたらし、それはコモロとマヨットで広く受け入れられました。",
+      "rubyHtml": "また、アラブ<ruby>人<rt>じん</rt></ruby>はこの<ruby>地<rt>ち</rt></ruby>にイスラム<ruby>教<rt>きょう</rt></ruby>をもたらし、それはコモロとマヨットで<ruby>広<rt>ひろ</rt></ruby>く<ruby>受<rt>う</rt></ruby>け<ruby>入<rt>い</rt></ruby>れられました。",
+      "translation": "此外，阿拉伯人将伊斯兰教带到了这片土地，并在科摩罗和马约特得到了广泛接纳。"
+    },
+    {
+      "index": 3,
+      "startMs": 32370,
+      "endMs": 42000,
+      "ja": "これを化学物質のpHといいます。紫キャベツの絞り汁で試験紙を作ることができます。",
+      "rubyHtml": "これを<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>のpHといいます。<ruby>紫<rt>むらさき</rt></ruby>キャベツの<ruby>絞<rt>しぼ</rt></ruby>り<ruby>汁<rt>じる</rt></ruby>で<ruby>試験紙<rt>しけんし</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ることができます。",
+      "translation": "这被称为化学物质的pH值。可以用紫甘蓝榨出的汁液来制作试纸。"
+    },
+    {
+      "index": 4,
+      "startMs": 42450,
+      "endMs": 52220,
+      "ja": "MSは、脳、脊髄、視神経からなる中枢神経系に影響を与える病気です。",
+      "rubyHtml": "MSは、<ruby>脳<rt>のう</rt></ruby>、<ruby>脊髄<rt>せきずい</rt></ruby>、<ruby>視神経<rt>ししんけい</rt></ruby>からなる<ruby>中枢神経系<rt>ちゅうすうしんけいけい</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>える<ruby>病気<rt>びょうき</rt></ruby>です。",
+      "translation": "多发性硬化症（MS）是一种会影响由大脑、脊髓和视神经组成的中枢神经系统的疾病。"
+    },
+    {
+      "index": 5,
+      "startMs": 52670,
+      "endMs": 60590,
+      "ja": "pHレベルは、検査した化学物質に含まれる水素イオン（pHのH）の量で示されます。",
+      "rubyHtml": "pHレベルは、<ruby>検査<rt>けんさ</rt></ruby>した<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>に<ruby>含<rt>ふく</rt></ruby>まれる<ruby>水素<rt>すいそ</rt></ruby>イオン（pHのH）の<ruby>量<rt>りょう</rt></ruby>で<ruby>示<rt>しめ</rt></ruby>されます。",
+      "translation": "pH值由所检测化学物质中含有的氢离子（pH中的H）浓度来表示。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "運行",
+      "reading": "うんこう",
+      "meaning": "运行，通车",
+      "level": "N2"
+    },
+    {
+      "word": "停車",
+      "reading": "ていしゃ",
+      "meaning": "停车，停靠",
+      "level": "N3"
+    },
+    {
+      "word": "化学物質",
+      "reading": "かがくぶっしつ",
+      "meaning": "化学物质",
+      "level": "N2"
+    },
+    {
+      "word": "中枢神経系",
+      "reading": "ちゅうすうしんけいけい",
+      "meaning": "中枢神经系统",
+      "level": "N1"
+    },
+    {
+      "word": "水素",
+      "reading": "すいそ",
+      "meaning": "氢，氢气",
+      "level": "N2"
+    }
+  ]
+}

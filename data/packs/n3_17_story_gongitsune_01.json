@@ -1,0 +1,189 @@
+{
+  "id": "n3_17_story_gongitsune_01",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "story",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+  "category": "名著故事",
+  "tags": [
+    "新美南吉",
+    "连贯精听",
+    "LibriVox"
+  ],
+  "date": "真人原声",
+  "titleJa": "ごん狐（一）ひとりぼっちの小狐と雨あがりの川",
+  "titleTranslated": "N3 名著故事《权狐》第一章 · 孤单小狐与雨后溪畔",
+  "summary": "新美南吉经典童话《权狐》开篇：孤单调皮的小狐狸权住在中山附近的森林洞穴里，秋雨放晴后漫步至涨水的小溪边，发现了溪中的人影。",
+  "audioPath": "audio/n3_17_story_gongitsune_01.m4a",
+  "audioBytes": 806961,
+  "durationMs": 114070,
+  "attribution": {
+    "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+    "license": "Public Domain (CC0)",
+    "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+    "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 120,
+      "endMs": 5580,
+      "ja": "これは、私が小さいときに、村の茂平というおじいさんからきいたお話です。",
+      "rubyHtml": "これは、<ruby>私<rt>わたし</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さいときに、<ruby>村<rt>むら</rt></ruby>の<ruby>茂平<rt>もへい</rt></ruby>というおじいさんからきいたお<ruby>話<rt>はなし</rt></ruby>です。",
+      "translation": "这是我小时候从村里一位名叫茂平的老爷爷那儿听来的故事。"
+    },
+    {
+      "index": 1,
+      "startMs": 7120,
+      "endMs": 16480,
+      "ja": "むかしは、私たちの村のちかくの、中山というところに小さなお城があって、中山さまというおとのさまが、おられたそうです。",
+      "rubyHtml": "むかしは、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>村<rt>むら</rt></ruby>のちかくの、<ruby>中山<rt>なかやま</rt></ruby>というところに<ruby>小<rt>ちい</rt></ruby>さなお<ruby>城<rt>しろ</rt></ruby>があって、<ruby>中山<rt>なかやま</rt></ruby>さまというおとのさまが、おられたそうです。",
+      "translation": "据说从前在我们村附近一个叫中山的地方，有一座小城堡，里头住着一位名叫中山大人的领主。"
+    },
+    {
+      "index": 2,
+      "startMs": 18040,
+      "endMs": 23740,
+      "ja": "その中山から、少しはなれた山の中に、「ごん狐」という狐がいました。",
+      "rubyHtml": "その<ruby>中山<rt>なかやま</rt></ruby>から、<ruby>少<rt>すこ</rt></ruby>しはなれた<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、「ごん<ruby>狐<rt>ぎつね</rt></ruby>」という<ruby>狐<rt>きつね</rt></ruby>がいました。",
+      "translation": "在离中山稍远一点的山林里，住着一只名叫“权狐”的狐狸。"
+    },
+    {
+      "index": 3,
+      "startMs": 24900,
+      "endMs": 31700,
+      "ja": "ごんは、一人ぼっちの小狐で、しだの一ぱいしげった森の中に穴をほって住んでいました。",
+      "rubyHtml": "ごんは、<ruby>一人<rt>ひとり</rt></ruby>ぼっちの<ruby>小狐<rt>こぎつね</rt></ruby>で、しだの<ruby>一<rt>いっ</rt></ruby>ぱいしげった<ruby>森<rt>もり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>穴<rt>あな</rt></ruby>をほって<ruby>住<rt>す</rt></ruby>んでいました。",
+      "translation": "权是一只孤零零的小狐狸，在长满羊齿草的密林里刨了个洞住着。"
+    },
+    {
+      "index": 4,
+      "startMs": 33620,
+      "endMs": 38620,
+      "ja": "そして、夜でも昼でも、あたりの村へ出てきて、いたずらばかりしました。",
+      "rubyHtml": "そして、<ruby>夜<rt>よる</rt></ruby>でも<ruby>昼<rt>ひる</rt></ruby>でも、あたりの<ruby>村<rt>むら</rt></ruby>へ<ruby>出<rt>で</rt></ruby>てきて、いたずらばかりしました。",
+      "translation": "不论白天还是黑夜，它总跑到附近的村子里专干些恶作剧。"
+    },
+    {
+      "index": 5,
+      "startMs": 39740,
+      "endMs": 52320,
+      "ja": "はたけへ入って芋をほりちらしたり、菜種がらの、ほしてあるのへ火をつけたり、百姓家の裏手につるしてあるとんがらしをむしりとって、いったり、いろんなことをしました。",
+      "rubyHtml": "はたけへ<ruby>入<rt>はい</rt></ruby>って<ruby>芋<rt>いも</rt></ruby>をほりちらしたり、<ruby>菜種<rt>なたね</rt></ruby>がらの、ほしてあるのへ<ruby>火<rt>ひ</rt></ruby>をつけたり、<ruby>百姓家<rt>ひゃくしょうや</rt></ruby>の<ruby>裏手<rt>うらて</rt></ruby>につるしてあるとんがらしをむしりとって、いったり、いろんなことをしました。",
+      "translation": "溜进田里把地瓜刨得乱七八糟，给晾晒着的油菜秆点上火，扯走农家后院挂着的辣椒，净做些五花八门的淘气事。"
+    },
+    {
+      "index": 6,
+      "startMs": 54320,
+      "endMs": 55600,
+      "ja": "或秋のことでした。",
+      "rubyHtml": "<ruby>或<rt>ある</rt></ruby><ruby>秋<rt>あき</rt></ruby>のことでした。",
+      "translation": "那是一个秋天里的事。"
+    },
+    {
+      "index": 7,
+      "startMs": 57040,
+      "endMs": 63560,
+      "ja": "二、三日雨がふりつづいたその間、ごんは、外へも出られなくて穴の中にしゃがんでいました。",
+      "rubyHtml": "<ruby>二<rt>に</rt></ruby>、<ruby>三日<rt>さんにち</rt></ruby><ruby>雨<rt>あめ</rt></ruby>がふりつづいたその<ruby>間<rt>あいだ</rt></ruby>、ごんは、<ruby>外<rt>そと</rt></ruby>へも<ruby>出<rt>で</rt></ruby>られなくて<ruby>穴<rt>あな</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にしゃがんでいました。",
+      "translation": "连着两三天下雨不停，这期间权连门也出不去，只好蜷在洞里。"
+    },
+    {
+      "index": 8,
+      "startMs": 65360,
+      "endMs": 69000,
+      "ja": "雨があがると、ごんは、ほっとして穴からはい出ました。",
+      "rubyHtml": "<ruby>雨<rt>あめ</rt></ruby>があがると、ごんは、ほっとして<ruby>穴<rt>あな</rt></ruby>からはい<ruby>出<rt>で</rt></ruby>ました。",
+      "translation": "雨一停，权长舒了一口气，从洞穴里钻了出来。"
+    },
+    {
+      "index": 9,
+      "startMs": 70240,
+      "endMs": 75540,
+      "ja": "空はからっと晴れていて、百舌鳥の声がきんきん、ひびいていました。",
+      "rubyHtml": "<ruby>空<rt>そら</rt></ruby>はからっと<ruby>晴<rt>は</rt></ruby>れていて、<ruby>百舌鳥<rt>もず</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>がきんきん、ひびいていました。",
+      "translation": "天空澄澈放晴，伯劳鸟清脆的啼叫在空中回荡。"
+    },
+    {
+      "index": 10,
+      "startMs": 77280,
+      "endMs": 80500,
+      "ja": "ごんは、村の小川の堤まで出て来ました。",
+      "rubyHtml": "ごんは、<ruby>村<rt>むら</rt></ruby>の<ruby>小川<rt>おがわ</rt></ruby>の<ruby>堤<rt>つつみ</rt></ruby>まで<ruby>出<rt>で</rt></ruby>て<ruby>来<rt>き</rt></ruby>ました。",
+      "translation": "权一路来到村里的小溪堤岸边。"
+    },
+    {
+      "index": 11,
+      "startMs": 81680,
+      "endMs": 85860,
+      "ja": "あたりの、すすきの穂には、まだ雨のしずくが光っていました。",
+      "rubyHtml": "あたりの、すすきの<ruby>穂<rt>ほ</rt></ruby>には、まだ<ruby>雨<rt>あめ</rt></ruby>のしずくが<ruby>光<rt>ひか</rt></ruby>っていました。",
+      "translation": "四周芒草的穗子上，还闪烁着晶莹的雨珠。"
+    },
+    {
+      "index": 12,
+      "startMs": 87760,
+      "endMs": 93140,
+      "ja": "川は、いつもは水が少いのですが、三日もの雨で、水が、どっとましていました。",
+      "rubyHtml": "<ruby>川<rt>かわ</rt></ruby>は、いつもは<ruby>水<rt>みず</rt></ruby>が<ruby>少<rt>すくな</rt></ruby>いのですが、<ruby>三日<rt>みっか</rt></ruby>もの<ruby>雨<rt>あめ</rt></ruby>で、<ruby>水<rt>みず</rt></ruby>が、どっとましていました。",
+      "translation": "小溪平日里水量不多，可连下三天大雨，溪水陡然暴涨起来。"
+    },
+    {
+      "index": 13,
+      "startMs": 94620,
+      "endMs": 103240,
+      "ja": "ただのときは水につかることのない、川べりのすすきや、萩の株が、黄いろくにごった水に横だおしになって、もまれています。",
+      "rubyHtml": "ただのときは<ruby>水<rt>みず</rt></ruby>につかることのない、<ruby>川<rt>かわ</rt></ruby>べりのすすきや、<ruby>萩<rt>はぎ</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>が、<ruby>黄<rt>き</rt></ruby>いろくにごった<ruby>水<rt>みず</rt></ruby>に<ruby>横<rt>よこ</rt></ruby>だおしになって、もまれています。",
+      "translation": "平日里沾不到水的溪畔芒草和胡枝子丛，此刻全被浑黄的溪水冲得东倒西歪，在激流中摇曳翻滚。"
+    },
+    {
+      "index": 14,
+      "startMs": 104480,
+      "endMs": 108440,
+      "ja": "ごんは川下の方へと、ぬかるみみちを歩いていきました。",
+      "rubyHtml": "ごんは<ruby>川下<rt>かわしも</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>へと、ぬかるみみちを<ruby>歩<rt>ある</rt></ruby>いていきました。",
+      "translation": "权顺着泥泞的小路往下游走去。"
+    },
+    {
+      "index": 15,
+      "startMs": 110100,
+      "endMs": 113820,
+      "ja": "ふと見ると、川の中に人がいて、何かやっています。",
+      "rubyHtml": "ふと<ruby>見<rt>み</rt></ruby>ると、<ruby>川<rt>かわ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>がいて、<ruby>何<rt>なに</rt></ruby>かやっています。",
+      "translation": "忽然抬头一看，只见溪水里站着一个人，正忙活着什么。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "いたずら",
+      "reading": "いたずら",
+      "meaning": "恶作剧，淘气",
+      "level": "N3"
+    },
+    {
+      "word": "しゃがむ",
+      "reading": "しゃがむ",
+      "meaning": "蹲下",
+      "level": "N2"
+    },
+    {
+      "word": "響く",
+      "reading": "ひびく",
+      "meaning": "回响，响彻",
+      "level": "N3"
+    },
+    {
+      "word": "増す",
+      "reading": "ます",
+      "meaning": "增加，上涨",
+      "level": "N3"
+    },
+    {
+      "word": "ふと",
+      "reading": "ふと",
+      "meaning": "忽然，无意间",
+      "level": "N3"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "n4_17_story_akairosoku_01",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "story",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+  "category": "名著故事",
+  "tags": [
+    "小川未明",
+    "连贯精听",
+    "LibriVox"
+  ],
+  "date": "真人原声",
+  "titleJa": "赤い蝋燭と人魚（一）北の海と人間の町へのあこがれ",
+  "titleTranslated": "N4 名著故事《红蜡烛与美人鱼》第一章 · 北海人鱼的向往",
+  "summary": "小川未明经典童话《红蜡烛与美人鱼》开篇：栖居在幽暗寒冷北海中的人鱼每逢月夜浮出水面歇息于礁石，心怀孤独，憧憬着传说中美丽温柔的人间城镇。",
+  "audioPath": "audio/n4_17_story_akairosoku_01.m4a",
+  "audioBytes": 785340,
+  "durationMs": 111650,
+  "attribution": {
+    "author": "小川未明（原作）/ LibriVox Japanese Reader (um)",
+    "license": "Public Domain (CC0)",
+    "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
+    "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 120,
+      "endMs": 23020,
+      "ja": "人魚は、南の方の海にばかり棲んでいるのではありません。",
+      "rubyHtml": "<ruby>人魚<rt>にんぎょ</rt></ruby>は、<ruby>南<rt>みなみ</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>にばかり<ruby>棲<rt>す</rt></ruby>んでいるのではありません。",
+      "translation": "美人鱼并不只栖息在南方的海域里。"
+    },
+    {
+      "index": 1,
+      "startMs": 23800,
+      "endMs": 25780,
+      "ja": "北の海にも棲んでいたのであります。",
+      "rubyHtml": "<ruby>北<rt>きた</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>にも<ruby>棲<rt>す</rt></ruby>んでいたのであります。",
+      "translation": "在北方的大海里，也曾住着美人鱼。"
+    },
+    {
+      "index": 2,
+      "startMs": 27260,
+      "endMs": 29580,
+      "ja": "北方の海の色は、青うございました。",
+      "rubyHtml": "<ruby>北方<rt>ほっぽう</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>は、<ruby>青<rt>あお</rt></ruby>うございました。",
+      "translation": "北方大海的颜色，深邃湛蓝。"
+    },
+    {
+      "index": 3,
+      "startMs": 30340,
+      "endMs": 36260,
+      "ja": "あるとき、岩の上に、女の人魚があがって、あたりの景色をながめながら休んでいました。",
+      "rubyHtml": "あるとき、<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に、<ruby>女<rt>おんな</rt></ruby>の<ruby>人魚<rt>にんぎょ</rt></ruby>があがって、あたりの<ruby>景色<rt>けしき</rt></ruby>をながめながら<ruby>休<rt>やす</rt></ruby>んでいました。",
+      "translation": "有一天，一条女人鱼爬上礁石，一边眺望四周海景，一边静静歇息。"
+    },
+    {
+      "index": 4,
+      "startMs": 37460,
+      "endMs": 41620,
+      "ja": "雲間からもれた月の光がさびしく、波の上を照らしていました。",
+      "rubyHtml": "<ruby>雲間<rt>くもま</rt></ruby>からもれた<ruby>月<rt>つき</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>がさびしく、<ruby>波<rt>なみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>照<rt>て</rt></ruby>らしていました。",
+      "translation": "云缝间漏出的清冷月光，孤寂地洒在海浪之上。"
+    },
+    {
+      "index": 5,
+      "startMs": 42540,
+      "endMs": 47340,
+      "ja": "どちらを見ても限りない、ものすごい波が、うねうねと動いているのであります。",
+      "rubyHtml": "どちらを<ruby>見<rt>み</rt></ruby>ても<ruby>限<rt>かぎ</rt></ruby>りない、ものすごい<ruby>波<rt>なみ</rt></ruby>が、うねうねと<ruby>動<rt>うご</rt></ruby>いているのであります。",
+      "translation": "放眼望去，无边无际的巨浪正翻涌起伏、绵延不绝。"
+    },
+    {
+      "index": 6,
+      "startMs": 48480,
+      "endMs": 51500,
+      "ja": "なんという、さびしい景色だろうと、人魚は思いました。",
+      "rubyHtml": "なんという、さびしい<ruby>景色<rt>けしき</rt></ruby>だろうと、<ruby>人魚<rt>にんぎょ</rt></ruby>は<ruby>思<rt>おも</rt></ruby>いました。",
+      "translation": "“多么凄清寂寞的景象啊。”人鱼暗自思忖。"
+    },
+    {
+      "index": 7,
+      "startMs": 52460,
+      "endMs": 55800,
+      "ja": "自分たちは、人間とあまり姿は変わっていない。",
+      "rubyHtml": "<ruby>自分<rt>じぶん</rt></ruby>たちは、<ruby>人間<rt>にんげん</rt></ruby>とあまり<ruby>姿<rt>すがた</rt></ruby>は<ruby>変<rt>か</rt></ruby>わっていない。",
+      "translation": "自己一族的模样与人类并无太大差别。"
+    },
+    {
+      "index": 8,
+      "startMs": 56800,
+      "endMs": 67460,
+      "ja": "魚や、また底深い海の中に棲んでいる、気の荒い、いろいろな獣物などとくらべたら、どれほど人間のほうに、心も姿も似ているかしれない。",
+      "rubyHtml": "<ruby>魚<rt>さかな</rt></ruby>や、また<ruby>底深<rt>そこぶか</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>棲<rt>す</rt></ruby>んでいる、<ruby>気<rt>き</rt></ruby>の<ruby>荒<rt>あら</rt></ruby>い、いろいろな<ruby>獣物<rt>けもの</rt></ruby>などとくらべたら、どれほど<ruby>人間<rt>にんげん</rt></ruby>のほうに、<ruby>心<rt>こころ</rt></ruby>も<ruby>姿<rt>すがた</rt></ruby>も<ruby>似<rt>に</rt></ruby>ているかしれない。",
+      "translation": "比起鱼类，或是栖身深海的那些性情暴戾的海兽，无论心灵还是容貌，自己都与人类相像得多。"
+    },
+    {
+      "index": 9,
+      "startMs": 68220,
+      "endMs": 80120,
+      "ja": "それだのに、自分たちは、やはり魚や、獣物などといっしょに、冷たい、暗い、気の滅入りそうな海の中に暮らさなければならないというのは、どうしたことだろうと思いました。",
+      "rubyHtml": "それだのに、<ruby>自分<rt>じぶん</rt></ruby>たちは、やはり<ruby>魚<rt>さかな</rt></ruby>や、<ruby>獣物<rt>けもの</rt></ruby>などといっしょに、<ruby>冷<rt>つめ</rt></ruby>たい、<ruby>暗<rt>くら</rt></ruby>い、<ruby>気<rt>き</rt></ruby>の<ruby>滅入<rt>めい</rt></ruby>りそうな<ruby>海<rt>うみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>暮<rt>く</rt></ruby>らさなければならないというのは、どうしたことだろうと<ruby>思<rt>おも</rt></ruby>いました。",
+      "translation": "既然如此，为何自己偏偏还要与鱼群海兽为伍，生活在这冰冷幽暗、令人郁郁寡欢的大海里呢？她不禁这样想。"
+    },
+    {
+      "index": 10,
+      "startMs": 82020,
+      "endMs": 91720,
+      "ja": "長い年月の間、話をする相手もなく、いつも明るい海の面をあこがれて、暮らしてきたことを思いますと、人魚はたまらなかったのであります。",
+      "rubyHtml": "<ruby>長<rt>なが</rt></ruby>い<ruby>年月<rt>としつき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>話<rt>はなし</rt></ruby>をする<ruby>相手<rt>あいて</rt></ruby>もなく、いつも<ruby>明<rt>あか</rt></ruby>るい<ruby>海<rt>うみ</rt></ruby>の<ruby>面<rt>おもて</rt></ruby>をあこがれて、<ruby>暮<rt>く</rt></ruby>らしてきたことを<ruby>思<rt>おも</rt></ruby>いますと、<ruby>人魚<rt>にんぎょ</rt></ruby>はたまらなかったのであります。",
+      "translation": "一想到漫长岁月里连个说话的伴也没有，终日只能憧憬着明亮的海面度日，人鱼便难过得难以自抑。"
+    },
+    {
+      "index": 11,
+      "startMs": 92940,
+      "endMs": 101300,
+      "ja": "そして、月の明るく照らす晩に、海の面に浮かんで、岩の上に休んで、いろいろな空想にふけるのが常でありました。",
+      "rubyHtml": "そして、<ruby>月<rt>つき</rt></ruby>の<ruby>明<rt>あか</rt></ruby>るく<ruby>照<rt>て</rt></ruby>らす<ruby>晩<rt>ばん</rt></ruby>に、<ruby>海<rt>うみ</rt></ruby>の<ruby>面<rt>おもて</rt></ruby>に<ruby>浮<rt>う</rt></ruby>かんで、<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>休<rt>やす</rt></ruby>んで、いろいろな<ruby>空想<rt>くうそう</rt></ruby>にふけるのが<ruby>常<rt>つね</rt></ruby>でありました。",
+      "translation": "于是每逢月色皎洁的夜晚，她便常常浮出海面，倚在礁石上歇息，沉醉于种种遐想之中。"
+    },
+    {
+      "index": 12,
+      "startMs": 102400,
+      "endMs": 105580,
+      "ja": "「人間の住んでいる町は、美しいということだ。",
+      "rubyHtml": "「<ruby>人間<rt>にんげん</rt></ruby>の<ruby>住<rt>す</rt></ruby>んでいる<ruby>町<rt>まち</rt></ruby>は、<ruby>美<rt>うつく</rt></ruby>しいということだ。",
+      "translation": "“听说人类居住的城镇十分美丽。"
+    },
+    {
+      "index": 13,
+      "startMs": 106040,
+      "endMs": 111400,
+      "ja": "人間は、魚よりも、また獣物よりも、人情があってやさしいと聞いている。",
+      "rubyHtml": "<ruby>人間<rt>にんげん</rt></ruby>は、<ruby>魚<rt>さかな</rt></ruby>よりも、また<ruby>獣物<rt>けもの</rt></ruby>よりも、<ruby>人情<rt>にんじょう</rt></ruby>があってやさしいと<ruby>聞<rt>き</rt></ruby>いている。",
+      "translation": "听说人类比鱼儿和海兽都更富有人情味，也更加温柔善良。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "景色",
+      "reading": "けしき",
+      "meaning": "风景，景色",
+      "level": "N4"
+    },
+    {
+      "word": "照らす",
+      "reading": "てらす",
+      "meaning": "照耀，照射",
+      "level": "N3"
+    },
+    {
+      "word": "姿",
+      "reading": "すがた",
+      "meaning": "身影，模样",
+      "level": "N3"
+    },
+    {
+      "word": "あこがれる",
+      "reading": "あこがれる",
+      "meaning": "憧憬，向往",
+      "level": "N3"
+    },
+    {
+      "word": "空想",
+      "reading": "くうそう",
+      "meaning": "幻想，遐想",
+      "level": "N2"
+    }
+  ]
+}

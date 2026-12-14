@@ -110,25 +110,48 @@ def encode_m4a(samples: list[int], m4a_path: str) -> int:
 
 
 def main():
-    # Load clip maps
+    # Load clip maps (Phase A + Phase C)
     clip_map = {}
     with open(os.path.join(CACHE, "tatoeba_catalog.json"), encoding="utf-8") as f:
         for c in json.load(f):
             clip_map[c["uid"]] = c
-    with open(os.path.join(CACHE, "fleurs_catalog.json"), encoding="utf-8") as f:
-        for c in json.load(f):
-            clip_map[c["uid"]] = c
-    with open(os.path.join(CACHE, "jvnv_selected_120.json"), encoding="utf-8") as f:
-        for c in json.load(f):
-            clip_map[c["script_id"]] = c
+    for fn in ["fleurs_catalog.json", "fleurs_test_catalog.json"]:
+        p = os.path.join(CACHE, fn)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                for c in json.load(f):
+                    clip_map[c["uid"]] = c
+    for fn in ["jvnv_selected_120.json", "jvnv_phase_c_extra.json"]:
+        p = os.path.join(CACHE, fn)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                for c in json.load(f):
+                    clip_map[c["script_id"]] = c
 
-    # Load curated definitions
+    # Load curated definitions (Phase A + Phase C)
     concat_courses = []
-    for fn in ["curated_n5_n4.json", "curated_n3_n2_n1.json"]:
-        with open(os.path.join(CURATED_DIR, fn), encoding="utf-8") as f:
-            concat_courses.extend(json.load(f))
-    with open(os.path.join(CURATED_DIR, "curated_stories.json"), encoding="utf-8") as f:
-        story_courses = json.load(f)
+    for fn in [
+        "curated_n5_n4.json",
+        "curated_n3_n2_n1.json",
+        "curated_phase_c_jvnv_12.json",
+        "curated_phase_c_fleurs_n3n2_18.json",
+        "curated_phase_c_fleurs_n1_16.json",
+    ]:
+        p = os.path.join(CURATED_DIR, fn)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                concat_courses.extend(json.load(f))
+
+    story_courses = []
+    for fn in [
+        "curated_stories.json",
+        "curated_phase_c_stories_a7.json",
+        "curated_phase_c_stories_b7.json",
+    ]:
+        p = os.path.join(CURATED_DIR, fn)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                story_courses.extend(json.load(f))
 
     # Clean stale pack & audio files (e.g., removed Common Voice packs)
     expected_ids = {c["id"] for c in concat_courses} | {c["id"] for c in story_courses}

@@ -1,0 +1,109 @@
+{
+  "id": "n1_12_fleurs_advanced_06",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "社会文化",
+    "体育交通",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "文明論・スポーツ・都市と交通",
+  "titleTranslated": "N1 文明定义、网球战报与城市交通（第 12 课）",
+  "summary": "精选文明社会学定义、人物传记叙述、德尔波特罗网球抢七战报、阿拉伯风情都市与冰雪交通维持等高阶语料。",
+  "audioPath": "audio/n1_12_fleurs_advanced_06.m4a",
+  "audioBytes": 457704,
+  "durationMs": 65820,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 11400,
+      "ja": "文明とは、共同で生活や仕事を営む人々の大集団が共有する1つの文化、つまり社会のことです。",
+      "rubyHtml": "<ruby>文明<rt>ぶんめい</rt></ruby>とは、<ruby>共同<rt>きょうどう</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>や<ruby>仕事<rt>しごと</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>大集団<rt>だいしゅうだん</rt></ruby>が<ruby>共有<rt>きょうゆう</rt></ruby>する1つの<ruby>文化<rt>ぶんか</rt></ruby>、つまり<ruby>社会<rt>しゃかい</rt></ruby>のことです。",
+      "translation": "所谓文明，是指共同生活与劳作的庞大群体所共享的一种文化，即社会本身。"
+    },
+    {
+      "index": 1,
+      "startMs": 11850,
+      "endMs": 22410,
+      "ja": "既婚者であり、成人した2人の子を持つデュバルは、この話に関係するミラーにあまり印象を残しませんでした。",
+      "rubyHtml": "<ruby>既婚者<rt>きこんしゃ</rt></ruby>であり、<ruby>成人<rt>せいじん</rt></ruby>した<ruby>2人<rt>ふたり</rt></ruby>の<ruby>子<rt>こ</rt></ruby>を<ruby>持<rt>も</rt></ruby>つデュバルは、この<ruby>話<rt>はなし</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>するミラーにあまり<ruby>印象<rt>いんしょう</rt></ruby>を<ruby>残<rt>のこ</rt></ruby>しませんでした。",
+      "translation": "已婚且育有两个成年子女的杜瓦尔，并没有给与这件事有关的米勒留下太深印象。"
+    },
+    {
+      "index": 2,
+      "startMs": 22860,
+      "endMs": 35830,
+      "ja": "第2セットでは、デル・ポトロが序盤から優位でしたが、6-6に追いつかれた後、またもやタイブレークが必要となりました。",
+      "rubyHtml": "<ruby>第<rt>だい</rt></ruby>2セットでは、デル・ポトロが<ruby>序盤<rt>じょばん</rt></ruby>から<ruby>優位<rt>ゆうい</rt></ruby>でしたが、6-6に<ruby>追<rt>お</rt></ruby>いつかれた<ruby>後<rt>あと</rt></ruby>、またもやタイブレークが<ruby>必要<rt>ひつよう</rt></ruby>となりました。",
+      "translation": "第二盘中，德尔波特罗从开局便占据优势，但在被追至 6 比 6 平后，双方不得不再次进入抢七局。"
+    },
+    {
+      "index": 3,
+      "startMs": 36280,
+      "endMs": 46810,
+      "ja": "この都市は、アフリカの都市というよりもアラビア色が強く、国内の他の都市とは対照的な雰囲気です。",
+      "rubyHtml": "この<ruby>都市<rt>とし</rt></ruby>は、アフリカの<ruby>都市<rt>とし</rt></ruby>というよりもアラビア<ruby>色<rt>しょく</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>く、<ruby>国内<rt>こくない</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>都市<rt>とし</rt></ruby>とは<ruby>対照的<rt>たいしょうてき</rt></ruby>な<ruby>雰囲気<rt>ふんいき</rt></ruby>です。",
+      "translation": "与其说这是一座非洲城市，不如说它洋溢着浓厚的阿拉伯风情，与国内其他城市形成鲜明对比。"
+    },
+    {
+      "index": 4,
+      "startMs": 47260,
+      "endMs": 56430,
+      "ja": "田舎道の運転に慣れていない方は、急勾配、狭い車線、急カーブに注意し、気を抜かないでください。",
+      "rubyHtml": "<ruby>田舎道<rt>いなかみち</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れていない<ruby>方<rt>かた</rt></ruby>は、<ruby>急勾配<rt>きゅうこうばい</rt></ruby>、<ruby>狭<rt>せま</rt></ruby>い<ruby>車線<rt>しゃせん</rt></ruby>、<ruby>急<rt>きゅう</rt></ruby>カーブに<ruby>注意<rt>ちゅうい</rt></ruby>し、<ruby>気<rt>き</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>かないでください。",
+      "translation": "不习惯在乡间道路驾车的人，请留意陡坡、狭窄车道和急转弯，切勿掉以轻心。"
+    },
+    {
+      "index": 5,
+      "startMs": 56880,
+      "endMs": 65820,
+      "ja": "一方、多くの国では氷雪の多い状況が普通ですが、交通は1年中ほぼ途切れることなく続いています。",
+      "rubyHtml": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>多<rt>おお</rt></ruby>くの<ruby>国<rt>くに</rt></ruby>では<ruby>氷雪<rt>ひょうせつ</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>状況<rt>じょうきょう</rt></ruby>が<ruby>普通<rt>ふつう</rt></ruby>ですが、<ruby>交通<rt>こうつう</rt></ruby>は1<ruby>年中<rt>ねんじゅう</rt></ruby>ほぼ<ruby>途切<rt>とぎ</rt></ruby>れることなく<ruby>続<rt>つづ</rt></ruby>いています。",
+      "translation": "另一方面，尽管许多国家常年多冰雪是司空见惯的事，但当地交通全年几乎都畅通无阻。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "営む",
+      "reading": "いとなむ",
+      "meaning": "经营，从事，过（生活）",
+      "level": "N1"
+    },
+    {
+      "word": "序盤",
+      "reading": "じょばん",
+      "meaning": "开局，初期阶段",
+      "level": "N1"
+    },
+    {
+      "word": "優位",
+      "reading": "ゆうい",
+      "meaning": "优势，占上风",
+      "level": "N1"
+    },
+    {
+      "word": "急勾配",
+      "reading": "きゅうこうばい",
+      "meaning": "陡坡",
+      "level": "N1"
+    },
+    {
+      "word": "途切れる",
+      "reading": "とぎれる",
+      "meaning": "中断，断续",
+      "level": "N1"
+    }
+  ]
+}

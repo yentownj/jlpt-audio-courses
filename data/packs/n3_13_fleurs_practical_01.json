@@ -1,0 +1,109 @@
+{
+  "id": "n3_13_fleurs_practical_01",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "体育简讯",
+    "地理宗教",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "スポーツ・宗教・地形の基礎ニュース",
+  "titleTranslated": "N3 体育赛事、宗教与地形简讯（第 13 课）",
+  "summary": "涵盖摔跤手致敬、球队止连败、选举委员会统计、摩尔多瓦宗教及地壳厚薄等实用百科短句。",
+  "audioPath": "audio/n3_13_fleurs_practical_01.m4a",
+  "audioBytes": 333103,
+  "durationMs": 46930,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7210,
+      "ja": "仲間のレスラーたちもルナに敬意を表しました。",
+      "rubyHtml": "<ruby>仲間<rt>なかま</rt></ruby>のレスラーたちもルナに<ruby>敬意<rt>けいい</rt></ruby>を<ruby>表<rt>ひょう</rt></ruby>しました。",
+      "translation": "同行摔跤手们也向卢娜表达了敬意。"
+    },
+    {
+      "index": 1,
+      "startMs": 7660,
+      "endMs": 14050,
+      "ja": "スブリングボックにとっては、5連敗が止まりました。",
+      "rubyHtml": "スブリングボックにとっては、5<ruby>連敗<rt>れんぱい</rt></ruby>が<ruby>止<rt>と</rt></ruby>まりました。",
+      "translation": "对跳羚队而言，五连败终于画上了句号。"
+    },
+    {
+      "index": 2,
+      "startMs": 14500,
+      "endMs": 23810,
+      "ja": "マルテリーにとっては4年間で5度目のCEPです。",
+      "rubyHtml": "マルテリーにとっては4<ruby>年間<rt>ねんかん</rt></ruby>で5<ruby>度目<rt>どめ</rt></ruby>のCEPです。",
+      "translation": "对马尔泰利来说，这是四年内第五次组建临时选举委员会（CEP）。"
+    },
+    {
+      "index": 3,
+      "startMs": 24260,
+      "endMs": 31450,
+      "ja": "モルドバの主な宗教は正統派キリスト教です。",
+      "rubyHtml": "モルドバの<ruby>主<rt>おも</rt></ruby>な<ruby>宗教<rt>しゅうきょう</rt></ruby>は<ruby>正統派<rt>せいとうは</rt></ruby>キリスト<ruby>教<rt>きょう</rt></ruby>です。",
+      "translation": "摩尔多瓦的主要宗教是东正教。"
+    },
+    {
+      "index": 4,
+      "startMs": 31900,
+      "endMs": 39520,
+      "ja": "海の下は薄く、高地の下は厚くなっています。",
+      "rubyHtml": "<ruby>海<rt>うみ</rt></ruby>の<ruby>下<rt>した</rt></ruby>は<ruby>薄<rt>うす</rt></ruby>く、<ruby>高地<rt>こうち</rt></ruby>の<ruby>下<rt>した</rt></ruby>は<ruby>厚<rt>あつ</rt></ruby>くなっています。",
+      "translation": "海底下方较薄，而高地下方较厚。"
+    },
+    {
+      "index": 5,
+      "startMs": 39970,
+      "endMs": 46930,
+      "ja": "群島や湖では、必ずしもヨットは必要ありません。",
+      "rubyHtml": "<ruby>群島<rt>ぐんとう</rt></ruby>や<ruby>湖<rt>みずうみ</rt></ruby>では、<ruby>必<rt>かなら</rt></ruby>ずしもヨットは<ruby>必要<rt>ひつよう</rt></ruby>ありません。",
+      "translation": "在群岛或湖泊地区，并不一定需要游艇。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "敬意",
+      "reading": "けいい",
+      "meaning": "敬意，尊敬",
+      "level": "N3"
+    },
+    {
+      "word": "連敗",
+      "reading": "れんぱい",
+      "meaning": "连败",
+      "level": "N2"
+    },
+    {
+      "word": "正統派",
+      "reading": "せいとうは",
+      "meaning": "正统派，东正教派",
+      "level": "N2"
+    },
+    {
+      "word": "群島",
+      "reading": "ぐんとう",
+      "meaning": "群岛",
+      "level": "N2"
+    },
+    {
+      "word": "必ずしも",
+      "reading": "かならずしも",
+      "meaning": "未必，不一定",
+      "level": "N3"
+    }
+  ]
+}

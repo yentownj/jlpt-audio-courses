@@ -1,0 +1,173 @@
+{
+  "id": "n4_18_story_akairosoku_02",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "story",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+  "category": "名著故事",
+  "tags": [
+    "小川未明",
+    "连贯精听",
+    "LibriVox"
+  ],
+  "date": "真人原声",
+  "titleJa": "赤いろうそくと人魚（二）山の下のろうそく屋",
+  "titleTranslated": "N4 名著故事《红蜡烛与人鱼》第二章 · 山下的蜡烛铺",
+  "summary": "小川未明经典童话《红蜡烛与人鱼》节选：在海边小镇的神社山下，一对年迈的夫妇以制作和售卖蜡烛为生，某夜老奶奶感念神恩，决定上山参拜。",
+  "audioPath": "audio/n4_18_story_akairosoku_02.m4a",
+  "audioBytes": 551061,
+  "durationMs": 76970,
+  "attribution": {
+    "author": "小川未明（原作）/ LibriVox Japanese Reader (um)",
+    "license": "Public Domain (CC0)",
+    "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
+    "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 120,
+      "endMs": 1740,
+      "ja": "海岸に、小さな町がありました。",
+      "rubyHtml": "<ruby>海岸<rt>かいがん</rt></ruby>に、<ruby>小<rt>ちい</rt></ruby>さな<ruby>町<rt>まち</rt></ruby>がありました。",
+      "translation": "海岸边，有一座小小的城镇。"
+    },
+    {
+      "index": 1,
+      "startMs": 2700,
+      "endMs": 10340,
+      "ja": "町には、いろいろな店がありましたが、お宮のある山の下に、貧しげなろうそくをあきなっている店がありました。",
+      "rubyHtml": "<ruby>町<rt>まち</rt></ruby>には、いろいろな<ruby>店<rt>みせ</rt></ruby>がありましたが、お<ruby>宮<rt>みや</rt></ruby>のある<ruby>山<rt>やま</rt></ruby>の<ruby>下<rt>した</rt></ruby>に、<ruby>貧<rt>まず</rt></ruby>しげなろうそくをあきなっている<ruby>店<rt>みせ</rt></ruby>がありました。",
+      "translation": "镇上有各式各样的店铺，在建有神社的山脚下，有一家看上去颇为寒酸的蜡烛铺。"
+    },
+    {
+      "index": 2,
+      "startMs": 11260,
+      "endMs": 13920,
+      "ja": "その家には、年よりの夫婦が住んでいました。",
+      "rubyHtml": "その<ruby>家<rt>いえ</rt></ruby>には、<ruby>年<rt>とし</rt></ruby>よりの<ruby>夫婦<rt>ふうふ</rt></ruby>が<ruby>住<rt>す</rt></ruby>んでいました。",
+      "translation": "那屋子里住着一对年迈的夫妇。"
+    },
+    {
+      "index": 3,
+      "startMs": 14840,
+      "endMs": 19100,
+      "ja": "おじいさんがろうそくを造って、おばあさんが店で売っていたのであります。",
+      "rubyHtml": "おじいさんがろうそくを<ruby>造<rt>つく</rt></ruby>って、おばあさんが<ruby>店<rt>みせ</rt></ruby>で<ruby>売<rt>う</rt></ruby>っていたのであります。",
+      "translation": "老爷爷制作蜡烛，老奶奶则在铺子里售卖。"
+    },
+    {
+      "index": 4,
+      "startMs": 20040,
+      "endMs": 28700,
+      "ja": "この町の人や、また付近の漁師がお宮へおまいりをするときに、この店に立ち寄って、ろうそくを買って山へ上りました。",
+      "rubyHtml": "この<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>や、また<ruby>付近<rt>ふきん</rt></ruby>の<ruby>漁師<rt>りょうし</rt></ruby>がお<ruby>宮<rt>みや</rt></ruby>へおまいりをするときに、この<ruby>店<rt>みせ</rt></ruby>に<ruby>立<rt>た</rt></ruby>ち<ruby>寄<rt>よ</rt></ruby>って、ろうそくを<ruby>買<rt>か</rt></ruby>って<ruby>山<rt>やま</rt></ruby>へ<ruby>上<rt>のぼ</rt></ruby>りました。",
+      "translation": "镇上的居民以及附近的渔夫前去神社参拜时，都会顺路走进这家小店，买些蜡烛再上山。"
+    },
+    {
+      "index": 5,
+      "startMs": 29960,
+      "endMs": 32160,
+      "ja": "山の上には、松の木が生えていました。",
+      "rubyHtml": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>には、<ruby>松<rt>まつ</rt></ruby>の<ruby>木<rt>き</rt></ruby>が<ruby>生<rt>は</rt></ruby>えていました。",
+      "translation": "山顶上长着松树。"
+    },
+    {
+      "index": 6,
+      "startMs": 32840,
+      "endMs": 35020,
+      "ja": "その中にお宮がありました。",
+      "rubyHtml": "その<ruby>中<rt>なか</rt></ruby>にお<ruby>宮<rt>みや</rt></ruby>がありました。",
+      "translation": "神社就坐落在这片松林之中。"
+    },
+    {
+      "index": 7,
+      "startMs": 35020,
+      "endMs": 41740,
+      "ja": "海の方から吹いてくる風が、松のこずえに当たって、昼も、夜も、ゴーゴーと鳴っています。",
+      "rubyHtml": "<ruby>海<rt>うみ</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>から<ruby>吹<rt>ふ</rt></ruby>いてくる<ruby>風<rt>かぜ</rt></ruby>が、<ruby>松<rt>まつ</rt></ruby>のこずえに<ruby>当<rt>あ</rt></ruby>たって、<ruby>昼<rt>ひる</rt></ruby>も、<ruby>夜<rt>よる</rt></ruby>も、ゴーゴーと<ruby>鳴<rt>な</rt></ruby>っています。",
+      "translation": "从海上吹来的风掠过松梢，不论白昼还是黑夜，都呼呼地作响。"
+    },
+    {
+      "index": 8,
+      "startMs": 42780,
+      "endMs": 51720,
+      "ja": "そして、毎晩のように、そのお宮にあがったろうそくの火影が、ちらちらと揺らめいているのが、遠い海の上から望まれたのであります。",
+      "rubyHtml": "そして、<ruby>毎晩<rt>まいばん</rt></ruby>のように、そのお<ruby>宮<rt>みや</rt></ruby>にあがったろうそくの<ruby>火影<rt>ほかげ</rt></ruby>が、ちらちらと<ruby>揺<rt>ゆ</rt></ruby>らめいているのが、<ruby>遠<rt>とお</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>から<ruby>望<rt>のぞ</rt></ruby>まれたのであります。",
+      "translation": "而且几乎每晚，从遥远的海面上，都能望见神社里供奉的烛光微微摇曳。"
+    },
+    {
+      "index": 9,
+      "startMs": 52820,
+      "endMs": 54280,
+      "ja": "ある夜のことでありました。",
+      "rubyHtml": "ある<ruby>夜<rt>よ</rt></ruby>のことでありました。",
+      "translation": "那是某个夜晚的事。"
+    },
+    {
+      "index": 10,
+      "startMs": 54960,
+      "endMs": 62380,
+      "ja": "おばあさんは、おじいさんに向かって、「私たちが、こうして暮らしているのも、みんな神さまのお蔭だ。",
+      "rubyHtml": "おばあさんは、おじいさんに<ruby>向<rt>む</rt></ruby>かって、「<ruby>私<rt>わたし</rt></ruby>たちが、こうして<ruby>暮<rt>く</rt></ruby>らしているのも、みんな<ruby>神<rt>かみ</rt></ruby>さまのお<ruby>蔭<rt>かげ</rt></ruby>だ。",
+      "translation": "老奶奶对老爷爷说：“我们能够像这样安稳度日，全都是托神明的福。"
+    },
+    {
+      "index": 11,
+      "startMs": 62900,
+      "endMs": 66040,
+      "ja": "この山にお宮がなかったら、ろうそくは売れない。",
+      "rubyHtml": "この<ruby>山<rt>やま</rt></ruby>にお<ruby>宮<rt>みや</rt></ruby>がなかったら、ろうそくは<ruby>売<rt>う</rt></ruby>れない。",
+      "translation": "要是这座山上没有神社，蜡烛就卖不出去。"
+    },
+    {
+      "index": 12,
+      "startMs": 66700,
+      "endMs": 69680,
+      "ja": "私どもは、ありがたいと思わなければなりません。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>どもは、ありがたいと<ruby>思<rt>おも</rt></ruby>わなければなりません。",
+      "translation": "我们一定要心怀感激才行。"
+    },
+    {
+      "index": 13,
+      "startMs": 70400,
+      "endMs": 76720,
+      "ja": "そう思ったついでに、私は、これからお山へ上っておまいりをしてきましょう。」といいました。",
+      "rubyHtml": "そう<ruby>思<rt>おも</rt></ruby>ったついでに、<ruby>私<rt>わたし</rt></ruby>は、これからお<ruby>山<rt>やま</rt></ruby>へ<ruby>上<rt>のぼ</rt></ruby>っておまいりをしてきましょう。」といいました。",
+      "translation": "既然想到了这事，我现在就顺便上山参拜一趟吧。”她说。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "夫婦",
+      "reading": "ふうふ",
+      "meaning": "夫妇，夫妻",
+      "level": "N4"
+    },
+    {
+      "word": "付近",
+      "reading": "ふきん",
+      "meaning": "附近，周围",
+      "level": "N3"
+    },
+    {
+      "word": "立ち寄る",
+      "reading": "たちよる",
+      "meaning": "顺路拜访，顺便停靠",
+      "level": "N3"
+    },
+    {
+      "word": "暮らす",
+      "reading": "くらす",
+      "meaning": "生活，度日",
+      "level": "N4"
+    },
+    {
+      "word": "お蔭",
+      "reading": "おかげ",
+      "meaning": "托……的福，承蒙庇佑",
+      "level": "N4"
+    }
+  ]
+}

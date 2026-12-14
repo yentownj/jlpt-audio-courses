@@ -1,0 +1,109 @@
+{
+  "id": "n1_13_fleurs_advanced_07",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "安全科普",
+    "国际百科",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "国際概況・安全勧告・物質科学",
+  "titleTranslated": "N1 国际概况、安全警示与原子科学（第 13 课）",
+  "summary": "涵盖家庭海滩设施、梵蒂冈人口规模、官方安全警告、板球名将合作破百、宇宙原子构成与涉外旅行建议甄别。",
+  "audioPath": "audio/n1_13_fleurs_advanced_07.m4a",
+  "audioBytes": 443764,
+  "durationMs": 63710,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12990,
+      "ja": "これらはたまに混雑する家族向けのビーチで、海岸にはさまざまな店舗が並んでいます。安全に泳ぐことができます。",
+      "rubyHtml": "これらはたまに<ruby>混雑<rt>こんざつ</rt></ruby>する<ruby>家族向<rt>かぞくむ</rt></ruby>けのビーチで、<ruby>海岸<rt>かいがん</rt></ruby>にはさまざまな<ruby>店舗<rt>てんぽ</rt></ruby>が<ruby>並<rt>なら</rt></ruby>んでいます。<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>泳<rt>およ</rt></ruby>ぐことができます。",
+      "translation": "这些适合家庭游玩的海滩偶尔会比较拥挤，沿岸林立着各式商铺，海域也十分适合安全游泳。"
+    },
+    {
+      "index": 1,
+      "startMs": 13440,
+      "endMs": 23620,
+      "ja": "バチカン市国の人口は約800人です。世界最小の独立国であり、最も人口が少ない国でもあります。",
+      "rubyHtml": "バチカン<ruby>市国<rt>しこく</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>800<ruby>人<rt>にん</rt></ruby>です。<ruby>世界最小<rt>せかいさいしょう</rt></ruby>の<ruby>独立国<rt>どくりつこく</rt></ruby>であり、<ruby>最<rt>もっと</rt></ruby>も<ruby>人口<rt>じんこう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない<ruby>国<rt>くに</rt></ruby>でもあります。",
+      "translation": "梵蒂冈城国的人口约为 800 人，它既是世界上面积最小的独立国家，也是人口最少的国家。"
+    },
+    {
+      "index": 2,
+      "startMs": 24070,
+      "endMs": 33050,
+      "ja": "それでも、当局からのアドバイスを受け、すべての標識を守り、安全上の警告に細心の注意を払いましょう。",
+      "rubyHtml": "それでも、<ruby>当局<rt>とうきょく</rt></ruby>からのアドバイスを<ruby>受<rt>う</rt></ruby>け、すべての<ruby>標識<rt>ひょうしき</rt></ruby>を<ruby>守<rt>まも</rt></ruby>り、<ruby>安全上<rt>あんぜんじょう</rt></ruby>の<ruby>警告<rt>けいこく</rt></ruby>に<ruby>細心<rt>さいしん</rt></ruby>の<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>払<rt>はら</rt></ruby>いましょう。",
+      "translation": "即便如此，大家仍应听从有关部门的建议，遵守所有标识，并对安全警告保持高度警惕。"
+    },
+    {
+      "index": 3,
+      "startMs": 33500,
+      "endMs": 42960,
+      "ja": "中軸のバッツマン、サチン・テンドルカール、ラホール・ドラヴィッドが連携してうまく試合を運び、100ランを達成しました。",
+      "rubyHtml": "<ruby>中軸<rt>ちゅうじく</rt></ruby>のバッツマン、サチン・テンドルカール、ラホール・ドラヴィッドが<ruby>連携<rt>れんけい</rt></ruby>してうまく<ruby>試合<rt>しあい</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>び、100ランを<ruby>達成<rt>たっせい</rt></ruby>しました。",
+      "translation": "核心击球手萨钦·滕杜尔卡与拉胡尔·德拉维德默契配合、稳健推进比赛，合力拿下了 100 分。"
+    },
+    {
+      "index": 4,
+      "startMs": 43410,
+      "endMs": 52850,
+      "ja": "宇宙に存在するあらゆるものは物質でできています。あらゆる物質は原子と呼ばれる微小な粒子でできています。",
+      "rubyHtml": "<ruby>宇宙<rt>うちゅう</rt></ruby>に<ruby>存在<rt>そんざい</rt></ruby>するあらゆるものは<ruby>物質<rt>ぶっしつ</rt></ruby>でできています。あらゆる<ruby>物質<rt>ぶっしつ</rt></ruby>は<ruby>原子<rt>げんし</rt></ruby>と<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>微小<rt>びしょう</rt></ruby>な<ruby>粒子<rt>りゅうし</rt></ruby>でできています。",
+      "translation": "宇宙中存在的一切事物都由物质构成，而所有物质又都由被称为原子的微小粒子组成。"
+    },
+    {
+      "index": 5,
+      "startMs": 53300,
+      "endMs": 63710,
+      "ja": "自国以外の政府からの助言を参考にしてもかいまいませんが、そのような助言はその国の国民向けのものです。",
+      "rubyHtml": "<ruby>自国以外<rt>じこくいがい</rt></ruby>の<ruby>政府<rt>せいふ</rt></ruby>からの<ruby>助言<rt>じょげん</rt></ruby>を<ruby>参考<rt>さんこう</rt></ruby>にしてもかいまいませんが、そのような<ruby>助言<rt>じょげん</rt></ruby>はその<ruby>国<rt>くに</rt></ruby>の<ruby>国民向<rt>こくみんむ</rt></ruby>けのものです。",
+      "translation": "您固然可以参考外国政府发布的旅行建议，但这类建议主要是面向该国本国公民制定的。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "当局",
+      "reading": "とうきょく",
+      "meaning": "当局，有关部门",
+      "level": "N1"
+    },
+    {
+      "word": "細心",
+      "reading": "さいしん",
+      "meaning": "极度小心，审慎周密",
+      "level": "N1"
+    },
+    {
+      "word": "連携",
+      "reading": "れんけい",
+      "meaning": "配合，联动，协作",
+      "level": "N1"
+    },
+    {
+      "word": "微小",
+      "reading": "びしょう",
+      "meaning": "微小的",
+      "level": "N1"
+    },
+    {
+      "word": "助言",
+      "reading": "じょげん",
+      "meaning": "建议，忠告",
+      "level": "N1"
+    }
+  ]
+}

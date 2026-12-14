@@ -1,0 +1,109 @@
+{
+  "id": "n1_21_fleurs_advanced_15",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "材料科学",
+    "自然人文",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "生活科学・北欧地理・金属合金",
+  "titleTranslated": "N1 睡眠机制、芬兰千湖与合金材料（第 21 课）",
+  "summary": "涵盖织物高温防焦常识、芬兰千湖群岛泛舟、刻意中断睡眠法、多国公共屏幕放映、隐蔽洞穴探秘与金属合金定义。",
+  "audioPath": "audio/n1_21_fleurs_advanced_15.m4a",
+  "audioBytes": 545546,
+  "durationMs": 77910,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 11690,
+      "ja": "生地の温度が上がりすぎないように気を付けてください（縮みの原因になったり、極端な場合は焦げ付きの原因になります）。",
+      "rubyHtml": "<ruby>生地<rt>きじ</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりすぎないように<ruby>気<rt>き</rt></ruby>を<ruby>付<rt>つ</rt></ruby>けてください（<ruby>縮<rt>ちぢ</rt></ruby>みの<ruby>原因<rt>げんいん</rt></ruby>になったり、<ruby>極端<rt>きょくたん</rt></ruby>な<ruby>場合<rt>ばあい</rt></ruby>は<ruby>焦<rt>こ</rt></ruby>げ<ruby>付<rt>つ</rt></ruby>きの<ruby>原因<rt>げんいん</rt></ruby>になります）。",
+      "translation": "请注意不要让布料温度过高，否则可能导致缩水，极端情况下甚至会烫焦。"
+    },
+    {
+      "index": 1,
+      "startMs": 12140,
+      "endMs": 24870,
+      "ja": "フィンランドは、ボート遊びにはもってこいの国です。「千の湖の国」であるフィンランドには、湖や沿岸の群島にも何千もの島があります。",
+      "rubyHtml": "フィンランドは、ボート<ruby>遊<rt>あそ</rt></ruby>びにはもってこいの<ruby>国<rt>くに</rt></ruby>です。「<ruby>千<rt>せん</rt></ruby>の<ruby>湖<rt>みずうみ</rt></ruby>の<ruby>国<rt>くに</rt></ruby>」であるフィンランドには、<ruby>湖<rt>みずうみ</rt></ruby>や<ruby>沿岸<rt>えんがん</rt></ruby>の<ruby>群島<rt>ぐんとう</rt></ruby>にも<ruby>何千<rt>なんぜん</rt></ruby>もの<ruby>島<rt>しま</rt></ruby>があります。",
+      "translation": "芬兰是划船游览的绝佳国度。素有“千湖之国”美誉的芬兰，在湖泊与沿海群岛间星罗棋布着数以千计的岛屿。"
+    },
+    {
+      "index": 2,
+      "startMs": 25320,
+      "endMs": 37750,
+      "ja": "睡眠の中断とは、通常の睡眠時間中に意図的に目を覚まし、しばらく（10～60分）してから眠りに落ちるプロセスです。",
+      "rubyHtml": "<ruby>睡眠<rt>すいみん</rt></ruby>の<ruby>中断<rt>ちゅうだん</rt></ruby>とは、<ruby>通常<rt>つうじょう</rt></ruby>の<ruby>睡眠時間中<rt>すいみんじかんちゅう</rt></ruby>に<ruby>意図的<rt>いとてき</rt></ruby>に<ruby>目<rt>め</rt></ruby>を<ruby>覚<rt>さ</rt></ruby>まし、しばらく（10～60<ruby>分<rt>ぷん</rt></ruby>）してから<ruby>眠<rt>ねむ</rt></ruby>りに<ruby>落<rt>お</rt></ruby>ちるプロセスです。",
+      "translation": "所谓中断睡眠，是指在正常睡眠时段中有意识地醒来，经过片刻（10 至 60 分钟）后再重新入睡的过程。"
+    },
+    {
+      "index": 3,
+      "startMs": 38200,
+      "endMs": 53640,
+      "ja": "イタリア国内の他の多くの都市や世界の他の地域（特にポーランド）で同じように設置がされ、多くの人々が視聴しました。",
+      "rubyHtml": "イタリア<ruby>国内<rt>こくない</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>都市<rt>とし</rt></ruby>や<ruby>世界<rt>せかい</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>（<ruby>特<rt>とく</rt></ruby>にポーランド）で<ruby>同<rt>おな</rt></ruby>じように<ruby>設置<rt>せっち</rt></ruby>がされ、<ruby>多<rt>おお</rt></ruby>くの<ruby>人々<rt>ひとびと</rt></ruby>が<ruby>視聴<rt>しちょう</rt></ruby>しました。",
+      "translation": "在意大利国内的许多其他城市以及世界其他地区（尤其是波兰），同样架设了转播设备，吸引了大批民众观看。"
+    },
+    {
+      "index": 4,
+      "startMs": 54090,
+      "endMs": 65450,
+      "ja": "実際には、洞窟の存在を知っていても見つけるのは容易ではありません。洞窟に入ると、そこは完全に隔離された空間です。",
+      "rubyHtml": "<ruby>実際<rt>じっさい</rt></ruby>には、<ruby>洞窟<rt>どうくつ</rt></ruby>の<ruby>存在<rt>そんざい</rt></ruby>を<ruby>知<rt>し</rt></ruby>っていても<ruby>見<rt>み</rt></ruby>つけるのは<ruby>容易<rt>ようい</rt></ruby>ではありません。<ruby>洞窟<rt>どうくつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ると、そこは<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>隔離<rt>かくり</rt></ruby>された<ruby>空間<rt>くうかん</rt></ruby>です。",
+      "translation": "实际上，即使知道洞窟的存在，想要找到它也绝非易事；一旦步入洞内，便仿佛置身于与世隔绝的封闭空间。"
+    },
+    {
+      "index": 5,
+      "startMs": 65900,
+      "endMs": 77910,
+      "ja": "合金とは、基本的には2種類以上の金属の混合物です。周期表に載っているたくさんの元素を思い出してください。",
+      "rubyHtml": "<ruby>合金<rt>ごうきん</rt></ruby>とは、<ruby>基本的<rt>きほんてき</rt></ruby>には2<ruby>種類以上<rt>しゅるいいじょう</rt></ruby>の<ruby>金属<rt>きんぞく</rt></ruby>の<ruby>混合物<rt>こんごうぶつ</rt></ruby>です。<ruby>周期表<rt>しゅうきひょう</rt></ruby>に<ruby>載<rt>の</rt></ruby>っているたくさんの<ruby>元素<rt>げんそ</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>してください。",
+      "translation": "合金从根本上说是由两种或两种以上金属构成的混合物，不妨回想一下元素周期表上列出的众多元素。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "焦げ付き",
+      "reading": "こげつき",
+      "meaning": "焦糊，烤焦",
+      "level": "N1"
+    },
+    {
+      "word": "意図的",
+      "reading": "いとてき",
+      "meaning": "有意地，刻意地",
+      "level": "N1"
+    },
+    {
+      "word": "容易",
+      "reading": "ようい",
+      "meaning": "容易，轻易",
+      "level": "N1"
+    },
+    {
+      "word": "隔離",
+      "reading": "かくり",
+      "meaning": "隔离，隔绝",
+      "level": "N1"
+    },
+    {
+      "word": "合金",
+      "reading": "ごうきん",
+      "meaning": "合金",
+      "level": "N1"
+    }
+  ]
+}

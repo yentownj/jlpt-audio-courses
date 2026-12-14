@@ -152,6 +152,106 @@
       }
     },
     {
+      "id": "n5_07_jvnv_short_chat",
+      "level": "N5",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · F1/F2/M1",
+      "category": "现代口语",
+      "tags": [
+        "惊讶感叹",
+        "日常闲聊",
+        "JVNV"
+      ],
+      "titleJa": "びっくり発見！日常ショートトーク",
+      "titleTranslated": "N5 惊奇发现与轻松闲聊（第 7 课）",
+      "summary": "围绕店铺趣闻、流行运动与职场人物的 6 句惊讶感叹，掌握「〜んですか？」「〜とは驚き」「信じられない」等常用口语。",
+      "sentenceCount": 6,
+      "durationMs": 22292,
+      "audioBytes": 159260,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n5_08_jvnv_sports_daily",
+      "level": "N5",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · F2/M2/F1",
+      "category": "现代口语",
+      "tags": [
+        "生活见闻",
+        "传闻惊讶",
+        "JVNV"
+      ],
+      "titleJa": "身近なニュースと意外な一面",
+      "titleTranslated": "N5 身边见闻与意外话题（第 8 课）",
+      "summary": "涵盖公园趣事、电影试镜与社会新闻的真实声优口语，练习传闻句「〜んだって」与吃惊回应。",
+      "sentenceCount": 6,
+      "durationMs": 26565,
+      "audioBytes": 196094,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n5_09_jvnv_hobbies_talk",
+      "level": "N5",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · F2/F1/M2/M1",
+      "category": "现代口语",
+      "tags": [
+        "兴趣娱乐",
+        "情感叹句",
+        "JVNV"
+      ],
+      "titleJa": "趣味・スポーツ・映画のびっくり話",
+      "titleTranslated": "N5 兴趣娱乐与惊叹口语（第 9 课）",
+      "summary": "聚焦创作、棒球、游戏与电影场景还原的 6 句情感表达，熟练「〜なんて」感叹句与日常吐槽。",
+      "sentenceCount": 6,
+      "durationMs": 30472,
+      "audioBytes": 220035,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n5_10_jvnv_fun_moments",
+      "level": "N5",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · F1/F2/M2",
+      "category": "现代口语",
+      "tags": [
+        "开心惊喜",
+        "才能夸赞",
+        "JVNV"
+      ],
+      "titleJa": "すごい才能とハッピーな瞬間",
+      "titleTranslated": "N5 惊叹才能与开心瞬间（第 10 课）",
+      "summary": "结合惊讶与喜悦两种真实情绪，练习数字速度表达、形容词「〜すぎる」及「〜できそうだ」等实用句型。",
+      "sentenceCount": 6,
+      "durationMs": 33140,
+      "audioBytes": 240240,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
       "id": "n4_01_jvnv_weekend_travel",
       "level": "N4",
       "track": "conversational",
@@ -399,6 +499,206 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n4_11_jvnv_life_surprises",
+      "level": "N4",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · M2/F1/M1",
+      "category": "现代口语",
+      "tags": [
+        "生活惊喜",
+        "职场趣闻",
+        "JVNV"
+      ],
+      "titleJa": "思いがけない出来事とうわさ話",
+      "titleTranslated": "N4 生活中的意外与趣闻（第 11 课）",
+      "summary": "围绕社长突访、娱乐八卦、副业高薪与职场趣事，体味「〜てきた」「〜かしら」「〜すぎて」的口语语感。",
+      "sentenceCount": 6,
+      "durationMs": 30459,
+      "audioBytes": 220108,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n4_12_jvnv_work_study",
+      "level": "N4",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · M2/F2",
+      "category": "现代口语",
+      "tags": [
+        "商业见闻",
+        "股市合作",
+        "JVNV"
+      ],
+      "titleJa": "投資・世界・仕事のびっくり展開",
+      "titleTranslated": "N4 见识投资与合作惊喜（第 12 课）",
+      "summary": "涵盖股市盈利、海外经历、国际动态与商务合作，训练「〜たことがある」「〜ていく」「〜てくれる」等 N4 核心语法。",
+      "sentenceCount": 6,
+      "durationMs": 33040,
+      "audioBytes": 240582,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n4_13_jvnv_culture_media",
+      "level": "N4",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · F2/M1/M2",
+      "category": "现代口语",
+      "tags": [
+        "友情阅读",
+        "多维情绪",
+        "JVNV"
+      ],
+      "titleJa": "友情・学び・物語の感情トーク",
+      "titleTranslated": "N4 友情学习与阅读感受（第 13 课）",
+      "summary": "融合惊讶、悔恨与喜悦三种声优演绎，练习「〜とは知りませんでした」「〜てしまった」及「次々に」等实用表达。",
+      "sentenceCount": 6,
+      "durationMs": 35454,
+      "audioBytes": 257980,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n4_14_jvnv_money_career",
+      "level": "N4",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · F1/M1/M2",
+      "category": "现代口语",
+      "tags": [
+        "现场奇闻",
+        "科技话题",
+        "JVNV"
+      ],
+      "titleJa": "現場のハプニングと驚きの事実",
+      "titleTranslated": "N4 活动现场与科技奇闻（第 14 课）",
+      "summary": "包含活动爆满、情报询问、科技产品与求生奇闻的 6 句口语，重点学习「〜のに」「〜はずですが」「〜ても」转折句式。",
+      "sentenceCount": 6,
+      "durationMs": 39609,
+      "audioBytes": 285043,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n4_15_jvnv_social_scenes",
+      "level": "N4",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · M2/M1/F2",
+      "category": "现代口语",
+      "tags": [
+        "情感倾诉",
+        "悲喜对比",
+        "JVNV"
+      ],
+      "titleJa": "涙と喜び、揺れ動く心のシーン",
+      "titleTranslated": "N4 悲喜交织的情感表达（第 15 课）",
+      "summary": "对比失落落泪与喜悦欢呼的声优感情张力，深入掌握「〜ようになった」「〜ため」「〜てくる」等 N4 关键句型。",
+      "sentenceCount": 6,
+      "durationMs": 42491,
+      "audioBytes": 309847,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n4_16_jvnv_daily_feelings",
+      "level": "N4",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · M2/F2/F1",
+      "category": "现代口语",
+      "tags": [
+        "暖心幸福",
+        "生活分享",
+        "JVNV"
+      ],
+      "titleJa": "心あたたまる幸せエピソード",
+      "titleTranslated": "N4 暖心日常与幸福时刻（第 16 课）",
+      "summary": "全篇洋溢喜悦氛围的 6 段暖心分享，涵盖目标达成、育儿瞬间与浪漫约会，精练「〜ながら」「〜てくれる」「〜ことができる」。",
+      "sentenceCount": 6,
+      "durationMs": 44897,
+      "audioBytes": 324171,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n4_17_story_akairosoku_01",
+      "level": "N4",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "小川未明",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "赤い蝋燭と人魚（一）北の海と人間の町へのあこがれ",
+      "titleTranslated": "N4 名著故事《红蜡烛与美人鱼》第一章 · 北海人鱼的向往",
+      "summary": "小川未明经典童话《红蜡烛与美人鱼》开篇：栖居在幽暗寒冷北海中的人鱼每逢月夜浮出水面歇息于礁石，心怀孤独，憧憬着传说中美丽温柔的人间城镇。",
+      "sentenceCount": 14,
+      "durationMs": 111650,
+      "audioBytes": 785340,
+      "attribution": {
+        "author": "小川未明（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n4_18_story_akairosoku_02",
+      "level": "N4",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "小川未明",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "赤いろうそくと人魚（二）山の下のろうそく屋",
+      "titleTranslated": "N4 名著故事《红蜡烛与人鱼》第二章 · 山下的蜡烛铺",
+      "summary": "小川未明经典童话《红蜡烛与人鱼》节选：在海边小镇的神社山下，一对年迈的夫妇以制作和售卖蜡烛为生，某夜老奶奶感念神恩，决定上山参拜。",
+      "sentenceCount": 14,
+      "durationMs": 76970,
+      "audioBytes": 551061,
+      "attribution": {
+        "author": "小川未明（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
       }
     },
     {
@@ -652,6 +952,256 @@
       }
     },
     {
+      "id": "n3_11_jvnv_rich_stories",
+      "level": "N3",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · M2/F2/M1/F1",
+      "category": "现代口语",
+      "tags": [
+        "胜负心境",
+        "深度独白",
+        "JVNV"
+      ],
+      "titleJa": "勝負の悔しさと忘れられない体験",
+      "titleTranslated": "N3 胜负悲喜与难忘经历（第 11 课）",
+      "summary": "通过音乐创作、团队比赛与人际伤痛的长句独白，精读惯用句「足を引っ張る」及「もう二度と〜ない」等 N3 表达。",
+      "sentenceCount": 6,
+      "durationMs": 53387,
+      "audioBytes": 380125,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n3_12_jvnv_life_reflections",
+      "level": "N3",
+      "track": "conversational",
+      "voiceType": "native_human",
+      "speakerInfo": "专业日本声优 · M1/F2/F1",
+      "category": "现代口语",
+      "tags": [
+        "人生感悟",
+        "感动瞬间",
+        "JVNV"
+      ],
+      "titleJa": "感動の瞬間と人生のワンシーン",
+      "titleTranslated": "N3 感动瞬间与人生感悟（第 12 课）",
+      "summary": "聚焦职场敬意、绝杀进球、亲人康复与离别思绪，在饱满情感中掌握「〜に感心する」「〜でできている」「一人きり」等地道句式。",
+      "sentenceCount": 6,
+      "durationMs": 53695,
+      "audioBytes": 388602,
+      "attribution": {
+        "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n3_13_fleurs_practical_01",
+      "level": "N3",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "体育简讯",
+        "地理宗教",
+        "FLEURS"
+      ],
+      "titleJa": "スポーツ・宗教・地形の基礎ニュース",
+      "titleTranslated": "N3 体育赛事、宗教与地形简讯（第 13 课）",
+      "summary": "涵盖摔跤手致敬、球队止连败、选举委员会统计、摩尔多瓦宗教及地壳厚薄等实用百科短句。",
+      "sentenceCount": 6,
+      "durationMs": 46930,
+      "audioBytes": 333103,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n3_14_fleurs_practical_02",
+      "level": "N3",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "生活文化",
+        "演出医疗",
+        "FLEURS"
+      ],
+      "titleJa": "アウトドア・暮らし・音楽と医療",
+      "titleTranslated": "N3 户外生活、音乐演出与医疗简讯（第 14 课）",
+      "summary": "围绕滑雪路线类比、标签标注习惯、古代户外生活、圣歌演唱、演唱会取消与转院新闻展开听力训练。",
+      "sentenceCount": 6,
+      "durationMs": 48040,
+      "audioBytes": 334286,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n3_15_fleurs_practical_03",
+      "level": "N3",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "时事法治",
+        "社会评论",
+        "FLEURS"
+      ],
+      "titleJa": "事件・国際制度・権限のニュース",
+      "titleTranslated": "N3 时事事件、申根制度与法律权限（第 15 课）",
+      "summary": "涵盖武装袭击事件、申根区运作机制、政治舆论评论、水流脱困提示及州际关税权限等新闻句型。",
+      "sentenceCount": 6,
+      "durationMs": 53640,
+      "audioBytes": 378290,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n3_16_fleurs_practical_04",
+      "level": "N3",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "自然科普",
+        "饮食交通",
+        "FLEURS"
+      ],
+      "titleJa": "生き物・料理・交通の豆知識",
+      "titleTranslated": "N3 生物进化、世界饮食与交通科普（第 16 课）",
+      "summary": "介绍鸟类与恐龙的相似特征、卡萨布兰卡购物体验、昆虫翅翼结构、咖喱做法与现代交通工具起源。",
+      "sentenceCount": 6,
+      "durationMs": 49440,
+      "audioBytes": 349019,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n3_17_story_gongitsune_01",
+      "level": "N3",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "新美南吉",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "ごん狐（一）ひとりぼっちの小狐と雨あがりの川",
+      "titleTranslated": "N3 名著故事《权狐》第一章 · 孤单小狐与雨后溪畔",
+      "summary": "新美南吉经典童话《权狐》开篇：孤单调皮的小狐狸权住在中山附近的森林洞穴里，秋雨放晴后漫步至涨水的小溪边，发现了溪中的人影。",
+      "sentenceCount": 16,
+      "durationMs": 114070,
+      "audioBytes": 806961,
+      "attribution": {
+        "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n3_18_story_gongitsune_06",
+      "level": "N3",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "新美南吉",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "ごん狐（六）栗と火縄銃の青い煙",
+      "titleTranslated": "N3 名著故事《权狐》第六章 · 栗子与火绳枪的青烟",
+      "summary": "《权狐》令人心碎的终章：小狐狸权再次悄悄送栗子到兵十家，却被误会复仇的兵十开枪击中，直到看见土间里的栗子，兵十才幡然醒悟。",
+      "sentenceCount": 17,
+      "durationMs": 73130,
+      "audioBytes": 518764,
+      "attribution": {
+        "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n3_19_story_akairosoku_03",
+      "level": "N3",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "小川未明",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "赤いろうそくと人魚（三）人魚の描いた絵ろうそく",
+      "titleTranslated": "N3 名著故事《红蜡烛与人鱼》第三章 · 人鱼手绘的红蜡烛",
+      "summary": "小川未明经典童话《红蜡烛与人鱼》节选：长大后容貌绝美却性格内向的人鱼姑娘用红色颜料在白蜡烛上绘制海洋图案，画作充满神奇魅力，更在镇上传出能保出海平安的传说。",
+      "sentenceCount": 14,
+      "durationMs": 123430,
+      "audioBytes": 877877,
+      "attribution": {
+        "author": "小川未明（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n3_20_story_akairosoku_04",
+      "level": "N3",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "小川未明",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "赤いろうそくと人魚（四）南の国から来た香具師",
+      "titleTranslated": "N3 名著故事《红蜡烛与人鱼》第四章 · 南方来的江湖艺人",
+      "summary": "小川未明经典童话《红蜡烛与人鱼》节选：南方来的江湖艺人识破了姑娘的人鱼身份，起初老夫妇不愿出卖神明赐予的孩子，却终究在“人鱼不吉”的蛊惑与重金诱惑下动摇了。",
+      "sentenceCount": 10,
+      "durationMs": 77230,
+      "audioBytes": 552807,
+      "attribution": {
+        "author": "小川未明（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
       "id": "n2_01_science_nature",
       "level": "N2",
       "track": "news_wiki",
@@ -852,6 +1402,506 @@
       }
     },
     {
+      "id": "n2_09_fleurs_topic_01",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "灾害速报",
+        "地质古迹",
+        "FLEURS"
+      ],
+      "titleJa": "速報・地殻・歴史遺産と恐竜",
+      "titleTranslated": "N2 灾害速报、地壳结构与世界遗迹（第 9 课）",
+      "summary": "融合疫情报告、消防灭火、洪水漫堤等时事数据，以及月球地壳厚度、吉萨大金字塔与羽翼恐龙科普。",
+      "sentenceCount": 6,
+      "durationMs": 54200,
+      "audioBytes": 381693,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_10_fleurs_topic_02",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "国际时事",
+        "天文地理",
+        "FLEURS"
+      ],
+      "titleJa": "国際政治・社会規定・月面地質",
+      "titleTranslated": "N2 国际时事、礼仪规范与月面地质（第 10 课）",
+      "summary": "覆盖美国政要表态、键盘发展思考、着装义务规定、西非地理范围、车辆撞击事故及月球表层构造。",
+      "sentenceCount": 6,
+      "durationMs": 50860,
+      "audioBytes": 356013,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_11_fleurs_topic_03",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "世界地理",
+        "文体赛事",
+        "FLEURS"
+      ],
+      "titleJa": "地球・言語学・世界の街と大会",
+      "titleTranslated": "N2 地球水系、语言逻辑与国际赛事（第 11 课）",
+      "summary": "包含亚马逊河入海水量、语法宾语区分、地球自转感知、萨摩亚首都、金字塔灯光投影及马球赛事预告。",
+      "sentenceCount": 6,
+      "durationMs": 52560,
+      "audioBytes": 368539,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_12_fleurs_topic_04",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "人文社会",
+        "风物制度",
+        "FLEURS"
+      ],
+      "titleJa": "人間関係・歴史・制度と自然",
+      "titleTranslated": "N2 人文风貌、生活制度与自然海滩（第 12 课）",
+      "summary": "涉及告别演说引语、巴黎人刻板印象、麦加山顶洞穴、铅笔早期历史、收养制度及海滨树荫等多元话题。",
+      "sentenceCount": 6,
+      "durationMs": 57060,
+      "audioBytes": 400638,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_13_fleurs_topic_05",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "科学探索",
+        "生活体育",
+        "FLEURS"
+      ],
+      "titleJa": "天体物理・生物進化・料理と競技",
+      "titleTranslated": "N2 天体物理、生物进化与生活体育（第 13 课）",
+      "summary": "串联恒星磁极活性、住院诊疗、手工揉粉技巧、鸟类羽毛进化线索、锦标赛个人赛与海拔沸点差异。",
+      "sentenceCount": 6,
+      "durationMs": 59440,
+      "audioBytes": 418807,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_14_fleurs_topic_06",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "生命科学",
+        "旅游礼仪",
+        "FLEURS"
+      ],
+      "titleJa": "生命科学・社会観・観光マナー",
+      "titleTranslated": "N2 生命科学、社会影响与文明游览（第 14 课）",
+      "summary": "探讨植物光合作用、脑病理与行为关联、群体适应需求、普遍力量影响、金字塔声光秀与古迹保护倡议。",
+      "sentenceCount": 6,
+      "durationMs": 62780,
+      "audioBytes": 436835,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_15_fleurs_topic_07",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "历史战争",
+        "文体奇闻",
+        "FLEURS"
+      ],
+      "titleJa": "歴史・戦争・音楽とレース速報",
+      "titleTranslated": "N2 近代战史、演艺合作与赛车新闻（第 15 课）",
+      "summary": "覆盖战后冷战爆发、英国海上封锁、宗教音乐共演、F1车手退赛、中东古居气候及藏宝图传闻辨析。",
+      "sentenceCount": 6,
+      "durationMs": 64500,
+      "audioBytes": 447736,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_16_fleurs_topic_08",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "化学医学",
+        "语言交通",
+        "FLEURS"
+      ],
+      "titleJa": "言語・交通・化学と神経医学",
+      "titleTranslated": "N2 语言交通、化学酸碱与神经医学（第 16 课）",
+      "summary": "涵盖罗曼语系与葡语学习、葡萄牙罗卡角公交、科摩罗宗教传播、紫甘蓝pH试纸与中枢神经疾病科普。",
+      "sentenceCount": 6,
+      "durationMs": 60590,
+      "audioBytes": 423348,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_17_fleurs_topic_09",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "世界名胜",
+        "历史科学",
+        "FLEURS"
+      ],
+      "titleJa": "オーロラ・元素・世界の名所と修復",
+      "titleTranslated": "N2 极光元素、世界名胜与古迹修复（第 17 课）",
+      "summary": "介绍极夜极光观测、历史文献初印、金属元素分类、摩尔多瓦首都语言、香港九龙观景及马丘比丘修复进程。",
+      "sentenceCount": 6,
+      "durationMs": 67190,
+      "audioBytes": 471991,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_18_fleurs_topic_10",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "生物演化",
+        "历史生活",
+        "FLEURS"
+      ],
+      "titleJa": "動物生態・現代生活・歴史の変遷",
+      "titleTranslated": "N2 动物生态、现代变迁与古代驯养（第 18 课）",
+      "summary": "囊括狮群血缘构成、双足爬行动物特征、赛事禁药规定、电脑普及、二战法国南部解放及古代驯养山羊。",
+      "sentenceCount": 6,
+      "durationMs": 77340,
+      "audioBytes": 543401,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_19_fleurs_topic_11",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "医学自然",
+        "文化史实",
+        "FLEURS"
+      ],
+      "titleJa": "医療研究・自然形成・文化伝播",
+      "titleTranslated": "N2 医学研究、自然地貌与历史传播（第 19 课）",
+      "summary": "涵盖早产医学研究、史前动物羽毛色泽、歌手献唱圣歌、河口泥沙生境、西欧风尚滞后及马车车轮磨损史实。",
+      "sentenceCount": 6,
+      "durationMs": 67050,
+      "audioBytes": 466435,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_20_fleurs_topic_12",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "自然地理",
+        "传媒生活",
+        "FLEURS"
+      ],
+      "titleJa": "遺伝・地形・ネットと乗馬装備",
+      "titleTranslated": "N2 基因重组、自然地理与社会生活（第 20 课）",
+      "summary": "涉及遗传分异与重组、月球熔岩地貌、北方原生荒野、互联网双重传播特性、狮群习性及马术靴结构细节。",
+      "sentenceCount": 6,
+      "durationMs": 63520,
+      "audioBytes": 443122,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_21_fleurs_topic_13",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "科技学术",
+        "职场旅行",
+        "FLEURS"
+      ],
+      "titleJa": "ゲーム操作・学術見解・チーム運営",
+      "titleTranslated": "N2 科技互动、学术见解与远程协作（第 21 课）",
+      "summary": "覆盖事故现场善后、体感游戏终端操作、归国文化适应、昆虫学正式定义、亚里士多德科学观与虚拟团队管理。",
+      "sentenceCount": 6,
+      "durationMs": 60290,
+      "audioBytes": 424818,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_22_fleurs_topic_14",
+      "level": "N2",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "世界见闻",
+        "自然环保",
+        "FLEURS"
+      ],
+      "titleJa": "式典報道・生態系・環境と体験",
+      "titleTranslated": "N2 盛典报道、生态实验与水利环境（第 22 课）",
+      "summary": "汇集罗马大型仪式转播、圣彼得广场葬礼盛况、马达加斯加独特生态、卷心菜汁酸碱实验、音乐节露营与水坝治洪。",
+      "sentenceCount": 6,
+      "durationMs": 68010,
+      "audioBytes": 475048,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n2_23_story_toshisyun_03",
+      "level": "N2",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "芥川龙之介",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "杜子春（三）黄金を断り人間に愛想を尽かす",
+      "titleTranslated": "N2 名著故事《杜子春》第三章 · 拒辞黄金与厌倦人间",
+      "summary": "二度散尽家财后，杜子春在洛阳西门下第三次遇见独眼老人；这一次他打断老人赠金的指点，直言已对虚伪的人间彻底寒心。",
+      "sentenceCount": 15,
+      "durationMs": 74890,
+      "audioBytes": 538763,
+      "attribution": {
+        "author": "芥川龍之介（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n2_24_story_toshisyun_04",
+      "level": "N2",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "芥川龙之介",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "杜子春（四）峨眉山の絶壁と沈黙の試練",
+      "titleTranslated": "N2 名著故事《杜子春》第四章 · 峨眉绝壁的沉默试炼",
+      "summary": "铁冠子携杜子春乘青竹飞临人迹罕至的峨眉绝顶，命他静坐磐石之上，无论妖魔如何作祟都绝不可出声，随即御杖赴天庭拜见西王母。",
+      "sentenceCount": 14,
+      "durationMs": 92710,
+      "audioBytes": 658532,
+      "attribution": {
+        "author": "芥川龍之介（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n2_25_story_toshisyun_05",
+      "level": "N2",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "芥川龙之介",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "杜子春（五）地獄の森羅殿と閻魔大王",
+      "titleTranslated": "N2 名著故事《杜子春》第五章 · 魂坠地狱森罗殿",
+      "summary": "杜子春的魂魄离体坠入地狱，经寒风呼啸的暗穴道被群鬼押至森罗殿阶前；面对阎魔大王雷霆般的怒喝与酷刑威胁，他紧守缄默之戒。",
+      "sentenceCount": 14,
+      "durationMs": 101010,
+      "audioBytes": 714379,
+      "attribution": {
+        "author": "芥川龍之介（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n2_26_story_toshisyun_06",
+      "level": "N2",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "芥川龙之介",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "杜子春（六）人間らしい暮しと桃の花",
+      "titleTranslated": "N2 名著故事《杜子春》第六章 · 重归人间与泰山桃花",
+      "summary": "《杜子春》温暖收尾：呼唤母亲后梦醒回到洛阳西门，杜子春庆幸自己守住了人情、立志堂堂正正做人，铁冠子欣然赠他泰山脚下桃花掩映的小屋与田园。",
+      "sentenceCount": 18,
+      "durationMs": 112990,
+      "audioBytes": 801409,
+      "attribution": {
+        "author": "芥川龍之介（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n2_27_story_goodbye_01",
+      "level": "N2",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "太宰治",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "グッド・バイ（一）早春の雨と相合傘",
+      "titleTranslated": "N2 名著故事《グッド・バイ》第一章 · 早春雨中的同撑一伞",
+      "summary": "太宰治未完遗作《グッド・バイ》开篇：文坛老大家告别式散场时下起早春细雨，俊朗的年轻编辑田岛被迫钻进毒舌文士的蛇目伞下，被奚落风流债后坦言打算与所有情妇一刀两断。",
+      "sentenceCount": 15,
+      "durationMs": 69810,
+      "audioBytes": 499400,
+      "attribution": {
+        "author": "太宰治（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n2_28_story_goodbye_02",
+      "level": "N2",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "太宰治",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "グッド・バイ（二）泣きべその色男",
+      "titleTranslated": "N2 名著故事《グッド・バイ》第二章 · 哭丧着脸的风流才子",
+      "summary": "太宰治《グッド・バイ》节选：田岛越想越觉得靠自己根本收拾不了四处招惹的情债，萌生了向不良文士求助的念头，却被对方一针见血地戳穿窘境，忍不住红了眼眶。",
+      "sentenceCount": 15,
+      "durationMs": 62710,
+      "audioBytes": 453191,
+      "attribution": {
+        "author": "太宰治（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
       "id": "n1_01_science_inquiry",
       "level": "N1",
       "track": "news_wiki",
@@ -999,6 +2049,456 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_07_fleurs_advanced_01",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "科技气象",
+        "历史思潮",
+        "FLEURS"
+      ],
+      "titleJa": "思潮・通信規格・自然現象の論述",
+      "titleTranslated": "N1 历史思潮、通信标准与极端气象（第 7 课）",
+      "summary": "涵盖化学表层反应、1920 年代和平与孤立主义、虎狮吼声差异、802.11n 无线频段与极端气象现象，锤炼 N1 跨学科听解力。",
+      "sentenceCount": 6,
+      "durationMs": 73540,
+      "audioBytes": 520320,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_08_fleurs_advanced_02",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "世界历史",
+        "地理百科",
+        "FLEURS"
+      ],
+      "titleJa": "歴史紀行・戦史・自然保護区",
+      "titleTranslated": "N1 历史沿革、战史与自然保护区（第 8 课）",
+      "summary": "涉及画面宽高比计算、北马里亚纳灾害通报、山羊驯化史、龙骑兵行动、巴拉圭本土文化及南非国家公园保育制度。",
+      "sentenceCount": 6,
+      "durationMs": 70420,
+      "audioBytes": 495721,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_09_fleurs_advanced_03",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "文化遗产",
+        "国际规范",
+        "FLEURS"
+      ],
+      "titleJa": "世界遺産・建築土木・言語規範",
+      "titleTranslated": "N1 濒危遗产、桥梁土木与国际义务（第 9 课）",
+      "summary": "围绕濒危世界遗产名录、比利时饮品文化、跨海大桥竣工周期、德语名词大写规则与国际责任原则展开精听训练。",
+      "sentenceCount": 6,
+      "durationMs": 67120,
+      "audioBytes": 466853,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_10_fleurs_advanced_04",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "天文古生物",
+        "交通法政",
+        "FLEURS"
+      ],
+      "titleJa": "天体力学・古生物・交通法制",
+      "titleTranslated": "N1 天体引力、古生物与交通法政（第 10 课）",
+      "summary": "跨越银河引力潮汐、沧龙顶级掠食者、交通流相互作用、州长法案签署与海运物流效率，覆盖 N1 学术与时政核心语境。",
+      "sentenceCount": 6,
+      "durationMs": 66540,
+      "audioBytes": 464888,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_11_fleurs_advanced_05",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "心理生态",
+        "世界地理",
+        "FLEURS"
+      ],
+      "titleJa": "微表情心理・生態循環・地域地理",
+      "titleTranslated": "N1 微表情心理、碳氧循环与区域地理（第 11 课）",
+      "summary": "融合微表情测谎解读、加勒比岛国度假地、跨境桥梁海关查验、植物光合呼吸循环与高纬度行车安全等实用百科文本。",
+      "sentenceCount": 6,
+      "durationMs": 74210,
+      "audioBytes": 520894,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_12_fleurs_advanced_06",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "社会文化",
+        "体育交通",
+        "FLEURS"
+      ],
+      "titleJa": "文明論・スポーツ・都市と交通",
+      "titleTranslated": "N1 文明定义、网球战报与城市交通（第 12 课）",
+      "summary": "精选文明社会学定义、人物传记叙述、德尔波特罗网球抢七战报、阿拉伯风情都市与冰雪交通维持等高阶语料。",
+      "sentenceCount": 6,
+      "durationMs": 65820,
+      "audioBytes": 457704,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_13_fleurs_advanced_07",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "安全科普",
+        "国际百科",
+        "FLEURS"
+      ],
+      "titleJa": "国際概況・安全勧告・物質科学",
+      "titleTranslated": "N1 国际概况、安全警示与原子科学（第 13 课）",
+      "summary": "涵盖家庭海滩设施、梵蒂冈人口规模、官方安全警告、板球名将合作破百、宇宙原子构成与涉外旅行建议甄别。",
+      "sentenceCount": 6,
+      "durationMs": 63710,
+      "audioBytes": 443764,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_14_fleurs_advanced_08",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "历史遗传",
+        "金融制度",
+        "FLEURS"
+      ],
+      "titleJa": "歴史事件・遺伝学・通貨制度",
+      "titleTranslated": "N1 历史风云、遗传变异与汇率制度（第 14 课）",
+      "summary": "囊括海地疫情史、中世纪华服中心、高税国家免税攻略、基因库变异机制、法国大革命押解场景与福克兰镑等值锚定。",
+      "sentenceCount": 6,
+      "durationMs": 75090,
+      "audioBytes": 526290,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_15_fleurs_advanced_09",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "自然地理",
+        "组织管理",
+        "FLEURS"
+      ],
+      "titleJa": "海洋現象・航空事情・組織論",
+      "titleTranslated": "N1 离岸流、历史建筑与虚拟团队论（第 15 课）",
+      "summary": "涵盖离岸流成因、航空路线运力差异、历史建筑群重建、人质获释报道、法蒂玛圣地朝圣与虚拟组织管理文献。",
+      "sentenceCount": 6,
+      "durationMs": 70630,
+      "audioBytes": 496035,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_16_fleurs_advanced_10",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "科学分析",
+        "社会评论",
+        "FLEURS"
+      ],
+      "titleJa": "防災推定・科学史・分光分析",
+      "titleTranslated": "N1 堤防风险、西方科学史与光谱分析（第 16 课）",
+      "summary": "囊括美军工兵团防洪评估、非洲草原狩猎旅行、华硕 EeePC 先驱发布、希腊哲科渊源断层与红外光谱结晶成分比对。",
+      "sentenceCount": 6,
+      "durationMs": 71580,
+      "audioBytes": 502040,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_17_fleurs_advanced_11",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "政经时事",
+        "旅游生态",
+        "FLEURS"
+      ],
+      "titleJa": "現代政治・経済報道・観光探訪",
+      "titleTranslated": "N1 现代政史、经产通报与非洲探险（第 17 课）",
+      "summary": "涵盖布热津斯基白宫履历、尼拉贡戈火山与山地大猩猩追踪、日本经产省过热事故通报及交通行为不可预测性。",
+      "sentenceCount": 6,
+      "durationMs": 68070,
+      "audioBytes": 473947,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_18_fleurs_advanced_12",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "宇宙科学",
+        "财经政策",
+        "FLEURS"
+      ],
+      "titleJa": "都市景観・宇宙物理・経済定義",
+      "titleTranslated": "N1 维港天际线、暗物质与政策定义（第 18 课）",
+      "summary": "涵盖香港摩天楼群比喻、网络谈话电台、南极乔治王岛聚落、暗物质相互作用、碳减排经济指标与古董税法界定。",
+      "sentenceCount": 6,
+      "durationMs": 81220,
+      "audioBytes": 567907,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_19_fleurs_advanced_13",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "核物理",
+        "通信体育",
+        "FLEURS"
+      ],
+      "titleJa": "行動科学・原子核・遠隔通信",
+      "titleTranslated": "N1 核裂变、远洋通信与滑雪赛事（第 19 课）",
+      "summary": "涵盖毫秒级微表情录像分析、不稳定原子核自发裂变、远洋与探险队卫星通信、音乐节夜场、坐式滑雪赛况与南非通票。",
+      "sentenceCount": 6,
+      "durationMs": 83490,
+      "audioBytes": 587352,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_20_fleurs_advanced_14",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "生物医学",
+        "生活文化",
+        "FLEURS"
+      ],
+      "titleJa": "生化学・古生物解剖・スポーツと食文化",
+      "titleTranslated": "N1 生化医学、掠食解剖与饮食自然（第 20 课）",
+      "summary": "串联肾脏结晶生化反应、沧龙双重齿列解剖、酒店熨烫贴士、团队防守表现、地中海特色油面包与野生植物保护伦理。",
+      "sentenceCount": 6,
+      "durationMs": 77380,
+      "audioBytes": 541953,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_21_fleurs_advanced_15",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "材料科学",
+        "自然人文",
+        "FLEURS"
+      ],
+      "titleJa": "生活科学・北欧地理・金属合金",
+      "titleTranslated": "N1 睡眠机制、芬兰千湖与合金材料（第 21 课）",
+      "summary": "涵盖织物高温防焦常识、芬兰千湖群岛泛舟、刻意中断睡眠法、多国公共屏幕放映、隐蔽洞穴探秘与金属合金定义。",
+      "sentenceCount": 6,
+      "durationMs": 77910,
+      "audioBytes": 545546,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_22_fleurs_advanced_16",
+      "level": "N1",
+      "track": "news_wiki",
+      "voiceType": "native_human",
+      "speakerInfo": "认证日本母语者 · FLEURS",
+      "category": "百科新闻",
+      "tags": [
+        "国际时政",
+        "气象教育",
+        "FLEURS"
+      ],
+      "titleJa": "国際政治・政策批評・気象速報",
+      "titleTranslated": "N1 国际政局、政策批判与风暴快讯（第 22 课）",
+      "summary": "包含刚果戈马摩的出行、美国独立宣言影史梗、户外研学教学、伊拉克政策批判报告、海地反政府抗议应对与大西洋风暴速报。",
+      "sentenceCount": 6,
+      "durationMs": 75450,
+      "audioBytes": 526874,
+      "attribution": {
+        "author": "Google FLEURS (ja_jp)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+        "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      }
+    },
+    {
+      "id": "n1_23_story_goodbye_03",
+      "level": "N1",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "太宰治",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "グッド・バイ（三）すごい美人を探して",
+      "titleTranslated": "N1 名著故事《グッド・バイ》第三章 · 寻觅绝世美人",
+      "summary": "太宰治《グッド・バイ》节选：田岛虽觉得不良文士出的“找绝世美女假扮妻子去挨个分手”的主意荒唐，却苦无良策，决定姑且一试，把目光投向了舞厅。",
+      "sentenceCount": 10,
+      "durationMs": 66970,
+      "audioBytes": 476279,
+      "attribution": {
+        "author": "太宰治（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      }
+    },
+    {
+      "id": "n1_24_story_goodbye_04",
+      "level": "N1",
+      "track": "story",
+      "voiceType": "native_human",
+      "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+      "category": "名著故事",
+      "tags": [
+        "太宰治",
+        "连贯精听",
+        "LibriVox"
+      ],
+      "titleJa": "グッド・バイ（四）見事に変身した永井キヌ子",
+      "titleTranslated": "N1 名著故事《グッド・バイ》第四章 · 华丽变身的永井绢子",
+      "summary": "太宰治《グッド・バイ》节选：平时靠扛黑市货谋生的永井绢子一换上盛装竟判若天仙，令田岛叹为观止，可惜一开口那粗嘎的嗓音与市井言谈便瞬间打破了所有高贵幻象。",
+      "sentenceCount": 15,
+      "durationMs": 52590,
+      "audioBytes": 372238,
+      "attribution": {
+        "author": "太宰治（原作）/ LibriVox Japanese Reader (um)",
+        "license": "Public Domain (CC0)",
+        "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
+        "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
       }
     }
   ]

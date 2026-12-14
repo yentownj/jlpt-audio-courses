@@ -1,0 +1,434 @@
+[
+  {
+    "id": "n1_07_fleurs_advanced_01",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["科技气象", "历史思潮", "FLEURS"],
+    "titleJa": "思潮・通信規格・自然現象の論述",
+    "titleTranslated": "N1 历史思潮、通信标准与极端气象（第 7 课）",
+    "summary": "涵盖化学表层反应、1920 年代和平与孤立主义、虎狮吼声差异、802.11n 无线频段与极端气象现象，锤炼 N1 跨学科听解力。",
+    "vocab": [
+      {"word": "孤立主義", "reading": "こりつしゅぎ", "meaning": "孤立主义", "level": "N1"},
+      {"word": "咆哮", "reading": "ほうこう", "meaning": "咆哮，怒吼", "level": "N1"},
+      {"word": "威圧的", "reading": "いあつてき", "meaning": "威慑性的，咄咄逼人的", "level": "N1"},
+      {"word": "準拠", "reading": "じゅんきょ", "meaning": "遵循，符合（标准）", "level": "N1"},
+      {"word": "周波数", "reading": "しゅうはすう", "meaning": "频率", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1803", "<ruby>手<rt>て</rt></ruby>についた<ruby>水分<rt>すいぶん</rt></ruby>が<ruby>外側<rt>そとがわ</rt></ruby>の<ruby>層<rt>そう</rt></ruby>と<ruby>反応<rt>はんのう</rt></ruby>し、<ruby>妙<rt>みょう</rt></ruby>な<ruby>感触<rt>かんしょく</rt></ruby>になり、<ruby>一種<rt>いっしゅ</rt></ruby>の<ruby>殻<rt>から</rt></ruby>のようなものを<ruby>形成<rt>けいせい</rt></ruby>します。", "手上的水分与外层发生反应，带来奇妙的触感，并形成一种类似外壳的物质。"],
+      ["fleurs_1988", "1920<ruby>年代<rt>ねんだい</rt></ruby>に、<ruby>市民<rt>しみん</rt></ruby>や<ruby>国家<rt>こっか</rt></ruby>のほとんどに<ruby>広<rt>ひろ</rt></ruby>まっていた<ruby>思想<rt>しそう</rt></ruby>は<ruby>平和主義<rt>へいわしゅぎ</rt></ruby>と<ruby>孤立主義<rt>こりつしゅぎ</rt></ruby>でした。", "20 世纪 20 年代，在绝大多数民众和国家中广为盛行的思潮是和平主义与孤立主义。"],
+      ["fleurs_1913", "<ruby>虎<rt>とら</rt></ruby>の<ruby>咆哮<rt>ほうこう</rt></ruby>は、ライオンのような<ruby>雄叫<rt>おたけ</rt></ruby>びではなく、どちらかというと<ruby>威圧的<rt>いあつてき</rt></ruby>な<ruby>脅<rt>おど</rt></ruby>し<ruby>文句<rt>もんく</rt></ruby>のような<ruby>咆哮<rt>ほうこう</rt></ruby>です。", "老虎的咆哮并非像狮子那样的怒吼，而更像是一种极具威慑力的恐吓低吼。"],
+      ["fleurs_1811", "802.11n<ruby>規格<rt>きかく</rt></ruby>に<ruby>準拠<rt>じゅんきょ</rt></ruby>していれば、2.4Ghzまたは5.0Ghzのどちらの<ruby>周波数<rt>しゅうはすう</rt></ruby>でも<ruby>通信可能<rt>つうしんかのう</rt></ruby>です。", "只要符合 802.11n 标准，设备就可以在 2.4GHz 或 5.0GHz 任一频段上进行通信。"],
+      ["fleurs_1783", "<ruby>地域的<rt>ちいきてき</rt></ruby>・<ruby>季節的<rt>きせつてき</rt></ruby>な<ruby>厳<rt>きび</rt></ruby>しい<ruby>気象現象<rt>きしょうげんしょう</rt></ruby>としては、<ruby>吹雪<rt>ふぶき</rt></ruby>、<ruby>吹雪<rt>ふぶき</rt></ruby>、<ruby>暴氷<rt>ぼうひょう</rt></ruby>、<ruby>砂嵐<rt>すなあらし</rt></ruby>などがあります。", "区域性、季节性的恶劣气象现象包括暴风雪、冰暴和沙尘暴等。"],
+      ["fleurs_1861", "<ruby>結果<rt>けっか</rt></ruby>として、<ruby>舞台上<rt>ぶたいじょう</rt></ruby>で<ruby>出演者<rt>しゅつえんしゃ</rt></ruby>が<ruby>大麻<rt>たいま</rt></ruby>を<ruby>吸<rt>す</rt></ruby>い、<ruby>劇場側<rt>げきじょうがわ</rt></ruby>も<ruby>観客<rt>かんきゃく</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びかけています。", "结果，演员们在舞台上吸食大麻，剧院方面甚至还号召观众一同参与。"]
+    ]
+  },
+  {
+    "id": "n1_08_fleurs_advanced_02",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["世界历史", "地理百科", "FLEURS"],
+    "titleJa": "歴史紀行・戦史・自然保護区",
+    "titleTranslated": "N1 历史沿革、战史与自然保护区（第 8 课）",
+    "summary": "涉及画面宽高比计算、北马里亚纳灾害通报、山羊驯化史、龙骑兵行动、巴拉圭本土文化及南非国家公园保育制度。",
+    "vocab": [
+      {"word": "家畜化", "reading": "かちくか", "meaning": "家畜化，驯化", "level": "N1"},
+      {"word": "侵攻", "reading": "しんこう", "meaning": "进攻，入侵", "level": "N1"},
+      {"word": "創設", "reading": "そうせつ", "meaning": "创立，创设", "level": "N1"},
+      {"word": "土着", "reading": "どちゃく", "meaning": "土著的，本土固有的", "level": "N1"},
+      {"word": "危機管理", "reading": "ききかんり", "meaning": "危机管理，应急管理", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1846", "そのため、この<ruby>形式<rt>けいしき</rt></ruby>のアスペクト<ruby>比<rt>ひ</rt></ruby>（12で<ruby>割<rt>わ</rt></ruby>って<ruby>最<rt>もっと</rt></ruby>も<ruby>単純<rt>たんじゅん</rt></ruby>な<ruby>全数比<rt>ぜんすうひ</rt></ruby>を<ruby>求<rt>もと</rt></ruby>める）は3:2と<ruby>言<rt>い</rt></ruby>われています。", "因此，这种格式的宽高比（除以 12 求得最简整数比）通常被称为 3:2。"],
+      ["fleurs_1876", "<ruby>北<rt>きた</rt></ruby>マリアナ<ruby>諸島<rt>しょとう</rt></ruby>の<ruby>危機管理室<rt>ききかんりしつ</rt></ruby>（EMO）によると、<ruby>全国的<rt>ぜんこくてき</rt></ruby>に<ruby>被害<rt>ひがい</rt></ruby>は<ruby>報告<rt>ほうこく</rt></ruby>されていないとのことです。", "据北马里亚纳群岛应急管理办公室（EMO）称，全境尚未收到灾情报告。"],
+      ["fleurs_1701", "ヤギの<ruby>家畜化<rt>かちくか</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>1<ruby>万年前<rt>まんねんまえ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まり、その<ruby>中心<rt>ちゅうしん</rt></ruby>はイランのザグロス<ruby>山脈<rt>さんみゃく</rt></ruby><ruby>西部<rt>せいぶ</rt></ruby>であったとされています。", "山羊的驯化始于约一万年前，其中心一般认为位于伊朗扎格罗斯山脉西部。"],
+      ["fleurs_1705", "1940<ruby>年<rt>ねん</rt></ruby>8<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>、<ruby>連合国<rt>れんごうこく</rt></ruby>は<ruby>南<rt>みなみ</rt></ruby>フランスに<ruby>侵攻<rt>しんこう</rt></ruby>し、その<ruby>侵攻<rt>しんこう</rt></ruby>は「ドラグーン<ruby>作戦<rt>さくせん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれました。", "1940 年 8 月 15 日，盟军进攻法国南部，此次军事行动被称为“龙骑兵行动”。"],
+      ["fleurs_1765", "1537<ruby>年<rt>ねん</rt></ruby>にアスンシオンが<ruby>創設<rt>そうせつ</rt></ruby>されて<ruby>以来<rt>いらい</rt></ruby>、パラグアイは<ruby>土着<rt>どちゃく</rt></ruby>の<ruby>特性<rt>とくせい</rt></ruby>と<ruby>独自性<rt>どくじせい</rt></ruby>を<ruby>多<rt>おお</rt></ruby>く<ruby>残<rt>のこ</rt></ruby>してきました。", "自 1537 年亚松森建城以来，巴拉圭保留了许多本土特色与文化独特性。"],
+      ["fleurs_1676", "<ruby>南<rt>みなみ</rt></ruby>アフリカにあるすべての<ruby>国立公園<rt>こくりつこうえん</rt></ruby>と<ruby>同様<rt>どうよう</rt></ruby>に、この<ruby>公園<rt>こうえん</rt></ruby>には<ruby>毎日<rt>まいにち</rt></ruby><ruby>保護費<rt>ほごひ</rt></ruby>と<ruby>入園料<rt>にゅうえんりょう</rt></ruby>がかかります。", "与南非所有的国家公园一样，进入这座公园每天都需要缴纳生态保护费和门票费。"]
+    ]
+  },
+  {
+    "id": "n1_09_fleurs_advanced_03",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["文化遗产", "国际规范", "FLEURS"],
+    "titleJa": "世界遺産・建築土木・言語規範",
+    "titleTranslated": "N1 濒危遗产、桥梁土木与国际义务（第 9 课）",
+    "summary": "围绕濒危世界遗产名录、比利时饮品文化、跨海大桥竣工周期、德语名词大写规则与国际责任原则展开精听训练。",
+    "vocab": [
+      {"word": "脅威", "reading": "きょうい", "meaning": "威胁", "level": "N1"},
+      {"word": "値が張る", "reading": "ねがはる", "meaning": "价格昂贵，价钱高", "level": "N1"},
+      {"word": "竣工", "reading": "しゅんこう", "meaning": "竣工，完工", "level": "N1"},
+      {"word": "目玉", "reading": "めだま", "meaning": "亮点，主打卖点", "level": "N1"},
+      {"word": "義務を負う", "reading": "ぎむをおう", "meaning": "承担义务", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1704", "<ruby>砂漠<rt>さばく</rt></ruby>の<ruby>砂<rt>すな</rt></ruby>による<ruby>脅威<rt>きょうい</rt></ruby>から<ruby>保護<rt>ほご</rt></ruby>するため、1990<ruby>年<rt>ねん</rt></ruby>には<ruby>危険<rt>きけん</rt></ruby>な<ruby>世界遺産<rt>せかいいさん</rt></ruby>のリストに<ruby>追加<rt>ついか</rt></ruby>されました。", "为了保护其免受沙漠流沙的威胁，该地于 1990 年被列入《濒危世界遗产名录》。"],
+      ["fleurs_1720", "<ruby>暖<rt>あたた</rt></ruby>かいチョコレートはベルギーの<ruby>基準<rt>きじゅん</rt></ruby>を<ruby>満<rt>み</rt></ruby>たす<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>です。<ruby>果汁飲料<rt>かじゅういんりょう</rt></ruby>は<ruby>値<rt>ね</rt></ruby>が<ruby>張<rt>は</rt></ruby>りますがたいへん<ruby>美味<rt>びみ</rt></ruby>です。", "热巧克力符合比利时的饮品水准；果汁饮料虽然价格不菲，但味道极其鲜美。"],
+      ["fleurs_1883", "<ruby>橋下<rt>きょうか</rt></ruby>の<ruby>上方空間<rt>じょうほうくうかん</rt></ruby>は15メートルです。2011<ruby>年<rt>ねん</rt></ruby>8<ruby>月<rt>がつ</rt></ruby>に<ruby>竣工<rt>しゅんこう</rt></ruby>し、2017<ruby>年<rt>ねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>まで<ruby>開通<rt>かいつう</rt></ruby>しませんでした。", "桥下净空高度为 15 米。该桥于 2011 年 8 月竣工，但直到 2017 年 3 月才正式通车。"],
+      ["fleurs_1707", "ここは<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>主<rt>おも</rt></ruby>な<ruby>観光地<rt>かんこうち</rt></ruby>の1つであり、<ruby>南<rt>みなみ</rt></ruby>アフリカ<ruby>国立公園<rt>こくりつこうえん</rt></ruby>（SANParks）の<ruby>目玉<rt>めだま</rt></ruby>とされています。", "这里是南非主要的旅游胜地之一，被视为南非国家公园管理局（SANParks）的招牌景点。"],
+      ["fleurs_1675", "すべての<ruby>名詞<rt>めいし</rt></ruby>は、「あなた」を<ruby>指<rt>さ</rt></ruby>す<ruby>単語<rt>たんご</rt></ruby>Sieと<ruby>同様<rt>どうよう</rt></ruby>に、<ruby>文<rt>ぶん</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>であっても<ruby>常<rt>つね</rt></ruby>に<ruby>大文字<rt>おおもじ</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まります。", "所有名词都与意为“您”的单词 Sie 一样，即便出现在句中，首字母也一律大写。"],
+      ["fleurs_1857", "「しかし、<ruby>発展段階<rt>はってんだんかい</rt></ruby>、<ruby>責任<rt>せきにん</rt></ruby>、<ruby>能力<rt>のうりょく</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えた<ruby>義務<rt>ぎむ</rt></ruby>を<ruby>負<rt>お</rt></ruby>うことを<ruby>求<rt>もと</rt></ruby>められてはならない」と<ruby>付<rt>つ</rt></ruby>け<ruby>加<rt>くわ</rt></ruby>えました。", "他补充道：“然而，不应要求各方承担超出其发展阶段、责任与能力范围的义务。”"]
+    ]
+  },
+  {
+    "id": "n1_10_fleurs_advanced_04",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["天文古生物", "交通法政", "FLEURS"],
+    "titleJa": "天体力学・古生物・交通法制",
+    "titleTranslated": "N1 天体引力、古生物与交通法政（第 10 课）",
+    "summary": "跨越银河引力潮汐、沧龙顶级掠食者、交通流相互作用、州长法案签署与海运物流效率，覆盖 N1 学术与时政核心语境。",
+    "vocab": [
+      {"word": "及ぼす", "reading": "およぼす", "meaning": "施加，带来（影响、作用）", "level": "N1"},
+      {"word": "捕食者", "reading": "ほしょくしゃ", "meaning": "捕食者，掠食者", "level": "N1"},
+      {"word": "相互作用", "reading": "そうごさよう", "meaning": "相互作用", "level": "N1"},
+      {"word": "合法化", "reading": "ごうほうか", "meaning": "合法化", "level": "N1"},
+      {"word": "船舶", "reading": "せんぱく", "meaning": "船舶", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1763", "<ruby>月<rt>つき</rt></ruby>の<ruby>引力<rt>いんりょく</rt></ruby>で<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>潮<rt>しお</rt></ruby>の<ruby>満<rt>み</rt></ruby>ち<ruby>引<rt>ひ</rt></ruby>きが<ruby>起<rt>お</rt></ruby>きるように、<ruby>天<rt>あま</rt></ruby>の<ruby>川<rt>がわ</rt></ruby>は<ruby>射手座銀河<rt>いてざぎんが</rt></ruby>にも<ruby>力<rt>ちから</rt></ruby>を<ruby>及<rt>およ</rt></ruby>ぼしています。", "正如月球引力在地球上引发潮汐涨落一样，银河系也在对人马座星系施加引力作用。"],
+      ["fleurs_1760", "モササウルスはその<ruby>時代<rt>じだい</rt></ruby>の<ruby>頂点捕食者<rt>ちょうてんほしょくしゃ</rt></ruby>であったため、モササウルス<ruby>同士<rt>どうし</rt></ruby><ruby>以外<rt>いがい</rt></ruby>に<ruby>恐<rt>おそ</rt></ruby>れる<ruby>相手<rt>あいて</rt></ruby>はいませんでした。", "沧龙是那个时代的顶级掠食者，因此除了同类之外，它们几乎没有需要畏惧的对手。"],
+      ["fleurs_1828", "インターネットで「<ruby>敵対的環境<rt>てきたいてきかんきょう</rt></ruby>コース」について<ruby>検索<rt>けんさく</rt></ruby>すると、おそらく<ruby>現地企業<rt>げんちきぎょう</rt></ruby>の<ruby>住所<rt>じゅうしょ</rt></ruby>が<ruby>出<rt>で</rt></ruby>てくるでしょう。", "在网上搜索“高危环境生存课程”，多半能查到当地培训机构的地址。"],
+      ["fleurs_1823", "<ruby>交通流研究<rt>こうつうりゅうけんきゅう</rt></ruby>とは、2<ruby>点間<rt>てんかん</rt></ruby>にいる<ruby>個々<rt>ここ</rt></ruby>の<ruby>運転手<rt>うんてんしゅ</rt></ruby>と<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きとそれらの<ruby>相互作用<rt>そうごさよう</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>です。", "交通流研究是指对两点之间各个驾驶者与车辆的运行状态及其相互作用的研究。"],
+      ["fleurs_1722", "<ruby>今年<rt>ことし</rt></ruby><ruby>初<rt>はじ</rt></ruby>めに<ruby>知事職<rt>ちじしょく</rt></ruby>に<ruby>就<rt>つ</rt></ruby>き、<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>同性婚<rt>どうせいこん</rt></ruby>を<ruby>合法化<rt>ごうほうか</rt></ruby>する<ruby>法案<rt>ほうあん</rt></ruby>に<ruby>署名<rt>しょめい</rt></ruby>したクオモ<ruby>氏<rt>し</rt></ruby>、53<ruby>歳<rt>さい</rt></ruby>。", "现年 53 岁的科莫于今年年初就任州长，并于上个月签署了将同性婚姻合法化的法案。"],
+      ["fleurs_1956", "<ruby>船舶<rt>せんぱく</rt></ruby>で<ruby>物資<rt>ぶっし</rt></ruby>を<ruby>輸送<rt>ゆそう</rt></ruby>するのは、<ruby>海<rt>うみ</rt></ruby>を<ruby>越<rt>こ</rt></ruby>えて<ruby>人<rt>ひと</rt></ruby>や<ruby>物資<rt>ぶっし</rt></ruby>を<ruby>大量輸送<rt>たいりょうゆそう</rt></ruby>する<ruby>最<rt>もっと</rt></ruby>も<ruby>効率的<rt>こうりつてき</rt></ruby>な<ruby>方法<rt>ほうほう</rt></ruby>です。", "通过船舶运送物资，是跨海大规模运输人员与货物的最高效方式。"]
+    ]
+  },
+  {
+    "id": "n1_11_fleurs_advanced_05",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["心理生态", "世界地理", "FLEURS"],
+    "titleJa": "微表情心理・生態循環・地域地理",
+    "titleTranslated": "N1 微表情心理、碳氧循环与区域地理（第 11 课）",
+    "summary": "融合微表情测谎解读、加勒比岛国度假地、跨境桥梁海关查验、植物光合呼吸循环与高纬度行车安全等实用百科文本。",
+    "vocab": [
+      {"word": "見抜く", "reading": "みぬく", "meaning": "看穿，识破", "level": "N1"},
+      {"word": "検問", "reading": "けんもん", "meaning": "检查，盘查，关卡查验", "level": "N1"},
+      {"word": "取り込む", "reading": "とりこむ", "meaning": "吸收，纳入", "level": "N1"},
+      {"word": "緯度", "reading": "いど", "meaning": "纬度", "level": "N1"},
+      {"word": "氷点下", "reading": "ひょうてんか", "meaning": "零下，冰点以下", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1884", "<ruby>特<rt>とく</rt></ruby>に、<ruby>微表情<rt>びひょうじょう</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>解釈<rt>かいしゃく</rt></ruby>することによって、その<ruby>人<rt>ひと</rt></ruby>が<ruby>嘘<rt>うそ</rt></ruby>をついているかどうかを<ruby>見抜<rt>みぬ</rt></ruby>けると<ruby>主張<rt>しゅちょう</rt></ruby>しています。", "他们特别主张，通过准确解读微表情，就能够识破对方是否在说谎。"],
+      ["fleurs_1912", "<ruby>小<rt>ちい</rt></ruby>さい<ruby>島々<rt>しまじま</rt></ruby>の<ruby>大半<rt>たいはん</rt></ruby>は<ruby>独立国<rt>どくりつこく</rt></ruby>か、またはフランスに<ruby>関係<rt>かんけい</rt></ruby>する<ruby>国々<rt>くにぐに</rt></ruby>であり、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>高級<rt>こうきゅう</rt></ruby>ビーチリゾートもあります。", "这些小岛大多是独立国家或与法国有关的地区，其中不乏闻名遐迩的高端海滨度假胜地。"],
+      ["fleurs_1800", "<ruby>橋<rt>はし</rt></ruby>の<ruby>全面開通<rt>ぜんめんかいつう</rt></ruby>は2017<ruby>年<rt>ねん</rt></ruby>9<ruby>月<rt>がつ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>で、ブラジル<ruby>税関<rt>ぜいかん</rt></ruby>の<ruby>検問<rt>けんもん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わる<ruby>頃<rt>ころ</rt></ruby>になると<ruby>予想<rt>よそう</rt></ruby>されています。", "该桥预计将于 2017 年 9 月全面通车，届时恰逢巴西海关检查站工作完成之际。"],
+      ["fleurs_1867", "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>人間<rt>にんげん</rt></ruby>が<ruby>吸<rt>す</rt></ruby>う<ruby>酸素<rt>さんそ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り、<ruby>人間<rt>にんげん</rt></ruby>が（<ruby>息<rt>いき</rt></ruby>として）<ruby>吐<rt>は</rt></ruby>き<ruby>出<rt>だ</rt></ruby>す<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>込<rt>こ</rt></ruby>んでいます。", "植物制造人类呼吸所需的氧气，同时吸收人类呼出的二氧化碳。"],
+      ["fleurs_1952", "<ruby>緯度<rt>いど</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>や<ruby>峠<rt>とうげ</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>や<ruby>氷<rt>こおり</rt></ruby>、<ruby>氷点下<rt>ひょうてんか</rt></ruby>の<ruby>可能性<rt>かのうせい</rt></ruby>を<ruby>考慮<rt>こうりょ</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>があります。", "在高纬度地区或山口路段驾车的人，必须考虑到降雪、结冰以及零下低温的可能。"],
+      ["fleurs_1742", "<ruby>香港島<rt>ほんこんとう</rt></ruby>は、その<ruby>名<rt>な</rt></ruby>のとおり<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>領土<rt>りょうど</rt></ruby>であり、<ruby>観光<rt>かんこう</rt></ruby>の<ruby>目玉<rt>めだま</rt></ruby>として<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる<ruby>場所<rt>ばしょ</rt></ruby>です。", "香港岛顾名思义是香港的组成部分，也是作为旅游亮点吸引众多游客造访的地方。"]
+    ]
+  },
+  {
+    "id": "n1_12_fleurs_advanced_06",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["社会文化", "体育交通", "FLEURS"],
+    "titleJa": "文明論・スポーツ・都市と交通",
+    "titleTranslated": "N1 文明定义、网球战报与城市交通（第 12 课）",
+    "summary": "精选文明社会学定义、人物传记叙述、德尔波特罗网球抢七战报、阿拉伯风情都市与冰雪交通维持等高阶语料。",
+    "vocab": [
+      {"word": "営む", "reading": "いとなむ", "meaning": "经营，从事，过（生活）", "level": "N1"},
+      {"word": "序盤", "reading": "じょばん", "meaning": "开局，初期阶段", "level": "N1"},
+      {"word": "優位", "reading": "ゆうい", "meaning": "优势，占上风", "level": "N1"},
+      {"word": "急勾配", "reading": "きゅうこうばい", "meaning": "陡坡", "level": "N1"},
+      {"word": "途切れる", "reading": "とぎれる", "meaning": "中断，断续", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1794", "<ruby>文明<rt>ぶんめい</rt></ruby>とは、<ruby>共同<rt>きょうどう</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>や<ruby>仕事<rt>しごと</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>大集団<rt>だいしゅうだん</rt></ruby>が<ruby>共有<rt>きょうゆう</rt></ruby>する1つの<ruby>文化<rt>ぶんか</rt></ruby>、つまり<ruby>社会<rt>しゃかい</rt></ruby>のことです。", "所谓文明，是指共同生活与劳作的庞大群体所共享的一种文化，即社会本身。"],
+      ["fleurs_1816", "<ruby>既婚者<rt>きこんしゃ</rt></ruby>であり、<ruby>成人<rt>せいじん</rt></ruby>した<ruby>2人<rt>ふたり</rt></ruby>の<ruby>子<rt>こ</rt></ruby>を<ruby>持<rt>も</rt></ruby>つデュバルは、この<ruby>話<rt>はなし</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>するミラーにあまり<ruby>印象<rt>いんしょう</rt></ruby>を<ruby>残<rt>のこ</rt></ruby>しませんでした。", "已婚且育有两个成年子女的杜瓦尔，并没有给与这件事有关的米勒留下太深印象。"],
+      ["fleurs_1929", "<ruby>第<rt>だい</rt></ruby>2セットでは、デル・ポトロが<ruby>序盤<rt>じょばん</rt></ruby>から<ruby>優位<rt>ゆうい</rt></ruby>でしたが、6-6に<ruby>追<rt>お</rt></ruby>いつかれた<ruby>後<rt>あと</rt></ruby>、またもやタイブレークが<ruby>必要<rt>ひつよう</rt></ruby>となりました。", "第二盘中，德尔波特罗从开局便占据优势，但在被追至 6 比 6 平后，双方不得不再次进入抢七局。"],
+      ["fleurs_1958", "この<ruby>都市<rt>とし</rt></ruby>は、アフリカの<ruby>都市<rt>とし</rt></ruby>というよりもアラビア<ruby>色<rt>しょく</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>く、<ruby>国内<rt>こくない</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>都市<rt>とし</rt></ruby>とは<ruby>対照的<rt>たいしょうてき</rt></ruby>な<ruby>雰囲気<rt>ふんいき</rt></ruby>です。", "与其说这是一座非洲城市，不如说它洋溢着浓厚的阿拉伯风情，与国内其他城市形成鲜明对比。"],
+      ["fleurs_1793", "<ruby>田舎道<rt>いなかみち</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れていない<ruby>方<rt>かた</rt></ruby>は、<ruby>急勾配<rt>きゅうこうばい</rt></ruby>、<ruby>狭<rt>せま</rt></ruby>い<ruby>車線<rt>しゃせん</rt></ruby>、<ruby>急<rt>きゅう</rt></ruby>カーブに<ruby>注意<rt>ちゅうい</rt></ruby>し、<ruby>気<rt>き</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>かないでください。", "不习惯在乡间道路驾车的人，请留意陡坡、狭窄车道和急转弯，切勿掉以轻心。"],
+      ["fleurs_1921", "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>多<rt>おお</rt></ruby>くの<ruby>国<rt>くに</rt></ruby>では<ruby>氷雪<rt>ひょうせつ</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>状況<rt>じょうきょう</rt></ruby>が<ruby>普通<rt>ふつう</rt></ruby>ですが、<ruby>交通<rt>こうつう</rt></ruby>は1<ruby>年中<rt>ねんじゅう</rt></ruby>ほぼ<ruby>途切<rt>とぎ</rt></ruby>れることなく<ruby>続<rt>つづ</rt></ruby>いています。", "另一方面，尽管许多国家常年多冰雪是司空见惯的事，但当地交通全年几乎都畅通无阻。"]
+    ]
+  },
+  {
+    "id": "n1_13_fleurs_advanced_07",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["安全科普", "国际百科", "FLEURS"],
+    "titleJa": "国際概況・安全勧告・物質科学",
+    "titleTranslated": "N1 国际概况、安全警示与原子科学（第 13 课）",
+    "summary": "涵盖家庭海滩设施、梵蒂冈人口规模、官方安全警告、板球名将合作破百、宇宙原子构成与涉外旅行建议甄别。",
+    "vocab": [
+      {"word": "当局", "reading": "とうきょく", "meaning": "当局，有关部门", "level": "N1"},
+      {"word": "細心", "reading": "さいしん", "meaning": "极度小心，审慎周密", "level": "N1"},
+      {"word": "連携", "reading": "れんけい", "meaning": "配合，联动，协作", "level": "N1"},
+      {"word": "微小", "reading": "びしょう", "meaning": "微小的", "level": "N1"},
+      {"word": "助言", "reading": "じょげん", "meaning": "建议，忠告", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1944", "これらはたまに<ruby>混雑<rt>こんざつ</rt></ruby>する<ruby>家族向<rt>かぞくむ</rt></ruby>けのビーチで、<ruby>海岸<rt>かいがん</rt></ruby>にはさまざまな<ruby>店舗<rt>てんぽ</rt></ruby>が<ruby>並<rt>なら</rt></ruby>んでいます。<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>泳<rt>およ</rt></ruby>ぐことができます。", "这些适合家庭游玩的海滩偶尔会比较拥挤，沿岸林立着各式商铺，海域也十分适合安全游泳。"],
+      ["fleurs_1975", "バチカン<ruby>市国<rt>しこく</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>800<ruby>人<rt>にん</rt></ruby>です。<ruby>世界最小<rt>せかいさいしょう</rt></ruby>の<ruby>独立国<rt>どくりつこく</rt></ruby>であり、<ruby>最<rt>もっと</rt></ruby>も<ruby>人口<rt>じんこう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない<ruby>国<rt>くに</rt></ruby>でもあります。", "梵蒂冈城国的人口约为 800 人，它既是世界上面积最小的独立国家，也是人口最少的国家。"],
+      ["fleurs_1959", "それでも、<ruby>当局<rt>とうきょく</rt></ruby>からのアドバイスを<ruby>受<rt>う</rt></ruby>け、すべての<ruby>標識<rt>ひょうしき</rt></ruby>を<ruby>守<rt>まも</rt></ruby>り、<ruby>安全上<rt>あんぜんじょう</rt></ruby>の<ruby>警告<rt>けいこく</rt></ruby>に<ruby>細心<rt>さいしん</rt></ruby>の<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>払<rt>はら</rt></ruby>いましょう。", "即便如此，大家仍应听从有关部门的建议，遵守所有标识，并对安全警告保持高度警惕。"],
+      ["fleurs_1976", "<ruby>中軸<rt>ちゅうじく</rt></ruby>のバッツマン、サチン・テンドルカール、ラホール・ドラヴィッドが<ruby>連携<rt>れんけい</rt></ruby>してうまく<ruby>試合<rt>しあい</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>び、100ランを<ruby>達成<rt>たっせい</rt></ruby>しました。", "核心击球手萨钦·滕杜尔卡与拉胡尔·德拉维德默契配合、稳健推进比赛，合力拿下了 100 分。"],
+      ["fleurs_1698", "<ruby>宇宙<rt>うちゅう</rt></ruby>に<ruby>存在<rt>そんざい</rt></ruby>するあらゆるものは<ruby>物質<rt>ぶっしつ</rt></ruby>でできています。あらゆる<ruby>物質<rt>ぶっしつ</rt></ruby>は<ruby>原子<rt>げんし</rt></ruby>と<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>微小<rt>びしょう</rt></ruby>な<ruby>粒子<rt>りゅうし</rt></ruby>でできています。", "宇宙中存在的一切事物都由物质构成，而所有物质又都由被称为原子的微小粒子组成。"],
+      ["fleurs_1666", "<ruby>自国以外<rt>じこくいがい</rt></ruby>の<ruby>政府<rt>せいふ</rt></ruby>からの<ruby>助言<rt>じょげん</rt></ruby>を<ruby>参考<rt>さんこう</rt></ruby>にしてもかいまいませんが、そのような<ruby>助言<rt>じょげん</rt></ruby>はその<ruby>国<rt>くに</rt></ruby>の<ruby>国民向<rt>こくみんむ</rt></ruby>けのものです。", "您固然可以参考外国政府发布的旅行建议，但这类建议主要是面向该国本国公民制定的。"]
+    ]
+  },
+  {
+    "id": "n1_14_fleurs_advanced_08",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["历史遗传", "金融制度", "FLEURS"],
+    "titleJa": "歴史事件・遺伝学・通貨制度",
+    "titleTranslated": "N1 历史风云、遗传变异与汇率制度（第 14 课）",
+    "summary": "囊括海地疫情史、中世纪华服中心、高税国家免税攻略、基因库变异机制、法国大革命押解场景与福克兰镑等值锚定。",
+    "vocab": [
+      {"word": "遭遇", "reading": "そうぐう", "meaning": "遭遇，碰上", "level": "N1"},
+      {"word": "豪奢", "reading": "ごうしゃ", "meaning": "奢华，豪华", "level": "N1"},
+      {"word": "発現", "reading": "はつげん", "meaning": "表达，显现（基因等）", "level": "N1"},
+      {"word": "暴徒", "reading": "ぼうと", "meaning": "暴徒", "level": "N1"},
+      {"word": "等価", "reading": "とうか", "meaning": "等价，等值", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1947", "1800<ruby>年代<rt>ねんだい</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、<ruby>軍隊<rt>ぐんたい</rt></ruby>が<ruby>到着<rt>とうちゃく</rt></ruby>するまでハイチはこの<ruby>病気<rt>びょうき</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>する<ruby>問題<rt>もんだい</rt></ruby>に<ruby>遭遇<rt>そうぐう</rt></ruby>したことはありませんでした。", "自 19 世纪以来，直到军队抵达之前，海地从未遭遇过与这种疾病相关的问题。"],
+      ["fleurs_1724", "<ruby>豪奢<rt>ごうしゃ</rt></ruby>な<ruby>衣装<rt>いしょう</rt></ruby>の<ruby>中心地<rt>ちゅうしんち</rt></ruby>としての<ruby>名声<rt>めいせい</rt></ruby>は、<ruby>紀元<rt>きげん</rt></ruby>400<ruby>年頃<rt>ねんごろ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まり、<ruby>紀元<rt>きげん</rt></ruby>1100<ruby>年頃<rt>ねんごろ</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きました。", "该地作为奢华服饰中心的盛名始于公元 400 年左右，一直延续到公元 1100 年前后。"],
+      ["fleurs_1829", "<ruby>税金<rt>ぜいきん</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>国<rt>くに</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>旅行者<rt>りょこうしゃ</rt></ruby>は、<ruby>特<rt>とく</rt></ruby>に<ruby>酒類<rt>しゅるい</rt></ruby>やたばこなどの<ruby>商品<rt>しょうひん</rt></ruby>でかなりの<ruby>金額<rt>きんがく</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>できることがあります。", "前往高税收国家的旅客，在购买酒类和烟草等商品时往往可以省下相当可观的一笔钱。"],
+      ["fleurs_1914", "20<ruby>世紀<rt>せいき</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>では、<ruby>遺伝的変異<rt>いでんてきへんい</rt></ruby>には<ruby>隠<rt>かく</rt></ruby>れたものと<ruby>発現<rt>はつげん</rt></ruby>したものの2つの<ruby>遺伝子<rt>いでんし</rt></ruby>プールがあることがわかっています。", "20 世纪的研究表明，遗传变异存在隐性与显性表达两个基因库。"],
+      ["fleurs_1845", "<ruby>馬車<rt>ばしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>った<ruby>彼<rt>かれ</rt></ruby>らは、<ruby>国王<rt>こくおう</rt></ruby>と<ruby>王妃<rt>おうひ</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>叫<rt>さけ</rt></ruby>び、<ruby>脅<rt>おど</rt></ruby>しの<ruby>言葉<rt>ことば</rt></ruby>を<ruby>浴<rt>あ</rt></ruby>びせる<ruby>暴徒<rt>ぼうと</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれてパリに<ruby>戻<rt>もど</rt></ruby>りました。", "坐在马车里的他们，在冲着国王与王后大喊大叫、不断叫嚣恐吓的暴徒包围下返回了巴黎。"],
+      ["fleurs_1979", "フォークランドの<ruby>公式通貨<rt>こうしきつうか</rt></ruby>はフォークランド<ruby>諸島<rt>しょとう</rt></ruby>ポンド（FKP）で1ポンドが1<ruby>英<rt>えい</rt></ruby>ポンド（GBP）と<ruby>等価<rt>とうか</rt></ruby>に<ruby>固定<rt>こてい</rt></ruby>されています。", "福克兰群岛的官方货币为福克兰群岛镑（FKP），其汇率与英镑（GBP）实行 1:1 等值固定挂钩。"]
+    ]
+  },
+  {
+    "id": "n1_15_fleurs_advanced_09",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["自然地理", "组织管理", "FLEURS"],
+    "titleJa": "海洋現象・航空事情・組織論",
+    "titleTranslated": "N1 离岸流、历史建筑与虚拟团队论（第 15 课）",
+    "summary": "涵盖离岸流成因、航空路线运力差异、历史建筑群重建、人质获释报道、法蒂玛圣地朝圣与虚拟组织管理文献。",
+    "vocab": [
+      {"word": "離岸流", "reading": "りがんりゅう", "meaning": "离岸流，裂流", "level": "N1"},
+      {"word": "岩礁", "reading": "がんしょう", "meaning": "岩礁，暗礁", "level": "N1"},
+      {"word": "複合施設", "reading": "ふくごうしせつ", "meaning": "综合建筑群，综合设施", "level": "N1"},
+      {"word": "人質", "reading": "ひとじち", "meaning": "人质", "level": "N1"},
+      {"word": "聖域", "reading": "せいいき", "meaning": "圣域，圣地", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1851", "<ruby>離岸流<rt>りがんりゅう</rt></ruby>とは、<ruby>砕<rt>くだ</rt></ruby>けて<ruby>浜辺<rt>はまべ</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>ってくる<ruby>引<rt>ひ</rt></ruby>き<ruby>波<rt>なみ</rt></ruby>のことで、<ruby>多<rt>おお</rt></ruby>くの<ruby>場合<rt>ばあい</rt></ruby>、<ruby>岩礁<rt>がんしょう</rt></ruby>やそれに<ruby>似<rt>に</rt></ruby>た<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>発生<rt>はっせい</rt></ruby>します。", "离岸流是指海浪拍碎后退回海中的强劲回流，通常在岩礁或类似地形附近形成。"],
+      ["fleurs_1691", "<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>路線<rt>ろせん</rt></ruby>では<ruby>大企業<rt>だいきぎょう</rt></ruby>は<ruby>自社機<rt>じしゃき</rt></ruby>を<ruby>持<rt>も</rt></ruby>っているが、それ<ruby>以外<rt>いがい</rt></ruby>の<ruby>路線<rt>ろせん</rt></ruby>や<ruby>小規模企業<rt>しょうきぼきぎょう</rt></ruby>では<ruby>問題<rt>もんだい</rt></ruby>があった。", "在部分航线上大企业拥有自有飞机，但在其他航线或小型企业中则面临不少困难。"],
+      ["fleurs_1768", "<ruby>複合施設<rt>ふくごうしせつ</rt></ruby>の<ruby>端<rt>はし</rt></ruby>にある<ruby>建築物<rt>けんちくぶつ</rt></ruby>のほとんどは、<ruby>観光客<rt>かんこうきゃく</rt></ruby>に<ruby>従来<rt>じゅうらい</rt></ruby>の<ruby>姿<rt>すがた</rt></ruby>をもっと<ruby>知<rt>し</rt></ruby>ってもらえるように<ruby>再建<rt>さいけん</rt></ruby>されたものです。", "建筑群边缘的绝大多数建筑都是为了能让游客更好地了解其历史原貌而重建的。"],
+      ["fleurs_1930", "<ruby>子供<rt>こども</rt></ruby>と<ruby>高齢者<rt>こうれいしゃ</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>めた<ruby>人質<rt>ひとじち</rt></ruby>6<ruby>名<rt>めい</rt></ruby>が<ruby>早期<rt>そうき</rt></ruby>に<ruby>解放<rt>かいほう</rt></ruby>され、フィリピン<ruby>人<rt>じん</rt></ruby>の<ruby>写真家<rt>しゃしんか</rt></ruby>たちも<ruby>同<rt>おな</rt></ruby>じく<ruby>解放<rt>かいほう</rt></ruby>されました。", "包括儿童和老人在内的 6 名人质提前获释，几名菲律宾摄影师也同样被释放。"],
+      ["fleurs_1834", "また、<ruby>北側<rt>きたがわ</rt></ruby>に<ruby>行<rt>い</rt></ruby>くなら<ruby>世界的<rt>せかいてき</rt></ruby>に<ruby>有名<rt>ゆうめい</rt></ruby>なマリア<ruby>像<rt>ぞう</rt></ruby>の<ruby>聖地<rt>せいち</rt></ruby>であるファティマの<ruby>聖母<rt>せいぼ</rt></ruby>の<ruby>聖域<rt>せいいき</rt></ruby>（<ruby>神社<rt>じんじゃ</rt></ruby>）を<ruby>訪<rt>おとず</rt></ruby>れましょう。", "此外，若前往北部，不妨造访闻名世界的圣母像朝圣地——法蒂玛圣母朝圣地。"],
+      ["fleurs_1986", "<ruby>真<rt>しん</rt></ruby>の「<ruby>見<rt>み</rt></ruby>えないチーム」（LarsonandLaFasto,1989,p109）の<ruby>存在<rt>そんざい</rt></ruby>もまた、バーチャルチームの<ruby>独自<rt>どくじ</rt></ruby>の<ruby>要素<rt>ようそ</rt></ruby>である。", "真正意义上“无形团队”（Larson and LaFasto, 1989, p.109）的存在，也是虚拟团队所特有的要素。"]
+    ]
+  },
+  {
+    "id": "n1_16_fleurs_advanced_10",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["科学分析", "社会评论", "FLEURS"],
+    "titleJa": "防災推定・科学史・分光分析",
+    "titleTranslated": "N1 堤防风险、西方科学史与光谱分析（第 16 课）",
+    "summary": "囊括美军工兵团防洪评估、非洲草原狩猎旅行、华硕 EeePC 先驱发布、希腊哲科渊源断层与红外光谱结晶成分比对。",
+    "vocab": [
+      {"word": "決壊", "reading": "けっかい", "meaning": "决口，溃堤", "level": "N1"},
+      {"word": "先駆ける", "reading": "さきがける", "meaning": "领先，率先", "level": "N1"},
+      {"word": "衰退", "reading": "すいたい", "meaning": "衰退，衰落", "level": "N1"},
+      {"word": "切り離す", "reading": "きりはなす", "meaning": "割裂，分离，切断联系", "level": "N1"},
+      {"word": "組成", "reading": "そせい", "meaning": "组成，成分结构", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_2007", "<ruby>米工兵隊<rt>べいこうへいたい</rt></ruby>は、<ruby>以前<rt>いぜん</rt></ruby>に<ruby>決壊<rt>けっかい</rt></ruby>した<ruby>堤防<rt>ていぼう</rt></ruby>が6インチの<ruby>降水量<rt>こうすいりょう</rt></ruby>で<ruby>再<rt>ふたた</rt></ruby>び<ruby>決壊<rt>けっかい</rt></ruby>する<ruby>可能性<rt>かのうせい</rt></ruby>があると<ruby>推定<rt>すいてい</rt></ruby>しています。", "美国陆军工兵部队估算，此前曾溃决的堤防在遭遇 6 英寸降雨量时有可能再次决口。"],
+      ["fleurs_1992", "サファリとは、アフリカの<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>、<ruby>特<rt>とく</rt></ruby>にサバンナにいる<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>の<ruby>観察<rt>かんさつ</rt></ruby>を<ruby>目的<rt>もくてき</rt></ruby>とした<ruby>陸路<rt>りくろ</rt></ruby>での<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>指<rt>さ</rt></ruby>します。", "所谓“萨法里”，是指以观察非洲野生动物——尤其是热带草原野生动物——为目的的陆路旅行。"],
+      ["fleurs_1725", "ASUSのEeePCは、コスト<ruby>面<rt>めん</rt></ruby>と<ruby>機能面<rt>きのうめん</rt></ruby>で<ruby>世界<rt>せかい</rt></ruby>に<ruby>先駆<rt>さきが</rt></ruby>けて<ruby>発売<rt>はつばい</rt></ruby>され、2007TaipeiITMonthで<ruby>話題<rt>わだい</rt></ruby>となりました。", "华硕 EeePC 凭借成本与功能优势率先在全球上市，并在 2007 年台北资讯月引发热议。"],
+      ["fleurs_1797", "<ruby>社会生活<rt>しゃかいせいかつ</rt></ruby>を<ruby>営<rt>いとな</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>でも<ruby>交通機関<rt>こうつうきかん</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>します。そのほとんど<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>交通<rt>こうつう</rt></ruby>システムに<ruby>不満<rt>ふまん</rt></ruby>を<ruby>抱<rt>いだ</rt></ruby>いています。", "凡是在社会中生活的人都会使用交通工具，而其中几乎所有人都对交通系统心存不满。"],
+      ["fleurs_1895", "ギリシャの<ruby>知識<rt>ちしき</rt></ruby>が<ruby>衰退<rt>すいたい</rt></ruby>するにつれて、<ruby>西洋諸国<rt>せいようしょこく</rt></ruby>はギリシャの<ruby>哲学<rt>てつがく</rt></ruby>や<ruby>科学<rt>かがく</rt></ruby>のルーツから<ruby>切<rt>き</rt></ruby>り<ruby>離<rt>はな</rt></ruby>されていることに<ruby>気<rt>き</rt></ruby>づきました。", "随着古希腊知识体系的式微，西方各国逐渐意识到自己已与希腊哲学和科学的源头割裂。"],
+      ["fleurs_1786", "これらの<ruby>結晶<rt>けっしょう</rt></ruby>の<ruby>組成<rt>そせい</rt></ruby>は、<ruby>赤外分光法<rt>せきがいぶんこうほう</rt></ruby>（FTIR）で<ruby>比較<rt>ひかく</rt></ruby>すると、<ruby>患部<rt>かんぶ</rt></ruby>のペットの<ruby>尿中<rt>にょうちゅう</rt></ruby>に<ruby>見<rt>み</rt></ruby>られるものと<ruby>一致<rt>いっち</rt></ruby>します。", "通过傅里叶变换红外光谱法（FTIR）比对，这些结晶的成分与患病宠物尿液中检出的物质完全一致。"]
+    ]
+  },
+  {
+    "id": "n1_17_fleurs_advanced_11",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["政经时事", "旅游生态", "FLEURS"],
+    "titleJa": "現代政治・経済報道・観光探訪",
+    "titleTranslated": "N1 现代政史、经产通报与非洲探险（第 17 课）",
+    "summary": "涵盖布热津斯基白宫履历、尼拉贡戈火山与山地大猩猩追踪、日本经产省过热事故通报及交通行为不可预测性。",
+    "vocab": [
+      {"word": "顧問", "reading": "こもん", "meaning": "顾问", "level": "N1"},
+      {"word": "拠点", "reading": "きょてん", "meaning": "据点，基地", "level": "N1"},
+      {"word": "織りなす", "reading": "おりなす", "meaning": "交织而成，编织出", "level": "N1"},
+      {"word": "過熱", "reading": "かねつ", "meaning": "过热", "level": "N1"},
+      {"word": "留まる", "reading": "とどまる", "meaning": "停留，逗留", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1999", "1960<ruby>年代<rt>ねんだい</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して、ブレジンスキーはジョン・F・ケネディの<ruby>顧問<rt>こもん</rt></ruby>を<ruby>務<rt>つと</rt></ruby>め、その<ruby>後<rt>ご</rt></ruby>リンドン・B・ジョンソン<ruby>政権<rt>せいけん</rt></ruby>でも<ruby>活躍<rt>かつやく</rt></ruby>しました。", "整个 20 世纪 60 年代，布热津斯基先是担任约翰·F·肯尼迪的顾问，随后又在林登·B·约翰逊政府中发挥重要作用。"],
+      ["fleurs_1919", "この<ruby>都市<rt>とし</rt></ruby>はニラゴンゴ<ruby>火山<rt>かざん</rt></ruby>への<ruby>登山<rt>とざん</rt></ruby>の<ruby>拠点<rt>きょてん</rt></ruby>であり、アフリカで<ruby>最<rt>もっと</rt></ruby>も<ruby>安<rt>やす</rt></ruby>くマウンテンゴリラを<ruby>追跡<rt>ついせき</rt></ruby>できる<ruby>場所<rt>ばしょ</rt></ruby>の1つでもあります。", "这座城市是攀登尼拉贡戈火山的出发据点，也是在非洲以最低费用追踪山地大猩猩的地点之一。"],
+      ["fleurs_1934", "<ruby>通常<rt>つうじょう</rt></ruby>、ここではいつも<ruby>観光客<rt>かんこうきゃく</rt></ruby>や<ruby>業者<rt>ぎょうしゃ</rt></ruby>たちが<ruby>発<rt>はっ</rt></ruby>する<ruby>音<rt>おと</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえてきます。<ruby>音<rt>おと</rt></ruby>と<ruby>光<rt>ひかり</rt></ruby>が<ruby>織<rt>お</rt></ruby>りなす<ruby>物語<rt>ものがたり</rt></ruby>はまるで<ruby>絵本<rt>えほん</rt></ruby>のようです。", "平日里这里总是回荡着游客与商贩的声音，声与光交织出的故事宛如一本绘本。"],
+      ["fleurs_1710", "<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>経済産業省<rt>けいざいさんぎょうしょう</rt></ruby>は、Appleが「<ruby>深刻<rt>しんこく</rt></ruby>ではない」とする<ruby>過熱事故<rt>かねつじこ</rt></ruby>を<ruby>追加<rt>ついか</rt></ruby>で34<ruby>件<rt>けん</rt></ruby><ruby>報告<rt>ほうこく</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。", "上周，日本经济产业省宣布，苹果公司又补充报告了 34 起其定性为“并不严重”的设备过热事故。"],
+      ["fleurs_1920", "カジノでは<ruby>通常<rt>つうじょう</rt></ruby>、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>飲食<rt>いんしょく</rt></ruby>やエンターテイメントを<ruby>用意<rt>ようい</rt></ruby>しています。ゲストが<ruby>気分良<rt>きぶんよ</rt></ruby>く<ruby>施設内<rt>しせつない</rt></ruby>に<ruby>留<rt>とど</rt></ruby>まるようにするためです。", "赌场通常会准备精致餐饮与娱乐节目，目的是让宾客心情愉悦并更久地留在场内。"],
+      ["fleurs_1980", "<ruby>残念<rt>ざんねん</rt></ruby>ながら、<ruby>運転手<rt>うんてんしゅ</rt></ruby>の<ruby>行動<rt>こうどう</rt></ruby>を100%の<ruby>確率<rt>かくりつ</rt></ruby>で<ruby>予測<rt>よそく</rt></ruby>することはできないので、<ruby>交通<rt>こうつう</rt></ruby>の<ruby>流<rt>なが</rt></ruby>れを<ruby>研究<rt>けんきゅう</rt></ruby>することは<ruby>困難<rt>こんなん</rt></ruby>です。", "遗憾的是，我们无法以百分之百的概率预测驾驶者的行为，因此研究交通流动规律非常困难。"]
+    ]
+  },
+  {
+    "id": "n1_18_fleurs_advanced_12",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["宇宙科学", "财经政策", "FLEURS"],
+    "titleJa": "都市景観・宇宙物理・経済定義",
+    "titleTranslated": "N1 维港天际线、暗物质与政策定义（第 18 课）",
+    "summary": "涵盖香港摩天楼群比喻、网络谈话电台、南极乔治王岛聚落、暗物质相互作用、碳减排经济指标与古董税法界定。",
+    "vocab": [
+      {"word": "特化", "reading": "とっか", "meaning": "专攻，专门化", "level": "N1"},
+      {"word": "集落", "reading": "しゅうらく", "meaning": "聚落，村落", "level": "N1"},
+      {"word": "暗黒物質", "reading": "あんこくぶっしつ", "meaning": "暗物质", "level": "N1"},
+      {"word": "骨董品", "reading": "こっとうひん", "meaning": "古董，古玩", "level": "N1"},
+      {"word": "普遍的", "reading": "ふへんてき", "meaning": "普遍的，通用的", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1801", "<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>地平線<rt>ちへいせん</rt></ruby>を<ruby>描<rt>えが</rt></ruby>いて<ruby>立<rt>た</rt></ruby>ち<ruby>並<rt>なら</rt></ruby>ぶビル<ruby>群<rt>ぐん</rt></ruby>は、ビクトリア・ハーバーの<ruby>水<rt>みず</rt></ruby>の<ruby>存在<rt>そんざい</rt></ruby>によって、きらびやかな<ruby>棒<rt>ぼう</rt></ruby>グラフに<ruby>例<rt>たと</rt></ruby>えられています。", "勾勒出香港天际线的林立高楼，在维多利亚港水面的映衬下，常被比作璀璨耀眼的柱状图。"],
+      ["fleurs_1798", "<ruby>当初<rt>とうしょ</rt></ruby>、<ruby>番組<rt>ばんぐみ</rt></ruby>はトークラジオに<ruby>特化<rt>とっか</rt></ruby>したインターネットラジオサイト「TogiNetRadio」のみで<ruby>取<rt>と</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げられ、これは<ruby>長寿<rt>ちょうじゅ</rt></ruby>サイトです。", "最初，该节目仅在专注于谈话类广播的老牌网络电台网站“TogiNetRadio”上播出。"],
+      ["fleurs_1758", "<ruby>群島<rt>ぐんとう</rt></ruby>は<ruby>半島<rt>はんとう</rt></ruby>の<ruby>北<rt>きた</rt></ruby>120kmに<ruby>位置<rt>いち</rt></ruby>します。<ruby>最大<rt>さいだい</rt></ruby>の<ruby>島<rt>しま</rt></ruby>はキングジョージ<ruby>島<rt>とう</rt></ruby>で、そこにビジャ・ラス・エストレージャスの<ruby>集落<rt>しゅうらく</rt></ruby>があります。", "该群岛位于半岛以北 120 公里处，其中最大的岛屿是乔治王岛，岛上建有拉斯·埃斯特雷亚斯村落。"],
+      ["fleurs_1734", "<ruby>科学者<rt>かがくしゃ</rt></ruby>たちは、<ruby>暗黒物質<rt>あんこくぶっしつ</rt></ruby>は、<ruby>通常<rt>つうじょう</rt></ruby>の<ruby>物質<rt>ぶっしつ</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じように<ruby>他<rt>ほか</rt></ruby>の<ruby>暗黒物質<rt>あんこくぶっしつ</rt></ruby>にも<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えていると<ruby>結論<rt>けつろん</rt></ruby>づけました。", "科学家们得出结论称，暗物质与普通物质一样，也会对其他暗物质产生相互作用。"],
+      ["fleurs_1661", "<ruby>胡氏<rt>こし</rt></ruby>は、<ruby>削減<rt>さくげん</rt></ruby>する<ruby>数値<rt>すうち</rt></ruby>を<ruby>定<rt>さだ</rt></ruby>めませんでしたが、<ruby>削減<rt>さくげん</rt></ruby>は<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>経済産出量<rt>けいざいさんしゅつりょう</rt></ruby>に<ruby>基<rt>もと</rt></ruby>づいて<ruby>実施<rt>じっし</rt></ruby>されるだろうと<ruby>述<rt>の</rt></ruby>べました。", "胡先生虽然没有设定具体削减数值，但表示减排将依据中国的经济产出规模来推进。"],
+      ["fleurs_1718", "<ruby>骨董品<rt>こっとうひん</rt></ruby>について<ruby>普遍的<rt>ふへんてき</rt></ruby>な<ruby>定義<rt>ていぎ</rt></ruby>はありません。<ruby>税務署<rt>ぜいむしょ</rt></ruby>によっては、100<ruby>年以上前<rt>ねんいじょうまえ</rt></ruby>のものを<ruby>骨董品<rt>こっとうひん</rt></ruby>と<ruby>定義<rt>ていぎ</rt></ruby>しています。", "关于古董并没有放之四海而皆准的定义，部分税务部门会将距今 100 年以上的物品界定为古董。"]
+    ]
+  },
+  {
+    "id": "n1_19_fleurs_advanced_13",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["核物理", "通信体育", "FLEURS"],
+    "titleJa": "行動科学・原子核・遠隔通信",
+    "titleTranslated": "N1 核裂变、远洋通信与滑雪赛事（第 19 课）",
+    "summary": "涵盖毫秒级微表情录像分析、不稳定原子核自发裂变、远洋与探险队卫星通信、音乐节夜场、坐式滑雪赛况与南非通票。",
+    "vocab": [
+      {"word": "原子核", "reading": "げんしかく", "meaning": "原子核", "level": "N1"},
+      {"word": "分裂", "reading": "ぶんれつ", "meaning": "分裂，裂变", "level": "N1"},
+      {"word": "遠隔地", "reading": "えんかくち", "meaning": "偏远地区，远方", "level": "N1"},
+      {"word": "頻繁", "reading": "ひんぱん", "meaning": "频繁", "level": "N1"},
+      {"word": "滑走", "reading": "かっそう", "meaning": "滑行，滑降", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1775", "ビデオ<ruby>録画<rt>ろくが</rt></ruby>の<ruby>利用<rt>りよう</rt></ruby>は、<ruby>数<rt>すう</rt></ruby>ミリ<ruby>秒程度<rt>びょうていど</rt></ruby><ruby>続<rt>つづ</rt></ruby>く<ruby>微表情<rt>びひょうじょう</rt></ruby>、つまり<ruby>顔<rt>かお</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きを<ruby>解釈<rt>かいしゃく</rt></ruby>するうえで<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>発見<rt>はっけん</rt></ruby>につながっています。", "录像技术的运用为解读仅持续数毫秒的微表情——即面部细微动作——带来了重要发现。"],
+      ["fleurs_1766", "<ruby>原子<rt>げんし</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には<ruby>不安定<rt>ふあんてい</rt></ruby>な<ruby>原子核<rt>げんしかく</rt></ruby>を<ruby>持<rt>も</rt></ruby>つものがあり、その<ruby>原子核<rt>げんしかく</rt></ruby>は、ほとんど<ruby>何<rt>なに</rt></ruby>もしなくても<ruby>分裂<rt>ぶんれつ</rt></ruby>してしまう<ruby>傾向<rt>けいこう</rt></ruby>があります。", "部分原子拥有不稳定的原子核，这类原子核几乎无需外力干预便倾向于发生分裂。"],
+      ["fleurs_1931", "このサービスは、<ruby>娯楽船<rt>ごらくせん</rt></ruby>をはじめとする<ruby>船舶<rt>せんぱく</rt></ruby>や、<ruby>遠隔地<rt>えんかくち</rt></ruby>でデータや<ruby>音声<rt>おんせい</rt></ruby>を<ruby>必要<rt>ひつよう</rt></ruby>とする<ruby>探検隊<rt>たんけんたい</rt></ruby>に<ruby>頻繁<rt>ひんぱん</rt></ruby>に<ruby>利用<rt>りよう</rt></ruby>されています。", "该服务广泛用于游艇等各类船舶，以及在偏远地区需要数据与语音通信的探险队。"],
+      ["fleurs_1771", "メインステージの<ruby>音楽<rt>おんがく</rt></ruby>が<ruby>終<rt>お</rt></ruby>わっても、フェスティバルには<ruby>夜遅<rt>よるおそ</rt></ruby>くまで<ruby>演奏<rt>えんそう</rt></ruby>を<ruby>流<rt>なが</rt></ruby>し<ruby>続<rt>つづ</rt></ruby>けるセクションがあるかもしれないことを<ruby>覚<rt>おぼ</rt></ruby>えておいてください。", "请记住，即使主舞台的演出已经落幕，音乐节现场可能仍有区域会持续演奏到深夜。"],
+      ["fleurs_1924", "<ruby>女子<rt>じょし</rt></ruby>シッティンググループでは4<ruby>人<rt>にん</rt></ruby>のスキーヤーが<ruby>滑走<rt>かっそう</rt></ruby>を<ruby>終<rt>お</rt></ruby>えられず、ジャイアントスラロームでは<ruby>全<rt>ぜん</rt></ruby>117<ruby>人中<rt>にんちゅう</rt></ruby>45<ruby>人<rt>にん</rt></ruby>がランクインできなかった。", "在女子坐姿组比赛中有 4 名滑雪选手未能完赛，而在大回转项目中全部 117 名选手里有 45 人未能上榜。"],
+      ["fleurs_1668", "ワイルドカードを<ruby>購入<rt>こうにゅう</rt></ruby>するとお<ruby>得<rt>とく</rt></ruby>な<ruby>場合<rt>ばあい</rt></ruby>があります。<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>主<rt>おも</rt></ruby>な<ruby>公園<rt>こうえん</rt></ruby>または<ruby>南<rt>みなみ</rt></ruby>アフリカのすべての<ruby>国立公園<rt>こくりつこうえん</rt></ruby>に<ruby>入場<rt>にゅうじょう</rt></ruby>できます。", "购买 Wild Card 通票有时非常划算，凭此卡可畅游南非主要公园乃至全国所有国家公园。"]
+    ]
+  },
+  {
+    "id": "n1_20_fleurs_advanced_14",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["生物医学", "生活文化", "FLEURS"],
+    "titleJa": "生化学・古生物解剖・スポーツと食文化",
+    "titleTranslated": "N1 生化医学、掠食解剖与饮食自然（第 20 课）",
+    "summary": "串联肾脏结晶生化反应、沧龙双重齿列解剖、酒店熨烫贴士、团队防守表现、地中海特色油面包与野生植物保护伦理。",
+    "vocab": [
+      {"word": "阻害", "reading": "そがい", "meaning": "阻碍，妨碍", "level": "N1"},
+      {"word": "口蓋", "reading": "こうがい", "meaning": "上颚，腭部", "level": "N1"},
+      {"word": "傑出", "reading": "けっしゅつ", "meaning": "杰出，出类拔萃", "level": "N1"},
+      {"word": "見栄え", "reading": "みばえ", "meaning": "外观，卖相，视觉效果", "level": "N1"},
+      {"word": "誘惑", "reading": "ゆうわく", "meaning": "诱惑", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1696", "その<ruby>大学<rt>だいがく</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>たちによれば、この2つの<ruby>化合物<rt>かごうぶつ</rt></ruby>は、<ruby>互<rt>たが</rt></ruby>いに<ruby>反応<rt>はんのう</rt></ruby>して<ruby>腎臓<rt>じんぞう</rt></ruby>の<ruby>機能<rt>きのう</rt></ruby>を<ruby>阻害<rt>そがい</rt></ruby>しうる<ruby>結晶<rt>けっしょう</rt></ruby>を<ruby>形成<rt>けいせい</rt></ruby>します。", "据该大学的研究人员介绍，这两种化合物会相互反应，形成可能损害肾脏功能的结晶。"],
+      ["fleurs_1869", "その<ruby>長<rt>なが</rt></ruby>い<ruby>顎<rt>あご</rt></ruby>には70<ruby>本以上<rt>ほんいじょう</rt></ruby>の<ruby>鋭<rt>するど</rt></ruby>い<ruby>歯<rt>は</rt></ruby>が<ruby>並<rt>なら</rt></ruby>び、<ruby>口蓋<rt>こうがい</rt></ruby>には<ruby>別<rt>べつ</rt></ruby>の<ruby>歯列<rt>しれつ</rt></ruby>があり、つまりここを<ruby>通<rt>とお</rt></ruby>ったら<ruby>逃<rt>に</rt></ruby>げ<ruby>道<rt>みち</rt></ruby>はないということになります。", "它修长的颚部排列着 70 多颗利齿，上腭还长有另一排牙齿，这意味着猎物一旦落入其中便无路可逃。"],
+      ["fleurs_1963", "<ruby>湿<rt>しめ</rt></ruby>った<ruby>衣類<rt>いるい</rt></ruby>にはアイロンをかけると<ruby>乾<rt>かわ</rt></ruby>きやすくなります。<ruby>多<rt>おお</rt></ruby>くのホテルでは、<ruby>部屋<rt>へや</rt></ruby>にアイロンとアイロン<ruby>台<rt>だい</rt></ruby>がなくても<ruby>頼<rt>たの</rt></ruby>めば<ruby>貸<rt>か</rt></ruby>し<ruby>出<rt>だ</rt></ruby>してくれます。", "用熨斗熨烫潮湿的衣物有助于加速干燥；许多酒店即使房间里没配熨斗和熨衣板，只要提出请求也会免费借出。"],
+      ["fleurs_1954", "<ruby>彼<rt>かれ</rt></ruby>らの<ruby>規律<rt>きりつ</rt></ruby>あるディフェンス、ボールハンドリングのスキル、そして<ruby>優<rt>すぐ</rt></ruby>れたチームワークは<ruby>傑出<rt>けっしゅつ</rt></ruby>しており、このチームが<ruby>勝者<rt>しょうしゃ</rt></ruby>であることは<ruby>明<rt>あき</rt></ruby>らかだった。", "他们严明的防守纪律、娴熟的控球技术以及出色的团队协作都极为出众，这支球队无疑是最终胜者。"],
+      ["fleurs_1695", "<ruby>特<rt>とく</rt></ruby>に<ruby>夏場<rt>なつば</rt></ruby>には、オリーブオイルを<ruby>塗<rt>ぬ</rt></ruby>ったパンにトマトとチーズ、チューナなどの<ruby>調味料<rt>ちょうみりょう</rt></ruby>を<ruby>加<rt>くわ</rt></ruby>えた「パンボリ」というシンプルな<ruby>料理<rt>りょうり</rt></ruby>が<ruby>人気<rt>にんき</rt></ruby>です。", "尤其是在夏季，一种名为“油涂面包（Pa amb oli）”的简约美食颇受欢迎——在抹上橄榄油的面包上搭配番茄、奶酪、金枪鱼等配料即可享用。"],
+      ["fleurs_1745", "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>自然環境<rt>しぜんかんきょう</rt></ruby>にあるときに<ruby>最<rt>もっと</rt></ruby>も<ruby>見栄<rt>みば</rt></ruby>えがするのですから、「1<ruby>本<rt>ぽん</rt></ruby>だけ」ならと<ruby>標本<rt>ひょうほん</rt></ruby>に<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>りたい<ruby>誘惑<rt>ゆうわく</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けないでください。", "植物唯有生长在自然环境中才最具美感，请务必抵制住“只采一株做标本带回去”的诱惑。"]
+    ]
+  },
+  {
+    "id": "n1_21_fleurs_advanced_15",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["材料科学", "自然人文", "FLEURS"],
+    "titleJa": "生活科学・北欧地理・金属合金",
+    "titleTranslated": "N1 睡眠机制、芬兰千湖与合金材料（第 21 课）",
+    "summary": "涵盖织物高温防焦常识、芬兰千湖群岛泛舟、刻意中断睡眠法、多国公共屏幕放映、隐蔽洞穴探秘与金属合金定义。",
+    "vocab": [
+      {"word": "焦げ付き", "reading": "こげつき", "meaning": "焦糊，烤焦", "level": "N1"},
+      {"word": "意図的", "reading": "いとてき", "meaning": "有意地，刻意地", "level": "N1"},
+      {"word": "容易", "reading": "ようい", "meaning": "容易，轻易", "level": "N1"},
+      {"word": "隔離", "reading": "かくり", "meaning": "隔离，隔绝", "level": "N1"},
+      {"word": "合金", "reading": "ごうきん", "meaning": "合金", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1672", "<ruby>生地<rt>きじ</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりすぎないように<ruby>気<rt>き</rt></ruby>を<ruby>付<rt>つ</rt></ruby>けてください（<ruby>縮<rt>ちぢ</rt></ruby>みの<ruby>原因<rt>げんいん</rt></ruby>になったり、<ruby>極端<rt>きょくたん</rt></ruby>な<ruby>場合<rt>ばあい</rt></ruby>は<ruby>焦<rt>こ</rt></ruby>げ<ruby>付<rt>つ</rt></ruby>きの<ruby>原因<rt>げんいん</rt></ruby>になります）。", "请注意不要让布料温度过高，否则可能导致缩水，极端情况下甚至会烫焦。"],
+      ["fleurs_1856", "フィンランドは、ボート<ruby>遊<rt>あそ</rt></ruby>びにはもってこいの<ruby>国<rt>くに</rt></ruby>です。「<ruby>千<rt>せん</rt></ruby>の<ruby>湖<rt>みずうみ</rt></ruby>の<ruby>国<rt>くに</rt></ruby>」であるフィンランドには、<ruby>湖<rt>みずうみ</rt></ruby>や<ruby>沿岸<rt>えんがん</rt></ruby>の<ruby>群島<rt>ぐんとう</rt></ruby>にも<ruby>何千<rt>なんぜん</rt></ruby>もの<ruby>島<rt>しま</rt></ruby>があります。", "芬兰是划船游览的绝佳国度。素有“千湖之国”美誉的芬兰，在湖泊与沿海群岛间星罗棋布着数以千计的岛屿。"],
+      ["fleurs_1773", "<ruby>睡眠<rt>すいみん</rt></ruby>の<ruby>中断<rt>ちゅうだん</rt></ruby>とは、<ruby>通常<rt>つうじょう</rt></ruby>の<ruby>睡眠時間中<rt>すいみんじかんちゅう</rt></ruby>に<ruby>意図的<rt>いとてき</rt></ruby>に<ruby>目<rt>め</rt></ruby>を<ruby>覚<rt>さ</rt></ruby>まし、しばらく（10～60<ruby>分<rt>ぷん</rt></ruby>）してから<ruby>眠<rt>ねむ</rt></ruby>りに<ruby>落<rt>お</rt></ruby>ちるプロセスです。", "所谓中断睡眠，是指在正常睡眠时段中有意识地醒来，经过片刻（10 至 60 分钟）后再重新入睡的过程。"],
+      ["fleurs_1840", "イタリア<ruby>国内<rt>こくない</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>都市<rt>とし</rt></ruby>や<ruby>世界<rt>せかい</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>（<ruby>特<rt>とく</rt></ruby>にポーランド）で<ruby>同<rt>おな</rt></ruby>じように<ruby>設置<rt>せっち</rt></ruby>がされ、<ruby>多<rt>おお</rt></ruby>くの<ruby>人々<rt>ひとびと</rt></ruby>が<ruby>視聴<rt>しちょう</rt></ruby>しました。", "在意大利国内的许多其他城市以及世界其他地区（尤其是波兰），同样架设了转播设备，吸引了大批民众观看。"],
+      ["fleurs_1900", "<ruby>実際<rt>じっさい</rt></ruby>には、<ruby>洞窟<rt>どうくつ</rt></ruby>の<ruby>存在<rt>そんざい</rt></ruby>を<ruby>知<rt>し</rt></ruby>っていても<ruby>見<rt>み</rt></ruby>つけるのは<ruby>容易<rt>ようい</rt></ruby>ではありません。<ruby>洞窟<rt>どうくつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ると、そこは<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>隔離<rt>かくり</rt></ruby>された<ruby>空間<rt>くうかん</rt></ruby>です。", "实际上，即使知道洞窟的存在，想要找到它也绝非易事；一旦步入洞内，便仿佛置身于与世隔绝的封闭空间。"],
+      ["fleurs_1662", "<ruby>合金<rt>ごうきん</rt></ruby>とは、<ruby>基本的<rt>きほんてき</rt></ruby>には2<ruby>種類以上<rt>しゅるいいじょう</rt></ruby>の<ruby>金属<rt>きんぞく</rt></ruby>の<ruby>混合物<rt>こんごうぶつ</rt></ruby>です。<ruby>周期表<rt>しゅうきひょう</rt></ruby>に<ruby>載<rt>の</rt></ruby>っているたくさんの<ruby>元素<rt>げんそ</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>してください。", "合金从根本上说是由两种或两种以上金属构成的混合物，不妨回想一下元素周期表上列出的众多元素。"]
+    ]
+  },
+  {
+    "id": "n1_22_fleurs_advanced_16",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["国际时政", "气象教育", "FLEURS"],
+    "titleJa": "国際政治・政策批評・気象速報",
+    "titleTranslated": "N1 国际政局、政策批判与风暴快讯（第 22 课）",
+    "summary": "包含刚果戈马摩的出行、美国独立宣言影史梗、户外研学教学、伊拉克政策批判报告、海地反政府抗议应对与大西洋风暴速报。",
+    "vocab": [
+      {"word": "行政府", "reading": "ぎょうせいふ", "meaning": "行政当局，行政部门", "level": "N1"},
+      {"word": "方向転換", "reading": "ほうこうてんかん", "meaning": "转变方向，政策转向", "level": "N1"},
+      {"word": "促す", "reading": "うながす", "meaning": "敦促，促使", "level": "N1"},
+      {"word": "反体制派", "reading": "はんたいせいは", "meaning": "反体制派，反对派", "level": "N1"},
+      {"word": "亜熱帯性", "reading": "あねったいせい", "meaning": "亚热带性的", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1915", "ゴマでの<ruby>移動<rt>いどう</rt></ruby>にはボダボダ（バイクタクシー）を<ruby>利用<rt>りよう</rt></ruby>することができます。<ruby>通常<rt>つうじょう</rt></ruby>の（<ruby>現地<rt>げんち</rt></ruby>）<ruby>料金<rt>りょうきん</rt></ruby>は、<ruby>短<rt>みじか</rt></ruby>い<ruby>距離<rt>きょり</rt></ruby>では500コンゴフランほどです。", "在戈马出行可以乘坐“博达博达”（摩的），当地常规短途车费大约在 500 刚果法郎左右。"],
+      ["fleurs_1849", "<ruby>映画<rt>えいが</rt></ruby>「ナショナル・トレジャー」を<ruby>見<rt>み</rt></ruby>たことがある<ruby>人<rt>ひと</rt></ruby>は、アメリカ<ruby>独立宣言書<rt>どくりつせんげんしょ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>宝<rt>たから</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>が<ruby>書<rt>か</rt></ruby>かれていると<ruby>思<rt>おも</rt></ruby>っているかもしれません。", "看过电影《国家宝藏》的人，或许会以为美国《独立宣言》的背面真的藏着一张藏宝图。"],
+      ["fleurs_1726", "<ruby>授業<rt>じゅぎょう</rt></ruby>の<ruby>大部分<rt>だいぶぶん</rt></ruby>は<ruby>郊外学習<rt>こうがいがくしゅう</rt></ruby>です。<ruby>教師<rt>きょうし</rt></ruby>は、バス<ruby>旅行<rt>りょこう</rt></ruby>では<ruby>行<rt>い</rt></ruby>けないような<ruby>場所<rt>ばしょ</rt></ruby>にかなり<ruby>頻繁<rt>ひんぱん</rt></ruby>に<ruby>生徒<rt>せいと</rt></ruby>たちを<ruby>連<rt>つ</rt></ruby>れていこうとします。", "课程的大部分内容都是校外实地学习，老师们经常试图带学生前往乘坐普通旅游巴士难以抵达的地方。"],
+      ["fleurs_1709", "<ruby>本報告書<rt>ほんほうこくしょ</rt></ruby>は、イラクに<ruby>対<rt>たい</rt></ruby>する<ruby>行政府<rt>ぎょうせいふ</rt></ruby>の<ruby>現在<rt>げんざい</rt></ruby>の<ruby>政策<rt>せいさく</rt></ruby>のほぼすべての<ruby>側面<rt>そくめん</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>く<ruby>批判<rt>ひはん</rt></ruby>し、<ruby>即時<rt>そくじ</rt></ruby>の<ruby>方向転換<rt>ほうこうてんかん</rt></ruby>を<ruby>促<rt>うなが</rt></ruby>すものです。", "本报告对行政当局现行对伊拉克政策的几乎每一个方面都提出了严厉批评，并敦促其立即调整方向。"],
+      ["fleurs_1966", "この<ruby>委員会<rt>いいんかい</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まった<ruby>反体制派<rt>はんたいせいは</rt></ruby>の<ruby>抗議<rt>こうぎ</rt></ruby>が<ruby>広範囲<rt>こうはんい</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がったことに<ruby>対<rt>たい</rt></ruby>してマルテリー<ruby>大統領<rt>だいとうりょう</rt></ruby>が<ruby>打<rt>う</rt></ruby>った<ruby>対策<rt>たいさく</rt></ruby>でした。", "该委员会是马尔泰利总统针对自 10 月起大范围蔓延的反对派抗议活动所采取的应对举措。"],
+      ["fleurs_1993", "<ruby>大西洋<rt>たいせいよう</rt></ruby>でハリケーンの<ruby>季節<rt>きせつ</rt></ruby>に<ruby>命名<rt>めいめい</rt></ruby>された10<ruby>番目<rt>ばんめ</rt></ruby>の<ruby>嵐<rt>あらし</rt></ruby>である、<ruby>亜熱帯性暴風雨<rt>あねったいせいぼうふうう</rt></ruby>ジェリーが、<ruby>本日<rt>ほんじつ</rt></ruby><ruby>大西洋<rt>たいせいよう</rt></ruby>で<ruby>発生<rt>はっせい</rt></ruby>しました。", "大西洋飓风季第十个获命名的风暴——亚热带风暴“杰里”已于今日在大西洋上生成。"]
+    ]
+  }
+]

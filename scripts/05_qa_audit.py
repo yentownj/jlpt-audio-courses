@@ -39,8 +39,8 @@ def main():
         index = json.load(f)
 
     courses = index.get("courses", [])
-    if len(courses) != 40:
-        errors.append(f"Expected 40 courses, found {len(courses)}")
+    if len(courses) != 100:
+        errors.append(f"Expected 100 courses, found {len(courses)}")
 
     level_counts = {}
     track_counts = {}
@@ -137,12 +137,12 @@ def main():
         if fname.endswith(".m4a") and fname[:-4] not in seen_ids:
             errors.append(f"Orphan audio file: {fname}")
 
-    expected_levels = {"N5": 6, "N4": 10, "N3": 10, "N2": 8, "N1": 6}
+    expected_levels = {"N5": 10, "N4": 18, "N3": 20, "N2": 28, "N1": 24}
     if level_counts != expected_levels:
         errors.append(f"Level counts {level_counts} != expected {expected_levels}")
 
-    if total_bytes > 30 * 1024 * 1024:
-        errors.append(f"Total audio size {total_bytes/1024/1024:.2f} MB exceeds 30 MB Phase A budget")
+    if total_bytes > 70 * 1024 * 1024:
+        errors.append(f"Total audio size {total_bytes/1024/1024:.2f} MB exceeds 70 MB Phase C budget")
 
     print("=== QA AUDIT SUMMARY ===")
     print(f"Courses     : {len(courses)} ({level_counts})")

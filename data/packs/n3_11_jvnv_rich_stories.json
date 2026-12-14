@@ -1,0 +1,109 @@
+{
+  "id": "n3_11_jvnv_rich_stories",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M2/F2/M1/F1",
+  "category": "现代口语",
+  "tags": [
+    "胜负心境",
+    "深度独白",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "勝負の悔しさと忘れられない体験",
+  "titleTranslated": "N3 胜负悲喜与难忘经历（第 11 课）",
+  "summary": "通过音乐创作、团队比赛与人际伤痛的长句独白，精读惯用句「足を引っ張る」及「もう二度と〜ない」等 N3 表达。",
+  "audioPath": "audio/n3_11_jvnv_rich_stories.m4a",
+  "audioBytes": 380125,
+  "durationMs": 53387,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 6496,
+      "ja": "この小説の世界は異空間のような場所に設定されているんですか？想像力がすごいですね。",
+      "rubyHtml": "この<ruby>小説<rt>しょうせつ</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>は<ruby>異空間<rt>いくうかん</rt></ruby>のような<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>設定<rt>せってい</rt></ruby>されているんですか？<ruby>想像力<rt>そうぞうりょく</rt></ruby>がすごいですね。",
+      "translation": "这部小说的世界观设定在类似异空间的地方吗？想象力真丰富啊。"
+    },
+    {
+      "index": 1,
+      "startMs": 6946,
+      "endMs": 14803,
+      "ja": "昨日、私の大ファンが私の曲をカバーしてくれたところを見たんだ！それを見て、とても幸せになったよ。",
+      "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>の<ruby>大<rt>だい</rt></ruby>ファンが<ruby>私<rt>わたし</rt></ruby>の<ruby>曲<rt>きょく</rt></ruby>をカバーしてくれたところを<ruby>見<rt>み</rt></ruby>たんだ！それを<ruby>見<rt>み</rt></ruby>て、とても<ruby>幸<rt>しあわ</rt></ruby>せになったよ。",
+      "translation": "昨天我看到我的铁杆粉丝翻唱了我的歌！看到那一幕，我真的觉得好幸福。"
+    },
+    {
+      "index": 2,
+      "startMs": 15253,
+      "endMs": 25710,
+      "ja": "私たちのチームは今日大敗した。私は自分が足を引っ張ってしまったことをとても悔しく思う。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>今日<rt>きょう</rt></ruby><ruby>大敗<rt>たいはい</rt></ruby>した。<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>が<ruby>足<rt>あし</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>っ<ruby>張<rt>ぱ</rt></ruby>ってしまったことをとても<ruby>悔<rt>くや</rt></ruby>しく<ruby>思<rt>おも</rt></ruby>う。",
+      "translation": "我们队今天惨败了。我对自己拖了大家的后腿感到非常懊悔。"
+    },
+    {
+      "index": 3,
+      "startMs": 26160,
+      "endMs": 32889,
+      "ja": "今回の選挙で、私のおじいさんが得票数1位を獲得したんだ！家族全員でお祝いするよ！",
+      "rubyHtml": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>選挙<rt>せんきょ</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>のおじいさんが<ruby>得票数<rt>とくひょうすう</rt></ruby>1<ruby>位<rt>い</rt></ruby>を<ruby>獲得<rt>かくとく</rt></ruby>したんだ！<ruby>家族<rt>かぞく</rt></ruby><ruby>全員<rt>ぜんいん</rt></ruby>でお<ruby>祝<rt>いわ</rt></ruby>いするよ！",
+      "translation": "在这次选举中，我爷爷拿到了得票数第一名！全家人要一起好好庆祝一下！"
+    },
+    {
+      "index": 4,
+      "startMs": 33339,
+      "endMs": 44080,
+      "ja": "あの人に傷つけられた時の気持ちは、今でも忘れられない。もう二度とあのような辛い思いをしたくない",
+      "rubyHtml": "あの<ruby>人<rt>ひと</rt></ruby>に<ruby>傷<rt>きず</rt></ruby>つけられた<ruby>時<rt>とき</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは、<ruby>今<rt>いま</rt></ruby>でも<ruby>忘<rt>わす</rt></ruby>れられない。もう<ruby>二度<rt>にど</rt></ruby>とあのような<ruby>辛<rt>つら</rt></ruby>い<ruby>思<rt>おも</rt></ruby>いをしたくない",
+      "translation": "被那个人伤害时的心情，我至今都无法忘怀。再也不想经历那样痛苦的感受了。"
+    },
+    {
+      "index": 5,
+      "startMs": 44530,
+      "endMs": 53387,
+      "ja": "今日の試合は逆転負けで、本当に悔しい。頑張ったのに、最後まで勝てなかったのはつらい。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は<ruby>逆転<rt>ぎゃくてん</rt></ruby><ruby>負<rt>ま</rt></ruby>けで、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悔<rt>くや</rt></ruby>しい。<ruby>頑張<rt>がんば</rt></ruby>ったのに、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>勝<rt>か</rt></ruby>てなかったのはつらい。",
+      "translation": "今天的比赛被逆转输掉了，真的好不甘心。明明那么努力，却没能赢到最后，太难受了。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "想像力",
+      "reading": "そうぞうりょく",
+      "meaning": "想象力",
+      "level": "N3"
+    },
+    {
+      "word": "悔しい",
+      "reading": "くやしい",
+      "meaning": "懊悔的，不甘心的",
+      "level": "N3"
+    },
+    {
+      "word": "獲得",
+      "reading": "かくとく",
+      "meaning": "获得，赢得",
+      "level": "N2"
+    },
+    {
+      "word": "傷つける",
+      "reading": "きずつける",
+      "meaning": "伤害，弄伤",
+      "level": "N3"
+    },
+    {
+      "word": "逆転",
+      "reading": "ぎゃくてん",
+      "meaning": "逆转，反败为胜",
+      "level": "N2"
+    }
+  ]
+}

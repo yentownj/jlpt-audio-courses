@@ -1,0 +1,109 @@
+{
+  "id": "n2_12_fleurs_topic_04",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "人文社会",
+    "风物制度",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "人間関係・歴史・制度と自然",
+  "titleTranslated": "N2 人文风貌、生活制度与自然海滩（第 12 课）",
+  "summary": "涉及告别演说引语、巴黎人刻板印象、麦加山顶洞穴、铅笔早期历史、收养制度及海滨树荫等多元话题。",
+  "audioPath": "audio/n2_12_fleurs_topic_04.m4a",
+  "audioBytes": 400638,
+  "durationMs": 57060,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 6780,
+      "ja": "「お別れではありません。これは1つの章の終わりであり、新しい章の幕開けです。」",
+      "rubyHtml": "「お<ruby>別<rt>わか</rt></ruby>れではありません。これは1つの<ruby>章<rt>しょう</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりであり、<ruby>新<rt>あたら</rt></ruby>しい<ruby>章<rt>しょう</rt></ruby>の<ruby>幕開<rt>まくあ</rt></ruby>けです。」",
+      "translation": "“这并不是告别。这是一个篇章的结束，也是崭新篇章的开启。”"
+    },
+    {
+      "index": 1,
+      "startMs": 7230,
+      "endMs": 16080,
+      "ja": "パリジャンは、自己中心的で横柄で失礼な人が多いと言われています。",
+      "rubyHtml": "パリジャンは、<ruby>自己中心的<rt>じこちゅうしんてき</rt></ruby>で<ruby>横柄<rt>おうへい</rt></ruby>で<ruby>失礼<rt>しつれい</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いと<ruby>言<rt>い</rt></ruby>われています。",
+      "translation": "人们常说巴黎人中有很多以自我为中心、傲慢无礼的人。"
+    },
+    {
+      "index": 2,
+      "startMs": 16530,
+      "endMs": 25720,
+      "ja": "洞窟はメッカの北にあたる山頂にあり、外界から完全に隔離されています。",
+      "rubyHtml": "<ruby>洞窟<rt>どうくつ</rt></ruby>はメッカの<ruby>北<rt>きた</rt></ruby>にあたる<ruby>山頂<rt>さんちょう</rt></ruby>にあり、<ruby>外界<rt>がいかい</rt></ruby>から<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>隔離<rt>かくり</rt></ruby>されています。",
+      "translation": "该洞穴位于麦加以北的山顶，与外界完全隔绝。"
+    },
+    {
+      "index": 3,
+      "startMs": 26170,
+      "endMs": 35020,
+      "ja": "このように、世に出てきた当時の鉛筆は多くの人にとって良き友人でした。",
+      "rubyHtml": "このように、<ruby>世<rt>よ</rt></ruby>に<ruby>出<rt>で</rt></ruby>てきた<ruby>当時<rt>とうじ</rt></ruby>の<ruby>鉛筆<rt>えんぴつ</rt></ruby>は<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>にとって<ruby>良<rt>よ</rt></ruby>き<ruby>友人<rt>ゆうじん</rt></ruby>でした。",
+      "translation": "就这样，刚问世时的铅笔对许多人而言都是良师益友。"
+    },
+    {
+      "index": 4,
+      "startMs": 35470,
+      "endMs": 46150,
+      "ja": "このようなご夫婦は、その赤ちゃんのために養子縁組制度を利用できます。",
+      "rubyHtml": "このようなご<ruby>夫婦<rt>ふうふ</rt></ruby>は、その<ruby>赤<rt>あか</rt></ruby>ちゃんのために<ruby>養子縁組制度<rt>ようしえんぐみせいど</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>できます。",
+      "translation": "这样的夫妻可以为这个宝宝申请使用收养制度。"
+    },
+    {
+      "index": 5,
+      "startMs": 46600,
+      "endMs": 57060,
+      "ja": "ほとんどが砂浜で安全に泳ぐことができ、ポフツカワの木陰が日除けになります。",
+      "rubyHtml": "ほとんどが<ruby>砂浜<rt>すなはま</rt></ruby>で<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>泳<rt>およ</rt></ruby>ぐことができ、ポフツカワの<ruby>木陰<rt>こかげ</rt></ruby>が<ruby>日除<rt>ひよ</rt></ruby>けになります。",
+      "translation": "这里大多是沙滩，可以安全游泳，新西兰圣诞树的树荫还能用来遮阳。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "幕開け",
+      "reading": "まくあけ",
+      "meaning": "开幕，序幕，开端",
+      "level": "N1"
+    },
+    {
+      "word": "横柄",
+      "reading": "おうへい",
+      "meaning": "傲慢，蛮横，目中无人",
+      "level": "N1"
+    },
+    {
+      "word": "隔離",
+      "reading": "かくり",
+      "meaning": "隔离，隔绝",
+      "level": "N2"
+    },
+    {
+      "word": "養子縁組",
+      "reading": "ようしえんぐみ",
+      "meaning": "收养，领养关系",
+      "level": "N1"
+    },
+    {
+      "word": "木陰",
+      "reading": "こかげ",
+      "meaning": "树荫",
+      "level": "N2"
+    }
+  ]
+}

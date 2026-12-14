@@ -1,0 +1,109 @@
+{
+  "id": "n2_10_fleurs_topic_02",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "国际时事",
+    "天文地理",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "国際政治・社会規定・月面地質",
+  "titleTranslated": "N2 国际时事、礼仪规范与月面地质（第 10 课）",
+  "summary": "覆盖美国政要表态、键盘发展思考、着装义务规定、西非地理范围、车辆撞击事故及月球表层构造。",
+  "audioPath": "audio/n2_10_fleurs_topic_02.m4a",
+  "audioBytes": 356013,
+  "durationMs": 50860,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7320,
+      "ja": "米国のジョージ・W・ブッシュ大統領は当該発表を歓迎しました。",
+      "rubyHtml": "<ruby>米国<rt>べいこく</rt></ruby>のジョージ・W・ブッシュ<ruby>大統領<rt>だいとうりょう</rt></ruby>は<ruby>当該<rt>とうがい</rt></ruby><ruby>発表<rt>はっぴょう</rt></ruby>を<ruby>歓迎<rt>かんげい</rt></ruby>しました。",
+      "translation": "美国总统乔治·W·布什对该项声明表示欢迎。"
+    },
+    {
+      "index": 1,
+      "startMs": 7770,
+      "endMs": 15090,
+      "ja": "さらに新しいものが登場したら、キーボードはどうなるのだろうかと思ってしまいます。",
+      "rubyHtml": "さらに<ruby>新<rt>あたら</rt></ruby>しいものが<ruby>登場<rt>とうじょう</rt></ruby>したら、キーボードはどうなるのだろうかと<ruby>思<rt>おも</rt></ruby>ってしまいます。",
+      "translation": "我不禁会想，如果再出现更新的事物，键盘将来会变成什么样呢？"
+    },
+    {
+      "index": 2,
+      "startMs": 15540,
+      "endMs": 22990,
+      "ja": "同じように、男性は膝を覆うズボンを履くことが義務付けられています。",
+      "rubyHtml": "<ruby>同<rt>おな</rt></ruby>じように、<ruby>男性<rt>だんせい</rt></ruby>は<ruby>膝<rt>ひざ</rt></ruby>を<ruby>覆<rt>おお</rt></ruby>うズボンを<ruby>履<rt>は</rt></ruby>くことが<ruby>義務付<rt>ぎむづ</rt></ruby>けられています。",
+      "translation": "同样，男性也被要求必须穿能遮住膝盖的裤子。"
+    },
+    {
+      "index": 3,
+      "startMs": 23440,
+      "endMs": 33090,
+      "ja": "北はサヘルと境界を接し、南と西は大西洋に囲まれた地域です。",
+      "rubyHtml": "<ruby>北<rt>きた</rt></ruby>はサヘルと<ruby>境界<rt>きょうかい</rt></ruby>を<ruby>接<rt>せっ</rt></ruby>し、<ruby>南<rt>みなみ</rt></ruby>と<ruby>西<rt>にし</rt></ruby>は<ruby>大西洋<rt>たいせいよう</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>地域<rt>ちいき</rt></ruby>です。",
+      "translation": "这是一个北接萨赫勒地区、南面和西面濒临大西洋的区域。"
+    },
+    {
+      "index": 4,
+      "startMs": 33540,
+      "endMs": 41800,
+      "ja": "車の衝突時には３人が家の中にいましたが、怪我人はいませんでした。",
+      "rubyHtml": "<ruby>車<rt>くるま</rt></ruby>の<ruby>衝突時<rt>しょうとつじ</rt></ruby>には３<ruby>人<rt>にん</rt></ruby>が<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にいましたが、<ruby>怪我人<rt>けがにん</rt></ruby>はいませんでした。",
+      "translation": "汽车撞击时屋里有3个人，但无人受伤。"
+    },
+    {
+      "index": 5,
+      "startMs": 42250,
+      "endMs": 50860,
+      "ja": "月面は岩石と塵でできています。月の外層は地殻と呼ばれています。",
+      "rubyHtml": "<ruby>月面<rt>げつめん</rt></ruby>は<ruby>岩石<rt>がんせき</rt></ruby>と<ruby>塵<rt>ちり</rt></ruby>でできています。<ruby>月<rt>つき</rt></ruby>の<ruby>外層<rt>がいそう</rt></ruby>は<ruby>地殻<rt>ちかく</rt></ruby>と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+      "translation": "月球表面由岩石和尘埃构成，月球的外层被称为月壳。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "当該",
+      "reading": "とうがい",
+      "meaning": "该，相关，当事的",
+      "level": "N1"
+    },
+    {
+      "word": "義務付ける",
+      "reading": "ぎむづける",
+      "meaning": "规定为义务，强制要求",
+      "level": "N2"
+    },
+    {
+      "word": "境界",
+      "reading": "きょうかい",
+      "meaning": "边界，界线",
+      "level": "N2"
+    },
+    {
+      "word": "衝突",
+      "reading": "しょうとつ",
+      "meaning": "碰撞，冲突",
+      "level": "N2"
+    },
+    {
+      "word": "岩石",
+      "reading": "がんせき",
+      "meaning": "岩石",
+      "level": "N2"
+    }
+  ]
+}

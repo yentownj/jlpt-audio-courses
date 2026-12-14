@@ -1,0 +1,109 @@
+{
+  "id": "n3_12_jvnv_life_reflections",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M1/F2/F1",
+  "category": "现代口语",
+  "tags": [
+    "人生感悟",
+    "感动瞬间",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "感動の瞬間と人生のワンシーン",
+  "titleTranslated": "N3 感动瞬间与人生感悟（第 12 课）",
+  "summary": "聚焦职场敬意、绝杀进球、亲人康复与离别思绪，在饱满情感中掌握「〜に感心する」「〜でできている」「一人きり」等地道句式。",
+  "audioPath": "audio/n3_12_jvnv_life_reflections.m4a",
+  "audioBytes": 388602,
+  "durationMs": 53695,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8446,
+      "ja": "私は彼の勤勉さと熱意に感心しています。彼のような人と仕事ができることはとても幸せなことです。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>は<ruby>彼<rt>かれ</rt></ruby>の<ruby>勤勉<rt>きんべん</rt></ruby>さと<ruby>熱意<rt>ねつい</rt></ruby>に<ruby>感心<rt>かんしん</rt></ruby>しています。<ruby>彼<rt>かれ</rt></ruby>のような<ruby>人<rt>ひと</rt></ruby>と<ruby>仕事<rt>しごと</rt></ruby>ができることはとても<ruby>幸<rt>しあわ</rt></ruby>せなことです。",
+      "translation": "我非常钦佩他的勤奋与热情。能和像他这样的人一起工作，是一件非常幸福的事。"
+    },
+    {
+      "index": 1,
+      "startMs": 8896,
+      "endMs": 17136,
+      "ja": "私たちのチームが決勝ゴールを決めた瞬間は、本当に感動的だったよ。みんなで喜びの声を上げたね。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>決勝<rt>けっしょう</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めた<ruby>瞬間<rt>しゅんかん</rt></ruby>は、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>感動的<rt>かんどうてき</rt></ruby>だったよ。みんなで<ruby>喜<rt>よろこ</rt></ruby>びの<ruby>声<rt>こえ</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げたね。",
+      "translation": "我们队踢进制胜球的那一瞬间，真的太令人感动了。大家一起发出了欢呼声呢。"
+    },
+    {
+      "index": 2,
+      "startMs": 17586,
+      "endMs": 25369,
+      "ja": "私の祖母は手術を受けた後、ついに完全に治癒したんだ！元気いっぱいになって本当に良かった！",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>後<rt>あと</rt></ruby>、ついに<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>治癒<rt>ちゆ</rt></ruby>したんだ！<ruby>元気<rt>げんき</rt></ruby>いっぱいになって<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>良<rt>よ</rt></ruby>かった！",
+      "translation": "我奶奶做完手术后终于完全康复啦！看到她重新变得精神满满，真是太好了！"
+    },
+    {
+      "index": 3,
+      "startMs": 25819,
+      "endMs": 37708,
+      "ja": "別れが近づいているのに、どうして彼は全然悲しんでいないんだろう。私だけが一人きりで切ない思いをしている。",
+      "rubyHtml": "<ruby>別<rt>わか</rt></ruby>れが<ruby>近<rt>ちか</rt></ruby>づいているのに、どうして<ruby>彼<rt>かれ</rt></ruby>は<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>悲<rt>かな</rt></ruby>しんでいないんだろう。<ruby>私<rt>わたし</rt></ruby>だけが<ruby>一人<rt>ひとり</rt></ruby>きりで<ruby>切<rt>せつ</rt></ruby>ない<ruby>思<rt>おも</rt></ruby>いをしている。",
+      "translation": "离别明明近在眼前，他为什么一点都不难过呢。只有我独自一人怀着酸楚的心情。"
+    },
+    {
+      "index": 4,
+      "startMs": 38158,
+      "endMs": 46772,
+      "ja": "私の新しい家具は高級な無垢材でできているんだ。こんな美しいものを手に入れられるなんて、とっても幸せ！",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>家具<rt>かぐ</rt></ruby>は<ruby>高級<rt>こうきゅう</rt></ruby>な<ruby>無垢材<rt>むくざい</rt></ruby>でできているんだ。こんな<ruby>美<rt>うつく</rt></ruby>しいものを<ruby>手<rt>て</rt></ruby>に<ruby>入<rt>い</rt></ruby>れられるなんて、とっても<ruby>幸<rt>しあわ</rt></ruby>せ！",
+      "translation": "我的新家具是用高级实木做的呢。能拥有这么精美的东西，真是太幸福了！"
+    },
+    {
+      "index": 5,
+      "startMs": 47222,
+      "endMs": 53695,
+      "ja": "私の友達が有名なアーティストと一緒に写真を撮ってくれたんだ！これで私も有名人と写真が撮れた！",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>なアーティストと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってくれたんだ！これで<ruby>私<rt>わたし</rt></ruby>も<ruby>有名人<rt>ゆうめいじん</rt></ruby>と<ruby>写真<rt>しゃしん</rt></ruby>が<ruby>撮<rt>と</rt></ruby>れた！",
+      "translation": "我朋友帮我和著名艺人拍了合照！这下我也和名人合上影啦！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "感心",
+      "reading": "かんしん",
+      "meaning": "钦佩，佩服",
+      "level": "N3"
+    },
+    {
+      "word": "瞬間",
+      "reading": "しゅんかん",
+      "meaning": "瞬间",
+      "level": "N3"
+    },
+    {
+      "word": "手術",
+      "reading": "しゅじゅつ",
+      "meaning": "手术",
+      "level": "N3"
+    },
+    {
+      "word": "切ない",
+      "reading": "せつない",
+      "meaning": "难受的，酸楚的",
+      "level": "N2"
+    },
+    {
+      "word": "高級",
+      "reading": "こうきゅう",
+      "meaning": "高级，高档",
+      "level": "N3"
+    }
+  ]
+}

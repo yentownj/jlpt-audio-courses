@@ -1,0 +1,173 @@
+{
+  "id": "n3_19_story_akairosoku_03",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "story",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+  "category": "名著故事",
+  "tags": [
+    "小川未明",
+    "连贯精听",
+    "LibriVox"
+  ],
+  "date": "真人原声",
+  "titleJa": "赤いろうそくと人魚（三）人魚の描いた絵ろうそく",
+  "titleTranslated": "N3 名著故事《红蜡烛与人鱼》第三章 · 人鱼手绘的红蜡烛",
+  "summary": "小川未明经典童话《红蜡烛与人鱼》节选：长大后容貌绝美却性格内向的人鱼姑娘用红色颜料在白蜡烛上绘制海洋图案，画作充满神奇魅力，更在镇上传出能保出海平安的传说。",
+  "audioPath": "audio/n3_19_story_akairosoku_03.m4a",
+  "audioBytes": 877877,
+  "durationMs": 123430,
+  "attribution": {
+    "author": "小川未明（原作）/ LibriVox Japanese Reader (um)",
+    "license": "Public Domain (CC0)",
+    "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
+    "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 120,
+      "endMs": 6720,
+      "ja": "娘は、大きくなりましたけれど、姿が変わっているので、恥ずかしがって顔を外へ出しませんでした。",
+      "rubyHtml": "<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>大<rt>おお</rt></ruby>きくなりましたけれど、<ruby>姿<rt>すがた</rt></ruby>が<ruby>変<rt>か</rt></ruby>わっているので、<ruby>恥<rt>は</rt></ruby>ずかしがって<ruby>顔<rt>かお</rt></ruby>を<ruby>外<rt>そと</rt></ruby>へ<ruby>出<rt>だ</rt></ruby>しませんでした。",
+      "translation": "姑娘渐渐长大了，但因为自己的模样异于常人，总是害羞，不肯在外人面前露面。"
+    },
+    {
+      "index": 1,
+      "startMs": 7720,
+      "endMs": 18960,
+      "ja": "けれど、一目その娘を見た人は、みんなびっくりするような美しい器量でありましたから、中にはどうかしてその娘を見たいと思って、ろうそくを買いにきたものもありました。",
+      "rubyHtml": "けれど、<ruby>一目<rt>ひとめ</rt></ruby>その<ruby>娘<rt>むすめ</rt></ruby>を<ruby>見<rt>み</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、みんなびっくりするような<ruby>美<rt>うつく</rt></ruby>しい<ruby>器量<rt>きりょう</rt></ruby>でありましたから、<ruby>中<rt>なか</rt></ruby>にはどうかしてその<ruby>娘<rt>むすめ</rt></ruby>を<ruby>見<rt>み</rt></ruby>たいと<ruby>思<rt>おも</rt></ruby>って、ろうそくを<ruby>買<rt>か</rt></ruby>いにきたものもありました。",
+      "translation": "不过，凡是见过姑娘一面的人，无不惊叹于她出众的美貌，因此其中甚至有人一心想见她一面，特意前来买蜡烛。"
+    },
+    {
+      "index": 2,
+      "startMs": 20040,
+      "endMs": 28160,
+      "ja": "おじいさんや、おばあさんは、「うちの娘は、内気で恥ずかしがりやだから、人さまの前には出ないのです。」といっていました。",
+      "rubyHtml": "おじいさんや、おばあさんは、「うちの<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>内気<rt>うちき</rt></ruby>で<ruby>恥<rt>は</rt></ruby>ずかしがりやだから、<ruby>人<rt>ひと</rt></ruby>さまの<ruby>前<rt>まえ</rt></ruby>には<ruby>出<rt>で</rt></ruby>ないのです。」といっていました。",
+      "translation": "老爷爷和老奶奶总是说道：“我家姑娘性子内向又怕生，不肯在人前露面呢。”"
+    },
+    {
+      "index": 3,
+      "startMs": 29220,
+      "endMs": 32500,
+      "ja": "奥の間でおじいさんは、せっせとろうそくを造っていました。",
+      "rubyHtml": "<ruby>奥<rt>おく</rt></ruby>の<ruby>間<rt>ま</rt></ruby>でおじいさんは、せっせとろうそくを<ruby>造<rt>つく</rt></ruby>っていました。",
+      "translation": "在里屋，老爷爷正埋头不停地做着蜡烛。"
+    },
+    {
+      "index": 4,
+      "startMs": 33480,
+      "endMs": 46540,
+      "ja": "娘は、自分の思いつきで、きれいな絵を描いたら、みんなが喜んで、ろうそくを買うだろうと思いましたから、そのことをおじいさんに話しますと、そんならおまえの好きな絵を、ためしにかいてみるがいいと答えました。",
+      "rubyHtml": "<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>思<rt>おも</rt></ruby>いつきで、きれいな<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたら、みんなが<ruby>喜<rt>よろこ</rt></ruby>んで、ろうそくを<ruby>買<rt>か</rt></ruby>うだろうと<ruby>思<rt>おも</rt></ruby>いましたから、そのことをおじいさんに<ruby>話<rt>はな</rt></ruby>しますと、そんならおまえの<ruby>好<rt>す</rt></ruby>きな<ruby>絵<rt>え</rt></ruby>を、ためしにかいてみるがいいと<ruby>答<rt>こた</rt></ruby>えました。",
+      "translation": "姑娘灵机一动，心想如果在蜡烛上画些漂亮的图案，大家一定会很高兴地来买吧；她把想法告诉老爷爷后，老爷爷回答说：“既然如此，你就试着画些自己喜欢的图案看看吧。”"
+    },
+    {
+      "index": 5,
+      "startMs": 47520,
+      "endMs": 58180,
+      "ja": "娘は、赤い絵の具で、白いろうそくに、魚や、貝や、または海草のようなものを、産まれつきで、だれにも習ったのではないが上手に描きました。",
+      "rubyHtml": "<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>赤<rt>あか</rt></ruby>い<ruby>絵<rt>え</rt></ruby>の<ruby>具<rt>ぐ</rt></ruby>で、<ruby>白<rt>しろ</rt></ruby>いろうそくに、<ruby>魚<rt>さかな</rt></ruby>や、<ruby>貝<rt>かい</rt></ruby>や、または<ruby>海草<rt>かいそう</rt></ruby>のようなものを、<ruby>産<rt>う</rt></ruby>まれつきで、だれにも<ruby>習<rt>なら</rt></ruby>ったのではないが<ruby>上手<rt>じょうず</rt></ruby>に<ruby>描<rt>えが</rt></ruby>きました。",
+      "translation": "姑娘用红色颜料在白色蜡烛上画起了鱼儿、贝壳还有海草之类的图案，虽从未向任何人学过，却凭着天分画得格外精妙。"
+    },
+    {
+      "index": 6,
+      "startMs": 58880,
+      "endMs": 61900,
+      "ja": "おじいさんは、それを見るとびっくりいたしました。",
+      "rubyHtml": "おじいさんは、それを<ruby>見<rt>み</rt></ruby>るとびっくりいたしました。",
+      "translation": "老爷爷见了，不禁大吃一惊。"
+    },
+    {
+      "index": 7,
+      "startMs": 63120,
+      "endMs": 70580,
+      "ja": "だれでも、その絵を見ると、ろうそくがほしくなるように、その絵には、不思議な力と、美しさとがこもっていたのであります。",
+      "rubyHtml": "だれでも、その<ruby>絵<rt>え</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、ろうそくがほしくなるように、その<ruby>絵<rt>え</rt></ruby>には、<ruby>不思議<rt>ふしぎ</rt></ruby>な<ruby>力<rt>ちから</rt></ruby>と、<ruby>美<rt>うつく</rt></ruby>しさとがこもっていたのであります。",
+      "translation": "那画作中蕴含着一种奇异的力量与美感，任谁看了都忍不住想要买下这蜡烛。"
+    },
+    {
+      "index": 8,
+      "startMs": 71480,
+      "endMs": 79140,
+      "ja": "「うまいはずだ。人間ではない、人魚が描いたのだもの。」と、おじいさんは感嘆して、おばあさんと話し合いました。",
+      "rubyHtml": "「うまいはずだ。<ruby>人間<rt>にんげん</rt></ruby>ではない、<ruby>人魚<rt>にんぎょ</rt></ruby>が<ruby>描<rt>か</rt></ruby>いたのだもの。」と、おじいさんは<ruby>感嘆<rt>かんたん</rt></ruby>して、おばあさんと<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いました。",
+      "translation": "“画得这么好也是理所当然啊，毕竟不是凡人，而是人鱼画的呀。”老爷爷赞叹着，与老奶奶聊了起来。"
+    },
+    {
+      "index": 9,
+      "startMs": 80240,
+      "endMs": 87000,
+      "ja": "「絵を描いたろうそくをおくれ。」といって、朝から晩まで、子供や、大人がこの店頭へ買いにきました。",
+      "rubyHtml": "「<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたろうそくをおくれ。」といって、<ruby>朝<rt>あさ</rt></ruby>から<ruby>晩<rt>ばん</rt></ruby>まで、<ruby>子供<rt>こども</rt></ruby>や、<ruby>大人<rt>おとな</rt></ruby>がこの<ruby>店頭<rt>みせさき</rt></ruby>へ<ruby>買<rt>か</rt></ruby>いにきました。",
+      "translation": "“给我拿根画着图案的蜡烛吧。”从早到晚，大人和孩子都纷纷来到店门前抢购。"
+    },
+    {
+      "index": 10,
+      "startMs": 88060,
+      "endMs": 91400,
+      "ja": "はたして、絵を描いたろうそくは、みんなに受けたのであります。",
+      "rubyHtml": "はたして、<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたろうそくは、みんなに<ruby>受<rt>う</rt></ruby>けたのであります。",
+      "translation": "果然，彩绘蜡烛大受大家的欢迎。"
+    },
+    {
+      "index": 11,
+      "startMs": 92360,
+      "endMs": 94840,
+      "ja": "すると、ここに不思議な話がありました。",
+      "rubyHtml": "すると、ここに<ruby>不思議<rt>ふしぎ</rt></ruby>な<ruby>話<rt>はなし</rt></ruby>がありました。",
+      "translation": "紧接着，便传出了一个神奇的说法。"
+    },
+    {
+      "index": 12,
+      "startMs": 95680,
+      "endMs": 112180,
+      "ja": "この絵を描いたろうそくを山の上のお宮にあげて、その燃えさしを身につけて、海に出ると、どんな大暴風雨の日でも、けっして、船が転覆したり、おぼれて死ぬような災難がないということが、いつからともなく、みんなの口々に、うわさとなって上りました。",
+      "rubyHtml": "この<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたろうそくを<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>のお<ruby>宮<rt>みや</rt></ruby>にあげて、その<ruby>燃<rt>も</rt></ruby>えさしを<ruby>身<rt>み</rt></ruby>につけて、<ruby>海<rt>うみ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ると、どんな<ruby>大暴風雨<rt>だいぼうふうう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>でも、けっして、<ruby>船<rt>ふね</rt></ruby>が<ruby>転覆<rt>てんぷく</rt></ruby>したり、おぼれて<ruby>死<rt>し</rt></ruby>ぬような<ruby>災難<rt>さいなん</rt></ruby>がないということが、いつからともなく、みんなの<ruby>口々<rt>くちぐち</rt></ruby>に、うわさとなって<ruby>上<rt>のぼ</rt></ruby>りました。",
+      "translation": "不知从何时起，人们口耳相传着这样一则传闻：把这彩绘蜡烛供奉到山顶神社，再将燃剩的蜡烛头带在身上出海，即便遇上多么猛烈的狂风暴雨，船也绝不会倾覆，更不会遭遇溺水身亡的灾祸。"
+    },
+    {
+      "index": 13,
+      "startMs": 113500,
+      "endMs": 123180,
+      "ja": "「海の神さまを祭ったお宮さまだもの、きれいなろうそくをあげれば、神さまもお喜びなさるのにきまっている。」と、その町の人々はいいました。",
+      "rubyHtml": "「<ruby>海<rt>うみ</rt></ruby>の<ruby>神<rt>かみ</rt></ruby>さまを<ruby>祭<rt>まつ</rt></ruby>ったお<ruby>宮<rt>みや</rt></ruby>さまだもの、きれいなろうそくをあげれば、<ruby>神<rt>かみ</rt></ruby>さまもお<ruby>喜<rt>よろこ</rt></ruby>びなさるのにきまっている。」と、その<ruby>町<rt>まち</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>はいいました。",
+      "translation": "“毕竟那是供奉海神的神社，献上这么漂亮的蜡烛，神明自然也会欢喜的。”镇上的人们这样说道。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "器量",
+      "reading": "きりょう",
+      "meaning": "容貌，姿色；才干",
+      "level": "N1"
+    },
+    {
+      "word": "内気",
+      "reading": "うちき",
+      "meaning": "内向，羞怯",
+      "level": "N2"
+    },
+    {
+      "word": "感嘆",
+      "reading": "かんたん",
+      "meaning": "感叹，赞叹",
+      "level": "N1"
+    },
+    {
+      "word": "転覆",
+      "reading": "てんぷく",
+      "meaning": "倾覆，翻船",
+      "level": "N1"
+    },
+    {
+      "word": "災難",
+      "reading": "さいなん",
+      "meaning": "灾难，灾祸",
+      "level": "N3"
+    }
+  ]
+}

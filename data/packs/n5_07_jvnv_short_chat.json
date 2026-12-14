@@ -1,0 +1,109 @@
+{
+  "id": "n5_07_jvnv_short_chat",
+  "sourceType": "librivoxStory",
+  "level": "N5",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F1/F2/M1",
+  "category": "现代口语",
+  "tags": [
+    "惊讶感叹",
+    "日常闲聊",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "びっくり発見！日常ショートトーク",
+  "titleTranslated": "N5 惊奇发现与轻松闲聊（第 7 课）",
+  "summary": "围绕店铺趣闻、流行运动与职场人物的 6 句惊讶感叹，掌握「〜んですか？」「〜とは驚き」「信じられない」等常用口语。",
+  "audioPath": "audio/n5_07_jvnv_short_chat.m4a",
+  "audioBytes": 159260,
+  "durationMs": 22292,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 3035,
+      "ja": "あの店の雰囲気がほんとに奇妙でした。",
+      "rubyHtml": "あの<ruby>店<rt>みせ</rt></ruby>の<ruby>雰囲気<rt>ふんいき</rt></ruby>がほんとに<ruby>奇妙<rt>きみょう</rt></ruby>でした。",
+      "translation": "那家店的氛围真的很奇妙。"
+    },
+    {
+      "index": 1,
+      "startMs": 3485,
+      "endMs": 6099,
+      "ja": "あなたも孔子について勉強しているんですか？",
+      "rubyHtml": "あなたも<ruby>孔子<rt>こうし</rt></ruby>について<ruby>勉強<rt>べんきょう</rt></ruby>しているんですか？",
+      "translation": "你也在学习关于孔子的内容吗？"
+    },
+    {
+      "index": 2,
+      "startMs": 6549,
+      "endMs": 9278,
+      "ja": "日本でもラクロスが人気になってきたですね！",
+      "rubyHtml": "<ruby>日本<rt>にほん</rt></ruby>でもラクロスが<ruby>人気<rt>にんき</rt></ruby>になってきたですね！",
+      "translation": "在日本棍网球也开始流行起来了呢！"
+    },
+    {
+      "index": 3,
+      "startMs": 9728,
+      "endMs": 13502,
+      "ja": "週刊誌に掲載されたんですか？信じられない！",
+      "rubyHtml": "<ruby>週刊誌<rt>しゅうかんし</rt></ruby>に<ruby>掲載<rt>けいさい</rt></ruby>されたんですか？<ruby>信<rt>しん</rt></ruby>じられない！",
+      "translation": "登上周刊杂志了吗？真不敢相信！"
+    },
+    {
+      "index": 4,
+      "startMs": 13952,
+      "endMs": 18154,
+      "ja": "あの会社のシェアがこんなに伸びたとは驚きですね。",
+      "rubyHtml": "あの<ruby>会社<rt>かいしゃ</rt></ruby>のシェアがこんなに<ruby>伸<rt>の</rt></ruby>びたとは<ruby>驚<rt>おどろ</rt></ruby>きですね。",
+      "translation": "那家公司的市场份额涨了这么多，真让人吃惊。"
+    },
+    {
+      "index": 5,
+      "startMs": 18604,
+      "endMs": 22292,
+      "ja": "あの人がフィットネスインストラクターだなんて信じられない！",
+      "rubyHtml": "あの<ruby>人<rt>ひと</rt></ruby>がフィットネスインストラクターだなんて<ruby>信<rt>しん</rt></ruby>じられない！",
+      "translation": "真不敢相信那个人竟然是健身教练！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "雰囲気",
+      "reading": "ふんいき",
+      "meaning": "氛围，气氛",
+      "level": "N3"
+    },
+    {
+      "word": "勉強",
+      "reading": "べんきょう",
+      "meaning": "学习",
+      "level": "N5"
+    },
+    {
+      "word": "人気",
+      "reading": "にんき",
+      "meaning": "人气，受欢迎",
+      "level": "N4"
+    },
+    {
+      "word": "信じる",
+      "reading": "しんじる",
+      "meaning": "相信",
+      "level": "N3"
+    },
+    {
+      "word": "驚き",
+      "reading": "おどろき",
+      "meaning": "惊讶，吃惊",
+      "level": "N3"
+    }
+  ]
+}

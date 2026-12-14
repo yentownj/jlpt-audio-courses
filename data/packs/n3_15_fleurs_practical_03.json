@@ -1,0 +1,109 @@
+{
+  "id": "n3_15_fleurs_practical_03",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "时事法治",
+    "社会评论",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "事件・国際制度・権限のニュース",
+  "titleTranslated": "N3 时事事件、申根制度与法律权限（第 15 课）",
+  "summary": "涵盖武装袭击事件、申根区运作机制、政治舆论评论、水流脱困提示及州际关税权限等新闻句型。",
+  "audioPath": "audio/n3_15_fleurs_practical_03.m4a",
+  "audioBytes": 378290,
+  "durationMs": 53640,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8650,
+      "ja": "ロランド・メンドーサはM16ライフルで観光客に発砲しました。",
+      "rubyHtml": "ロランド・メンドーサはM16ライフルで<ruby>観光客<rt>かんこうきゃく</rt></ruby>に<ruby>発砲<rt>はっぽう</rt></ruby>しました。",
+      "translation": "罗兰多·门多萨用M16步枪向游客开火。"
+    },
+    {
+      "index": 1,
+      "startMs": 9100,
+      "endMs": 17310,
+      "ja": "しかし、シェンゲン圏は、この点では一国のように機能します。",
+      "rubyHtml": "しかし、シェンゲン<ruby>圏<rt>けん</rt></ruby>は、この<ruby>点<rt>てん</rt></ruby>では<ruby>一国<rt>いっこく</rt></ruby>のように<ruby>機能<rt>きのう</rt></ruby>します。",
+      "translation": "不过，申根区在这一点上如同一个国家般运作。"
+    },
+    {
+      "index": 2,
+      "startMs": 17760,
+      "endMs": 25150,
+      "ja": "意味があるように思えませんでしたし、確かに不公平でした。",
+      "rubyHtml": "<ruby>意味<rt>いみ</rt></ruby>があるように<ruby>思<rt>おも</rt></ruby>えませんでしたし、<ruby>確<rt>たし</rt></ruby>かに<ruby>不公平<rt>ふこうへい</rt></ruby>でした。",
+      "translation": "我觉得这毫无意义，而且确实很不公平。"
+    },
+    {
+      "index": 3,
+      "startMs": 25600,
+      "endMs": 35180,
+      "ja": "彼はこの噂を「政治的なおしゃべりと愚かさ」と呼びました。",
+      "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>はこの<ruby>噂<rt>うわさ</rt></ruby>を「<ruby>政治的<rt>せいじてき</rt></ruby>なおしゃべりと<ruby>愚<rt>おろ</rt></ruby>かさ」と<ruby>呼<rt>よ</rt></ruby>びました。",
+      "translation": "他把这则传闻称作“政治闲谈与愚蠢之举”。"
+    },
+    {
+      "index": 4,
+      "startMs": 35630,
+      "endMs": 44310,
+      "ja": "流れから抜け出れば、泳いで戻るのはそれほど難しくありません。",
+      "rubyHtml": "<ruby>流<rt>なが</rt></ruby>れから<ruby>抜<rt>ぬ</rt></ruby>け<ruby>出<rt>で</rt></ruby>れば、<ruby>泳<rt>およ</rt></ruby>いで<ruby>戻<rt>もど</rt></ruby>るのはそれほど<ruby>難<rt>むずか</rt></ruby>しくありません。",
+      "translation": "只要脱离水流，游回去其实并没有那么困难。"
+    },
+    {
+      "index": 5,
+      "startMs": 44760,
+      "endMs": 53640,
+      "ja": "州間の税法や関税を無効にする権限もありませんでした。",
+      "rubyHtml": "<ruby>州間<rt>しゅうかん</rt></ruby>の<ruby>税法<rt>ぜいほう</rt></ruby>や<ruby>関税<rt>かんぜい</rt></ruby>を<ruby>無効<rt>むこう</rt></ruby>にする<ruby>権限<rt>けんげん</rt></ruby>もありませんでした。",
+      "translation": "也没有权限宣布各州之间的税法或关税无效。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "発砲",
+      "reading": "はっぽう",
+      "meaning": "开枪，射击",
+      "level": "N2"
+    },
+    {
+      "word": "機能",
+      "reading": "きのう",
+      "meaning": "功能，运作",
+      "level": "N3"
+    },
+    {
+      "word": "不公平",
+      "reading": "ふこうへい",
+      "meaning": "不公平",
+      "level": "N3"
+    },
+    {
+      "word": "関税",
+      "reading": "かんぜい",
+      "meaning": "关税",
+      "level": "N2"
+    },
+    {
+      "word": "権限",
+      "reading": "けんげん",
+      "meaning": "权限，权力",
+      "level": "N2"
+    }
+  ]
+}

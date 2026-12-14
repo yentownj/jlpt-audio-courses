@@ -1,0 +1,109 @@
+{
+  "id": "n2_09_fleurs_topic_01",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "灾害速报",
+    "地质古迹",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "速報・地殻・歴史遺産と恐竜",
+  "titleTranslated": "N2 灾害速报、地壳结构与世界遗迹（第 9 课）",
+  "summary": "融合疫情报告、消防灭火、洪水漫堤等时事数据，以及月球地壳厚度、吉萨大金字塔与羽翼恐龙科普。",
+  "audioPath": "audio/n2_09_fleurs_topic_01.m4a",
+  "audioBytes": 381693,
+  "durationMs": 54200,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7680,
+      "ja": "今シーズン最初の発病例が報告されたのは7月下旬でした。",
+      "rubyHtml": "<ruby>今<rt>こん</rt></ruby>シーズン<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>発病例<rt>はつびょうれい</rt></ruby>が<ruby>報告<rt>ほうこく</rt></ruby>されたのは7<ruby>月下旬<rt>がつげじゅん</rt></ruby>でした。",
+      "translation": "本季首例发病病例是在7月下旬报告的。"
+    },
+    {
+      "index": 1,
+      "startMs": 8130,
+      "endMs": 17370,
+      "ja": "地殻の厚さは、手前側が約70km、奥側が約100kmです。",
+      "rubyHtml": "<ruby>地殻<rt>ちかく</rt></ruby>の<ruby>厚<rt>あつ</rt></ruby>さは、<ruby>手前側<rt>てまえがわ</rt></ruby>が<ruby>約<rt>やく</rt></ruby>70km、<ruby>奥側<rt>おくがわ</rt></ruby>が<ruby>約<rt>やく</rt></ruby>100kmです。",
+      "translation": "地壳厚度在近侧约为70公里，远侧约为100公里。"
+    },
+    {
+      "index": 2,
+      "startMs": 17820,
+      "endMs": 28020,
+      "ja": "消防隊は最終的に午後11時35分までに火を消しました。",
+      "rubyHtml": "<ruby>消防隊<rt>しょうぼうたい</rt></ruby>は<ruby>最終的<rt>さいしゅうてき</rt></ruby>に<ruby>午後<rt>ごご</rt></ruby>11<ruby>時<rt>じ</rt></ruby>35<ruby>分<rt>ふん</rt></ruby>までに<ruby>火<rt>ひ</rt></ruby>を<ruby>消<rt>け</rt></ruby>しました。",
+      "translation": "消防队最终在晚上11点35分前扑灭了大火。"
+    },
+    {
+      "index": 3,
+      "startMs": 28470,
+      "endMs": 36630,
+      "ja": "水は幅100フィートの範囲にわたって堤防の上にこぼれ落ちています。",
+      "rubyHtml": "<ruby>水<rt>みず</rt></ruby>は<ruby>幅<rt>はば</rt></ruby>100フィートの<ruby>範囲<rt>はんい</rt></ruby>にわたって<ruby>堤防<rt>ていぼう</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にこぼれ<ruby>落<rt>お</rt></ruby>ちています。",
+      "translation": "洪水正沿着100英尺宽的范围漫过堤防倾泻而下。"
+    },
+    {
+      "index": 4,
+      "startMs": 37080,
+      "endMs": 45530,
+      "ja": "ギザの大ピラミッドは、七不思議の中で唯一現存しているものです。",
+      "rubyHtml": "ギザの<ruby>大<rt>だい</rt></ruby>ピラミッドは、<ruby>七不思議<rt>ななふしぎ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>唯一<rt>ゆいいつ</rt></ruby><ruby>現存<rt>げんそん</rt></ruby>しているものです。",
+      "translation": "吉萨大金字塔是古代世界七大奇迹中唯一现存的一座。"
+    },
+    {
+      "index": 5,
+      "startMs": 45980,
+      "endMs": 54200,
+      "ja": "羽を持ち、空を飛べるので、恐竜だと思っていない人も大勢います。",
+      "rubyHtml": "<ruby>羽<rt>はね</rt></ruby>を<ruby>持<rt>も</rt></ruby>ち、<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>べるので、<ruby>恐竜<rt>きょうりゅう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>も<ruby>大勢<rt>おおぜい</rt></ruby>います。",
+      "translation": "因为它们长着羽毛且能在空中飞翔，所以很多人并不认为它们属于恐龙。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "下旬",
+      "reading": "げじゅん",
+      "meaning": "下旬",
+      "level": "N2"
+    },
+    {
+      "word": "地殻",
+      "reading": "ちかく",
+      "meaning": "地壳",
+      "level": "N1"
+    },
+    {
+      "word": "堤防",
+      "reading": "ていぼう",
+      "meaning": "堤防，河堤",
+      "level": "N2"
+    },
+    {
+      "word": "現存",
+      "reading": "げんそん",
+      "meaning": "现存",
+      "level": "N2"
+    },
+    {
+      "word": "大勢",
+      "reading": "おおぜい",
+      "meaning": "许多人，大批人",
+      "level": "N3"
+    }
+  ]
+}

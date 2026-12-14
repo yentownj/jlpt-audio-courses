@@ -1,0 +1,109 @@
+{
+  "id": "n4_15_jvnv_social_scenes",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M2/M1/F2",
+  "category": "现代口语",
+  "tags": [
+    "情感倾诉",
+    "悲喜对比",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "涙と喜び、揺れ動く心のシーン",
+  "titleTranslated": "N4 悲喜交织的情感表达（第 15 课）",
+  "summary": "对比失落落泪与喜悦欢呼的声优感情张力，深入掌握「〜ようになった」「〜ため」「〜てくる」等 N4 关键句型。",
+  "audioPath": "audio/n4_15_jvnv_social_scenes.m4a",
+  "audioBytes": 309847,
+  "durationMs": 42491,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 6173,
+      "ja": "あの人が私に言ったことは全部ウソだったと知って、本当に悲しくて涙が出てきた",
+      "rubyHtml": "あの<ruby>人<rt>ひと</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>に<ruby>言<rt>い</rt></ruby>ったことは<ruby>全部<rt>ぜんぶ</rt></ruby>ウソだったと<ruby>知<rt>し</rt></ruby>って、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悲<rt>かな</rt></ruby>しくて<ruby>涙<rt>なみだ</rt></ruby>が<ruby>出<rt>で</rt></ruby>てきた",
+      "translation": "得知那个人对我说的话全都是谎言后，我难过得流下了眼泪。"
+    },
+    {
+      "index": 1,
+      "startMs": 6623,
+      "endMs": 12629,
+      "ja": "おじいちゃんの遺産で家を買えるようになったよ！これで家族みんなで快適に暮らせる！",
+      "rubyHtml": "おじいちゃんの<ruby>遺産<rt>いさん</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>買<rt>か</rt></ruby>えるようになったよ！これで<ruby>家族<rt>かぞく</rt></ruby>みんなで<ruby>快適<rt>かいてき</rt></ruby>に<ruby>暮<rt>く</rt></ruby>らせる！",
+      "translation": "靠爷爷留下的遗产我们可以买房啦！这下一家人就能舒舒服服地生活了！"
+    },
+    {
+      "index": 2,
+      "startMs": 13079,
+      "endMs": 19567,
+      "ja": "私たちのチームは昨日の試合で圧勝したよ！まさかこんなに差がつくとは思わなかった！",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>昨日<rt>きのう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>で<ruby>圧勝<rt>あっしょう</rt></ruby>したよ！まさかこんなに<ruby>差<rt>さ</rt></ruby>がつくとは<ruby>思<rt>おも</rt></ruby>わなかった！",
+      "translation": "我们队在昨天的比赛中大获全胜！真没想到会拉开这么大差距！"
+    },
+    {
+      "index": 3,
+      "startMs": 20017,
+      "endMs": 26865,
+      "ja": "熱病で学校を休んだため、友達との大事なイベントに参加できなくなってしまった。",
+      "rubyHtml": "<ruby>熱病<rt>ねつびょう</rt></ruby>で<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだため、<ruby>友達<rt>ともだち</rt></ruby>との<ruby>大事<rt>だいじ</rt></ruby>なイベントに<ruby>参加<rt>さんか</rt></ruby>できなくなってしまった。",
+      "translation": "因为发高烧请假没去学校，结果没能参加和朋友约定好的重要活动。"
+    },
+    {
+      "index": 4,
+      "startMs": 27315,
+      "endMs": 34360,
+      "ja": "私は高いエデュケーションを受けてきたけど、今はそれが何の役にも立たなくて、とても悲しい。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いエデュケーションを<ruby>受<rt>う</rt></ruby>けてきたけど、<ruby>今<rt>いま</rt></ruby>はそれが<ruby>何<rt>なん</rt></ruby>の<ruby>役<rt>やく</rt></ruby>にも<ruby>立<rt>た</rt></ruby>たなくて、とても<ruby>悲<rt>かな</rt></ruby>しい。",
+      "translation": "我虽然受过高等教育，但现在却派不上任何用场，心里非常难过。"
+    },
+    {
+      "index": 5,
+      "startMs": 34810,
+      "endMs": 42491,
+      "ja": "この薄暗い部屋で一人でいると、何か寂しい気持ちがしてきて、涙が止まらなくなる。",
+      "rubyHtml": "この<ruby>薄暗<rt>うすぐら</rt></ruby>い<ruby>部屋<rt>へや</rt></ruby>で<ruby>一人<rt>ひとり</rt></ruby>でいると、<ruby>何<rt>なに</rt></ruby>か<ruby>寂<rt>さび</rt></ruby>しい<ruby>気持<rt>きも</rt></ruby>ちがしてきて、<ruby>涙<rt>なみだ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まらなくなる。",
+      "translation": "独自待在这间昏暗的房间里，莫名感到一阵寂寞，眼泪止不住地流了下来。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "悲しい",
+      "reading": "かなしい",
+      "meaning": "悲伤的，难过的",
+      "level": "N4"
+    },
+    {
+      "word": "涙",
+      "reading": "なみだ",
+      "meaning": "眼泪",
+      "level": "N3"
+    },
+    {
+      "word": "快適",
+      "reading": "かいてき",
+      "meaning": "舒适，惬意",
+      "level": "N2"
+    },
+    {
+      "word": "参加",
+      "reading": "さんか",
+      "meaning": "参加",
+      "level": "N3"
+    },
+    {
+      "word": "寂しい",
+      "reading": "さびしい",
+      "meaning": "寂寞的，孤单的",
+      "level": "N4"
+    }
+  ]
+}
