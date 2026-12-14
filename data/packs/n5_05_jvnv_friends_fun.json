@@ -1,0 +1,109 @@
+{
+  "id": "n5_05_jvnv_friends_fun",
+  "sourceType": "librivoxStory",
+  "level": "N5",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F1/M1/F2/M2",
+  "category": "现代口语",
+  "tags": [
+    "朋友聊天",
+    "兴趣周末",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "友達との会話と週末の楽しみ",
+  "titleTranslated": "N5 朋友、兴趣与周末约定（第 5 课）",
+  "summary": "围绕演唱会、比赛与周末旅行的真实口语短句，感受母语者聊天中的传闻「〜んですって」与期待语气。",
+  "audioPath": "audio/n5_05_jvnv_friends_fun.m4a",
+  "audioBytes": 184056,
+  "durationMs": 25440,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 2322,
+      "ja": "ディベート大会で優勝したんですか？",
+      "rubyHtml": "ディベート<ruby>大会<rt>たいかい</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>したんですか？",
+      "translation": "你在辩论大赛上拿了冠军吗？"
+    },
+    {
+      "index": 1,
+      "startMs": 2772,
+      "endMs": 5788,
+      "ja": "あの有名人もこのイベントに参加するんですか？",
+      "rubyHtml": "あの<ruby>有名人<rt>ゆうめいじん</rt></ruby>もこのイベントに<ruby>参加<rt>さんか</rt></ruby>するんですか？",
+      "translation": "那位名人也会参加这场活动吗？"
+    },
+    {
+      "index": 2,
+      "startMs": 6238,
+      "endMs": 9329,
+      "ja": "あの二人は毎日キャッチボールをしているんですって！",
+      "rubyHtml": "あの<ruby>二人<rt>ふたり</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>キャッチボールをしているんですって！",
+      "translation": "听说他们俩每天都在玩传接球呢！"
+    },
+    {
+      "index": 3,
+      "startMs": 9779,
+      "endMs": 13333,
+      "ja": "あの子バッティングが上手いんですか？知らなかった。",
+      "rubyHtml": "あの<ruby>子<rt>こ</rt></ruby>バッティングが<ruby>上手<rt>うま</rt></ruby>いんですか？<ruby>知<rt>し</rt></ruby>らなかった。",
+      "translation": "那孩子击球很厉害吗？我都不知道。"
+    },
+    {
+      "index": 4,
+      "startMs": 13783,
+      "endMs": 19174,
+      "ja": "今日のコンサートは最高だった！あの歌手は本当に才能があるね。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のコンサートは<ruby>最高<rt>さいこう</rt></ruby>だった！あの<ruby>歌手<rt>かしゅ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>才能<rt>さいのう</rt></ruby>があるね。",
+      "translation": "今天的演唱会太棒了！那位歌手真的很有才华呢。"
+    },
+    {
+      "index": 5,
+      "startMs": 19624,
+      "endMs": 25440,
+      "ja": "今度の週末は友達と旅行するんだ！楽しみすぎて今からワクワクしてる！",
+      "rubyHtml": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>するんだ！<ruby>楽<rt>たの</rt></ruby>しみすぎて<ruby>今<rt>いま</rt></ruby>からワクワクしてる！",
+      "translation": "这个周末要和朋友一起去旅行！太期待了，现在就开始激动啦！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "優勝",
+      "reading": "ゆうしょう",
+      "meaning": "冠军，优胜",
+      "level": "N3"
+    },
+    {
+      "word": "参加",
+      "reading": "さんか",
+      "meaning": "参加",
+      "level": "N3"
+    },
+    {
+      "word": "上手い",
+      "reading": "うまい",
+      "meaning": "擅长，拿手",
+      "level": "N4"
+    },
+    {
+      "word": "才能",
+      "reading": "さいのう",
+      "meaning": "才能，天赋",
+      "level": "N3"
+    },
+    {
+      "word": "週末",
+      "reading": "しゅうまつ",
+      "meaning": "周末",
+      "level": "N4"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "n5_02_tatoeba_reactions",
+  "sourceType": "tatoebaPack",
+  "level": "N5",
+  "track": "basics",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语者 · fal",
+  "category": "真人极短句",
+  "tags": [
+    "语气语调",
+    "简短回应",
+    "Tatoeba"
+  ],
+  "date": "真人原声",
+  "titleJa": "短い返事と気持ちの表現",
+  "titleTranslated": "N5 简短反问与情绪回应（第 2 课）",
+  "summary": "对比「行くの？／行くのか。／行くか？」等真实语气差别，掌握日本母语者的短句抑扬。",
+  "audioPath": "audio/n5_02_tatoeba_reactions.m4a",
+  "audioBytes": 67392,
+  "durationMs": 9174,
+  "attribution": {
+    "author": "fal",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tatoeba.org/en/sentences/show/13511590",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 663,
+      "ja": "なんだこれ？",
+      "rubyHtml": "なんだこれ？",
+      "translation": "这是什么呀？"
+    },
+    {
+      "index": 1,
+      "startMs": 1113,
+      "endMs": 1837,
+      "ja": "先生です。",
+      "rubyHtml": "<ruby>先生<rt>せんせい</rt></ruby>です。",
+      "translation": "是老师。"
+    },
+    {
+      "index": 2,
+      "startMs": 2287,
+      "endMs": 2993,
+      "ja": "行くのか。",
+      "rubyHtml": "<ruby>行<rt>い</rt></ruby>くのか。",
+      "translation": "原来要去啊。"
+    },
+    {
+      "index": 3,
+      "startMs": 3442,
+      "endMs": 4085,
+      "ja": "行くか？",
+      "rubyHtml": "<ruby>行<rt>い</rt></ruby>くか？",
+      "translation": "要走吗？"
+    },
+    {
+      "index": 4,
+      "startMs": 4535,
+      "endMs": 5330,
+      "ja": "怖かった。",
+      "rubyHtml": "<ruby>怖<rt>こわ</rt></ruby>かった。",
+      "translation": "好吓人啊。"
+    },
+    {
+      "index": 5,
+      "startMs": 5780,
+      "endMs": 6570,
+      "ja": "お互いに。",
+      "rubyHtml": "お<ruby>互<rt>たが</rt></ruby>いに。",
+      "translation": "彼此彼此。"
+    },
+    {
+      "index": 6,
+      "startMs": 7020,
+      "endMs": 7766,
+      "ja": "正しく。",
+      "rubyHtml": "<ruby>正<rt>ただ</rt></ruby>しく。",
+      "translation": "正确地。"
+    },
+    {
+      "index": 7,
+      "startMs": 8216,
+      "endMs": 9174,
+      "ja": "翻訳された!",
+      "rubyHtml": "<ruby>翻訳<rt>ほんやく</rt></ruby>された!",
+      "translation": "被翻译了！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "怖い",
+      "reading": "こわい",
+      "meaning": "害怕的，可怕的",
+      "level": "N5"
+    },
+    {
+      "word": "お互い",
+      "reading": "おたがい",
+      "meaning": "互相，彼此",
+      "level": "N3"
+    },
+    {
+      "word": "正しい",
+      "reading": "ただしい",
+      "meaning": "正确的",
+      "level": "N4"
+    },
+    {
+      "word": "翻訳",
+      "reading": "ほんやく",
+      "meaning": "翻译",
+      "level": "N4"
+    }
+  ]
+}

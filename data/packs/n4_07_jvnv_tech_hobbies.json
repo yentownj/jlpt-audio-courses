@@ -1,0 +1,109 @@
+{
+  "id": "n4_07_jvnv_tech_hobbies",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F1/M1/F2/M2",
+  "category": "现代口语",
+  "tags": [
+    "数码科技",
+    "动漫影视",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "スマホ・ゲーム・アニメの話題",
+  "titleTranslated": "N4 数码、游戏与动漫影视（第 7 课）",
+  "summary": "日本年轻人日常最高频的新手机、App 更新、游戏攻略、声优与新片上映话题。",
+  "audioPath": "audio/n4_07_jvnv_tech_hobbies.m4a",
+  "audioBytes": 257065,
+  "durationMs": 35419,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8189,
+      "ja": "お正月にもらったお年玉で新しいスマホを買っちゃった！もう写真撮るのが楽しくて楽しくて！",
+      "rubyHtml": "お<ruby>正月<rt>しょうがつ</rt></ruby>にもらったお<ruby>年玉<rt>としだま</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しいスマホを<ruby>買<rt>か</rt></ruby>っちゃった！もう<ruby>写真<rt>しゃしん</rt></ruby><ruby>撮<rt>と</rt></ruby>るのが<ruby>楽<rt>たの</rt></ruby>しくて<ruby>楽<rt>たの</rt></ruby>しくて！",
+      "translation": "用过年收到的压岁钱买了新手机！现在拍照拍得开心得停不下来！"
+    },
+    {
+      "index": 1,
+      "startMs": 8639,
+      "endMs": 11510,
+      "ja": "あの新しいスマホはまだ入手できないんですか？！",
+      "rubyHtml": "あの<ruby>新<rt>あたら</rt></ruby>しいスマホはまだ<ruby>入手<rt>にゅうしゅ</rt></ruby>できないんですか？！",
+      "translation": "那款新手机现在还买不到吗？！"
+    },
+    {
+      "index": 2,
+      "startMs": 11960,
+      "endMs": 17998,
+      "ja": "このアプリの更新速度が早い！たった数日で新しい機能が追加されるとは。",
+      "rubyHtml": "このアプリの<ruby>更新<rt>こうしん</rt></ruby><ruby>速度<rt>そくど</rt></ruby>が<ruby>早<rt>はや</rt></ruby>い！たった<ruby>数日<rt>すうじつ</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>機能<rt>きのう</rt></ruby>が<ruby>追加<rt>ついか</rt></ruby>されるとは。",
+      "translation": "这款应用的更新速度真快！短短几天就加上了新功能。"
+    },
+    {
+      "index": 3,
+      "startMs": 18447,
+      "endMs": 21915,
+      "ja": "あのゲームの攻略法を知っているんですか？すごい！",
+      "rubyHtml": "あのゲームの<ruby>攻略法<rt>こうりゃくほう</rt></ruby>を<ruby>知<rt>し</rt></ruby>っているんですか？すごい！",
+      "translation": "你知道那个游戏的攻略方法吗？太厉害了！"
+    },
+    {
+      "index": 4,
+      "startMs": 22365,
+      "endMs": 27081,
+      "ja": "そのアニメの主人公の声優さんはこの人なんですか？！知らなかった！",
+      "rubyHtml": "そのアニメの<ruby>主人公<rt>しゅじんこう</rt></ruby>の<ruby>声優<rt>せいゆう</rt></ruby>さんはこの<ruby>人<rt>ひと</rt></ruby>なんですか？！<ruby>知<rt>し</rt></ruby>らなかった！",
+      "translation": "那部动漫主角的声优原来是这位啊？！我完全不知道！"
+    },
+    {
+      "index": 5,
+      "startMs": 27531,
+      "endMs": 35419,
+      "ja": "この映画は豪華キャストが出演していて、もうすぐ公開されるんだ。私は今から楽しみにしているよ！",
+      "rubyHtml": "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>豪華<rt>ごうか</rt></ruby>キャストが<ruby>出演<rt>しゅつえん</rt></ruby>していて、もうすぐ<ruby>公開<rt>こうかい</rt></ruby>されるんだ。<ruby>私<rt>わたし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>から<ruby>楽<rt>たの</rt></ruby>しみにしているよ！",
+      "translation": "这部电影演员阵容超豪华，马上就要上映了。我现在就已经满怀期待了！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "お年玉",
+      "reading": "おとしだま",
+      "meaning": "压岁钱",
+      "level": "N3"
+    },
+    {
+      "word": "入手",
+      "reading": "にゅうしゅ",
+      "meaning": "入手，获得",
+      "level": "N2"
+    },
+    {
+      "word": "攻略法",
+      "reading": "こうりゃくほう",
+      "meaning": "攻略方法",
+      "level": "N2"
+    },
+    {
+      "word": "声優",
+      "reading": "せいゆう",
+      "meaning": "配音演员，声优",
+      "level": "N3"
+    },
+    {
+      "word": "公開",
+      "reading": "こうかい",
+      "meaning": "上映，公开",
+      "level": "N3"
+    }
+  ]
+}

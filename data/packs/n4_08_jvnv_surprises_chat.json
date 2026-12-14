@@ -1,0 +1,109 @@
+{
+  "id": "n4_08_jvnv_surprises_chat",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/M2/F1/M1",
+  "category": "现代口语",
+  "tags": [
+    "意外感叹",
+    "自然语调",
+    "JVNV"
+  ],
+  "date": "真人原声",
+  "titleJa": "えっ、本当に？意外な出来事",
+  "titleTranslated": "N4 聊天中的意外与感叹（第 8 课）",
+  "summary": "集中训练「〜とは思わなかった」「まさか〜なんて」「売り切れてしまったの？」等高辨识度真实惊讶语调。",
+  "audioPath": "audio/n4_08_jvnv_surprises_chat.m4a",
+  "audioBytes": 210284,
+  "durationMs": 29000,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 3003,
+      "ja": "あのきっかけで結婚するとは思わなかった！",
+      "rubyHtml": "あのきっかけで<ruby>結婚<rt>けっこん</rt></ruby>するとは<ruby>思<rt>おも</rt></ruby>わなかった！",
+      "translation": "真没想到会因为那个契机而结婚！"
+    },
+    {
+      "index": 1,
+      "startMs": 3453,
+      "endMs": 6274,
+      "ja": "突然の来客が知らない男性で驚きました。",
+      "rubyHtml": "<ruby>突然<rt>とつぜん</rt></ruby>の<ruby>来客<rt>らいきゃく</rt></ruby>が<ruby>知<rt>し</rt></ruby>らない<ruby>男性<rt>だんせい</rt></ruby>で<ruby>驚<rt>おどろ</rt></ruby>きました。",
+      "translation": "突然到访的客人是一位不认识的男士，吓了我一跳。"
+    },
+    {
+      "index": 2,
+      "startMs": 6724,
+      "endMs": 11371,
+      "ja": "急に雷が鳴り響いて、めっちゃ驚かされた。",
+      "rubyHtml": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>り<ruby>響<rt>ひび</rt></ruby>いて、めっちゃ<ruby>驚<rt>おどろ</rt></ruby>かされた。",
+      "translation": "突然雷声轰鸣，把我狠狠吓了一跳。"
+    },
+    {
+      "index": 3,
+      "startMs": 11821,
+      "endMs": 15876,
+      "ja": "あのクイズ番組で優勝したのは彼だったの？ビックリ！",
+      "rubyHtml": "あのクイズ<ruby>番組<rt>ばんぐみ</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>したのは<ruby>彼<rt>かれ</rt></ruby>だったの？ビックリ！",
+      "translation": "在那个竞猜节目里夺冠的居然是他？太意外了！"
+    },
+    {
+      "index": 4,
+      "startMs": 16326,
+      "endMs": 22490,
+      "ja": "もうチケットが売り切れてしまったの？あのアーティストのコンサートは本当に人気があるんだね。",
+      "rubyHtml": "もうチケットが<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまったの？あのアーティストのコンサートは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>があるんだね。",
+      "translation": "门票已经卖光了吗？那位艺人的演唱会真是太有人气了啊。"
+    },
+    {
+      "index": 5,
+      "startMs": 22940,
+      "endMs": 29000,
+      "ja": "彼女はイギリス人だったの？まさか、こんなに日本語が上手なイギリス人に出会うなんて！",
+      "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>はイギリス<ruby>人<rt>じん</rt></ruby>だったの？まさか、こんなに<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>なイギリス<ruby>人<rt>じん</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>うなんて！",
+      "translation": "她原来是英国人吗？真没想到会遇到日语说得这么好的英国人！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "きっかけ",
+      "reading": "きっかけ",
+      "meaning": "契机，契因",
+      "level": "N3"
+    },
+    {
+      "word": "来客",
+      "reading": "らいきゃく",
+      "meaning": "来客，访客",
+      "level": "N2"
+    },
+    {
+      "word": "雷",
+      "reading": "かみなり",
+      "meaning": "雷，打雷",
+      "level": "N4"
+    },
+    {
+      "word": "売り切れる",
+      "reading": "うりきれる",
+      "meaning": "售罄，卖光",
+      "level": "N3"
+    },
+    {
+      "word": "まさか",
+      "reading": "まさか",
+      "meaning": "怎么可能，没想到",
+      "level": "N3"
+    }
+  ]
+}

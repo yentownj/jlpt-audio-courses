@@ -1,0 +1,430 @@
+[
+  {
+    "id": "n5_01_tatoeba_phrases",
+    "level": "N5",
+    "track": "basics",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语者 · fal",
+    "category": "真人极短句",
+    "tags": ["入门热身", "问候请求", "Tatoeba"],
+    "titleJa": "ネイティブの基本フレーズ8選",
+    "titleTranslated": "N5 真人高频日常短句（第 1 课）",
+    "summary": "母语者真实发音的 8 句高频极短句，训练语尾升调疑问、日常问候与简短请求。",
+    "vocab": [
+      {"word": "彼女", "reading": "かのじょ", "meaning": "她；女朋友", "level": "N5"},
+      {"word": "先生", "reading": "せんせい", "meaning": "老师", "level": "N5"},
+      {"word": "お疲れ様", "reading": "おつかれさま", "meaning": "辛苦了", "level": "N4"},
+      {"word": "十分", "reading": "じゅうぶん", "meaning": "足够，充分", "level": "N4"}
+    ],
+    "items": [
+      ["tatoeba_1283521", "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>です。", "她是一位老师。"],
+      ["tatoeba_1283522", "<ruby>行<rt>い</rt></ruby>くの？", "你要去吗？"],
+      ["tatoeba_1283526", "<ruby>何<rt>なに</rt></ruby>を<ruby>食<rt>た</rt></ruby>べた？", "你吃了什么？"],
+      ["tatoeba_1283528", "<ruby>電話<rt>でんわ</rt></ruby>して。", "给我打个电话。"],
+      ["tatoeba_1283533", "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>。", "辛苦了。"],
+      ["tatoeba_1283538", "<ruby>十分<rt>じゅうぶん</rt></ruby>です。", "已经足够了。"],
+      ["tatoeba_1283541", "それじゃ。", "那就这样吧（再见）。"],
+      ["tatoeba_1283547", "お<ruby>金<rt>かね</rt></ruby>はどこ？", "钱在哪里？"]
+    ]
+  },
+  {
+    "id": "n5_02_tatoeba_reactions",
+    "level": "N5",
+    "track": "basics",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语者 · fal",
+    "category": "真人极短句",
+    "tags": ["语气语调", "简短回应", "Tatoeba"],
+    "titleJa": "短い返事と気持ちの表現",
+    "titleTranslated": "N5 简短反问与情绪回应（第 2 课）",
+    "summary": "对比「行くの？／行くのか。／行くか？」等真实语气差别，掌握日本母语者的短句抑扬。",
+    "vocab": [
+      {"word": "怖い", "reading": "こわい", "meaning": "害怕的，可怕的", "level": "N5"},
+      {"word": "お互い", "reading": "おたがい", "meaning": "互相，彼此", "level": "N3"},
+      {"word": "正しい", "reading": "ただしい", "meaning": "正确的", "level": "N4"},
+      {"word": "翻訳", "reading": "ほんやく", "meaning": "翻译", "level": "N4"}
+    ],
+    "items": [
+      ["tatoeba_1283525", "なんだこれ？", "这是什么呀？"],
+      ["tatoeba_1283529", "<ruby>先生<rt>せんせい</rt></ruby>です。", "是老师。"],
+      ["tatoeba_1283531", "<ruby>行<rt>い</rt></ruby>くのか。", "原来要去啊。"],
+      ["tatoeba_1283532", "<ruby>行<rt>い</rt></ruby>くか？", "要走吗？"],
+      ["tatoeba_1283523", "<ruby>怖<rt>こわ</rt></ruby>かった。", "好吓人啊。"],
+      ["tatoeba_1283540", "お<ruby>互<rt>たが</rt></ruby>いに。", "彼此彼此。"],
+      ["tatoeba_1283542", "<ruby>正<rt>ただ</rt></ruby>しく。", "正确地。"],
+      ["tatoeba_1283546", "<ruby>翻訳<rt>ほんやく</rt></ruby>された!", "被翻译了！"]
+    ]
+  },
+  {
+    "id": "n5_03_jvnv_daily_short",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["日常惊喜", "夸赞感叹", "JVNV"],
+    "titleJa": "びっくり＆ほめる日常フレーズ",
+    "titleTranslated": "N5 日常惊喜与夸赞表达（第 3 课）",
+    "summary": "专业日本声优棚录短句，练习「〜んですか？」「〜すぎて」「すごいですね」等地道口语反应。",
+    "vocab": [
+      {"word": "有名", "reading": "ゆうめい", "meaning": "有名的", "level": "N5"},
+      {"word": "可愛い", "reading": "かわいい", "meaning": "可爱的", "level": "N5"},
+      {"word": "登頂", "reading": "とうちょう", "meaning": "登顶", "level": "N2"},
+      {"word": "安すぎる", "reading": "やすすぎる", "meaning": "太便宜了", "level": "N4"}
+    ],
+    "items": [
+      ["surprise_regular_74", "あの<ruby>有名<rt>ゆうめい</rt></ruby>なテニスコーチが<ruby>来<rt>き</rt></ruby>てる！", "那位很有名的网球教练来了！"],
+      ["surprise_regular_94", "そのペット、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>小<rt>ちい</rt></ruby>さくて<ruby>可愛<rt>かわい</rt></ruby>いですね！", "那只宠物真的又小又可爱呢！"],
+      ["surprise_regular_84", "エベレストの<ruby>登頂<rt>とうちょう</rt></ruby>に<ruby>成功<rt>せいこう</rt></ruby>したんですか？<ruby>凄<rt>すご</rt></ruby>いですね！", "成功登顶珠穆朗玛峰了吗？太厉害了！"],
+      ["surprise_regular_55", "あの<ruby>蜘蛛<rt>くも</rt></ruby>、<ruby>大<rt>おお</rt></ruby>きすぎてびっくりしました。", "那只蜘蛛太大了，吓了我一跳。"],
+      ["surprise_regular_68", "<ruby>彼女<rt>かのじょ</rt></ruby>が<ruby>全米<rt>ぜんべい</rt></ruby>チャンピオンになったんですか？すごい！", "她拿到了全美冠军吗？太强了！"],
+      ["surprise_regular_22", "この<ruby>本<rt>ほん</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>に６００<ruby>円<rt>えん</rt></ruby>で<ruby>買<rt>か</rt></ruby>えるんですか？<ruby>安<rt>やす</rt></ruby>すぎますね！", "这本书真的六百日元就能买到吗？太便宜了吧！"]
+    ]
+  },
+  {
+    "id": "n5_04_jvnv_food_home",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["美食居家", "开心日常", "JVNV"],
+    "titleJa": "おいしい食事と心地よい暮らし",
+    "titleTranslated": "N5 美食与居家小确幸（第 4 课）",
+    "summary": "贴近日本日常生活的用餐、整理房间与散步聊天气短句，轻松跟读地道轻松口吻。",
+    "vocab": [
+      {"word": "食事", "reading": "しょくじ", "meaning": "吃饭，用餐", "level": "N4"},
+      {"word": "片付け", "reading": "かたづけ", "meaning": "整理，收拾", "level": "N4"},
+      {"word": "晩御飯", "reading": "ばんごはん", "meaning": "晚饭", "level": "N5"},
+      {"word": "毛布", "reading": "もうふ", "meaning": "毛毯", "level": "N3"},
+      {"word": "涼しい", "reading": "すずしい", "meaning": "凉爽的", "level": "N5"}
+    ],
+    "items": [
+      ["happy_regular_05", "<ruby>今日<rt>きょう</rt></ruby>は<ruby>手頃<rt>てごろ</rt></ruby>な<ruby>価格<rt>かかく</rt></ruby>で<ruby>美味<rt>おい</rt></ruby>しい<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しめたんだ！", "今天用实惠的价格享受到了一顿美味的餐点！"],
+      ["happy_regular_68", "<ruby>部屋<rt>へや</rt></ruby>の<ruby>片付<rt>かたづ</rt></ruby>けが<ruby>終<rt>お</rt></ruby>わった！これで<ruby>気持<rt>きも</rt></ruby>ちがすっきりした。", "房间收拾完了！这下心情清爽多了。"],
+      ["happy_regular_45", "<ruby>今日<rt>きょう</rt></ruby>のディナーはとっても<ruby>美味<rt>おい</rt></ruby>しかった！お<ruby>腹<rt>なか</rt></ruby>いっぱいで<ruby>満足<rt>まんぞく</rt></ruby>だよ！", "今天的晚餐太好吃了！吃得饱饱的，真满足！"],
+      ["happy_regular_72", "<ruby>今夜<rt>こんや</rt></ruby>の<ruby>晩御飯<rt>ばんごはん</rt></ruby>は<ruby>豪勢<rt>ごうせい</rt></ruby>に<ruby>牛<rt>ぎゅう</rt></ruby>ステーキを<ruby>食<rt>た</rt></ruby>べたんだ！<ruby>贅沢<rt>ぜいたく</rt></ruby>すぎる！", "今晚的晚饭奢侈地吃了牛排！太享受了！"],
+      ["happy_regular_86", "この<ruby>毛布<rt>もうふ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にぬくもりがあって、<ruby>寒<rt>さむ</rt></ruby>い<ruby>夜<rt>よる</rt></ruby>でも<ruby>心地<rt>ここち</rt></ruby>よく<ruby>眠<rt>ねむ</rt></ruby>れる！", "这条毛毯真的很暖和，就算在寒冷的夜晚也能睡得很舒服！"],
+      ["happy_regular_48", "<ruby>今日<rt>きょう</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>、ちょうどいい<ruby>感<rt>かん</rt></ruby>じだね！<ruby>風<rt>かぜ</rt></ruby>も<ruby>涼<rt>すず</rt></ruby>しくて<ruby>最高<rt>さいこう</rt></ruby>！<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>散歩<rt>さんぽ</rt></ruby>しよう。", "今天的天气刚刚好呢！风也很凉爽，太棒了！一起去散步吧。"]
+    ]
+  },
+  {
+    "id": "n5_05_jvnv_friends_fun",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["朋友聊天", "兴趣周末", "JVNV"],
+    "titleJa": "友達との会話と週末の楽しみ",
+    "titleTranslated": "N5 朋友、兴趣与周末约定（第 5 课）",
+    "summary": "围绕演唱会、比赛与周末旅行的真实口语短句，感受母语者聊天中的传闻「〜んですって」与期待语气。",
+    "vocab": [
+      {"word": "優勝", "reading": "ゆうしょう", "meaning": "冠军，优胜", "level": "N3"},
+      {"word": "参加", "reading": "さんか", "meaning": "参加", "level": "N3"},
+      {"word": "上手い", "reading": "うまい", "meaning": "擅长，拿手", "level": "N4"},
+      {"word": "才能", "reading": "さいのう", "meaning": "才能，天赋", "level": "N3"},
+      {"word": "週末", "reading": "しゅうまつ", "meaning": "周末", "level": "N4"}
+    ],
+    "items": [
+      ["surprise_regular_42", "ディベート<ruby>大会<rt>たいかい</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>したんですか？", "你在辩论大赛上拿了冠军吗？"],
+      ["surprise_regular_26", "あの<ruby>有名人<rt>ゆうめいじん</rt></ruby>もこのイベントに<ruby>参加<rt>さんか</rt></ruby>するんですか？", "那位名人也会参加这场活动吗？"],
+      ["surprise_regular_23", "あの<ruby>二人<rt>ふたり</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>キャッチボールをしているんですって！", "听说他们俩每天都在玩传接球呢！"],
+      ["surprise_regular_32", "あの<ruby>子<rt>こ</rt></ruby>バッティングが<ruby>上手<rt>うま</rt></ruby>いんですか？<ruby>知<rt>し</rt></ruby>らなかった。", "那孩子击球很厉害吗？我都不知道。"],
+      ["happy_regular_84", "<ruby>今日<rt>きょう</rt></ruby>のコンサートは<ruby>最高<rt>さいこう</rt></ruby>だった！あの<ruby>歌手<rt>かしゅ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>才能<rt>さいのう</rt></ruby>があるね。", "今天的演唱会太棒了！那位歌手真的很有才华呢。"],
+      ["happy_regular_50", "<ruby>今度<rt>こんど</rt></ruby>の<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>するんだ！<ruby>楽<rt>たの</rt></ruby>しみすぎて<ruby>今<rt>いま</rt></ruby>からワクワクしてる！", "这个周末要和朋友一起去旅行！太期待了，现在就开始激动啦！"]
+    ]
+  },
+  {
+    "id": "n5_06_jvnv_everyday_oops",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["生活点滴", "情绪对比", "JVNV"],
+    "titleJa": "毎日のちょっとした出来事",
+    "titleTranslated": "N5 日常小插曲与生活喜怒（第 6 课）",
+    "summary": "结合睡过头、打翻茶杯的小懊恼，与发奖金、头疼痊愈的小开心，训练「〜てしまう／〜ちゃった」真实听感。",
+    "vocab": [
+      {"word": "寝坊", "reading": "ねぼう", "meaning": "睡懒觉，睡过头", "level": "N4"},
+      {"word": "遅刻", "reading": "ちこく", "meaning": "迟到", "level": "N4"},
+      {"word": "こぼす", "reading": "こぼす", "meaning": "洒出，弄翻", "level": "N3"},
+      {"word": "頭痛", "reading": "ずつう", "meaning": "头痛", "level": "N3"},
+      {"word": "編み物", "reading": "あみもの", "meaning": "编织，织毛衣", "level": "N3"}
+    ],
+    "items": [
+      ["sad_regular_43", "<ruby>今日<rt>きょう</rt></ruby>も<ruby>寝坊<rt>ねぼう</rt></ruby>してしまって、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>しちゃった。", "今天又睡过头了，上班迟到了。"],
+      ["sad_regular_07", "<ruby>大切<rt>たいせつ</rt></ruby>なお<ruby>茶<rt>ちゃ</rt></ruby>をこぼしてしまった。<ruby>母<rt>はは</rt></ruby>からもらったものだったのに。", "把珍贵的茶弄洒了。明明是妈妈送给我的。"],
+      ["happy_regular_87", "<ruby>私<rt>わたし</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>のテストで<ruby>学力<rt>がくりょく</rt></ruby>がアップしていることがわかったよ。", "我从今天的测验中发现自己的学业水平提升了。"],
+      ["happy_regular_83", "<ruby>今日<rt>きょう</rt></ruby>はボーナスが<ruby>出<rt>で</rt></ruby>たよ！これで<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くお<ruby>金<rt>かね</rt></ruby>が<ruby>貯<rt>た</rt></ruby>まるぞ！", "今天发奖金啦！这下就能攒够去旅行的钱了！"],
+      ["happy_regular_49", "ついに<ruby>頭痛<rt>ずつう</rt></ruby>が<ruby>治<rt>なお</rt></ruby>った！<ruby>普通<rt>ふつう</rt></ruby>に<ruby>生活<rt>せいかつ</rt></ruby>できるようになって、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>嬉<rt>うれ</rt></ruby>しい。", "头疼终于好了！能够恢复正常生活，真是太开心了。"],
+      ["surprise_regular_02", "<ruby>彼女<rt>かのじょ</rt></ruby>がこんなに<ruby>早<rt>はや</rt></ruby>く<ruby>編<rt>あ</rt></ruby>み<ruby>物<rt>もの</rt></ruby>ができるなんてビックリしました！", "她织毛衣竟然这么快，真是吓了我一跳！"]
+    ]
+  },
+  {
+    "id": "n4_01_jvnv_weekend_travel",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["旅行度假", "户外体验", "JVNV"],
+    "titleJa": "旅行・リゾート・アウトドア体験",
+    "titleTranslated": "N4 周末旅行与户外度假（第 1 课）",
+    "summary": "涵盖冲浪、露营、度假村与休年假出国旅游的生动口语，训练连贯叙事与轻快情绪表达。",
+    "vocab": [
+      {"word": "体験", "reading": "たいけん", "meaning": "体验", "level": "N3"},
+      {"word": "心地よい", "reading": "ここちよい", "meaning": "舒适的，惬意的", "level": "N2"},
+      {"word": "有休", "reading": "ゆうきゅう", "meaning": "带薪年假", "level": "N2"},
+      {"word": "たまらない", "reading": "たまらない", "meaning": "受不了；棒极了", "level": "N3"}
+    ],
+    "items": [
+      ["happy_regular_06", "<ruby>昨日<rt>きのう</rt></ruby>、サーフィンを<ruby>初<rt>はじ</rt></ruby>めて<ruby>体験<rt>たいけん</rt></ruby>してきたよ！<ruby>波<rt>なみ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る<ruby>感覚<rt>かんかく</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！", "昨天第一次体验了冲浪！乘风破浪的感觉太棒了！"],
+      ["happy_regular_15", "このリゾートホテルのプールは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>心地<rt>ここち</rt></ruby>よい。<ruby>水<rt>みず</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>もちょうどいいし、<ruby>景色<rt>けしき</rt></ruby>も<ruby>最高<rt>さいこう</rt></ruby>だよ。", "这家度假酒店的泳池真舒服。水温刚刚好，风景也绝佳。"],
+      ["happy_regular_82", "<ruby>今日<rt>きょう</rt></ruby>から<ruby>有休<rt>ゆうきゅう</rt></ruby>をとって、ハワイ<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くぞ！<ruby>泳<rt>およ</rt></ruby>いで、<ruby>日光浴<rt>にっこうよく</rt></ruby>して、<ruby>最高<rt>さいこう</rt></ruby>のリフレッシュをするんだ！", "从今天起休年假去夏威夷旅游啦！游泳、晒日光浴，好好放松一下！"],
+      ["happy_free_06", "<ruby>今日<rt>きょう</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>海<rt>うみ</rt></ruby>に<ruby>行<rt>い</rt></ruby>って、<ruby>泳<rt>およ</rt></ruby>いで、バーベキューして、とっても<ruby>愉<rt>たの</rt></ruby>しい<ruby>時間<rt>じかん</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしたよ！", "今天和朋友一起去了海边，游泳又烧烤，度过了非常愉快的时光！"],
+      ["surprise_regular_64", "アウトドア<ruby>派<rt>は</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にはたまらないキャンプ<ruby>場<rt>じょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけたんです！", "我找到了一个让户外爱好者欲罢不能的露营地！"],
+      ["surprise_regular_24", "<ruby>彼<rt>かれ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にジャマイカに<ruby>行<rt>い</rt></ruby>くんですか？<ruby>私<rt>わたし</rt></ruby>も<ruby>行<rt>い</rt></ruby>ってみたいです。", "他真的要去牙买加吗？我也好想去看看。"]
+    ]
+  },
+  {
+    "id": "n4_02_jvnv_food_shopping",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["美食探店", "购物返现", "JVNV"],
+    "titleJa": "グルメ・お買い物・料理の楽しみ",
+    "titleTranslated": "N4 美食探店与购物惊喜（第 2 课）",
+    "summary": "涵盖法式牛角包、手工披萨、超市返现、免费品酒与店铺翻新，积累高频消费与餐饮口语。",
+    "vocab": [
+      {"word": "手作り", "reading": "てづくり", "meaning": "手工制作", "level": "N3"},
+      {"word": "予想外", "reading": "よそうがい", "meaning": "意料之外", "level": "N3"},
+      {"word": "試飲", "reading": "しいん", "meaning": "试喝，品尝饮品", "level": "N2"},
+      {"word": "内装", "reading": "ないそう", "meaning": "室内装潢", "level": "N2"}
+    ],
+    "items": [
+      ["happy_free_09", "<ruby>今日<rt>きょう</rt></ruby>はフランス<ruby>料理<rt>りょうり</rt></ruby>のお<ruby>店<rt>みせ</rt></ruby>で、デュパンのクロワッサンを<ruby>食<rt>た</rt></ruby>べたよ！あんな<ruby>美味<rt>おい</rt></ruby>しいクロワッサンは<ruby>初<rt>はじ</rt></ruby>めてだった！", "今天在一家法国餐厅吃了牛角包！头一次吃到那么美味的牛角包！"],
+      ["happy_regular_14", "<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕飯<rt>ゆうはん</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>手作<rt>てづく</rt></ruby>りのピザとデザートがあって、お<ruby>腹<rt>なか</rt></ruby>も<ruby>心<rt>こころ</rt></ruby>も<ruby>満<rt>み</rt></ruby>たされた<ruby>感<rt>かん</rt></ruby>じがして<ruby>最高<rt>さいこう</rt></ruby>に<ruby>満足感<rt>まんぞくかん</rt></ruby>があるよ。", "今天的晚饭太棒了！有手工披萨和甜点，胃和心都被填满了，超有满足感。"],
+      ["happy_regular_29", "<ruby>今日<rt>きょう</rt></ruby>はスーパーで<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>したら、<ruby>予想外<rt>よそうがい</rt></ruby>にキャッシュバックがもらえたんだ！ラッキー！", "今天在超市买东西，没想到还拿到了现金返现！真走运！"],
+      ["surprise_regular_13", "このワインの<ruby>試飲<rt>しいん</rt></ruby>は<ruby>無料<rt>むりょう</rt></ruby>なの？こんなに<ruby>美味<rt>おい</rt></ruby>しいワインが<ruby>無料<rt>むりょう</rt></ruby>で<ruby>試飲<rt>しいん</rt></ruby>できるなんて<ruby>信<rt>しん</rt></ruby>じられない！", "这款红酒试饮是免费的吗？这么好喝的红酒居然能免费品尝，真不敢相信！"],
+      ["surprise_regular_27", "この<ruby>店<rt>みせ</rt></ruby>はリニューアルされたんですか？<ruby>内装<rt>ないそう</rt></ruby>が<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>違<rt>ちが</rt></ruby>いますね！", "这家店重新装修了吗？室内装潢完全不一样了呢！"],
+      ["happy_regular_74", "<ruby>私<rt>わたし</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>のレパートリーが<ruby>増<rt>ふ</rt></ruby>えたよ！<ruby>新<rt>あたら</rt></ruby>しいレシピを<ruby>試<rt>ため</rt></ruby>してみたら、<ruby>美味<rt>おい</rt></ruby>しくできたんだ。", "我的拿手菜谱又增加了！试着做了新食谱，做得很美味。"]
+    ]
+  },
+  {
+    "id": "n4_03_jvnv_friends_party",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["朋友聚会", "暖心感谢", "JVNV"],
+    "titleJa": "友達・家族との温かいひととき",
+    "titleTranslated": "N4 朋友聚会与暖心时刻（第 3 课）",
+    "summary": "练习久别重逢、朋友帮忙、挑选生日礼物与家庭聚餐的温暖日常会话，掌握「〜てもらって」「〜てくれて」。",
+    "vocab": [
+      {"word": "盛り上がる", "reading": "もりあがる", "meaning": "气氛热烈，聊得起劲", "level": "N3"},
+      {"word": "感謝", "reading": "かんしゃ", "meaning": "感谢", "level": "N3"},
+      {"word": "大盛況", "reading": "だいせいきょう", "meaning": "盛况空前，非常热闹", "level": "N2"},
+      {"word": "ぴったり", "reading": "ぴったり", "meaning": "正合适，恰如其分", "level": "N3"}
+    ],
+    "items": [
+      ["happy_regular_08", "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>った<ruby>友人<rt>ゆうじん</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>会話<rt>かいわ</rt></ruby>も<ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>がって、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>楽<rt>たの</rt></ruby>しかった！", "和久违的朋友一起度过的时光太棒了！聊得特别投机，真的好开心！"],
+      ["happy_regular_17", "<ruby>今日<rt>きょう</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>にたくさん<ruby>手伝<rt>てつだ</rt></ruby>ってもらって、とっても<ruby>感謝<rt>かんしゃ</rt></ruby>してるんだ。<ruby>本当<rt>ほんとう</rt></ruby>にありがたい！", "今天朋友们帮了我好多忙，心里特别感激。真是太感谢了！"],
+      ["happy_regular_28", "<ruby>昨日<rt>きのう</rt></ruby>のイベント、<ruby>大盛況<rt>だいせいきょう</rt></ruby>だったよ！たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>き</rt></ruby>てくれて、すごく<ruby>嬉<rt>うれ</rt></ruby>しかった！", "昨天的活动办得超级热闹！来了好多人，我特别开心！"],
+      ["happy_regular_30", "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>プレゼント、ぴったりのものを<ruby>見<rt>み</rt></ruby>つけたんだ！<ruby>喜<rt>よろこ</rt></ruby>んでもらえるといいな。", "我找到了特别适合她的生日礼物！希望她会喜欢。"],
+      ["happy_regular_35", "<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>が<ruby>良<rt>よ</rt></ruby>くて、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>楽<rt>たの</rt></ruby>しく<ruby>過<rt>す</rt></ruby>ごせた！<ruby>本当<rt>ほんとう</rt></ruby>にいい<ruby>気持<rt>きも</rt></ruby>ちだよね！また<ruby>来週<rt>らいしゅう</rt></ruby>も<ruby>会<rt>あ</rt></ruby>おう！", "今天天气很好，和朋友玩得很开心！心情真舒畅啊！下周再聚吧！"],
+      ["happy_regular_56", "<ruby>今日<rt>きょう</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>日<rt>ひ</rt></ruby>だね。<ruby>家族<rt>かぞく</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>過<rt>す</rt></ruby>ごして、<ruby>美味<rt>おい</rt></ruby>しい<ruby>料理<rt>りょうり</rt></ruby>を<ruby>食<rt>た</rt></ruby>べて、<ruby>笑<rt>わら</rt></ruby>い<ruby>合<rt>あ</rt></ruby>って、こんなに<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>瞬間<rt>しゅんかん</rt></ruby>はないよ。", "今天真是幸福的一天呢。和家人待在一起，吃着美味的饭菜，有说有笑，没有比这更幸福的瞬间了。"]
+    ]
+  },
+  {
+    "id": "n4_04_jvnv_campus_study",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["校园学习", "考试合格", "JVNV"],
+    "titleJa": "勉強・合格・学校生活の喜び",
+    "titleTranslated": "N4 校园学习与考试通关（第 4 课）",
+    "summary": "围绕大学录取通知、资格考试合格、运动会接力与学习充实感，是备考党极易共鸣的跟读素材。",
+    "vocab": [
+      {"word": "合格通知", "reading": "ごうかくつうち", "meaning": "录取通知，合格通知", "level": "N3"},
+      {"word": "資格試験", "reading": "しかくしけん", "meaning": "资格考试", "level": "N3"},
+      {"word": "報われる", "reading": "むくわれる", "meaning": "得到回报", "level": "N2"},
+      {"word": "充実感", "reading": "じゅうじつかん", "meaning": "充实感", "level": "N2"},
+      {"word": "優秀", "reading": "ゆうしゅう", "meaning": "优秀", "level": "N3"}
+    ],
+    "items": [
+      ["happy_regular_16", "<ruby>今<rt>いま</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>の<ruby>合格通知<rt>ごうかくつうち</rt></ruby>をもらったんだ！<ruby>歓喜<rt>かんき</rt></ruby>のあまり<ruby>飛<rt>と</rt></ruby>び<ruby>跳<rt>は</rt></ruby>ねたくなるぐらいうれしい！", "我刚刚收到了大学录取通知书！高兴得简直想跳起来！"],
+      ["happy_regular_21", "<ruby>私<rt>わたし</rt></ruby>はついに<ruby>英語<rt>えいご</rt></ruby>の<ruby>資格試験<rt>しかくしけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>して、<ruby>認定<rt>にんてい</rt></ruby>されたよ！これで<ruby>英語<rt>えいご</rt></ruby>がもっと<ruby>話<rt>はな</rt></ruby>せるようになるぞ。", "我终于通过了英语资格考试并拿到了认证！这下英语能说得更流利了。"],
+      ["happy_regular_34", "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、ついに<ruby>大学<rt>だいがく</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>したんだ！<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>頑張<rt>がんば</rt></ruby>りが<ruby>報<rt>むく</rt></ruby>われて、とても<ruby>嬉<rt>うれ</rt></ruby>しいよ！", "她拼命学习，终于考上了大学！她的努力得到了回报，真替她高兴！"],
+      ["happy_regular_81", "<ruby>今日<rt>きょう</rt></ruby>は<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、とても<ruby>充実感<rt>じゅうじつかん</rt></ruby>がある！<ruby>自分<rt>じぶん</rt></ruby>を<ruby>褒<rt>ほ</rt></ruby>めてあげたい。", "今天学了一整天，特别有充实感！真想夸夸自己。"],
+      ["happy_regular_23", "<ruby>今日<rt>きょう</rt></ruby>の<ruby>運動会<rt>うんどうかい</rt></ruby>は<ruby>楽<rt>たの</rt></ruby>しかったね！<ruby>特<rt>とく</rt></ruby>にリレーの<ruby>時<rt>とき</rt></ruby>はみんなが<ruby>協力<rt>きょうりょく</rt></ruby>して<ruby>走<rt>はし</rt></ruby>ってくれたから、<ruby>最高<rt>さいこう</rt></ruby>の<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>になったよ。", "今天的运动会好开心啊！尤其是接力赛时大家齐心协力一起跑，成了最棒的回忆。"],
+      ["surprise_regular_49", "あの<ruby>高校生<rt>こうこうせい</rt></ruby>があんなに<ruby>優秀<rt>ゆうしゅう</rt></ruby>なんですか？すごいですね！", "那个高中生竟然这么优秀吗？太厉害了！"]
+    ]
+  },
+  {
+    "id": "n4_05_jvnv_workplace_wins",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["职场日常", "团队协作", "JVNV"],
+    "titleJa": "職場での良い出会いとチームの成功",
+    "titleTranslated": "N4 职场好评与团队协作（第 5 课）",
+    "summary": "涵盖新同事相处、演讲反馈、入职首日与客户致谢等日本职场正向沟通场景。",
+    "vocab": [
+      {"word": "同僚", "reading": "どうりょう", "meaning": "同事", "level": "N3"},
+      {"word": "誠実", "reading": "せいじつ", "meaning": "诚实，真诚", "level": "N2"},
+      {"word": "なじむ", "reading": "なじむ", "meaning": "融入，习惯", "level": "N2"},
+      {"word": "役に立つ", "reading": "やくにたつ", "meaning": "有用，帮上忙", "level": "N4"}
+    ],
+    "items": [
+      ["happy_regular_44", "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にフレンドリーで、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>仕事<rt>しごと</rt></ruby>するのが<ruby>楽<rt>たの</rt></ruby>しいんだ！", "那位新同事真的特别友好，一起工作很开心！"],
+      ["happy_regular_46", "<ruby>今日<rt>きょう</rt></ruby>のプレゼンテーションはとても<ruby>素晴<rt>すば</rt></ruby>らしかった！ナイスな<ruby>仕事<rt>しごと</rt></ruby>だったね。", "今天的演示汇报非常精彩！干得漂亮。"],
+      ["happy_regular_62", "<ruby>私<rt>わたし</rt></ruby>が<ruby>今日<rt>きょう</rt></ruby><ruby>会<rt>あ</rt></ruby>った<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は、とても<ruby>誠実<rt>せいじつ</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>でした。こんなに<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>人<rt>ひと</rt></ruby>と<ruby>出会<rt>であ</rt></ruby>えたことに<ruby>感謝<rt>かんしゃ</rt></ruby>します。", "我今天见到的新同事是一位非常真诚的人。很感激能遇到这么优秀的人。"],
+      ["happy_regular_77", "<ruby>新<rt>あたら</rt></ruby>しい<ruby>職場<rt>しょくば</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めての<ruby>日<rt>ひ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>緊張<rt>きんちょう</rt></ruby>したけど、<ruby>周<rt>まわ</rt></ruby>りの<ruby>人<rt>ひと</rt></ruby>たちがとても<ruby>優<rt>やさ</rt></ruby>しくて、すぐになじめたんだ！", "在新职场的第一天有点紧张，但周围的人都很友善，我很快就融入进去了！"],
+      ["happy_regular_80", "<ruby>彼女<rt>かのじょ</rt></ruby>のリーダーシップがあってこのプロジェクトが<ruby>成功<rt>せいこう</rt></ruby>したんだ！<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>素晴<rt>すば</rt></ruby>らしい！", "多亏了她的领导力，这个项目才取得了成功！我们的团队真棒！"],
+      ["happy_regular_40", "お<ruby>客様<rt>きゃくさま</rt></ruby>からとても<ruby>感謝<rt>かんしゃ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>をもらったよ！<ruby>私<rt>わたし</rt></ruby>たちのサービスがお<ruby>客様<rt>きゃくさま</rt></ruby>にとって<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>っていると<ruby>知<rt>し</rt></ruby>って、とっても<ruby>嬉<rt>うれ</rt></ruby>しい！", "收到了客户非常诚挚的感谢！得知我们的服务帮到了客户，真是太开心了！"]
+    ]
+  },
+  {
+    "id": "n4_06_jvnv_sports_fitness",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["运动健身", "体育赛事", "JVNV"],
+    "titleJa": "スポーツと筋トレの毎日",
+    "titleTranslated": "N4 运动健身与热血赛事（第 6 课）",
+    "summary": "晨跑、力量训练肌肉酸痛、马拉松夺冠与精彩射门，体会饱满活力的语速与重音。",
+    "vocab": [
+      {"word": "活力", "reading": "かつりょく", "meaning": "活力，精力", "level": "N2"},
+      {"word": "筋肉痛", "reading": "きんにくつう", "meaning": "肌肉酸痛", "level": "N3"},
+      {"word": "全力", "reading": "ぜんりょく", "meaning": "全力", "level": "N3"},
+      {"word": "尋常", "reading": "じんじょう", "meaning": "寻常，普通", "level": "N1"}
+    ],
+    "items": [
+      ["happy_regular_71", "<ruby>最近<rt>さいきん</rt></ruby>、ジョギングを<ruby>始<rt>はじ</rt></ruby>めてから<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>活力<rt>かつりょく</rt></ruby>が<ruby>湧<rt>わ</rt></ruby>いている！もっと<ruby>早<rt>はや</rt></ruby>くから<ruby>始<rt>はじ</rt></ruby>めればよかった！", "最近开始慢跑后，每天的生活都充满了活力！真该早点开始的！"],
+      ["happy_regular_89", "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>筋力<rt>きんりょく</rt></ruby>トレーニングを<ruby>始<rt>はじ</rt></ruby>めたんだけど、もう<ruby>今日<rt>きょう</rt></ruby>は<ruby>筋肉痛<rt>きんにくつう</rt></ruby>！これからも<ruby>頑張<rt>がんば</rt></ruby>って<ruby>鍛<rt>きた</rt></ruby>えるぞ！", "昨天刚开始练力量训练，今天就肌肉酸痛了！以后也要继续努力锻炼！"],
+      ["happy_regular_78", "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>先制<rt>せんせい</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めたよ！<ruby>私<rt>わたし</rt></ruby>たちは<ruby>勝<rt>か</rt></ruby>つことができるはずだ！", "我们队率先破门得分啦！我们一定能赢！"],
+      ["happy_regular_79", "<ruby>今日<rt>きょう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>全力<rt>ぜんりょく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し<ruby>切<rt>き</rt></ruby>って、1<ruby>位<rt>い</rt></ruby>になったんだ！", "在今天的马拉松比赛中，我拼尽全力拿了第一名！"],
+      ["surprise_regular_48", "あの<ruby>選手<rt>せんしゅ</rt></ruby>のシュートはすごい<ruby>角度<rt>かくど</rt></ruby>から<ruby>入<rt>はい</rt></ruby>った！", "那名球员的射门从不可思议的角度踢进去了！"],
+      ["surprise_regular_01", "<ruby>彼<rt>かれ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>速<rt>はや</rt></ruby>い！ダッシュの<ruby>速<rt>はや</rt></ruby>さは<ruby>尋常<rt>じんじょう</rt></ruby>じゃない！", "他真的太快了！冲刺速度简直非同寻常！"]
+    ]
+  },
+  {
+    "id": "n4_07_jvnv_tech_hobbies",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["数码科技", "动漫影视", "JVNV"],
+    "titleJa": "スマホ・ゲーム・アニメの話題",
+    "titleTranslated": "N4 数码、游戏与动漫影视（第 7 课）",
+    "summary": "日本年轻人日常最高频的新手机、App 更新、游戏攻略、声优与新片上映话题。",
+    "vocab": [
+      {"word": "お年玉", "reading": "おとしだま", "meaning": "压岁钱", "level": "N3"},
+      {"word": "入手", "reading": "にゅうしゅ", "meaning": "入手，获得", "level": "N2"},
+      {"word": "攻略法", "reading": "こうりゃくほう", "meaning": "攻略方法", "level": "N2"},
+      {"word": "声優", "reading": "せいゆう", "meaning": "配音演员，声优", "level": "N3"},
+      {"word": "公開", "reading": "こうかい", "meaning": "上映，公开", "level": "N3"}
+    ],
+    "items": [
+      ["happy_regular_12", "お<ruby>正月<rt>しょうがつ</rt></ruby>にもらったお<ruby>年玉<rt>としだま</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しいスマホを<ruby>買<rt>か</rt></ruby>っちゃった！もう<ruby>写真<rt>しゃしん</rt></ruby><ruby>撮<rt>と</rt></ruby>るのが<ruby>楽<rt>たの</rt></ruby>しくて<ruby>楽<rt>たの</rt></ruby>しくて！", "用过年收到的压岁钱买了新手机！现在拍照拍得开心得停不下来！"],
+      ["surprise_regular_17", "あの<ruby>新<rt>あたら</rt></ruby>しいスマホはまだ<ruby>入手<rt>にゅうしゅ</rt></ruby>できないんですか？！", "那款新手机现在还买不到吗？！"],
+      ["surprise_regular_20", "このアプリの<ruby>更新<rt>こうしん</rt></ruby><ruby>速度<rt>そくど</rt></ruby>が<ruby>早<rt>はや</rt></ruby>い！たった<ruby>数日<rt>すうじつ</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>機能<rt>きのう</rt></ruby>が<ruby>追加<rt>ついか</rt></ruby>されるとは。", "这款应用的更新速度真快！短短几天就加上了新功能。"],
+      ["surprise_regular_51", "あのゲームの<ruby>攻略法<rt>こうりゃくほう</rt></ruby>を<ruby>知<rt>し</rt></ruby>っているんですか？すごい！", "你知道那个游戏的攻略方法吗？太厉害了！"],
+      ["surprise_regular_70", "そのアニメの<ruby>主人公<rt>しゅじんこう</rt></ruby>の<ruby>声優<rt>せいゆう</rt></ruby>さんはこの<ruby>人<rt>ひと</rt></ruby>なんですか？！<ruby>知<rt>し</rt></ruby>らなかった！", "那部动漫主角的声优原来是这位啊？！我完全不知道！"],
+      ["happy_free_04", "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>豪華<rt>ごうか</rt></ruby>キャストが<ruby>出演<rt>しゅつえん</rt></ruby>していて、もうすぐ<ruby>公開<rt>こうかい</rt></ruby>されるんだ。<ruby>私<rt>わたし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>から<ruby>楽<rt>たの</rt></ruby>しみにしているよ！", "这部电影演员阵容超豪华，马上就要上映了。我现在就已经满怀期待了！"]
+    ]
+  },
+  {
+    "id": "n4_08_jvnv_surprises_chat",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["意外感叹", "自然语调", "JVNV"],
+    "titleJa": "えっ、本当に？意外な出来事",
+    "titleTranslated": "N4 聊天中的意外与感叹（第 8 课）",
+    "summary": "集中训练「〜とは思わなかった」「まさか〜なんて」「売り切れてしまったの？」等高辨识度真实惊讶语调。",
+    "vocab": [
+      {"word": "きっかけ", "reading": "きっかけ", "meaning": "契机，契因", "level": "N3"},
+      {"word": "来客", "reading": "らいきゃく", "meaning": "来客，访客", "level": "N2"},
+      {"word": "雷", "reading": "かみなり", "meaning": "雷，打雷", "level": "N4"},
+      {"word": "売り切れる", "reading": "うりきれる", "meaning": "售罄，卖光", "level": "N3"},
+      {"word": "まさか", "reading": "まさか", "meaning": "怎么可能，没想到", "level": "N3"}
+    ],
+    "items": [
+      ["surprise_regular_18", "あのきっかけで<ruby>結婚<rt>けっこん</rt></ruby>するとは<ruby>思<rt>おも</rt></ruby>わなかった！", "真没想到会因为那个契机而结婚！"],
+      ["surprise_regular_56", "<ruby>突然<rt>とつぜん</rt></ruby>の<ruby>来客<rt>らいきゃく</rt></ruby>が<ruby>知<rt>し</rt></ruby>らない<ruby>男性<rt>だんせい</rt></ruby>で<ruby>驚<rt>おどろ</rt></ruby>きました。", "突然到访的客人是一位不认识的男士，吓了我一跳。"],
+      ["surprise_regular_57", "<ruby>急<rt>きゅう</rt></ruby>に<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>り<ruby>響<rt>ひび</rt></ruby>いて、めっちゃ<ruby>驚<rt>おどろ</rt></ruby>かされた。", "突然雷声轰鸣，把我狠狠吓了一跳。"],
+      ["surprise_regular_07", "あのクイズ<ruby>番組<rt>ばんぐみ</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>したのは<ruby>彼<rt>かれ</rt></ruby>だったの？ビックリ！", "在那个竞猜节目里夺冠的居然是他？太意外了！"],
+      ["surprise_regular_15", "もうチケットが<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまったの？あのアーティストのコンサートは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>があるんだね。", "门票已经卖光了吗？那位艺人的演唱会真是太有人气了啊。"],
+      ["surprise_free_05", "<ruby>彼女<rt>かのじょ</rt></ruby>はイギリス<ruby>人<rt>じん</rt></ruby>だったの？まさか、こんなに<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>なイギリス<ruby>人<rt>じん</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>うなんて！", "她原来是英国人吗？真没想到会遇到日语说得这么好的英国人！"]
+    ]
+  },
+  {
+    "id": "n4_09_jvnv_daily_setbacks",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["遗憾吐槽", "情绪表达", "JVNV"],
+    "titleJa": "ちょっと残念・くやしい日の本音",
+    "titleTranslated": "N4 日常小遗憾与自嘲吐槽（第 9 课）",
+    "summary": "精选贴近生活的手机内存不足、唱歌跑调、脚伤去不了旅行与比赛失利，学会地道表达懊恼与反思。",
+    "vocab": [
+      {"word": "容量不足", "reading": "ようりょうぶそく", "meaning": "容量不足", "level": "N2"},
+      {"word": "音痴", "reading": "おんち", "meaning": "音痴，五音不全", "level": "N2"},
+      {"word": "落ち込む", "reading": "おちこむ", "meaning": "沮丧，消沉", "level": "N3"},
+      {"word": "炎症", "reading": "えんしょう", "meaning": "发炎，炎症", "level": "N2"},
+      {"word": "落胆", "reading": "らくたん", "meaning": "沮丧，失望", "level": "N1"}
+    ],
+    "items": [
+      ["sad_regular_16", "スマホの<ruby>容量不足<rt>ようりょうぶそく</rt></ruby>で<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>れなくなってしまった。<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>を<ruby>残<rt>のこ</rt></ruby>すことができなくて<ruby>残念<rt>ざんねん</rt></ruby>でした。", "手机内存不足拍不了照了。没能留住回忆，真遗憾。"],
+      ["sad_regular_31", "<ruby>私<rt>わたし</rt></ruby>は<ruby>歌<rt>うた</rt></ruby>が<ruby>大好<rt>だいす</rt></ruby>きなのに、なぜこんなに<ruby>音痴<rt>おんち</rt></ruby>なんだろう。<ruby>歌<rt>うた</rt></ruby>うたびに<ruby>落<rt>お</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>んでしまう。", "我明明那么喜欢唱歌，为什么这么五音不全呢。每次一唱就觉得沮丧。"],
+      ["sad_regular_58", "また<ruby>足<rt>あし</rt></ruby>の<ruby>炎症<rt>えんしょう</rt></ruby>が<ruby>起<rt>お</rt></ruby>きてしまって、<ruby>今週末<rt>こんしゅうまつ</rt></ruby>の<ruby>旅行<rt>りょこう</rt></ruby>も<ruby>行<rt>い</rt></ruby>けなくなった。", "脚又发炎了，这周末的旅行也去不成了。"],
+      ["sad_regular_46", "<ruby>転<rt>ころ</rt></ruby>んで<ruby>膝<rt>ひざ</rt></ruby>に<ruby>傷<rt>きず</rt></ruby>をつけてしまった、<ruby>海<rt>うみ</rt></ruby>にも<ruby>行<rt>い</rt></ruby>けないし、<ruby>運動<rt>うんどう</rt></ruby>もできない", "摔了一跤把膝盖磕破了，海边去不了，运动也做不了。"],
+      ["sad_regular_25", "<ruby>昨日<rt>きのう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で<ruby>体力不足<rt>たいりょくぶそく</rt></ruby>でゴールできなかった。みんなに<ruby>失望<rt>しつぼう</rt></ruby>された<ruby>気<rt>き</rt></ruby>がする。", "昨天的马拉松比赛因为体力不支没能跑到终点。感觉让大家失望了。"],
+      ["sad_regular_53", "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>で<ruby>負<rt>ま</rt></ruby>けたので<ruby>落胆<rt>らくたん</rt></ruby>している。もっと<ruby>練習<rt>れんしゅう</rt></ruby>しないといけないと<ruby>感<rt>かん</rt></ruby>じています。", "这次比赛输了，心里很失落。觉得必须再多加练习才行。"]
+    ]
+  },
+  {
+    "id": "n4_10_jvnv_money_goals",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["生活目标", "薪资自立", "JVNV"],
+    "titleJa": "給料・目標達成・自立のよろこび",
+    "titleTranslated": "N4 薪水、好运与实现目标（第 10 课）",
+    "summary": "围绕发薪、中奖、实现个人目标与经济独立等积极生活表达，巩固「〜たり〜たり」「〜ようになる」。",
+    "vocab": [
+      {"word": "お給料", "reading": "おきゅうりょう", "meaning": "薪水，工资", "level": "N4"},
+      {"word": "宝くじ", "reading": "たからくじ", "meaning": "彩票", "level": "N3"},
+      {"word": "達成", "reading": "たっせい", "meaning": "达成，实现", "level": "N2"},
+      {"word": "抽選", "reading": "ちゅうせん", "meaning": "抽奖", "level": "N2"},
+      {"word": "自立", "reading": "じりつ", "meaning": "自立，独立", "level": "N2"}
+    ],
+    "items": [
+      ["happy_free_01", "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>今<rt>いま</rt></ruby>、お<ruby>金<rt>かね</rt></ruby>に<ruby>困<rt>こま</rt></ruby>ることなく<ruby>生活<rt>せいかつ</rt></ruby>できて、とても<ruby>幸<rt>しあわ</rt></ruby>せです。", "我们现在不用为钱发愁，能安心生活，感到非常幸福。"],
+      ["happy_free_05", "<ruby>今月<rt>こんげつ</rt></ruby>のお<ruby>給料<rt>きゅうりょう</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったよりも<ruby>多<rt>おお</rt></ruby>くて、とっても<ruby>嬉<rt>うれ</rt></ruby>しい！<ruby>新<rt>あたら</rt></ruby>しい<ruby>服<rt>ふく</rt></ruby>を<ruby>買<rt>か</rt></ruby>ったり、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったりできるね。", "这个月的工资比预想的还要多，真开心！可以买新衣服，还可以和朋友去旅行呢。"],
+      ["happy_regular_03", "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>宝<rt>たから</rt></ruby>くじを<ruby>買<rt>か</rt></ruby>ったら、100<ruby>万円<rt>まんえん</rt></ruby>が<ruby>当<rt>あ</rt></ruby>たったよ！ラッキー！", "昨天买了张彩票，竟然中了一百万日元！太幸运了！"],
+      ["happy_regular_10", "<ruby>昨日<rt>きのう</rt></ruby><ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>したんだ！こんなに<ruby>嬉<rt>うれ</rt></ruby>しいことはないよ！", "昨天我实现了自己的目标！没有什么比这更让人开心的了！"],
+      ["happy_regular_24", "<ruby>本当<rt>ほんとう</rt></ruby>にラッキーだった！<ruby>今日<rt>きょう</rt></ruby>の<ruby>抽選<rt>ちゅうせん</rt></ruby>で、1<ruby>等賞<rt>とうしょう</rt></ruby>を<ruby>当<rt>あ</rt></ruby>てたんだ！それも、<ruby>夢<rt>ゆめ</rt></ruby>にまで<ruby>見<rt>み</rt></ruby>たヨーロッパ<ruby>旅行<rt>りょこう</rt></ruby>が<ruby>当<rt>あ</rt></ruby>たったんだ！", "真是太走运了！今天的抽奖我抽中了一等奖！而且还是梦寐以求的欧洲之旅！"],
+      ["happy_regular_76", "ついに<ruby>自立<rt>じりつ</rt></ruby>する<ruby>日<rt>ひ</rt></ruby>が<ruby>来<rt>き</rt></ruby>たんだ！これから<ruby>自分<rt>じぶん</rt></ruby>でお<ruby>金<rt>かね</rt></ruby>を<ruby>稼<rt>かせ</rt></ruby>いで<ruby>生活<rt>せいかつ</rt></ruby>できるようになるんだ！", "终于迎来独立自主的这一天了！以后就能自己赚钱生活了！"]
+    ]
+  }
+]

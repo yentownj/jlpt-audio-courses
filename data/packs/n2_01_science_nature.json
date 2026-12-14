@@ -2,64 +2,73 @@
   "id": "n2_01_science_nature",
   "sourceType": "librivoxStory",
   "level": "N2",
-  "category": "自然与科普",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "自然地理",
+    "宇宙科普",
+    "FLEURS"
+  ],
   "date": "真人原声",
   "titleJa": "地球・宇宙・自然現象",
   "titleTranslated": "N2 自然地理与宇宙科普（第 1 课）",
-  "summary": "Google FLEURS 真人播音级日语录音，专攻 N2 常见的科普说明文、被动句与数字信息听辨。",
+  "summary": "Google FLEURS 认证母语者真人录音，专攻 N2 常见的科普说明文、被动句与数字信息听辨。",
   "audioPath": "audio/n2_01_science_nature.m4a",
-  "audioBytes": 476397,
-  "durationMs": 59860,
+  "audioBytes": 416067,
+  "durationMs": 59700,
   "attribution": {
     "author": "Google FLEURS (ja_jp)",
     "license": "CC BY 4.0",
-    "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
   },
   "sentences": [
     {
       "index": 0,
       "startMs": 0,
-      "endMs": 12020,
+      "endMs": 12010,
       "ja": "日本には約7,000の島々があり、その最大は本州列島で、世界で7番目に大きい島とされています。",
       "rubyHtml": "<ruby>日本<rt>にほん</rt></ruby>には<ruby>約<rt>やく</rt></ruby>7,000の<ruby>島々<rt>しまじま</rt></ruby>があり、その<ruby>最大<rt>さいだい</rt></ruby>は<ruby>本州列島<rt>ほんしゅうれっとう</rt></ruby>で、<ruby>世界<rt>せかい</rt></ruby>で7<ruby>番目<rt>ばんめ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きい<ruby>島<rt>しま</rt></ruby>とされています。",
       "translation": "日本约有七千个岛屿，其中最大的本州岛被认为是世界第七大岛。"
     },
     {
       "index": 1,
-      "startMs": 12520,
-      "endMs": 21500,
+      "startMs": 12460,
+      "endMs": 21420,
       "ja": "アマゾン川は地球上で最も広い川でもあり、川幅が6マイルに及ぶ場所もあります。",
       "rubyHtml": "アマゾン<ruby>川<rt>がわ</rt></ruby>は<ruby>地球上<rt>ちきゅうじょう</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>広<rt>ひろ</rt></ruby>い<ruby>川<rt>かわ</rt></ruby>でもあり、<ruby>川幅<rt>かわはば</rt></ruby>が6マイルに<ruby>及<rt>およ</rt></ruby>ぶ<ruby>場所<rt>ばしょ</rt></ruby>もあります。",
       "translation": "亚马逊河也是地球上最宽的河流，有些地段的河面宽度可达六英里。"
     },
     {
       "index": 2,
-      "startMs": 22000,
-      "endMs": 28280,
+      "startMs": 21870,
+      "endMs": 28130,
       "ja": "宇宙にある人工衛星は通話を受信して、ほぼ瞬時にそれを反映します。",
       "rubyHtml": "<ruby>宇宙<rt>うちゅう</rt></ruby>にある<ruby>人工衛星<rt>じんこうえいせい</rt></ruby>は<ruby>通話<rt>つうわ</rt></ruby>を<ruby>受信<rt>じゅしん</rt></ruby>して、ほぼ<ruby>瞬時<rt>しゅんじ</rt></ruby>にそれを<ruby>反映<rt>はんえい</rt></ruby>します。",
       "translation": "位于太空中的人造卫星接收通话信号后，几乎会在瞬间将其传回。"
     },
     {
       "index": 3,
-      "startMs": 28780,
-      "endMs": 38000,
+      "startMs": 28580,
+      "endMs": 37880,
       "ja": "彼らは、衝突がどのくらいの規模で、地球がどのような影響を受けるのかについて現在も調査しています。",
       "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>らは、<ruby>衝突<rt>しょうとつ</rt></ruby>がどのくらいの<ruby>規模<rt>きぼ</rt></ruby>で、<ruby>地球<rt>ちきゅう</rt></ruby>がどのような<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けるのかについて<ruby>現在<rt>げんざい</rt></ruby>も<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
       "translation": "他们目前仍在调查碰撞会有多大规模，以及地球将会受到怎样的影响。"
     },
     {
       "index": 4,
-      "startMs": 38500,
-      "endMs": 50880,
+      "startMs": 38330,
+      "endMs": 50690,
       "ja": "雪道や凍った道は摩擦が少なく、アスファルト道路を走るような運転はできません。",
       "rubyHtml": "<ruby>雪道<rt>ゆきみち</rt></ruby>や<ruby>凍<rt>こお</rt></ruby>った<ruby>道<rt>みち</rt></ruby>は<ruby>摩擦<rt>まさつ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なく、アスファルト<ruby>道路<rt>どうろ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>るような<ruby>運転<rt>うんてん</rt></ruby>はできません。",
       "translation": "雪地和结冰路面摩擦力很小，无法像在柏油路上那样正常驾驶。"
     },
     {
       "index": 5,
-      "startMs": 51380,
-      "endMs": 59860,
+      "startMs": 51140,
+      "endMs": 59700,
       "ja": "冬に北極や南極を訪れると、太陽が地平線から昇らない「極夜」を体験することができます。",
       "rubyHtml": "<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>北極<rt>ほっきょく</rt></ruby>や<ruby>南極<rt>なんきょく</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れると、<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>地平線<rt>ちへいせん</rt></ruby>から<ruby>昇<rt>のぼ</rt></ruby>らない「<ruby>極夜<rt>きょくや</rt></ruby>」を<ruby>体験<rt>たいけん</rt></ruby>することができます。",
       "translation": "冬天到访北极或南极，就能体验到太阳不会从地平线升起的“极夜”现象。"

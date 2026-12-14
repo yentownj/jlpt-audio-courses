@@ -1,0 +1,205 @@
+{
+  "id": "n3_07_story_gongitsune_02",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "story",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+  "category": "名著故事",
+  "tags": [
+    "新美南吉",
+    "连贯精听",
+    "LibriVox"
+  ],
+  "date": "真人原声",
+  "titleJa": "ごん狐（二）村の葬列とひがん花",
+  "titleTranslated": "N3 名著故事《权狐》第二章 · 村里的葬礼",
+  "summary": "新美南吉经典童话《权狐》节选：调皮的小狐狸权发现村里异常忙碌，藏在六地藏背后远远望见兵十家传来的钟声与葬列。",
+  "audioPath": "audio/n3_07_story_gongitsune_02.m4a",
+  "audioBytes": 676027,
+  "durationMs": 95330,
+  "attribution": {
+    "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+    "license": "Public Domain (CC0)",
+    "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+    "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 120,
+      "endMs": 9820,
+      "ja": "十日ほどたって、ごんが、弥助というお百姓の家の裏を通りかかりますと、そこの、いちじくの木のかげで、弥助の家内が、おはぐろをつけていました。",
+      "rubyHtml": "<ruby>十日<rt>とおか</rt></ruby>ほどたって、ごんが、<ruby>弥助<rt>やすけ</rt></ruby>というお<ruby>百姓<rt>ひゃくしょう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>を<ruby>通<rt>とお</rt></ruby>りかかりますと、そこの、いちじくの<ruby>木<rt>き</rt></ruby>のかげで、<ruby>弥助<rt>やすけ</rt></ruby>の<ruby>家内<rt>かない</rt></ruby>が、おはぐろをつけていました。",
+      "translation": "过了十来天，权路过名叫弥助的农夫家后院时，看见弥助的妻子正在无花果树荫下染黑齿。"
+    },
+    {
+      "index": 1,
+      "startMs": 11120,
+      "endMs": 15400,
+      "ja": "鍛冶屋の新兵衛の家のうらを通ると、新兵衛の家内が髪をすいていました。",
+      "rubyHtml": "<ruby>鍛冶屋<rt>かじや</rt></ruby>の<ruby>新兵衛<rt>しんべえ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>のうらを<ruby>通<rt>とお</rt></ruby>ると、<ruby>新兵衛<rt>しんべえ</rt></ruby>の<ruby>家内<rt>かない</rt></ruby>が<ruby>髪<rt>かみ</rt></ruby>をすいていました。",
+      "translation": "从铁匠新兵卫家后面走过时，新兵卫的妻子正在梳头。"
+    },
+    {
+      "index": 2,
+      "startMs": 16480,
+      "endMs": 20780,
+      "ja": "ごんは、「ふふん、村に何かあるんだな」と、思いました。",
+      "rubyHtml": "ごんは、「ふふん、<ruby>村<rt>むら</rt></ruby>に<ruby>何<rt>なに</rt></ruby>かあるんだな」と、<ruby>思<rt>おも</rt></ruby>いました。",
+      "translation": "权心想：“哼嗯，村里准是有什么事了。”"
+    },
+    {
+      "index": 3,
+      "startMs": 21880,
+      "endMs": 23600,
+      "ja": "「何だろう、秋祭かな。",
+      "rubyHtml": "「<ruby>何<rt>なん</rt></ruby>だろう、<ruby>秋祭<rt>あきまつり</rt></ruby>かな。",
+      "translation": "“会是什么呢？是秋祭吗？"
+    },
+    {
+      "index": 4,
+      "startMs": 24540,
+      "endMs": 27400,
+      "ja": "祭なら、太鼓や笛の音がしそうなものだ。",
+      "rubyHtml": "<ruby>祭<rt>まつり</rt></ruby>なら、<ruby>太鼓<rt>たいこ</rt></ruby>や<ruby>笛<rt>ふえ</rt></ruby>の<ruby>音<rt>おと</rt></ruby>がしそうなものだ。",
+      "translation": "要是祭典，照理该听见鼓声和笛声才对呀。"
+    },
+    {
+      "index": 5,
+      "startMs": 28120,
+      "endMs": 30800,
+      "ja": "それに第一、お宮にのぼりが立つはずだが」",
+      "rubyHtml": "それに<ruby>第一<rt>だいいち</rt></ruby>、お<ruby>宮<rt>みや</rt></ruby>にのぼりが<ruby>立<rt>た</rt></ruby>つはずだが」",
+      "translation": "而且首先，神社前应该会竖起旗帜才对。”"
+    },
+    {
+      "index": 6,
+      "startMs": 31720,
+      "endMs": 38480,
+      "ja": "こんなことを考えながらやって来ますと、いつの間にか、表に赤い井戸のある、兵十の家の前へ来ました。",
+      "rubyHtml": "こんなことを<ruby>考<rt>かんが</rt></ruby>えながらやって<ruby>来<rt>き</rt></ruby>ますと、いつの<ruby>間<rt>ま</rt></ruby>にか、<ruby>表<rt>おもて</rt></ruby>に<ruby>赤<rt>あか</rt></ruby>い<ruby>井戸<rt>いど</rt></ruby>のある、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ました。",
+      "translation": "一边想着这些事一边往前走，不知不觉来到了门前有口红井的兵十家门口。"
+    },
+    {
+      "index": 7,
+      "startMs": 39460,
+      "endMs": 43840,
+      "ja": "その小さな、こわれかけた家の中には、大勢の人があつまっていました。",
+      "rubyHtml": "その<ruby>小<rt>ちい</rt></ruby>さな、こわれかけた<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>があつまっていました。",
+      "translation": "那座又小又破旧的屋子里，聚集了许多人。"
+    },
+    {
+      "index": 8,
+      "startMs": 44980,
+      "endMs": 51820,
+      "ja": "よそいきの着物を着て、腰に手拭をさげたりした女たちが、表のかまどで火をたいています。",
+      "rubyHtml": "よそいきの<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>て、<ruby>腰<rt>こし</rt></ruby>に<ruby>手拭<rt>てぬぐい</rt></ruby>をさげたりした<ruby>女<rt>おんな</rt></ruby>たちが、<ruby>表<rt>おもて</rt></ruby>のかまどで<ruby>火<rt>ひ</rt></ruby>をたいています。",
+      "translation": "穿着出门正装、腰间挂着毛巾的女人们，正在院外的灶台边生火。"
+    },
+    {
+      "index": 9,
+      "startMs": 53120,
+      "endMs": 56260,
+      "ja": "大きな鍋の中では、何かぐずぐず煮えていました。",
+      "rubyHtml": "<ruby>大<rt>おお</rt></ruby>きな<ruby>鍋<rt>なべ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>何<rt>なに</rt></ruby>かぐずぐず<ruby>煮<rt>に</rt></ruby>えていました。",
+      "translation": "大锅里有什么东西正咕嘟咕嘟地炖着。"
+    },
+    {
+      "index": 10,
+      "startMs": 57480,
+      "endMs": 60000,
+      "ja": "「ああ、葬式だ」と、ごんは思いました。",
+      "rubyHtml": "「ああ、<ruby>葬式<rt>そうしき</rt></ruby>だ」と、ごんは<ruby>思<rt>おも</rt></ruby>いました。",
+      "translation": "“啊，是办丧事呀。”权心想。"
+    },
+    {
+      "index": 11,
+      "startMs": 61300,
+      "endMs": 63220,
+      "ja": "「兵十の家のだれが死んだんだろう」",
+      "rubyHtml": "「<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>のだれが<ruby>死<rt>し</rt></ruby>んだんだろう」",
+      "translation": "“兵十家里是谁去世了呢？”"
+    },
+    {
+      "index": 12,
+      "startMs": 64120,
+      "endMs": 69500,
+      "ja": "お午がすぎると、ごんは、村の墓地へ行って、六地蔵さんのかげにかくれていました。",
+      "rubyHtml": "お<ruby>午<rt>ひる</rt></ruby>がすぎると、ごんは、<ruby>村<rt>むら</rt></ruby>の<ruby>墓地<rt>ぼち</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>六地蔵<rt>ろくじぞう</rt></ruby>さんのかげにかくれていました。",
+      "translation": "午后，权来到村里的墓地，躲在了六地藏菩萨像后面。"
+    },
+    {
+      "index": 13,
+      "startMs": 70640,
+      "endMs": 75000,
+      "ja": "いいお天気で、遠く向うには、お城の屋根瓦が光っています。",
+      "rubyHtml": "いいお<ruby>天気<rt>てんき</rt></ruby>で、<ruby>遠<rt>とお</rt></ruby>く<ruby>向<rt>むこ</rt></ruby>うには、お<ruby>城<rt>しろ</rt></ruby>の<ruby>屋根瓦<rt>やねがわら</rt></ruby>が<ruby>光<rt>ひか</rt></ruby>っています。",
+      "translation": "天气晴朗，远远望去，城堡的屋瓦正闪闪发亮。"
+    },
+    {
+      "index": 14,
+      "startMs": 76160,
+      "endMs": 80440,
+      "ja": "墓地には、ひがん花が、赤い布のようにさきつづいていました。",
+      "rubyHtml": "<ruby>墓地<rt>ぼち</rt></ruby>には、ひがん<ruby>花<rt>ばな</rt></ruby>が、<ruby>赤<rt>あか</rt></ruby>い<ruby>布<rt>きれ</rt></ruby>のようにさきつづいていました。",
+      "translation": "墓地里，彼岸花像红色的布匹般连片盛开。"
+    },
+    {
+      "index": 15,
+      "startMs": 81420,
+      "endMs": 85920,
+      "ja": "と、村の方から、カーン、カーン、と、鐘が鳴って来ました。",
+      "rubyHtml": "と、<ruby>村<rt>むら</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>から、カーン、カーン、と、<ruby>鐘<rt>かね</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>って<ruby>来<rt>き</rt></ruby>ました。",
+      "translation": "就在这时，村子方向传来了“咣——咣——”的钟声。"
+    },
+    {
+      "index": 16,
+      "startMs": 86800,
+      "endMs": 88140,
+      "ja": "葬式の出る合図です。",
+      "rubyHtml": "<ruby>葬式<rt>そうしき</rt></ruby>の<ruby>出<rt>で</rt></ruby>る<ruby>合図<rt>あいず</rt></ruby>です。",
+      "translation": "那是出殡的信号。"
+    },
+    {
+      "index": 17,
+      "startMs": 89200,
+      "endMs": 95080,
+      "ja": "やがて、白い着物を着た葬列のものたちがやって来るのがちらちら見えはじめました。",
+      "rubyHtml": "やがて、<ruby>白<rt>しろ</rt></ruby>い<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>た<ruby>葬列<rt>そうれつ</rt></ruby>のものたちがやって<ruby>来<rt>く</rt></ruby>るのがちらちら<ruby>見<rt>み</rt></ruby>えはじめました。",
+      "translation": "不久，身穿白色丧服的送葬队伍隐约出现在视野中。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "通りかかる",
+      "reading": "とおりかかる",
+      "meaning": "路过，正巧经过",
+      "level": "N3"
+    },
+    {
+      "word": "家内",
+      "reading": "かない",
+      "meaning": "妻子，内人",
+      "level": "N4"
+    },
+    {
+      "word": "大勢",
+      "reading": "おおぜい",
+      "meaning": "许多人，大批人",
+      "level": "N5"
+    },
+    {
+      "word": "合図",
+      "reading": "あいず",
+      "meaning": "信号，暗号",
+      "level": "N3"
+    },
+    {
+      "word": "やがて",
+      "reading": "やがて",
+      "meaning": "不久，很快",
+      "level": "N3"
+    }
+  ]
+}

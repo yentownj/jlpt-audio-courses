@@ -2,64 +2,73 @@
   "id": "n1_01_science_inquiry",
   "sourceType": "librivoxStory",
   "level": "N1",
-  "category": "科研与自然",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "科研学术",
+    "生命演化",
+    "FLEURS"
+  ],
   "date": "真人原声",
   "titleJa": "科学的方法と生態研究",
   "titleTranslated": "N1 科学方法与生命演化（第 1 课）",
   "summary": "高密度 N1 书面学术口播训练，涵盖「〜にもかかわらず」「〜を示唆する」「〜が挙げられる」等高频核心结构。",
   "audioPath": "audio/n1_01_science_inquiry.m4a",
-  "audioBytes": 585859,
-  "durationMs": 73080,
+  "audioBytes": 516564,
+  "durationMs": 73620,
   "attribution": {
     "author": "Google FLEURS (ja_jp)",
     "license": "CC BY 4.0",
-    "sourceUrl": "https://huggingface.co/datasets/google/fleurs"
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
   },
   "sentences": [
     {
       "index": 0,
       "startMs": 0,
-      "endMs": 12860,
+      "endMs": 12850,
       "ja": "科学の主な目的は、科学的方法によって世界の仕組みを解明することです。実際、この方法はほとんどの科学研究の指針となっています。",
       "rubyHtml": "<ruby>科学<rt>かがく</rt></ruby>の<ruby>主<rt>おも</rt></ruby>な<ruby>目的<rt>もくてき</rt></ruby>は、<ruby>科学的方法<rt>かがくてきほうほう</rt></ruby>によって<ruby>世界<rt>せかい</rt></ruby>の<ruby>仕組<rt>しく</rt></ruby>みを<ruby>解明<rt>かいめい</rt></ruby>することです。<ruby>実際<rt>じっさい</rt></ruby>、この<ruby>方法<rt>ほうほう</rt></ruby>はほとんどの<ruby>科学研究<rt>かがくけんきゅう</rt></ruby>の<ruby>指針<rt>ししん</rt></ruby>となっています。",
       "translation": "科学的主要目的是通过科学方法来阐明世界的运行机制。事实上，这种方法已成为绝大多数科学研究的指导方针。"
     },
     {
       "index": 1,
-      "startMs": 13360,
-      "endMs": 24700,
+      "startMs": 13300,
+      "endMs": 24620,
       "ja": "昆虫は空を飛んだ最初の動物でした。空を飛ぶ能力は、敵を回避したり、餌や仲間を効率よく見つけるのに役立ちました。",
       "rubyHtml": "<ruby>昆虫<rt>こんちゅう</rt></ruby>は<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んだ<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>でした。<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>ぶ<ruby>能力<rt>のうりょく</rt></ruby>は、<ruby>敵<rt>てき</rt></ruby>を<ruby>回避<rt>かいひ</rt></ruby>したり、<ruby>餌<rt>えさ</rt></ruby>や<ruby>仲間<rt>なかま</rt></ruby>を<ruby>効率<rt>こうりつ</rt></ruby>よく<ruby>見<rt>み</rt></ruby>つけるのに<ruby>役立<rt>やくだ</rt></ruby>ちました。",
       "translation": "昆虫是最早飞上天空的动物。飞行能力有助于它们躲避天敌，并更高效地寻找食物和同伴。"
     },
     {
       "index": 2,
-      "startMs": 25200,
-      "endMs": 37680,
+      "startMs": 25070,
+      "endMs": 37560,
       "ja": "研究者らは、この標本が若い恐竜の尻尾であるにもかかわらず、ひなの羽毛ではなく大人の羽毛が生えていることを示唆している。",
       "rubyHtml": "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>らは、この<ruby>標本<rt>ひょうほん</rt></ruby>が<ruby>若<rt>わか</rt></ruby>い<ruby>恐竜<rt>きょうりゅう</rt></ruby>の<ruby>尻尾<rt>しっぽ</rt></ruby>であるにもかかわらず、ひなの<ruby>羽毛<rt>うもう</rt></ruby>ではなく<ruby>大人<rt>おとな</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>が<ruby>生<rt>は</rt></ruby>えていることを<ruby>示唆<rt>しさ</rt></ruby>している。",
       "translation": "研究者们指出，尽管该标本属于一只幼年恐龙的尾巴，但其上生长的并非雏鸟般的绒羽，而是成体羽毛。"
     },
     {
       "index": 3,
-      "startMs": 38180,
-      "endMs": 50900,
+      "startMs": 38010,
+      "endMs": 50710,
       "ja": "現地での活動の例としては、狩猟、釣り、写真撮影、バードウォッチング、公園の見学や生態系に関する情報調査などが挙げられます。",
       "rubyHtml": "<ruby>現地<rt>げんち</rt></ruby>での<ruby>活動<rt>かつどう</rt></ruby>の<ruby>例<rt>れい</rt></ruby>としては、<ruby>狩猟<rt>しゅりょう</rt></ruby>、<ruby>釣<rt>つ</rt></ruby>り、<ruby>写真撮影<rt>しゃしんさつえい</rt></ruby>、バードウォッチング、<ruby>公園<rt>こうえん</rt></ruby>の<ruby>見学<rt>けんがく</rt></ruby>や<ruby>生態系<rt>せいたいけい</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>情報調査<rt>じょうほうちょうさ</rt></ruby>などが<ruby>挙<rt>あ</rt></ruby>げられます。",
       "translation": "当地活动的例子包括狩猎、垂钓、摄影、观鸟、参观公园以及开展有关生态系统的信息调研等。"
     },
     {
       "index": 4,
-      "startMs": 51400,
-      "endMs": 60860,
+      "startMs": 51160,
+      "endMs": 61460,
       "ja": "一般的な記録形式（例えば、APS系の記録形式）の多くは、このアスペクト比と同等かそれに近いものです。",
       "rubyHtml": "<ruby>一般的<rt>いっぱんてき</rt></ruby>な<ruby>記録形式<rt>きろくけいしき</rt></ruby>（<ruby>例<rt>たと</rt></ruby>えば、APS<ruby>系<rt>けい</rt></ruby>の<ruby>記録形式<rt>きろくけいしき</rt></ruby>）の<ruby>多<rt>おお</rt></ruby>くは、このアスペクト<ruby>比<rt>ひ</rt></ruby>と<ruby>同等<rt>どうとう</rt></ruby>かそれに<ruby>近<rt>ちか</rt></ruby>いものです。",
       "translation": "许多常见的记录格式（例如 APS 系列格式）大多与这一长宽比相同或非常接近。"
     },
     {
       "index": 5,
-      "startMs": 61360,
-      "endMs": 73080,
+      "startMs": 61910,
+      "endMs": 73620,
       "ja": "これらの理論は、人々が成人期を迎えて成熟するにつれて内在化した特定のニーズや欲望を抱いていることを示唆しています。",
       "rubyHtml": "これらの<ruby>理論<rt>りろん</rt></ruby>は、<ruby>人々<rt>ひとびと</rt></ruby>が<ruby>成人期<rt>せいじんき</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えて<ruby>成熟<rt>せいじゅく</rt></ruby>するにつれて<ruby>内在化<rt>ないざいか</rt></ruby>した<ruby>特定<rt>とくてい</rt></ruby>のニーズや<ruby>欲望<rt>よくぼう</rt></ruby>を<ruby>抱<rt>いだ</rt></ruby>いていることを<ruby>示唆<rt>しさ</rt></ruby>しています。",
       "translation": "这些理论表明，随着人们步入成年并走向成熟，内心会逐渐形成特定的内在化需求与欲望。"

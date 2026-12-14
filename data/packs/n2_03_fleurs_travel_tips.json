@@ -1,0 +1,103 @@
+{
+  "id": "n2_03_fleurs_travel_tips",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "旅行实用",
+    "旅游指南",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "世界の旅と実用ガイド",
+  "titleTranslated": "N2 环球旅行与出行实用指南（第 3 课）",
+  "summary": "涵盖乡村漫步、旅行社联络、外币兑换、水路观光与海滩度假，贴近 JLPT 旅游信息听力题。",
+  "audioPath": "audio/n2_03_fleurs_travel_tips.m4a",
+  "audioBytes": 414297,
+  "durationMs": 59520,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 6140,
+      "ja": "興味をそそられる村を30分ほど散策するのは価値があります。",
+      "rubyHtml": "<ruby>興味<rt>きょうみ</rt></ruby>をそそられる<ruby>村<rt>むら</rt></ruby>を30<ruby>分<rt>ぷん</rt></ruby>ほど<ruby>散策<rt>さんさく</rt></ruby>するのは<ruby>価値<rt>かち</rt></ruby>があります。",
+      "translation": "花三十分钟左右漫步在这座引人入胜的小村庄里是非常值得的。"
+    },
+    {
+      "index": 1,
+      "startMs": 6590,
+      "endMs": 17690,
+      "ja": "しかし、変更願いや要望は、ホテルに直接ではなく、まず旅行代理店に連絡してください。",
+      "rubyHtml": "しかし、<ruby>変更願<rt>へんこうねが</rt></ruby>いや<ruby>要望<rt>ようぼう</rt></ruby>は、ホテルに<ruby>直接<rt>ちょくせつ</rt></ruby>ではなく、まず<ruby>旅行代理店<rt>りょこうだいりてん</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>してください。",
+      "translation": "不过，如有变更申请或需求，请不要直接联系酒店，而应先联系旅行社。"
+    },
+    {
+      "index": 2,
+      "startMs": 18140,
+      "endMs": 27410,
+      "ja": "両替は、スタンレーにある島内唯一の銀行（FICWestの向かい）でできます。",
+      "rubyHtml": "<ruby>両替<rt>りょうがえ</rt></ruby>は、スタンレーにある<ruby>島内<rt>とうない</rt></ruby><ruby>唯一<rt>ゆいいつ</rt></ruby>の<ruby>銀行<rt>ぎんこう</rt></ruby>（FICWestの<ruby>向<rt>む</rt></ruby>かい）でできます。",
+      "translation": "货币兑换可以在斯坦利岛内唯一一家银行（FICWest 对面）办理。"
+    },
+    {
+      "index": 3,
+      "startMs": 27860,
+      "endMs": 37110,
+      "ja": "内陸の水路に沿った散策は休日を過ごすうえで面白いテーマになるでしょう。",
+      "rubyHtml": "<ruby>内陸<rt>ないりく</rt></ruby>の<ruby>水路<rt>すいろ</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>った<ruby>散策<rt>さんさく</rt></ruby>は<ruby>休日<rt>きゅうじつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごすうえで<ruby>面白<rt>おもしろ</rt></ruby>いテーマになるでしょう。",
+      "translation": "沿着内陆水路漫步，将会是度过假日的一个有趣主题。"
+    },
+    {
+      "index": 4,
+      "startMs": 37560,
+      "endMs": 48180,
+      "ja": "オークランドは2つの港に恵まれ、ビーチがたくさんあります。人気のあるビーチは3つのエリアに分かれています。",
+      "rubyHtml": "オークランドは2つの<ruby>港<rt>みなと</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれ、ビーチがたくさんあります。<ruby>人気<rt>にんき</rt></ruby>のあるビーチは3つのエリアに<ruby>分<rt>わ</rt></ruby>かれています。",
+      "translation": "奥克兰坐拥两座海港，拥有众多海滩。热门海滩分为三个区域。"
+    },
+    {
+      "index": 5,
+      "startMs": 48630,
+      "endMs": 59520,
+      "ja": "フェスティバルによっては、幼いお子供連れ家族向けに特別なキャンプ場を設けているところもあります。",
+      "rubyHtml": "フェスティバルによっては、<ruby>幼<rt>おさな</rt></ruby>いお<ruby>子供連<rt>こどもづ</rt></ruby>れ<ruby>家族向<rt>かぞくむ</rt></ruby>けに<ruby>特別<rt>とくべつ</rt></ruby>なキャンプ<ruby>場<rt>じょう</rt></ruby>を<ruby>設<rt>もう</rt></ruby>けているところもあります。",
+      "translation": "有些音乐节还会为带年幼孩子的家庭专门设立露营区。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "散策",
+      "reading": "さんさく",
+      "meaning": "漫步，散步观光",
+      "level": "N2"
+    },
+    {
+      "word": "旅行代理店",
+      "reading": "りょこうだいりてん",
+      "meaning": "旅行社",
+      "level": "N3"
+    },
+    {
+      "word": "両替",
+      "reading": "りょうがえ",
+      "meaning": "兑换货币",
+      "level": "N3"
+    },
+    {
+      "word": "恵まれる",
+      "reading": "めぐまれる",
+      "meaning": "得天独厚，享有",
+      "level": "N2"
+    }
+  ]
+}

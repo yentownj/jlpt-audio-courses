@@ -1,0 +1,109 @@
+{
+  "id": "n2_04_fleurs_food_culture",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "认证日本母语者 · FLEURS",
+  "category": "百科新闻",
+  "tags": [
+    "美食语言",
+    "世界风俗",
+    "FLEURS"
+  ],
+  "date": "真人原声",
+  "titleJa": "世界の食文化・言葉・伝統",
+  "titleTranslated": "N2 世界美食、语言与风俗（第 4 课）",
+  "summary": "介绍咖喱分类、意大利语发音、日本最初的赏花礼仪、地中海料理与手工艺品定义。",
+  "audioPath": "audio/n2_04_fleurs_food_culture.m4a",
+  "audioBytes": 502755,
+  "durationMs": 71770,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 9660,
+      "ja": "カレーは水分量に応じて「ドライ」か「ウェット」のどちらかに分類されます。",
+      "rubyHtml": "カレーは<ruby>水分量<rt>すいぶんりょう</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて「ドライ」か「ウェット」のどちらかに<ruby>分類<rt>ぶんるい</rt></ruby>されます。",
+      "translation": "咖喱会根据水分含量被归类为“干式”或“湿式”两种之一。"
+    },
+    {
+      "index": 1,
+      "startMs": 10110,
+      "endMs": 18680,
+      "ja": "イタリア語の発音は比較的簡単で、ほとんどの単語は文字通りに発音されます。",
+      "rubyHtml": "イタリア<ruby>語<rt>ご</rt></ruby>の<ruby>発音<rt>はつおん</rt></ruby>は<ruby>比較的<rt>ひかくてき</rt></ruby><ruby>簡単<rt>かんたん</rt></ruby>で、ほとんどの<ruby>単語<rt>たんご</rt></ruby>は<ruby>文字通<rt>もじどお</rt></ruby>りに<ruby>発音<rt>はつおん</rt></ruby>されます。",
+      "translation": "意大利语的发音相对简单，大多数单词都是按拼写直接发音的。"
+    },
+    {
+      "index": 2,
+      "startMs": 19130,
+      "endMs": 28990,
+      "ja": "日本で最初に開かれた花見は、天皇が自らと朝廷周辺に住まう貴族のためだけに主催したものでした。",
+      "rubyHtml": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>かれた<ruby>花見<rt>はなみ</rt></ruby>は、<ruby>天皇<rt>てんのう</rt></ruby>が<ruby>自<rt>みずか</rt></ruby>らと<ruby>朝廷<rt>ちょうてい</rt></ruby><ruby>周辺<rt>しゅうへん</rt></ruby>に<ruby>住<rt>す</rt></ruby>まう<ruby>貴族<rt>きぞく</rt></ruby>のためだけに<ruby>主催<rt>しゅさい</rt></ruby>したものでした。",
+      "translation": "日本最早举办的赏花会，是天皇专门为自己和朝廷周边贵族主办的。"
+    },
+    {
+      "index": 3,
+      "startMs": 29440,
+      "endMs": 44010,
+      "ja": "マヨルカ島の料理は、地中海の他の地域と同様に、パン、野菜、肉（特に豚肉）を主な食材とし、オリーブオイルを多用します。",
+      "rubyHtml": "マヨルカ<ruby>島<rt>とう</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>は、<ruby>地中海<rt>ちちゅうかい</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>と<ruby>同様<rt>どうよう</rt></ruby>に、パン、<ruby>野菜<rt>やさい</rt></ruby>、<ruby>肉<rt>にく</rt></ruby>（<ruby>特<rt>とく</rt></ruby>に<ruby>豚肉<rt>ぶたにく</rt></ruby>）を<ruby>主<rt>おも</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>とし、オリーブオイルを<ruby>多用<rt>たよう</rt></ruby>します。",
+      "translation": "马略卡岛的料理与其他地中海地区一样，以面包、蔬菜和肉类（特别是猪肉）为主食材，并大量使用橄榄油。"
+    },
+    {
+      "index": 4,
+      "startMs": 44460,
+      "endMs": 55990,
+      "ja": "手工芸品は、大量生産された類似品よりも歴史は浅いのですが、骨董品と定義されることもあります。",
+      "rubyHtml": "<ruby>手工芸品<rt>しゅこうげいひん</rt></ruby>は、<ruby>大量生産<rt>たいりょうせいさん</rt></ruby>された<ruby>類似品<rt>るいじひん</rt></ruby>よりも<ruby>歴史<rt>れきし</rt></ruby>は<ruby>浅<rt>あさ</rt></ruby>いのですが、<ruby>骨董品<rt>こっとうひん</rt></ruby>と<ruby>定義<rt>ていぎ</rt></ruby>されることもあります。",
+      "translation": "手工艺品虽然比批量生产的同类制品历史更短，但有时也会被定义为古董。"
+    },
+    {
+      "index": 5,
+      "startMs": 56440,
+      "endMs": 71770,
+      "ja": "主な地ビールは「ナンバーワン」という名称で、手の込んだビールではないものの、爽やかで飲み心地がスッキリとしたビールです。もう1つの地ビールは「マンタ」という名称です。",
+      "rubyHtml": "<ruby>主<rt>おも</rt></ruby>な<ruby>地<rt>じ</rt></ruby>ビールは「ナンバーワン」という<ruby>名称<rt>めいしょう</rt></ruby>で、<ruby>手<rt>て</rt></ruby>の<ruby>込<rt>こ</rt></ruby>んだビールではないものの、<ruby>爽<rt>さわ</rt></ruby>やかで<ruby>飲<rt>の</rt></ruby>み<ruby>心地<rt>ごこち</rt></ruby>がスッキリとしたビールです。もう1つの<ruby>地<rt>じ</rt></ruby>ビールは「マンタ」という<ruby>名称<rt>めいしょう</rt></ruby>です。",
+      "translation": "当地主打精酿啤酒名为“Number One”，虽然不算繁复精致，但口感清爽顺口；另一款当地啤酒叫做“Manta”。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "分類",
+      "reading": "ぶんるい",
+      "meaning": "分类",
+      "level": "N2"
+    },
+    {
+      "word": "比較的",
+      "reading": "ひかくてき",
+      "meaning": "相对，比较",
+      "level": "N3"
+    },
+    {
+      "word": "貴族",
+      "reading": "きぞく",
+      "meaning": "贵族",
+      "level": "N2"
+    },
+    {
+      "word": "骨董品",
+      "reading": "こっとうひん",
+      "meaning": "古董",
+      "level": "N1"
+    },
+    {
+      "word": "多用",
+      "reading": "たよう",
+      "meaning": "大量使用",
+      "level": "N2"
+    }
+  ]
+}

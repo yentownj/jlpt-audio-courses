@@ -1,0 +1,173 @@
+{
+  "id": "n3_09_story_gongitsune_04",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "story",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+  "category": "名著故事",
+  "tags": [
+    "新美南吉",
+    "连贯精听",
+    "LibriVox"
+  ],
+  "date": "真人原声",
+  "titleJa": "ごん狐（四）月のいい晩の不思議な話",
+  "titleTranslated": "N3 名著故事《权狐》第四章 · 月夜的奇妙对话",
+  "summary": "月色皎洁的夜晚，权在虫鸣小径旁偶遇兵十与加助，偷听到兵十说起每天神秘出现的栗子与松茸。",
+  "audioPath": "audio/n3_09_story_gongitsune_04.m4a",
+  "audioBytes": 371607,
+  "durationMs": 52550,
+  "attribution": {
+    "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+    "license": "Public Domain (CC0)",
+    "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+    "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 120,
+      "endMs": 980,
+      "ja": "月のいい晩でした。",
+      "rubyHtml": "<ruby>月<rt>つき</rt></ruby>のいい<ruby>晩<rt>ばん</rt></ruby>でした。",
+      "translation": "那是一个月色明朗的夜晚。"
+    },
+    {
+      "index": 1,
+      "startMs": 1900,
+      "endMs": 4240,
+      "ja": "ごんは、ぶらぶらあそびに出かけました。",
+      "rubyHtml": "ごんは、ぶらぶらあそびに<ruby>出<rt>で</rt></ruby>かけました。",
+      "translation": "权悠闲地出门玩耍。"
+    },
+    {
+      "index": 2,
+      "startMs": 5280,
+      "endMs": 10980,
+      "ja": "中山さまのお城の下を通ってすこしいくと、細い道の向うから、だれか来るようです。",
+      "rubyHtml": "<ruby>中山<rt>なかやま</rt></ruby>さまのお<ruby>城<rt>しろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ってすこしいくと、<ruby>細<rt>ほそ</rt></ruby>い<ruby>道<rt>みち</rt></ruby>の<ruby>向<rt>むこ</rt></ruby>うから、だれか<ruby>来<rt>く</rt></ruby>るようです。",
+      "translation": "穿过中山老爷城堡下面走了没多远，窄路那头似乎有人正走过来。"
+    },
+    {
+      "index": 3,
+      "startMs": 12300,
+      "endMs": 12980,
+      "ja": "話声が聞えます。",
+      "rubyHtml": "<ruby>話声<rt>はなしごえ</rt></ruby>が<ruby>聞<rt>きこ</rt></ruby>えます。",
+      "translation": "隐约传来说话声。"
+    },
+    {
+      "index": 4,
+      "startMs": 13880,
+      "endMs": 16480,
+      "ja": "チンチロリン、チンチロリンと松虫が鳴いています。",
+      "rubyHtml": "チンチロリン、チンチロリンと<ruby>松虫<rt>まつむし</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>いています。",
+      "translation": "金钟儿正“叮铃铃、叮铃铃”地鸣叫着。"
+    },
+    {
+      "index": 5,
+      "startMs": 17820,
+      "endMs": 20640,
+      "ja": "ごんは、道の片がわにかくれて、じっとしていました。",
+      "rubyHtml": "ごんは、<ruby>道<rt>みち</rt></ruby>の<ruby>片<rt>かた</rt></ruby>がわにかくれて、じっとしていました。",
+      "translation": "权躲在路旁，一动不动地屏息等着。"
+    },
+    {
+      "index": 6,
+      "startMs": 22220,
+      "endMs": 23820,
+      "ja": "話声はだんだん近くなりました。",
+      "rubyHtml": "<ruby>話声<rt>はなしごえ</rt></ruby>はだんだん<ruby>近<rt>ちか</rt></ruby>くなりました。",
+      "translation": "说话声渐渐近了。"
+    },
+    {
+      "index": 7,
+      "startMs": 24740,
+      "endMs": 27520,
+      "ja": "それは、兵十と加助というお百姓でした。",
+      "rubyHtml": "それは、<ruby>兵十<rt>ひょうじゅう</rt></ruby>と<ruby>加助<rt>かすけ</rt></ruby>というお<ruby>百姓<rt>ひゃくしょう</rt></ruby>でした。",
+      "translation": "走来的是兵十和名叫加助的农夫。"
+    },
+    {
+      "index": 8,
+      "startMs": 28620,
+      "endMs": 31220,
+      "ja": "「そうそう、なあ加助」と、兵十がいいました。",
+      "rubyHtml": "「そうそう、なあ<ruby>加助<rt>かすけ</rt></ruby>」と、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がいいました。",
+      "translation": "“对了，我说加助啊。”兵十开口说。"
+    },
+    {
+      "index": 9,
+      "startMs": 31920,
+      "endMs": 35500,
+      "ja": "「ああん？」「おれあ、このごろ、とてもふしぎなことがあるんだ」",
+      "rubyHtml": "「ああん？」「おれあ、このごろ、とてもふしぎなことがあるんだ」",
+      "translation": "“嗯？”“我最近遇到一件特别奇怪的事。”"
+    },
+    {
+      "index": 10,
+      "startMs": 36140,
+      "endMs": 44180,
+      "ja": "「何が？」「おっ母が死んでからは、だれだか知らんが、おれに栗やまつたけなんかを、まいにちまいにちくれるんだよ」",
+      "rubyHtml": "「<ruby>何<rt>なに</rt></ruby>が？」「おっ<ruby>母<rt>かあ</rt></ruby>が<ruby>死<rt>し</rt></ruby>んでからは、だれだか<ruby>知<rt>し</rt></ruby>らんが、おれに<ruby>栗<rt>くり</rt></ruby>やまつたけなんかを、まいにちまいにちくれるんだよ」",
+      "translation": "“什么事？”“自从俺娘去世后，不知道是谁，天天给我送栗子和松茸什么的。”"
+    },
+    {
+      "index": 11,
+      "startMs": 44620,
+      "endMs": 45480,
+      "ja": "「ふうん、だれが？」",
+      "rubyHtml": "「ふうん、だれが？」",
+      "translation": "“哦？是谁送的？”"
+    },
+    {
+      "index": 12,
+      "startMs": 46240,
+      "endMs": 49680,
+      "ja": "「それがわからんのだよ。おれの知らんうちに、おいていくんだ」",
+      "rubyHtml": "「それがわからんのだよ。おれの<ruby>知<rt>し</rt></ruby>らんうちに、おいていくんだ」",
+      "translation": "“就是弄不明白啊，趁我不知道的时候悄悄放那儿就走了。”"
+    },
+    {
+      "index": 13,
+      "startMs": 50440,
+      "endMs": 52300,
+      "ja": "ごんは、ふたりのあとをつけていきました。",
+      "rubyHtml": "ごんは、ふたりのあとをつけていきました。",
+      "translation": "权悄悄地跟在两人后面走了过去。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "ぶらぶら",
+      "reading": "ぶらぶら",
+      "meaning": "悠闲溜达，漫步",
+      "level": "N3"
+    },
+    {
+      "word": "じっと",
+      "reading": "じっと",
+      "meaning": "一动不动地",
+      "level": "N3"
+    },
+    {
+      "word": "だんだん",
+      "reading": "だんだん",
+      "meaning": "渐渐地",
+      "level": "N5"
+    },
+    {
+      "word": "不思議",
+      "reading": "ふしぎ",
+      "meaning": "不可思议，奇妙",
+      "level": "N4"
+    },
+    {
+      "word": "あとをつける",
+      "reading": "あとをつける",
+      "meaning": "尾随，悄悄跟在后面",
+      "level": "N3"
+    }
+  ]
+}

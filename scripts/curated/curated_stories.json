@@ -1,0 +1,260 @@
+[
+  {
+    "id": "n3_07_story_gongitsune_02",
+    "level": "N3",
+    "track": "story",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+    "category": "名著故事",
+    "tags": ["新美南吉", "连贯精听", "LibriVox"],
+    "titleJa": "ごん狐（二）村の葬列とひがん花",
+    "titleTranslated": "N3 名著故事《权狐》第二章 · 村里的葬礼",
+    "summary": "新美南吉经典童话《权狐》节选：调皮的小狐狸权发现村里异常忙碌，藏在六地藏背后远远望见兵十家传来的钟声与葬列。",
+    "wavFile": "gongitsune_02_niimi.wav",
+    "attribution": {
+      "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+      "license": "Public Domain (CC0)",
+      "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+      "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+    },
+    "vocab": [
+      {"word": "通りかかる", "reading": "とおりかかる", "meaning": "路过，正巧经过", "level": "N3"},
+      {"word": "家内", "reading": "かない", "meaning": "妻子，内人", "level": "N4"},
+      {"word": "大勢", "reading": "おおぜい", "meaning": "许多人，大批人", "level": "N5"},
+      {"word": "合図", "reading": "あいず", "meaning": "信号，暗号", "level": "N3"},
+      {"word": "やがて", "reading": "やがて", "meaning": "不久，很快", "level": "N3"}
+    ],
+    "cues": [
+      [6.88, 16.58, "十日ほどたって、ごんが、弥助というお百姓の家の裏を通りかかりますと、そこの、いちじくの木のかげで、弥助の家内が、おはぐろをつけていました。", "<ruby>十日<rt>とおか</rt></ruby>ほどたって、ごんが、<ruby>弥助<rt>やすけ</rt></ruby>というお<ruby>百姓<rt>ひゃくしょう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>を<ruby>通<rt>とお</rt></ruby>りかかりますと、そこの、いちじくの<ruby>木<rt>き</rt></ruby>のかげで、<ruby>弥助<rt>やすけ</rt></ruby>の<ruby>家内<rt>かない</rt></ruby>が、おはぐろをつけていました。", "过了十来天，权路过名叫弥助的农夫家后院时，看见弥助的妻子正在无花果树荫下染黑齿。"],
+      [17.88, 22.16, "鍛冶屋の新兵衛の家のうらを通ると、新兵衛の家内が髪をすいていました。", "<ruby>鍛冶屋<rt>かじや</rt></ruby>の<ruby>新兵衛<rt>しんべえ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>のうらを<ruby>通<rt>とお</rt></ruby>ると、<ruby>新兵衛<rt>しんべえ</rt></ruby>の<ruby>家内<rt>かない</rt></ruby>が<ruby>髪<rt>かみ</rt></ruby>をすいていました。", "从铁匠新兵卫家后面走过时，新兵卫的妻子正在梳头。"],
+      [23.24, 27.54, "ごんは、「ふふん、村に何かあるんだな」と、思いました。", "ごんは、「ふふん、<ruby>村<rt>むら</rt></ruby>に<ruby>何<rt>なに</rt></ruby>かあるんだな」と、<ruby>思<rt>おも</rt></ruby>いました。", "权心想：“哼嗯，村里准是有什么事了。”"],
+      [28.64, 30.36, "「何だろう、秋祭かな。", "「<ruby>何<rt>なん</rt></ruby>だろう、<ruby>秋祭<rt>あきまつり</rt></ruby>かな。", "“会是什么呢？是秋祭吗？"],
+      [31.30, 34.16, "祭なら、太鼓や笛の音がしそうなものだ。", "<ruby>祭<rt>まつり</rt></ruby>なら、<ruby>太鼓<rt>たいこ</rt></ruby>や<ruby>笛<rt>ふえ</rt></ruby>の<ruby>音<rt>おと</rt></ruby>がしそうなものだ。", "要是祭典，照理该听见鼓声和笛声才对呀。"],
+      [34.88, 37.56, "それに第一、お宮にのぼりが立つはずだが」", "それに<ruby>第一<rt>だいいち</rt></ruby>、お<ruby>宮<rt>みや</rt></ruby>にのぼりが<ruby>立<rt>た</rt></ruby>つはずだが」", "而且首先，神社前应该会竖起旗帜才对。”"],
+      [38.48, 45.24, "こんなことを考えながらやって来ますと、いつの間にか、表に赤い井戸のある、兵十の家の前へ来ました。", "こんなことを<ruby>考<rt>かんが</rt></ruby>えながらやって<ruby>来<rt>き</rt></ruby>ますと、いつの<ruby>間<rt>ま</rt></ruby>にか、<ruby>表<rt>おもて</rt></ruby>に<ruby>赤<rt>あか</rt></ruby>い<ruby>井戸<rt>いど</rt></ruby>のある、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ました。", "一边想着这些事一边往前走，不知不觉来到了门前有口红井的兵十家门口。"],
+      [46.22, 50.60, "その小さな、こわれかけた家の中には、大勢の人があつまっていました。", "その<ruby>小<rt>ちい</rt></ruby>さな、こわれかけた<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>があつまっていました。", "那座又小又破旧的屋子里，聚集了许多人。"],
+      [51.74, 58.58, "よそいきの着物を着て、腰に手拭をさげたりした女たちが、表のかまどで火をたいています。", "よそいきの<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>て、<ruby>腰<rt>こし</rt></ruby>に<ruby>手拭<rt>てぬぐい</rt></ruby>をさげたりした<ruby>女<rt>おんな</rt></ruby>たちが、<ruby>表<rt>おもて</rt></ruby>のかまどで<ruby>火<rt>ひ</rt></ruby>をたいています。", "穿着出门正装、腰间挂着毛巾的女人们，正在院外的灶台边生火。"],
+      [59.88, 63.02, "大きな鍋の中では、何かぐずぐず煮えていました。", "<ruby>大<rt>おお</rt></ruby>きな<ruby>鍋<rt>なべ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>何<rt>なに</rt></ruby>かぐずぐず<ruby>煮<rt>に</rt></ruby>えていました。", "大锅里有什么东西正咕嘟咕嘟地炖着。"],
+      [64.24, 66.76, "「ああ、葬式だ」と、ごんは思いました。", "「ああ、<ruby>葬式<rt>そうしき</rt></ruby>だ」と、ごんは<ruby>思<rt>おも</rt></ruby>いました。", "“啊，是办丧事呀。”权心想。"],
+      [68.06, 69.98, "「兵十の家のだれが死んだんだろう」", "「<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>のだれが<ruby>死<rt>し</rt></ruby>んだんだろう」", "“兵十家里是谁去世了呢？”"],
+      [70.88, 76.26, "お午がすぎると、ごんは、村の墓地へ行って、六地蔵さんのかげにかくれていました。", "お<ruby>午<rt>ひる</rt></ruby>がすぎると、ごんは、<ruby>村<rt>むら</rt></ruby>の<ruby>墓地<rt>ぼち</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>六地蔵<rt>ろくじぞう</rt></ruby>さんのかげにかくれていました。", "午后，权来到村里的墓地，躲在了六地藏菩萨像后面。"],
+      [77.40, 81.76, "いいお天気で、遠く向うには、お城の屋根瓦が光っています。", "いいお<ruby>天気<rt>てんき</rt></ruby>で、<ruby>遠<rt>とお</rt></ruby>く<ruby>向<rt>むこ</rt></ruby>うには、お<ruby>城<rt>しろ</rt></ruby>の<ruby>屋根瓦<rt>やねがわら</rt></ruby>が<ruby>光<rt>ひか</rt></ruby>っています。", "天气晴朗，远远望去，城堡的屋瓦正闪闪发亮。"],
+      [82.92, 87.20, "墓地には、ひがん花が、赤い布のようにさきつづいていました。", "<ruby>墓地<rt>ぼち</rt></ruby>には、ひがん<ruby>花<rt>ばな</rt></ruby>が、<ruby>赤<rt>あか</rt></ruby>い<ruby>布<rt>きれ</rt></ruby>のようにさきつづいていました。", "墓地里，彼岸花像红色的布匹般连片盛开。"],
+      [88.18, 92.68, "と、村の方から、カーン、カーン、と、鐘が鳴って来ました。", "と、<ruby>村<rt>むら</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>から、カーン、カーン、と、<ruby>鐘<rt>かね</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>って<ruby>来<rt>き</rt></ruby>ました。", "就在这时，村子方向传来了“咣——咣——”的钟声。"],
+      [93.56, 94.90, "葬式の出る合図です。", "<ruby>葬式<rt>そうしき</rt></ruby>の<ruby>出<rt>で</rt></ruby>る<ruby>合図<rt>あいず</rt></ruby>です。", "那是出殡的信号。"],
+      [95.96, 101.84, "やがて、白い着物を着た葬列のものたちがやって来るのがちらちら見えはじめました。", "やがて、<ruby>白<rt>しろ</rt></ruby>い<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>た<ruby>葬列<rt>そうれつ</rt></ruby>のものたちがやって<ruby>来<rt>く</rt></ruby>るのがちらちら<ruby>見<rt>み</rt></ruby>えはじめました。", "不久，身穿白色丧服的送葬队伍隐约出现在视野中。"]
+    ]
+  },
+  {
+    "id": "n3_08_story_gongitsune_03",
+    "level": "N3",
+    "track": "story",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+    "category": "名著故事",
+    "tags": ["新美南吉", "连贯精听", "LibriVox"],
+    "titleJa": "ごん狐（三）いわしと栗のつぐない",
+    "titleTranslated": "N3 名著故事《权狐》第三章 · 沙丁鱼与栗子的补偿",
+    "summary": "得知兵十成了孤身一人后，心怀愧疚的小狐狸权开始偷偷给兵十送沙丁鱼和山里的栗子作为补偿。",
+    "wavFile": "gongitsune_03_niimi.wav",
+    "attribution": {
+      "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+      "license": "Public Domain (CC0)",
+      "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+      "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+    },
+    "vocab": [
+      {"word": "一人ぼっち", "reading": "ひとりぼっち", "meaning": "孤零零一个人", "level": "N3"},
+      {"word": "物置", "reading": "ものおき", "meaning": "杂物间，储藏室", "level": "N2"},
+      {"word": "ふりかえる", "reading": "ふりかえる", "meaning": "回头看，回顾", "level": "N3"},
+      {"word": "つぐない", "reading": "つぐない", "meaning": "补偿，赎罪", "level": "N2"},
+      {"word": "ひとりごと", "reading": "ひとりごと", "meaning": "自言自语", "level": "N3"}
+    ],
+    "cues": [
+      [5.95, 8.71, "兵十が、赤い井戸のところで、麦をといでいました。", "<ruby>兵十<rt>ひょうじゅう</rt></ruby>が、<ruby>赤<rt>あか</rt></ruby>い<ruby>井戸<rt>いど</rt></ruby>のところで、<ruby>麦<rt>むぎ</rt></ruby>をといでいました。", "兵十正在红井边淘洗麦子。"],
+      [9.89, 17.07, "兵十は今まで、おっ母と二人きりで、貧しいくらしをしていたもので、おっ母が死んでしまっては、もう一人ぼっちでした。", "<ruby>兵十<rt>ひょうじゅう</rt></ruby>は<ruby>今<rt>いま</rt></ruby>まで、おっ<ruby>母<rt>かあ</rt></ruby>と<ruby>二人<rt>ふたり</rt></ruby>きりで、<ruby>貧<rt>まず</rt></ruby>しいくらしをしていたもので、おっ<ruby>母<rt>かあ</rt></ruby>が<ruby>死<rt>し</rt></ruby>んでしまっては、もう<ruby>一人<rt>ひとり</rt></ruby>ぼっちでした。", "兵十一直和母亲相依为命、过着清贫的日子，如今母亲一去世，他就只剩下孤身一人了。"],
+      [18.37, 20.21, "「おれと同じ一人ぼっちの兵十か」", "「おれと<ruby>同<rt>おな</rt></ruby>じ<ruby>一人<rt>ひとり</rt></ruby>ぼっちの<ruby>兵十<rt>ひょうじゅう</rt></ruby>か」", "“兵十也变得跟我一样孤零零一个人了吗。”"],
+      [21.23, 23.89, "こちらの物置の後から見ていたごんは、そう思いました。", "こちらの<ruby>物置<rt>ものおき</rt></ruby>の<ruby>後<rt>うしろ</rt></ruby>から<ruby>見<rt>み</rt></ruby>ていたごんは、そう<ruby>思<rt>おも</rt></ruby>いました。", "躲在杂物间后面观望的权这样想着。"],
+      [25.15, 31.35, "ごんは物置のそばをはなれて、向うへいきかけますと、どこかで、いわしを売る声がします。", "ごんは<ruby>物置<rt>ものおき</rt></ruby>のそばをはなれて、<ruby>向<rt>むこ</rt></ruby>うへいきかけますと、どこかで、いわしを<ruby>売<rt>う</rt></ruby>る<ruby>声<rt>こえ</rt></ruby>がします。", "权刚离开杂物间准备往那边走，就听见不知哪里传来卖沙丁鱼的吆喝声。"],
+      [32.41, 35.19, "「いわしのやすうりだアい。いきのいいいわしだアい」", "「いわしのやすうりだアい。いきのいいいわしだアい」", "“便宜卖沙丁鱼啦！新鲜活蹦乱跳的沙丁鱼哟！”"],
+      [36.11, 38.89, "ごんは、その、いせいのいい声のする方へ走っていきました。", "ごんは、その、いせいのいい<ruby>声<rt>こえ</rt></ruby>のする<ruby>方<rt>ほう</rt></ruby>へ<ruby>走<rt>はし</rt></ruby>っていきました。", "权朝着那阵响亮的吆喝声跑了过去。"],
+      [39.93, 44.91, "と、弥助のおかみさんが、裏戸口から、「いわしをおくれ。」と言いました。", "と、<ruby>弥助<rt>やすけ</rt></ruby>のおかみさんが、<ruby>裏戸口<rt>うらとぐち</rt></ruby>から、「いわしをおくれ。」と<ruby>言<rt>い</rt></ruby>いました。", "这时，弥助的妻子从后门探出头说：“给我来点沙丁鱼。”"],
+      [45.91, 54.09, "いわし売は、いわしのかごをつんだ車を、道ばたにおいて、ぴかぴか光るいわしを両手でつかんで、弥助の家の中へもってはいりました。", "いわし<ruby>売<rt>うり</rt></ruby>は、いわしのかごをつんだ<ruby>車<rt>くるま</rt></ruby>を、<ruby>道<rt>みち</rt></ruby>ばたにおいて、ぴかぴか<ruby>光<rt>ひか</rt></ruby>るいわしを<ruby>両手<rt>りょうて</rt></ruby>でつかんで、<ruby>弥助<rt>やすけ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へもってはいりました。", "卖鱼贩把装着鱼筐的推车停在路边，双手捧起闪闪发亮的沙丁鱼走进了弥助家里。"],
+      [55.03, 61.47, "ごんはそのすきまに、かごの中から、五、六ぴきのいわしをつかみ出して、もと来た方へかけだしました。", "ごんはそのすきまに、かごの<ruby>中<rt>なか</rt></ruby>から、<ruby>五<rt>ご</rt></ruby>、<ruby>六<rt>ろっ</rt></ruby>ぴきのいわしをつかみ<ruby>出<rt>だ</rt></ruby>して、もと<ruby>来<rt>き</rt></ruby>た<ruby>方<rt>ほう</rt></ruby>へかけだしました。", "权趁着这个空当，从筐里抓出五六条沙丁鱼，往原路飞奔而去。"],
+      [62.85, 68.95, "そして、兵十の家の裏口から、家の中へいわしを投げこんで、穴へ向ってかけもどりました。", "そして、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>裏口<rt>うらぐち</rt></ruby>から、<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へいわしを<ruby>投<rt>な</rt></ruby>げこんで、<ruby>穴<rt>あな</rt></ruby>へ<ruby>向<rt>むか</rt></ruby>ってかけもどりました。", "接着从兵十家的后门把沙丁鱼扔进屋里，转身朝自己的洞穴跑了回去。"],
+      [70.03, 76.41, "途中の坂の上でふりかえって見ますと、兵十がまだ、井戸のところで麦をといでいるのが小さく見えました。", "<ruby>途中<rt>とちゅう</rt></ruby>の<ruby>坂<rt>さか</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>でふりかえって<ruby>見<rt>み</rt></ruby>ますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がまだ、<ruby>井戸<rt>いど</rt></ruby>のところで<ruby>麦<rt>むぎ</rt></ruby>をといでいるのが<ruby>小<rt>ちい</rt></ruby>さく<ruby>見<rt>み</rt></ruby>えました。", "跑到半路坡顶上回头一看，远远还能望见兵十小小的身影仍在井边淘麦子。"],
+      [77.59, 82.03, "ごんは、うなぎのつぐないに、まず一つ、いいことをしたと思いました。", "ごんは、うなぎのつぐないに、まず<ruby>一<rt>ひと</rt></ruby>つ、いいことをしたと<ruby>思<rt>おも</rt></ruby>いました。", "权心想，为了补偿那次偷鳗鱼的事，总算先做了一件好事。"],
+      [83.33, 89.41, "つぎの日には、ごんは山で栗をどっさりひろって、それをかかえて、兵十の家へいきました。", "つぎの<ruby>日<rt>ひ</rt></ruby>には、ごんは<ruby>山<rt>やま</rt></ruby>で<ruby>栗<rt>くり</rt></ruby>をどっさりひろって、それをかかえて、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>へいきました。", "第二天，权在山上捡了一大堆栗子，抱在怀里来到兵十家。"],
+      [90.35, 97.91, "裏口からのぞいて見ますと、兵十は、午飯をたべかけて、茶椀をもったまま、ぼんやりと考えこんでいました。", "<ruby>裏口<rt>うらぐち</rt></ruby>からのぞいて<ruby>見<rt>み</rt></ruby>ますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>は、<ruby>午飯<rt>ひるめし</rt></ruby>をたべかけて、<ruby>茶椀<rt>ちゃわん</rt></ruby>をもったまま、ぼんやりと<ruby>考<rt>かんが</rt></ruby>えこんでいました。", "从后门往里一瞧，兵十午饭吃到一半，端着饭碗愣愣地出神想着心事。"],
+      [98.91, 102.11, "へんなことには兵十の頬ぺたに、かすり傷がついています。", "へんなことには<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>頬<rt>ほっ</rt></ruby>ぺたに、かすり<ruby>傷<rt>きず</rt></ruby>がついています。", "奇怪的是，兵十的脸颊上竟有一道擦伤。"],
+      [103.05, 107.41, "どうしたんだろうと、ごんが思っていますと、兵十がひとりごとをいいました。", "どうしたんだろうと、ごんが<ruby>思<rt>おも</rt></ruby>っていますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がひとりごとをいいました。", "权正纳闷怎么回事时，兵十自言自语了起来。"]
+    ]
+  },
+  {
+    "id": "n3_09_story_gongitsune_04",
+    "level": "N3",
+    "track": "story",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+    "category": "名著故事",
+    "tags": ["新美南吉", "连贯精听", "LibriVox"],
+    "titleJa": "ごん狐（四）月のいい晩の不思議な話",
+    "titleTranslated": "N3 名著故事《权狐》第四章 · 月夜的奇妙对话",
+    "summary": "月色皎洁的夜晚，权在虫鸣小径旁偶遇兵十与加助，偷听到兵十说起每天神秘出现的栗子与松茸。",
+    "wavFile": "gongitsune_04_niimi.wav",
+    "attribution": {
+      "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+      "license": "Public Domain (CC0)",
+      "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+      "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+    },
+    "vocab": [
+      {"word": "ぶらぶら", "reading": "ぶらぶら", "meaning": "悠闲溜达，漫步", "level": "N3"},
+      {"word": "じっと", "reading": "じっと", "meaning": "一动不动地", "level": "N3"},
+      {"word": "だんだん", "reading": "だんだん", "meaning": "渐渐地", "level": "N5"},
+      {"word": "不思議", "reading": "ふしぎ", "meaning": "不可思议，奇妙", "level": "N4"},
+      {"word": "あとをつける", "reading": "あとをつける", "meaning": "尾随，悄悄跟在后面", "level": "N3"}
+    ],
+    "cues": [
+      [6.10, 6.96, "月のいい晩でした。", "<ruby>月<rt>つき</rt></ruby>のいい<ruby>晩<rt>ばん</rt></ruby>でした。", "那是一个月色明朗的夜晚。"],
+      [7.88, 10.22, "ごんは、ぶらぶらあそびに出かけました。", "ごんは、ぶらぶらあそびに<ruby>出<rt>で</rt></ruby>かけました。", "权悠闲地出门玩耍。"],
+      [11.26, 16.96, "中山さまのお城の下を通ってすこしいくと、細い道の向うから、だれか来るようです。", "<ruby>中山<rt>なかやま</rt></ruby>さまのお<ruby>城<rt>しろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ってすこしいくと、<ruby>細<rt>ほそ</rt></ruby>い<ruby>道<rt>みち</rt></ruby>の<ruby>向<rt>むこ</rt></ruby>うから、だれか<ruby>来<rt>く</rt></ruby>るようです。", "穿过中山老爷城堡下面走了没多远，窄路那头似乎有人正走过来。"],
+      [18.28, 18.96, "話声が聞えます。", "<ruby>話声<rt>はなしごえ</rt></ruby>が<ruby>聞<rt>きこ</rt></ruby>えます。", "隐约传来说话声。"],
+      [19.86, 22.46, "チンチロリン、チンチロリンと松虫が鳴いています。", "チンチロリン、チンチロリンと<ruby>松虫<rt>まつむし</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>いています。", "金钟儿正“叮铃铃、叮铃铃”地鸣叫着。"],
+      [23.80, 26.62, "ごんは、道の片がわにかくれて、じっとしていました。", "ごんは、<ruby>道<rt>みち</rt></ruby>の<ruby>片<rt>かた</rt></ruby>がわにかくれて、じっとしていました。", "权躲在路旁，一动不动地屏息等着。"],
+      [28.20, 29.80, "話声はだんだん近くなりました。", "<ruby>話声<rt>はなしごえ</rt></ruby>はだんだん<ruby>近<rt>ちか</rt></ruby>くなりました。", "说话声渐渐近了。"],
+      [30.72, 33.50, "それは、兵十と加助というお百姓でした。", "それは、<ruby>兵十<rt>ひょうじゅう</rt></ruby>と<ruby>加助<rt>かすけ</rt></ruby>というお<ruby>百姓<rt>ひゃくしょう</rt></ruby>でした。", "走来的是兵十和名叫加助的农夫。"],
+      [34.60, 37.20, "「そうそう、なあ加助」と、兵十がいいました。", "「そうそう、なあ<ruby>加助<rt>かすけ</rt></ruby>」と、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がいいました。", "“对了，我说加助啊。”兵十开口说。"],
+      [37.90, 41.48, "「ああん？」「おれあ、このごろ、とてもふしぎなことがあるんだ」", "「ああん？」「おれあ、このごろ、とてもふしぎなことがあるんだ」", "“嗯？”“我最近遇到一件特别奇怪的事。”"],
+      [42.12, 50.16, "「何が？」「おっ母が死んでからは、だれだか知らんが、おれに栗やまつたけなんかを、まいにちまいにちくれるんだよ」", "「<ruby>何<rt>なに</rt></ruby>が？」「おっ<ruby>母<rt>かあ</rt></ruby>が<ruby>死<rt>し</rt></ruby>んでからは、だれだか<ruby>知<rt>し</rt></ruby>らんが、おれに<ruby>栗<rt>くり</rt></ruby>やまつたけなんかを、まいにちまいにちくれるんだよ」", "“什么事？”“自从俺娘去世后，不知道是谁，天天给我送栗子和松茸什么的。”"],
+      [50.60, 51.46, "「ふうん、だれが？」", "「ふうん、だれが？」", "“哦？是谁送的？”"],
+      [52.22, 55.66, "「それがわからんのだよ。おれの知らんうちに、おいていくんだ」", "「それがわからんのだよ。おれの<ruby>知<rt>し</rt></ruby>らんうちに、おいていくんだ」", "“就是弄不明白啊，趁我不知道的时候悄悄放那儿就走了。”"],
+      [56.42, 58.28, "ごんは、ふたりのあとをつけていきました。", "ごんは、ふたりのあとをつけていきました。", "权悄悄地跟在两人后面走了过去。"]
+    ]
+  },
+  {
+    "id": "n3_10_story_gongitsune_05",
+    "level": "N3",
+    "track": "story",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+    "category": "名著故事",
+    "tags": ["新美南吉", "完整章节", "LibriVox"],
+    "titleJa": "ごん狐（五）神さまのしわざ",
+    "titleTranslated": "N3 名著故事《权狐》第五章 · 神明的恩赐",
+    "summary": "《权狐》第五章完整精听：权踩着兵十的影子一路尾随，却听到加助把栗子和松茸归功于神明，小狐狸心里又委屈又好笑。",
+    "wavFile": "gongitsune_05_niimi.wav",
+    "attribution": {
+      "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+      "license": "Public Domain (CC0)",
+      "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+      "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+    },
+    "vocab": [
+      {"word": "しゃがむ", "reading": "しゃがむ", "meaning": "蹲下", "level": "N2"},
+      {"word": "影法師", "reading": "かげぼうし", "meaning": "人影，影子", "level": "N1"},
+      {"word": "しわざ", "reading": "しわざ", "meaning": "所作所为，干的事", "level": "N2"},
+      {"word": "恵む", "reading": "めぐむ", "meaning": "恩赐，施舍", "level": "N2"},
+      {"word": "引き合わない", "reading": "ひきあわない", "meaning": "不划算，划不来", "level": "N1"}
+    ],
+    "cues": [
+      [6.36, 10.12, "ごんは、おねんぶつがすむまで、井戸のそばにしゃがんでいました。", "ごんは、おねんぶつがすむまで、<ruby>井戸<rt>いど</rt></ruby>のそばにしゃがんでいました。", "权一直蹲在井边，直到念经结束。"],
+      [11.62, 13.84, "兵十と加助は、また一しょにかえっていきます。", "<ruby>兵十<rt>ひょうじゅう</rt></ruby>と<ruby>加助<rt>かすけ</rt></ruby>は、また<ruby>一<rt>いっ</rt></ruby>しょにかえっていきます。", "兵十和加助又结伴往回走去。"],
+      [14.94, 18.28, "ごんは、二人の話をきこうと思って、ついていきました。", "ごんは、<ruby>二人<rt>ふたり</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>をきこうと<ruby>思<rt>おも</rt></ruby>って、ついていきました。", "权想听听两人说些什么，便跟了上去。"],
+      [19.68, 22.26, "兵十の影法師をふみふみいきました。", "<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>影法師<rt>かげぼうし</rt></ruby>をふみふみいきました。", "它一路踩着兵十的影子往前走。"],
+      [23.36, 26.14, "お城の前まで来たとき、加助が言い出しました。", "お<ruby>城<rt>しろ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>まで<ruby>来<rt>き</rt></ruby>たとき、<ruby>加助<rt>かすけ</rt></ruby>が<ruby>言<rt>い</rt></ruby>い<ruby>出<rt>だ</rt></ruby>しました。", "走到城堡前面时，加助开口说道："],
+      [27.22, 31.04, "「さっきの話は、きっと、そりゃあ、神さまのしわざだぞ」", "「さっきの<ruby>話<rt>はなし</rt></ruby>は、きっと、そりゃあ、<ruby>神<rt>かみ</rt></ruby>さまのしわざだぞ」", "“刚才说的那件事，准是神明显灵干的！”"],
+      [32.18, 35.32, "「えっ？」と、兵十はびっくりして、加助の顔を見ました。", "「えっ？」と、<ruby>兵十<rt>ひょうじゅう</rt></ruby>はびっくりして、<ruby>加助<rt>かすけ</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。", "“诶？”兵十吃了一惊，看向加助的脸。"],
+      [36.68, 49.54, "「おれは、あれからずっと考えていたが、どうも、そりゃ、人間じゃない、神さまだ、神さまが、お前がたった一人になったのをあわれに思わっしゃって、いろんなものをめぐんで下さるんだよ」", "「おれは、あれからずっと<ruby>考<rt>かんが</rt></ruby>えていたが、どうも、そりゃ、<ruby>人間<rt>にんげん</rt></ruby>じゃない、<ruby>神<rt>かみ</rt></ruby>さまだ、<ruby>神<rt>かみ</rt></ruby>さまが、お<ruby>前<rt>まえ</rt></ruby>がたった<ruby>一人<rt>ひとり</rt></ruby>になったのをあわれに<ruby>思<rt>おも</rt></ruby>わっしゃって、いろんなものをめぐんで<ruby>下<rt>くだ</rt></ruby>さるんだよ」", "“我从刚才起就一直在想，怎么看都不是人干的，是神明啊。神明怜悯你孤苦伶仃一个人，才赐给你这么多东西的。”"],
+      [50.24, 50.66, "「そうかなあ」", "「そうかなあ」", "“是这样吗……”"],
+      [51.36, 55.24, "「そうだとも。だから、まいにち神さまにお礼を言うがいいよ」", "「そうだとも。だから、まいにち<ruby>神<rt>かみ</rt></ruby>さまにお<ruby>礼<rt>れい</rt></ruby>を<ruby>言<rt>い</rt></ruby>うがいいよ」", "“可不是嘛。所以你每天都该向神明道谢才好啊。”"],
+      [55.80, 56.08, "「うん」", "「うん」", "“嗯。”"],
+      [57.04, 60.90, "ごんは、へえ、こいつはつまらないなと思いました。", "ごんは、へえ、こいつはつまらないなと<ruby>思<rt>おも</rt></ruby>いました。", "权心想：唉，这可真是太没劲了。"],
+      [61.96, 70.92, "おれが、栗や松たけを持っていってやるのに、そのおれにはお礼をいわないで、神さまにお礼をいうんじゃア、おれは、引き合わないなあ。", "おれが、<ruby>栗<rt>くり</rt></ruby>や<ruby>松<rt>まつ</rt></ruby>たけを<ruby>持<rt>も</rt></ruby>っていってやるのに、そのおれにはお<ruby>礼<rt>れい</rt></ruby>をいわないで、<ruby>神<rt>かみ</rt></ruby>さまにお<ruby>礼<rt>れい</rt></ruby>をいうんじゃア、おれは、<ruby>引<rt>ひ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>わないなあ。", "明明是我送去栗子和松茸的，结果不谢我反倒去谢神明，我这也太划不来了吧。"]
+    ]
+  },
+  {
+    "id": "n2_07_story_toshisyun_01",
+    "level": "N2",
+    "track": "story",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+    "category": "名著故事",
+    "tags": ["芥川龙之介", "古典文学", "LibriVox"],
+    "titleJa": "杜子春（一）洛陽の西の門と不思議な老人",
+    "titleTranslated": "N2 名著故事《杜子春》第一章 · 洛阳西门遇奇人",
+    "summary": "芥川龙之介名篇《杜子春》开篇：暮春傍晚，散尽家财的青年杜子春倚在盛唐洛阳西门下仰望新月，偶遇一位神秘独眼老人。",
+    "wavFile": "toshisyun_01_akutagawa.wav",
+    "attribution": {
+      "author": "芥川龍之介（原作）/ LibriVox Japanese Reader (um)",
+      "license": "Public Domain (CC0)",
+      "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
+      "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+    },
+    "vocab": [
+      {"word": "仰ぐ", "reading": "あおぐ", "meaning": "仰望，抬头看", "level": "N2"},
+      {"word": "繁昌", "reading": "はんじょう", "meaning": "繁荣，兴盛", "level": "N2"},
+      {"word": "相変らず", "reading": "あいかわらず", "meaning": "依然如故，照旧", "level": "N3"},
+      {"word": "横柄", "reading": "おうへい", "meaning": "傲慢，蛮横", "level": "N1"},
+      {"word": "尋ねる", "reading": "たずねる", "meaning": "询问，打听", "level": "N4"}
+    ],
+    "cues": [
+      [18.77, 20.05, "或春の日暮です。", "<ruby>或<rt>ある</rt></ruby><ruby>春<rt>はる</rt></ruby>の<ruby>日暮<rt>ひぐれ</rt></ruby>です。", "那是一个春天的傍晚。"],
+      [20.91, 26.55, "唐の都洛陽の西の門の下に、ぼんやり空を仰いでいる、一人の若者がありました。", "<ruby>唐<rt>とう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby><ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>西<rt>にし</rt></ruby>の<ruby>門<rt>もん</rt></ruby>の<ruby>下<rt>した</rt></ruby>に、ぼんやり<ruby>空<rt>そら</rt></ruby>を<ruby>仰<rt>あお</rt></ruby>いでいる、<ruby>一人<rt>ひとり</rt></ruby>の<ruby>若者<rt>わかもの</rt></ruby>がありました。", "唐朝都城洛阳的西门之下，有一名年轻人正茫然地仰望着天空。"],
+      [27.75, 38.03, "若者は名を杜子春といって、元は金持の息子でしたが、今は財産を費い尽して、その日の暮しにも困る位、憐な身分になっているのです。", "<ruby>若者<rt>わかもの</rt></ruby>は<ruby>名<rt>な</rt></ruby>を<ruby>杜子春<rt>とししゅん</rt></ruby>といって、<ruby>元<rt>もと</rt></ruby>は<ruby>金持<rt>かねもち</rt></ruby>の<ruby>息子<rt>むすこ</rt></ruby>でしたが、<ruby>今<rt>いま</rt></ruby>は<ruby>財産<rt>ざいさん</rt></ruby>を<ruby>費<rt>つか</rt></ruby>い<ruby>尽<rt>つ</rt></ruby>して、その<ruby>日<rt>ひ</rt></ruby>の<ruby>暮<rt>くら</rt></ruby>しにも<ruby>困<rt>こま</rt></ruby>る<ruby>位<rt>くらい</rt></ruby>、<ruby>憐<rt>あわれ</rt></ruby>な<ruby>身分<rt>みぶん</rt></ruby>になっているのです。", "年轻人名叫杜子春，原本是富家子弟，如今却挥霍光了家产，落魄到连眼前的生计都难以维持。"],
+      [38.63, 49.51, "何しろその頃洛陽といえば、天下に並ぶもののない、繁昌を極めた都ですから、往来にはまだしっきりなく、人や車が通っていました。", "<ruby>何<rt>なに</rt></ruby>しろその<ruby>頃<rt>ころ</rt></ruby><ruby>洛陽<rt>らくよう</rt></ruby>といえば、<ruby>天下<rt>てんか</rt></ruby>に<ruby>並<rt>なら</rt></ruby>ぶもののない、<ruby>繁昌<rt>はんじょう</rt></ruby>を<ruby>極<rt>きわ</rt></ruby>めた<ruby>都<rt>みやこ</rt></ruby>ですから、<ruby>往来<rt>おうらい</rt></ruby>にはまだしっきりなく、<ruby>人<rt>ひと</rt></ruby>や<ruby>車<rt>くるま</rt></ruby>が<ruby>通<rt>とお</rt></ruby>っていました。", "毕竟当时的洛阳是天下无双、繁华至极的都城，大街上依然车水马龙、行人络绎不绝。"],
+      [50.39, 66.43, "門一ぱいに当っている、油のような夕日の光の中に、老人のかぶった紗の帽子や、土耳古の女の金の耳環や、白馬に飾った色糸の手綱が、絶えず流れて行く容子は、まるで画のような美しさです。", "<ruby>門<rt>もん</rt></ruby><ruby>一<rt>いっ</rt></ruby>ぱいに<ruby>当<rt>あた</rt></ruby>っている、<ruby>油<rt>あぶら</rt></ruby>のような<ruby>夕日<rt>ゆうひ</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、<ruby>老人<rt>ろうじん</rt></ruby>のかぶった<ruby>紗<rt>しゃ</rt></ruby>の<ruby>帽子<rt>ぼうし</rt></ruby>や、<ruby>土耳古<rt>トルコ</rt></ruby>の<ruby>女<rt>おんな</rt></ruby>の<ruby>金<rt>きん</rt></ruby>の<ruby>耳環<rt>みみわ</rt></ruby>や、<ruby>白馬<rt>しろうま</rt></ruby>に<ruby>飾<rt>かざ</rt></ruby>った<ruby>色糸<rt>いろいと</rt></ruby>の<ruby>手綱<rt>たづな</rt></ruby>が、<ruby>絶<rt>た</rt></ruby>えず<ruby>流<rt>なが</rt></ruby>れて<ruby>行<rt>ゆ</rt></ruby>く<ruby>容子<rt>ようす</rt></ruby>は、まるで<ruby>画<rt>え</rt></ruby>のような<ruby>美<rt>うつく</rt></ruby>しさです。", "在洒满城门、如油彩般浓艳的夕阳余晖里，老者的纱帽、西域女子的金耳环、白马饰着彩线的缰绳不断流动而过，美得宛若画卷。"],
+      [67.39, 73.39, "しかし杜子春は相変らず、門の壁に身を凭せて、ぼんやり空ばかり眺めていました。", "しかし<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>相変<rt>あいかわ</rt></ruby>らず、<ruby>門<rt>もん</rt></ruby>の<ruby>壁<rt>かべ</rt></ruby>に<ruby>身<rt>み</rt></ruby>を<ruby>凭<rt>もた</rt></ruby>せて、ぼんやり<ruby>空<rt>そら</rt></ruby>ばかり<ruby>眺<rt>なが</rt></ruby>めていました。", "然而杜子春依然靠在城门墙边，只是失神地望着天空。"],
+      [74.27, 83.03, "空には、もう細い月が、うらうらと靡いた霞の中に、まるで爪の痕かと思う程、かすかに白く浮んでいるのです。", "<ruby>空<rt>そら</rt></ruby>には、もう<ruby>細<rt>ほそ</rt></ruby>い<ruby>月<rt>つき</rt></ruby>が、うらうらと<ruby>靡<rt>なび</rt></ruby>いた<ruby>霞<rt>かすみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、まるで<ruby>爪<rt>つめ</rt></ruby>の<ruby>痕<rt>あと</rt></ruby>かと<ruby>思<rt>おも</rt></ruby>う<ruby>程<rt>ほど</rt></ruby>、かすかに<ruby>白<rt>しろ</rt></ruby>く<ruby>浮<rt>うか</rt></ruby>んでいるのです。", "天际间，一弯纤细的新月已在轻烟般飘散的晚霞里泛出淡白，宛如一道指甲掐痕。"],
+      [83.77, 96.45, "「日は暮れるし、腹は減るし、その上もうどこへ行っても、泊めてくれる所はなさそうだし――こんな思いをして生きている位なら、一そ川へでも身を投げて、死んでしまった方がましかも知れない」", "「<ruby>日<rt>ひ</rt></ruby>は<ruby>暮<rt>く</rt></ruby>れるし、<ruby>腹<rt>はら</rt></ruby>は<ruby>減<rt>へ</rt></ruby>るし、その<ruby>上<rt>うえ</rt></ruby>もうどこへ<ruby>行<rt>い</rt></ruby>っても、<ruby>泊<rt>と</rt></ruby>めてくれる<ruby>所<rt>ところ</rt></ruby>はなさそうだし――こんな<ruby>思<rt>おも</rt></ruby>いをして<ruby>生<rt>い</rt></ruby>きている<ruby>位<rt>くらい</rt></ruby>なら、<ruby>一<rt>いっ</rt></ruby>そ<ruby>川<rt>かわ</rt></ruby>へでも<ruby>身<rt>み</rt></ruby>を<ruby>投<rt>な</rt></ruby>げて、<ruby>死<rt>し</rt></ruby>んでしまった<ruby>方<rt>ほう</rt></ruby>がましかも<ruby>知<rt>し</rt></ruby>れない」", "“天快黑了，肚子又饿，而且不管走到哪儿也没人肯收留过夜——与其受这份苦苟活，说不定干脆投河一死了之还痛快些。”"],
+      [97.57, 102.51, "杜子春はひとりさっきから、こんな取りとめもないことを思いめぐらしていたのです。", "<ruby>杜子春<rt>とししゅん</rt></ruby>はひとりさっきから、こんな<ruby>取<rt>と</rt></ruby>りとめもないことを<ruby>思<rt>おも</rt></ruby>いめぐらしていたのです。", "杜子春从刚才起便一个人胡思乱想着这些漫无边际的念头。"],
+      [103.19, 109.61, "するとどこからやって来たか、突然彼の前へ足を止めた、片目眇の老人があります。", "するとどこからやって<ruby>来<rt>き</rt></ruby>たか、<ruby>突然<rt>とつぜん</rt></ruby><ruby>彼<rt>かれ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>足<rt>あし</rt></ruby>を<ruby>止<rt>と</rt></ruby>めた、<ruby>片目<rt>かため</rt></ruby><ruby>眇<rt>すがめ</rt></ruby>の<ruby>老人<rt>ろうじん</rt></ruby>があります。", "就在此时，不知从哪儿走来一位斜眼老人，突然停在了他面前。"],
+      [110.45, 120.75, "それが夕日の光を浴びて、大きな影を門へ落すと、じっと杜子春の顔を見ながら、「お前は何を考えているのだ」と、横柄に声をかけました。", "それが<ruby>夕日<rt>ゆうひ</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>を<ruby>浴<rt>あ</rt></ruby>びて、<ruby>大<rt>おお</rt></ruby>きな<ruby>影<rt>かげ</rt></ruby>を<ruby>門<rt>もん</rt></ruby>へ<ruby>落<rt>おと</rt></ruby>すと、じっと<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>ながら、「お<ruby>前<rt>まえ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えているのだ」と、<ruby>横柄<rt>おうへい</rt></ruby>に<ruby>声<rt>こえ</rt></ruby>をかけました。", "老人沐浴在夕阳下，将长长的影子投在城门上，目不转睛地盯着杜子春的脸，傲慢地问道：“你在想什么呢？”"],
+      [121.57, 127.13, "「私ですか。私は今夜寝る所もないので、どうしたものかと考えているのです」", "「<ruby>私<rt>わたし</rt></ruby>ですか。<ruby>私<rt>わたし</rt></ruby>は<ruby>今夜<rt>こんや</rt></ruby><ruby>寝<rt>ね</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>もないので、どうしたものかと<ruby>考<rt>かんが</rt></ruby>えているのです」", "“问我吗？我今晚连睡觉的地方都没有，正在发愁该怎么办才好。”"],
+      [128.05, 134.31, "老人の尋ね方が急でしたから、杜子春はさすがに眼を伏せて、思わず正直な答をしました。", "<ruby>老人<rt>ろうじん</rt></ruby>の<ruby>尋<rt>たず</rt></ruby>ね<ruby>方<rt>かた</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>でしたから、<ruby>杜子春<rt>とししゅん</rt></ruby>はさすがに<ruby>眼<rt>め</rt></ruby>を<ruby>伏<rt>ふ</rt></ruby>せて、<ruby>思<rt>おも</rt></ruby>わず<ruby>正直<rt>しょうじき</rt></ruby>な<ruby>答<rt>こたえ</rt></ruby>をしました。", "老人的发问太过突然，杜子春不禁垂下眼帘，脱口说出了实话。"],
+      [135.25, 137.33, "「そうか。それは可哀そうだな」", "「そうか。それは<ruby>可哀<rt>かわい</rt></ruby>そうだな」", "“哦，那可真是可怜啊。”"]
+    ]
+  },
+  {
+    "id": "n2_08_story_toshisyun_02",
+    "level": "N2",
+    "track": "story",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+    "category": "名著故事",
+    "tags": ["芥川龙之介", "古典文学", "LibriVox"],
+    "titleJa": "杜子春（二）一夜の大金持と世の無常",
+    "titleTranslated": "N2 名著故事《杜子春》第二章 · 一夜暴富与世态炎凉",
+    "summary": "杜子春按老人指点挖出成山黄金，一夜成为洛阳首富；然而三年挥霍殆尽后，昔日高朋满座瞬间人走茶凉。",
+    "wavFile": "toshisyun_02_akutagawa.wav",
+    "attribution": {
+      "author": "芥川龍之介（原作）/ LibriVox Japanese Reader (um)",
+      "license": "Public Domain (CC0)",
+      "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
+      "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+    },
+    "vocab": [
+      {"word": "大金持", "reading": "おおがねもち", "meaning": "大富豪", "level": "N3"},
+      {"word": "贅沢", "reading": "ぜいたく", "meaning": "奢侈，奢华", "level": "N3"},
+      {"word": "際限", "reading": "さいげん", "meaning": "止境，限度", "level": "N1"},
+      {"word": "薄情", "reading": "はくじょう", "meaning": "薄情，冷酷无情", "level": "N1"},
+      {"word": "途方に暮れる", "reading": "とほうにくれる", "meaning": "走投无路，束手无策", "level": "N1"}
+    ],
+    "cues": [
+      [5.95, 11.07, "杜子春は一日の内に、洛陽の都でも唯一人という大金持になりました。", "<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>一日<rt>いちにち</rt></ruby>の<ruby>内<rt>うち</rt></ruby>に、<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby>でも<ruby>唯<rt>ただ</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>という<ruby>大金持<rt>おおがねもち</rt></ruby>になりました。", "仅仅一天功夫，杜子春就成了洛阳城中独一无二的大富豪。"],
+      [12.27, 22.93, "あの老人の言葉通り、夕日に影を映して見て、その頭に当る所を、夜中にそっと掘って見たら、大きな車にも余る位、黄金が一山出て来たのです。", "あの<ruby>老人<rt>ろうじん</rt></ruby>の<ruby>言葉通<rt>ことばどお</rt></ruby>り、<ruby>夕日<rt>ゆうひ</rt></ruby>に<ruby>影<rt>かげ</rt></ruby>を<ruby>映<rt>うつ</rt></ruby>して<ruby>見<rt>み</rt></ruby>て、その<ruby>頭<rt>あたま</rt></ruby>に<ruby>当<rt>あた</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>を、<ruby>夜中<rt>よなか</rt></ruby>にそっと<ruby>掘<rt>ほ</rt></ruby>って<ruby>見<rt>み</rt></ruby>たら、<ruby>大<rt>おお</rt></ruby>きな<ruby>車<rt>くるま</rt></ruby>にも<ruby>余<rt>あま</rt></ruby>る<ruby>位<rt>くらい</rt></ruby>、<ruby>黄金<rt>おうごん</rt></ruby>が<ruby>一山<rt>ひとやま</rt></ruby><ruby>出<rt>で</rt></ruby>て<ruby>来<rt>き</rt></ruby>たのです。", "照那位老人所说，他在夕阳下映出自己的影子，半夜悄悄挖开影头所在之处，竟挖出一大车都装不下的金山。"],
+      [24.45, 31.11, "大金持になった杜子春は、すぐに立派な家を買って、玄宗皇帝にも負けない位、贅沢な暮しをし始めました。", "<ruby>大金持<rt>おおがねもち</rt></ruby>になった<ruby>杜子春<rt>とししゅん</rt></ruby>は、すぐに<ruby>立派<rt>りっぱ</rt></ruby>な<ruby>家<rt>うち</rt></ruby>を<ruby>買<rt>か</rt></ruby>って、<ruby>玄宗<rt>げんそう</rt></ruby><ruby>皇帝<rt>こうてい</rt></ruby>にも<ruby>負<rt>ま</rt></ruby>けない<ruby>位<rt>くらい</rt></ruby>、<ruby>贅沢<rt>ぜいたく</rt></ruby>な<ruby>暮<rt>くら</rt></ruby>しをし<ruby>始<rt>はじ</rt></ruby>めました。", "暴富后的杜子春立刻购置豪宅，过起了连玄宗皇帝都自愧不如的奢华生活。"],
+      [32.07, 57.07, "蘭陵の酒を買わせるやら、桂州の竜眼肉をとりよせるやら、日に四度色の変る牡丹を庭に植えさせるやら、白孔雀を何羽も放し飼いにするやら、玉を集めるやら、錦を縫わせるやら、香木の車を造らせるやら、象牙の椅子を誂えるやら、その贅沢を一々書いていては、いつになってもこの話がおしまいにならない位です。", "<ruby>蘭陵<rt>らんりょう</rt></ruby>の<ruby>酒<rt>さけ</rt></ruby>を<ruby>買<rt>か</rt></ruby>わせるやら、<ruby>桂州<rt>けいしゅう</rt></ruby>の<ruby>竜眼肉<rt>りゅうがんにく</rt></ruby>をとりよせるやら、<ruby>日<rt>ひ</rt></ruby>に<ruby>四度<rt>よたび</rt></ruby><ruby>色<rt>いろ</rt></ruby>の<ruby>変<rt>かわ</rt></ruby>る<ruby>牡丹<rt>ぼたん</rt></ruby>を<ruby>庭<rt>にわ</rt></ruby>に<ruby>植<rt>う</rt></ruby>えさせるやら、<ruby>白孔雀<rt>しろくじゃく</rt></ruby>を<ruby>何羽<rt>なんば</rt></ruby>も<ruby>放<rt>はな</rt></ruby>し<ruby>飼<rt>が</rt></ruby>いにするやら、<ruby>玉<rt>たま</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めるやら、<ruby>錦<rt>にしき</rt></ruby>を<ruby>縫<rt>ぬ</rt></ruby>わせるやら、<ruby>香木<rt>こうぼく</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>を<ruby>造<rt>つく</rt></ruby>らせるやら、<ruby>象牙<rt>ぞうげ</rt></ruby>の<ruby>椅子<rt>いす</rt></ruby>を<ruby>誂<rt>あつら</rt></ruby>えるやら、その<ruby>贅沢<rt>ぜいたく</rt></ruby>を<ruby>一々<rt>いちいち</rt></ruby><ruby>書<rt>か</rt></ruby>いていては、いつになってもこの<ruby>話<rt>はなし</rt></ruby>がおしまいにならない<ruby>位<rt>くらい</rt></ruby>です。", "一会儿买兰陵美酒、采办桂州龙眼肉，一会儿在庭院栽种一日四变色的牡丹、散养白孔雀，搜集美玉、缝制锦缎、打造香木车与象牙椅——那番穷奢极欲若一一写来，这故事简直讲不到头。"],
+      [57.91, 66.23, "するとこういう噂を聞いて、今までは路で行き合っても、挨拶さえしなかった友だちなどが、朝夕遊びにやって来ました。", "するとこういう<ruby>噂<rt>うわさ</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>今<rt>いま</rt></ruby>までは<ruby>路<rt>みち</rt></ruby>で<ruby>行<rt>ゆ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>っても、<ruby>挨拶<rt>あいさつ</rt></ruby>さえしなかった<ruby>友<rt>とも</rt></ruby>だちなどが、<ruby>朝夕<rt>あさゆう</rt></ruby><ruby>遊<rt>あそ</rt></ruby>びにやって<ruby>来<rt>き</rt></ruby>ました。", "于是听到风声后，过去在路上碰面连招呼都不打的朋友们，也早晚不停地登门串门来了。"],
+      [66.89, 79.29, "それも一日毎に数が増して、半年ばかり経つ内には、洛陽の都に名を知られた才子や美人が多い中で、杜子春の家へ来ないものは、一人もない位になってしまったのです。", "それも<ruby>一日毎<rt>いちにちごと</rt></ruby>に<ruby>数<rt>かず</rt></ruby>が<ruby>増<rt>ま</rt></ruby>して、<ruby>半年<rt>はんとし</rt></ruby>ばかり<ruby>経<rt>た</rt></ruby>つ<ruby>内<rt>うち</rt></ruby>には、<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby>に<ruby>名<rt>な</rt></ruby>を<ruby>知<rt>し</rt></ruby>られた<ruby>才子<rt>さいし</rt></ruby>や<ruby>美人<rt>びじん</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い<ruby>中<rt>なか</rt></ruby>で、<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>へ<ruby>来<rt>こ</rt></ruby>ないものは、<ruby>一人<rt>ひとり</rt></ruby>もない<ruby>位<rt>くらい</rt></ruby>になってしまったのです。", "来客一天比一天多，不出半年，洛阳城里众多闻名的才子佳人几乎无一不登杜子春家门。"],
+      [80.17, 84.11, "杜子春はこの御客たちを相手に、毎日酒盛りを開きました。", "<ruby>杜子春<rt>とししゅん</rt></ruby>はこの<ruby>御客<rt>おきゃく</rt></ruby>たちを<ruby>相手<rt>あいて</rt></ruby>に、<ruby>毎日<rt>まいにち</rt></ruby><ruby>酒盛<rt>さかも</rt></ruby>りを<ruby>開<rt>ひら</rt></ruby>きました。", "杜子春天天设宴款待这些宾客，大摆酒席。"],
+      [84.85, 88.81, "その酒盛りの又盛なことは、中々口には尽されません。", "その<ruby>酒盛<rt>さかも</rt></ruby>りの<ruby>又<rt>また</rt></ruby><ruby>盛<rt>さかん</rt></ruby>なことは、<ruby>中々<rt>なかなか</rt></ruby><ruby>口<rt>くち</rt></ruby>には<ruby>尽<rt>つく</rt></ruby>されません。", "那酒宴之盛大，实在难以用言语形容。"],
+      [89.41, 113.19, "極かいつまんだだけをお話しても、杜子春が金の杯に西洋から来た葡萄酒を汲んで、天竺生れの魔法使が刀を呑んで見せる芸に見とれていると、そのまわりには二十人の女たちが、十人は翡翠の蓮の花を、十人は瑪瑙の牡丹の花を、いずれも髪に飾りながら、笛や琴を節面白く奏しているという景色なのです。", "<ruby>極<rt>ごく</rt></ruby>かいつまんだだけをお<ruby>話<rt>はなし</rt></ruby>しても、<ruby>杜子春<rt>とししゅん</rt></ruby>が<ruby>金<rt>きん</rt></ruby>の<ruby>杯<rt>さかずき</rt></ruby>に<ruby>西洋<rt>せいよう</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>葡萄酒<rt>ぶどうしゅ</rt></ruby>を<ruby>汲<rt>く</rt></ruby>んで、<ruby>天竺<rt>てんじく</rt></ruby><ruby>生<rt>うま</rt></ruby>れの<ruby>魔法使<rt>まほうつかい</rt></ruby>が<ruby>刀<rt>かたな</rt></ruby>を<ruby>呑<rt>の</rt></ruby>んで<ruby>見<rt>み</rt></ruby>せる<ruby>芸<rt>げい</rt></ruby>に<ruby>見<rt>み</rt></ruby>とれていると、そのまわりには<ruby>二十人<rt>にじゅうにん</rt></ruby>の<ruby>女<rt>おんな</rt></ruby>たちが、<ruby>十人<rt>じゅうにん</rt></ruby>は<ruby>翡翠<rt>ひすい</rt></ruby>の<ruby>蓮<rt>はす</rt></ruby>の<ruby>花<rt>はな</rt></ruby>を、<ruby>十人<rt>じゅうにん</rt></ruby>は<ruby>瑪瑙<rt>めのう</rt></ruby>の<ruby>牡丹<rt>ぼたん</rt></ruby>の<ruby>花<rt>はな</rt></ruby>を、いずれも<ruby>髪<rt>かみ</rt></ruby>に<ruby>飾<rt>かざ</rt></ruby>りながら、<ruby>笛<rt>ふえ</rt></ruby>や<ruby>琴<rt>こと</rt></ruby>を<ruby>節<rt>ふし</rt></ruby><ruby>面白<rt>おもしろ</rt></ruby>く<ruby>奏<rt>そう</rt></ruby>しているという<ruby>景色<rt>けしき</rt></ruby>なのです。", "哪怕只挑个大概来说：杜子春端着盛满西洋葡萄酒的金杯，入迷地看着天竺幻术师表演吞剑绝技，身旁二十名歌女——十人鬓插翡翠莲花、十人簪戴玛瑙牡丹——正吹笛抚琴奏出动人乐曲，便是如此光景。"],
+      [114.05, 124.13, "しかしいくら大金持でも、御金には際限がありますから、さすがに贅沢家の杜子春も、一年二年と経つ内には、だんだん貧乏になり出しました。", "しかしいくら<ruby>大金持<rt>おおがねもち</rt></ruby>でも、<ruby>御金<rt>おかね</rt></ruby>には<ruby>際限<rt>さいげん</rt></ruby>がありますから、さすがに<ruby>贅沢家<rt>ぜいたくか</rt></ruby>の<ruby>杜子春<rt>とししゅん</rt></ruby>も、<ruby>一年<rt>いちねん</rt></ruby><ruby>二年<rt>にねん</rt></ruby>と<ruby>経<rt>た</rt></ruby>つ<ruby>内<rt>うち</rt></ruby>には、だんだん<ruby>貧乏<rt>びんぼう</rt></ruby>になり<ruby>出<rt>だ</rt></ruby>しました。", "然而再大的富豪，钱财也终有尽头，饶是挥金如土的杜子春，过了一两年后也渐渐穷困起来。"],
+      [124.97, 133.45, "そうすると人間は薄情なもので、昨日までは毎日来た友だちも、今日は門の前を通ってさえ、挨拶一つして行きません。", "そうすると<ruby>人間<rt>にんげん</rt></ruby>は<ruby>薄情<rt>はくじょう</rt></ruby>なもので、<ruby>昨日<rt>きのう</rt></ruby>までは<ruby>毎日<rt>まいにち</rt></ruby><ruby>来<rt>き</rt></ruby>た<ruby>友<rt>とも</rt></ruby>だちも、<ruby>今日<rt>きょう</rt></ruby>は<ruby>門<rt>もん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ってさえ、<ruby>挨拶<rt>あいさつ</rt></ruby><ruby>一<rt>ひと</rt></ruby>つして<ruby>行<rt>い</rt></ruby>きません。", "世态就是这般炎凉：昨天还天天登门的朋友，今日从门前经过竟连一声招呼都不打。"],
+      [133.99, 145.35, "ましてとうとう三年目の春、又杜子春が以前の通り、一文無しになって見ると、広い洛陽の都の中にも、彼に宿を貸そうという家は、一軒もなくなってしまいました。", "ましてとうとう<ruby>三年目<rt>さんねんめ</rt></ruby>の<ruby>春<rt>はる</rt></ruby>、<ruby>又<rt>また</rt></ruby><ruby>杜子春<rt>とししゅん</rt></ruby>が<ruby>以前<rt>いぜん</rt></ruby>の<ruby>通<rt>とお</rt></ruby>り、<ruby>一文無<rt>いちもんな</rt></ruby>しになって<ruby>見<rt>み</rt></ruby>ると、<ruby>広<rt>ひろ</rt></ruby>い<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にも、<ruby>彼<rt>かれ</rt></ruby>に<ruby>宿<rt>やど</rt></ruby>を<ruby>貸<rt>か</rt></ruby>そうという<ruby>家<rt>いえ</rt></ruby>は、<ruby>一軒<rt>いっけん</rt></ruby>もなくなってしまいました。", "更何况到了第三年春天，当杜子春又像从前一样身无分文时，诺大的洛阳城里竟再无一户人家肯留他借宿。"],
+      [146.15, 151.29, "いや、宿を貸すどころか、今では椀に一杯の水も、恵んでくれるものはないのです。", "いや、<ruby>宿<rt>やど</rt></ruby>を<ruby>貸<rt>か</rt></ruby>すどころか、<ruby>今<rt>いま</rt></ruby>では<ruby>椀<rt>わん</rt></ruby>に<ruby>一杯<rt>いっぱい</rt></ruby>の<ruby>水<rt>みず</rt></ruby>も、<ruby>恵<rt>めぐ</rt></ruby>んでくれるものはないのです。", "不，别说留宿了，如今连赏一碗水喝的人都没有了。"],
+      [152.23, 160.65, "そこで彼は或日の夕方、もう一度あの洛陽の西の門の下へ行って、ぼんやり空を眺めながら、途方に暮れて立っていました。", "そこで<ruby>彼<rt>かれ</rt></ruby>は<ruby>或日<rt>あるひ</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>、もう<ruby>一度<rt>いちど</rt></ruby>あの<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>西<rt>にし</rt></ruby>の<ruby>門<rt>もん</rt></ruby>の<ruby>下<rt>した</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、ぼんやり<ruby>空<rt>そら</rt></ruby>を<ruby>眺<rt>なが</rt></ruby>めながら、<ruby>途方<rt>とほう</rt></ruby>に<ruby>暮<rt>く</rt></ruby>れて<ruby>立<rt>た</rt></ruby>っていました。", "于是某天傍晚，他又一次走到洛阳西门之下，茫然仰望天空，走投无路地呆立在那里。"]
+    ]
+  }
+]

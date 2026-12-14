@@ -1,0 +1,483 @@
+[
+  {
+    "id": "n3_01_jvnv_career_growth",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["职场晋升", "创业成长", "JVNV"],
+    "titleJa": "昇進・起業・ビジネスの飛躍",
+    "titleTranslated": "N3 职场晋升与创业成长（第 1 课）",
+    "summary": "涵盖升职加薪、初创公司、海外拓展与业绩增长，熟悉日本商务日常中的口语表达。",
+    "vocab": [
+      {"word": "昇進", "reading": "しょうしん", "meaning": "晋升，升职", "level": "N2"},
+      {"word": "立ち上げる", "reading": "たちあげる", "meaning": "创立，启动", "level": "N2"},
+      {"word": "知名度", "reading": "ちめいど", "meaning": "知名度", "level": "N2"},
+      {"word": "世界進出", "reading": "せかいしんしゅつ", "meaning": "进军全球市场", "level": "N2"},
+      {"word": "前月比", "reading": "ぜんげつひ", "meaning": "环比（与上月相比）", "level": "N1"}
+    ],
+    "items": [
+      ["surprise_regular_04", "<ruby>彼<rt>かれ</rt></ruby>のプレゼンテーションが<ruby>評価<rt>ひょうか</rt></ruby>されて、<ruby>昇進<rt>しょうしん</rt></ruby>したんですか？すごい！", "他的演示汇报受到好评，因此升职了吗？太厉害了！"],
+      ["surprise_regular_50", "あの<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>がベンチャー<ruby>企業<rt>きぎょう</rt></ruby>を<ruby>立<rt>た</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げたんだって！すごいですね！", "听说那个年轻人创办了一家初创公司！真厉害啊！"],
+      ["happy_regular_04", "<ruby>私<rt>わたし</rt></ruby>たちの<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>製品<rt>せいひん</rt></ruby>のおかげで<ruby>知名度<rt>ちめいど</rt></ruby>が<ruby>急上昇<rt>きゅうじょうしょう</rt></ruby>しているんだ！<ruby>顧客<rt>こきゃく</rt></ruby>からの<ruby>反応<rt>はんのう</rt></ruby>もすごく<ruby>良<rt>よ</rt></ruby>くて、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>嬉<rt>うれ</rt></ruby>しいよ！", "托新产品的福，我们公司的知名度正在急速上升！客户反响也特别好，真开心！"],
+      ["happy_regular_31", "ついに<ruby>私<rt>わたし</rt></ruby>たちの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>世界進出<rt>せかいしんしゅつ</rt></ruby>することになったんだ！<ruby>私<rt>わたし</rt></ruby>たちは<ruby>世界中<rt>せかいじゅう</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>にサービスを<ruby>提供<rt>ていきょう</rt></ruby>できるんだ！", "我们公司终于要进军海外市场了！我们可以为全世界的人提供服务啦！"],
+      ["happy_regular_59", "<ruby>私<rt>わたし</rt></ruby>たちのビジネスが<ruby>成長<rt>せいちょう</rt></ruby>して、<ruby>収益<rt>しゅうえき</rt></ruby>が<ruby>倍増<rt>ばいぞう</rt></ruby>したんだ！これで<ruby>新<rt>あたら</rt></ruby>しいプロジェクトを<ruby>始<rt>はじ</rt></ruby>めることができるよ！", "我们的业务不断成长，营收翻了一倍！这下可以启动新项目了！"],
+      ["happy_regular_67", "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げを<ruby>前月比<rt>ぜんげつひ</rt></ruby>で２０％<ruby>向上<rt>こうじょう</rt></ruby>させたんだ！", "我们团队把本月的销售额环比提升了 20%！"]
+    ]
+  },
+  {
+    "id": "n3_02_jvnv_arts_culture",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["文艺创作", "音乐欣赏", "JVNV"],
+    "titleJa": "音楽・創作・異文化の魅力",
+    "titleTranslated": "N3 音乐、创作与人文艺术（第 2 课）",
+    "summary": "围绕美声歌唱、代表作出版、创作灵感与文化人类学，体会更自然流畅的 N3 情感叙述。",
+    "vocab": [
+      {"word": "代表作", "reading": "だいひょうさく", "meaning": "代表作", "level": "N3"},
+      {"word": "想像力", "reading": "そうぞうりょく", "meaning": "想象力", "level": "N3"},
+      {"word": "異文化", "reading": "いぶんか", "meaning": "异国文化，多元文化", "level": "N2"},
+      {"word": "作曲家", "reading": "さっきょくか", "meaning": "作曲家", "level": "N3"},
+      {"word": "披露", "reading": "ひろう", "meaning": "展示，披露，献艺", "level": "N2"}
+    ],
+    "items": [
+      ["happy_regular_13", "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>美声<rt>びせい</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている。<ruby>聴<rt>き</rt></ruby>くだけで<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>気分<rt>きぶん</rt></ruby>になる。", "她拥有非常动人的美妙嗓音。光是听着就觉得心情愉快。"],
+      ["happy_regular_43", "<ruby>私<rt>わたし</rt></ruby>の<ruby>代表作<rt>だいひょうさく</rt></ruby>が<ruby>出版<rt>しゅっぱん</rt></ruby>されたよ！これで<ruby>私<rt>わたし</rt></ruby>の<ruby>作品<rt>さくひん</rt></ruby>がたくさんの<ruby>人<rt>ひと</rt></ruby>に<ruby>読<rt>よ</rt></ruby>まれるんだ！", "我的代表作出版了！这下我的作品能被更多人读到了！"],
+      ["happy_regular_38", "<ruby>今日<rt>きょう</rt></ruby>の<ruby>創作<rt>そうさく</rt></ruby>のレッスンは<ruby>本当<rt>ほんとう</rt></ruby>にすごかった！<ruby>私<rt>わたし</rt></ruby>たちの<ruby>想像力<rt>そうぞうりょく</rt></ruby>は<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>解放<rt>かいほう</rt></ruby>された！これから<ruby>私<rt>わたし</rt></ruby>たちは<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>作品<rt>さくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り<ruby>出<rt>だ</rt></ruby>せるぞ", "今天的创作课太棒了！我们的想象力彻底释放了！接下来一定能创作出精彩的作品。"],
+      ["happy_regular_61", "<ruby>私<rt>わたし</rt></ruby>は<ruby>文化人類学<rt>ぶんかじんるいがく</rt></ruby>に<ruby>興味<rt>きょうみ</rt></ruby>があるんだ。<ruby>異文化<rt>いぶんか</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶことがすごく<ruby>面白<rt>おもしろ</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>うから。", "我对文化人类学很感兴趣，因为觉得学习异国文化非常有趣。"],
+      ["surprise_regular_60", "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>映画<rt>えいが</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>作曲家<rt>さっきょくか</rt></ruby>が<ruby>作<rt>つく</rt></ruby>ったんですか？<ruby>素晴<rt>すば</rt></ruby>らしい！", "那部新电影的配乐是著名作曲家创作的吗？太棒了！"],
+      ["surprise_regular_11", "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>歌唱力<rt>かしょうりょく</rt></ruby>には<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>驚<rt>おどろ</rt></ruby>かされました！こんな<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>歌声<rt>うたごえ</rt></ruby>を<ruby>披露<rt>ひろう</rt></ruby>してくれるなんて<ruby>想像<rt>そうぞう</rt></ruby>もしていなかった。", "她的唱功真让人惊叹！完全没想到她会献上这么美妙的歌声。"]
+    ]
+  },
+  {
+    "id": "n3_03_jvnv_nature_moments",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["自然风景", "治愈生活", "JVNV"],
+    "titleJa": "自然の絶景と満ち足りた暮らし",
+    "titleTranslated": "N3 自然风光与治愈生活（第 3 课）",
+    "summary": "登山绝景、海风晚霞、搬家后的新生活与内心充实感，感受舒展自然的日语描写句式。",
+    "vocab": [
+      {"word": "山頂", "reading": "さんちょう", "meaning": "山顶", "level": "N3"},
+      {"word": "絶景", "reading": "ぜっけい", "meaning": "绝景，绝佳风景", "level": "N2"},
+      {"word": "澄む", "reading": "すむ", "meaning": "清澈，澄净", "level": "N2"},
+      {"word": "引っ越す", "reading": "ひっこす", "meaning": "搬家", "level": "N4"},
+      {"word": "人間関係", "reading": "にんげんかんけい", "meaning": "人际关系", "level": "N3"}
+    ],
+    "items": [
+      ["happy_regular_01", "<ruby>今日<rt>きょう</rt></ruby>の<ruby>山登<rt>やまのぼ</rt></ruby>りは<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>山頂<rt>さんちょう</rt></ruby>で<ruby>見<rt>み</rt></ruby>た<ruby>景色<rt>けしき</rt></ruby>は<ruby>言葉<rt>ことば</rt></ruby>に<ruby>表<rt>あらわ</rt></ruby>せないほど<ruby>美<rt>うつく</rt></ruby>しかった！<ruby>絶頂<rt>ぜっちょう</rt></ruby>の<ruby>喜<rt>よろこ</rt></ruby>びが<ruby>胸<rt>むね</rt></ruby>に<ruby>溢<rt>あふ</rt></ruby>れるよ！", "今天的登山太棒了！在山顶看到的景色美得难以言喻！满心洋溢着无比的喜悦！"],
+      ["happy_regular_09", "<ruby>今日<rt>きょう</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぐのが<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>気持<rt>きも</rt></ruby>ちがいい！さっきまで<ruby>暑<rt>あつ</rt></ruby>かったのに、<ruby>海<rt>うみ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ったら<ruby>涼<rt>すず</rt></ruby>しい<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いて<ruby>最高<rt>さいこう</rt></ruby>だったよ。", "今天在海里游泳真是太舒服了！刚才还很热，一下海就吹来凉爽的海风，惬意极了。"],
+      ["happy_regular_47", "<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕陽<rt>ゆうひ</rt></ruby>は<ruby>麗<rt>うるわ</rt></ruby>しい！こんなに<ruby>美<rt>うつく</rt></ruby>しい<ruby>光景<rt>こうけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができて、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せだね。", "今天的夕阳真瑰丽！能看到这么美丽的景象，真是太幸福了。"],
+      ["happy_regular_55", "<ruby>今日<rt>きょう</rt></ruby>のハイキングで<ruby>見<rt>み</rt></ruby>た<ruby>山頂<rt>さんちょう</rt></ruby>からの<ruby>絶景<rt>ぜっけい</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>素晴<rt>すば</rt></ruby>らしかった！<ruby>空気<rt>くうき</rt></ruby>も<ruby>澄<rt>す</rt></ruby>んでいて、<ruby>心<rt>こころ</rt></ruby>が<ruby>洗<rt>あら</rt></ruby>われた<ruby>感<rt>かん</rt></ruby>じがする。", "今天徒步从山顶望见的绝景真是美极了！空气也很澄净，感觉心灵都被洗涤了一番。"],
+      ["happy_regular_58", "この<ruby>町<rt>まち</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>してきてから、<ruby>新<rt>あたら</rt></ruby>しい<ruby>友達<rt>ともだち</rt></ruby>にも<ruby>出会<rt>であ</rt></ruby>えて、<ruby>職場<rt>しょくば</rt></ruby>の<ruby>人間関係<rt>にんげんかんけい</rt></ruby>も<ruby>良<rt>よ</rt></ruby>くなって、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>良<rt>よ</rt></ruby>いことばかりだ。", "搬到这座城镇以后，既交到了新朋友，职场人际关系也变好了，真是好事连连。"],
+      ["happy_regular_26", "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>人生<rt>じんせい</rt></ruby>に<ruby>充実感<rt>じゅうじつかん</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じているんだ。<ruby>友達<rt>ともだち</rt></ruby>、<ruby>家族<rt>かぞく</rt></ruby>、そして<ruby>仕事<rt>しごと</rt></ruby>もうまくいっている。<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せだ", "最近觉得自己的人生特别充实。朋友、家人，还有工作都很顺利，真的好幸福。"]
+    ]
+  },
+  {
+    "id": "n3_04_jvnv_work_stress",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["职场压力", "反思倾诉", "JVNV"],
+    "titleJa": "残業・失敗・仕事の本音トーク",
+    "titleTranslated": "N3 职场压力与成长反思（第 4 课）",
+    "summary": "日本打工人真实的加班疲惫、不敢顶撞上司、误删数据与汇报失误，掌握 N3 倾诉与后悔句型。",
+    "vocab": [
+      {"word": "残業", "reading": "ざんぎょう", "meaning": "加班", "level": "N3"},
+      {"word": "逆らう", "reading": "さからう", "meaning": "违抗，顶撞", "level": "N2"},
+      {"word": "苦労", "reading": "くろう", "meaning": "辛苦，劳苦", "level": "N3"},
+      {"word": "修復", "reading": "しゅうふく", "meaning": "修复，恢复", "level": "N1"},
+      {"word": "後悔", "reading": "こうかい", "meaning": "后悔", "level": "N3"}
+    ],
+    "items": [
+      ["sad_regular_06", "<ruby>毎日<rt>まいにち</rt></ruby><ruby>残業<rt>ざんぎょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いて<ruby>疲<rt>つか</rt></ruby>れるばかりで、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>も<ruby>減<rt>へ</rt></ruby>ってしまって、<ruby>悲<rt>かな</rt></ruby>しい<ruby>気持<rt>きも</rt></ruby>ちでいっぱいです。", "每天连续加班，只觉得筋疲力尽，陪家人的时间也变少了，心里满是难过。"],
+      ["sad_regular_18", "<ruby>上司<rt>じょうし</rt></ruby>には<ruby>逆<rt>さか</rt></ruby>らえなくて、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>さえいえない。", "不敢违抗上司，连自己的意见都说不出口。"],
+      ["sad_regular_24", "この<ruby>仕事<rt>しごと</rt></ruby>での<ruby>苦労<rt>くろう</rt></ruby>が<ruby>報<rt>むく</rt></ruby>われないと<ruby>思<rt>おも</rt></ruby>うと、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悲<rt>かな</rt></ruby>しくて<ruby>辛<rt>つら</rt></ruby>い。", "一想到在这份工作里的辛苦得不到回报，就觉得既难过又煎熬。"],
+      ["sad_regular_49", "<ruby>今日<rt>きょう</rt></ruby>のプロジェクトでヘマをしてしまい、<ruby>大切<rt>たいせつ</rt></ruby>なデータを<ruby>消<rt>け</rt></ruby>してしまった。<ruby>修復<rt>しゅうふく</rt></ruby>する<ruby>方法<rt>ほうほう</rt></ruby>がないと<ruby>思<rt>おも</rt></ruby>うと、<ruby>悲<rt>かな</rt></ruby>しくてたまらない。", "今天在项目里出了大纰漏，把重要数据删掉了。想到没法恢复，难过得不行。"],
+      ["sad_regular_59", "<ruby>今回<rt>こんかい</rt></ruby>のプレゼンテーションは<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>上手<rt>うま</rt></ruby>くいかなかった。<ruby>自信<rt>じしん</rt></ruby>がないから、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>恥<rt>は</rt></ruby>ずかしい。", "这次的演讲汇报完全没做好。因为缺乏自信，真觉得丢脸。"],
+      ["sad_regular_60", "あの<ruby>時<rt>とき</rt></ruby>あんなこと<ruby>言<rt>い</rt></ruby>わなければよかった。<ruby>今<rt>いま</rt></ruby>さら<ruby>後悔<rt>こうかい</rt></ruby>しても<ruby>仕方<rt>しかた</rt></ruby>ないけど、<ruby>悔<rt>くや</rt></ruby>しさで<ruby>胸<rt>むね</rt></ruby>がいっぱいだ。", "那时候要是不说那种话就好了。虽然事到如今后悔也没用，但心里满是懊悔。"]
+    ]
+  },
+  {
+    "id": "n3_05_jvnv_human_stories",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["留学人际", "情感共鸣", "JVNV"],
+    "titleJa": "留学の思い出と人間ドラマ",
+    "titleTranslated": "N3 留学、友情与人际百态（第 5 课）",
+    "summary": "涵盖海外留学独过圣诞、归国依依不舍、朋友和解与敏锐洞察力，训练细腻语气转换。",
+    "vocab": [
+      {"word": "留学先", "reading": "りゅうがくさき", "meaning": "留学地", "level": "N3"},
+      {"word": "名残惜しい", "reading": "なごりおしい", "meaning": "依依不舍，恋恋不舍", "level": "N1"},
+      {"word": "平謝り", "reading": "ひらあやまり", "meaning": "一味赔礼道歉", "level": "N1"},
+      {"word": "和解", "reading": "わかい", "meaning": "和解", "level": "N2"},
+      {"word": "洞察力", "reading": "どうさつりょく", "meaning": "洞察力", "level": "N1"}
+    ],
+    "items": [
+      ["sad_regular_26", "<ruby>留学先<rt>りゅうがくさき</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてのクリスマスを<ruby>一人<rt>ひとり</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごすことになって、とっても<ruby>寂<rt>さび</rt></ruby>しくて<ruby>泣<rt>な</rt></ruby>きそうだ。", "在留学的地方第一次独自过圣诞节，孤单得快哭出来了。"],
+      ["sad_regular_35", "<ruby>留学<rt>りゅうがく</rt></ruby>が<ruby>終<rt>お</rt></ruby>わって<ruby>日本<rt>にほん</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るのが<ruby>名残惜<rt>なごりお</rt></ruby>しい。こんなに<ruby>素敵<rt>すてき</rt></ruby>な<ruby>出会<rt>であ</rt></ruby>いや<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>があったのに、もう<ruby>離<rt>はな</rt></ruby>れなくてはならないなんて<ruby>寂<rt>さび</rt></ruby>しすぎる。", "留学结束要回日本了，真是依依不舍。明明有这么多美好的相遇和回忆，却不得不离开了，实在太不舍了。"],
+      ["sad_regular_61", "<ruby>先日<rt>せんじつ</rt></ruby><ruby>私<rt>わたし</rt></ruby>が<ruby>友人<rt>ゆうじん</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>なものを<ruby>壊<rt>こわ</rt></ruby>してしまい、<ruby>平謝<rt>ひらあやま</rt></ruby>りしても<ruby>許<rt>ゆる</rt></ruby>してもらえなかった。", "前几天我弄坏了朋友珍贵的东西，一个劲儿地道歉也没能得到原谅。"],
+      ["surprise_free_02", "<ruby>彼<rt>かれ</rt></ruby>らが<ruby>和解<rt>わかい</rt></ruby>したと<ruby>聞<rt>き</rt></ruby>いて<ruby>驚<rt>おどろ</rt></ruby>きました。<ruby>以前<rt>いぜん</rt></ruby>はあんなに<ruby>仲<rt>なか</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったのに、<ruby>何<rt>なに</rt></ruby>がきっかけで<ruby>和解<rt>わかい</rt></ruby>できたのでしょうか？", "听说他们和好了，我很惊讶。以前关系那么僵，到底是什么契机让他们和解的呢？"],
+      ["surprise_regular_10", "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>洞察力<rt>どうさつりょく</rt></ruby>には<ruby>驚<rt>おどろ</rt></ruby>きました！こんなに<ruby>短<rt>みじか</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby>で<ruby>私<rt>わたし</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちに<ruby>気<rt>き</rt></ruby>づくなんて、<ruby>本当<rt>ほんとう</rt></ruby>にすごいです。", "她的洞察力真让人佩服！这么短时间就察觉到我的心情，实在太厉害了。"],
+      ["surprise_regular_12", "あの<ruby>人<rt>ひと</rt></ruby>の<ruby>社交性<rt>しゃこうせい</rt></ruby>の<ruby>高<rt>たか</rt></ruby>さは<ruby>驚<rt>おどろ</rt></ruby>くべきものだ。どこに<ruby>行<rt>い</rt></ruby>っても<ruby>人気者<rt>にんきもの</rt></ruby>だ。", "那人的社交能力真是令人惊叹，走到哪儿都很受欢迎。"]
+    ]
+  },
+  {
+    "id": "n3_06_jvnv_modern_japan",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · 男女轮播",
+    "category": "现代口语",
+    "tags": ["都市生活", "现代奇闻", "JVNV"],
+    "titleJa": "現代の街と暮らしのワンシーン",
+    "titleTranslated": "N3 现代都市与生活新风貌（第 6 课）",
+    "summary": "街头人力车、一键生成图表 App、信用卡里程、商店街再开发与棒球逆转胜，贴近当代日本语境。",
+    "vocab": [
+      {"word": "人力車", "reading": "じんりきしゃ", "meaning": "人力车", "level": "N2"},
+      {"word": "換金", "reading": "かんきん", "meaning": "兑换现金", "level": "N2"},
+      {"word": "商店街", "reading": "しょうてんがい", "meaning": "商业街，商店街", "level": "N3"},
+      {"word": "功を奏する", "reading": "こうをそうする", "meaning": "奏效，取得成效", "level": "N1"},
+      {"word": "逆転勝利", "reading": "ぎゃくてんしょうり", "meaning": "逆转获胜", "level": "N2"}
+    ],
+    "items": [
+      ["surprise_regular_28", "あの<ruby>方<rt>かた</rt></ruby>が<ruby>乗<rt>の</rt></ruby>っているのは<ruby>人力車<rt>じんりきしゃ</rt></ruby>ですか？こんなに<ruby>現代的<rt>げんだいてき</rt></ruby>な<ruby>街<rt>まち</rt></ruby>で<ruby>見<rt>み</rt></ruby>かけるなんて<ruby>意外<rt>いがい</rt></ruby>ですね。", "那位乘坐的是人力车吗？在这么现代化的街区看到还挺意外的呢。"],
+      ["surprise_regular_39", "このアプリはボタン<ruby>一<rt>ひと</rt></ruby>つで<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>美<rt>うつく</rt></ruby>しいグラフを<ruby>生成<rt>せいせい</rt></ruby>できるんですか？すごい<ruby>技術<rt>ぎじゅつ</rt></ruby>ですね！", "这款应用按一下按钮就能自动生成漂亮的图表吗？技术真厉害！"],
+      ["surprise_regular_62", "<ruby>彼女<rt>かのじょ</rt></ruby>が<ruby>免許<rt>めんきょ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていないって<ruby>本当<rt>ほんとう</rt></ruby>ですか？<ruby>今時<rt>いまどき</rt></ruby>、<ruby>免許<rt>めんきょ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>って<ruby>珍<rt>めずら</rt></ruby>しいですよね。", "听说她没有驾照是真的吗？如今没驾照的人还挺少见的呢。"],
+      ["surprise_regular_90", "こんなにたくさんのマイルを<ruby>換金<rt>かんきん</rt></ruby>できるなんて、クレジットカードってすごいですね！", "这么多里程竟然都能折现，信用卡真是太厉害了！"],
+      ["happy_free_03", "<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>商店街<rt>しょうてんがい</rt></ruby>が<ruby>再開発<rt>さいかいはつ</rt></ruby>されて、ますます<ruby>繁栄<rt>はんえい</rt></ruby>しているよ！みんなが<ruby>幸<rt>しあわ</rt></ruby>せそうで、<ruby>私<rt>わたし</rt></ruby>も<ruby>嬉<rt>うれ</rt></ruby>しい！", "附近的商店街经过重新开发，越来越繁荣了！看大家都很开心的样子，我也好高兴！"],
+      ["happy_regular_36", "<ruby>最後<rt>さいご</rt></ruby>のピッチャー<ruby>交代<rt>こうたい</rt></ruby>が<ruby>功<rt>こう</rt></ruby>を<ruby>奏<rt>そう</rt></ruby>して、<ruby>我<rt>わ</rt></ruby>がチームは<ruby>逆転勝利<rt>ぎゃくてんしょうり</rt></ruby>を<ruby>手<rt>て</rt></ruby>にした！<ruby>感動的<rt>かんどうてき</rt></ruby>な<ruby>瞬間<rt>しゅんかん</rt></ruby>だったな。", "最后的换投奏效了，我们队拿下了逆转胜利！真是令人激动的瞬间啊。"]
+    ]
+  },
+  {
+    "id": "n2_01_science_nature",
+    "level": "N2",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["自然地理", "宇宙科普", "FLEURS"],
+    "titleJa": "地球・宇宙・自然現象",
+    "titleTranslated": "N2 自然地理与宇宙科普（第 1 课）",
+    "summary": "Google FLEURS 认证母语者真人录音，专攻 N2 常见的科普说明文、被动句与数字信息听辨。",
+    "vocab": [
+      {"word": "人工衛星", "reading": "じんこうえいせい", "meaning": "人造卫星", "level": "N2"},
+      {"word": "瞬時", "reading": "しゅんじ", "meaning": "瞬间，刹那", "level": "N1"},
+      {"word": "摩擦", "reading": "まさつ", "meaning": "摩擦", "level": "N2"},
+      {"word": "地平線", "reading": "ちへいせん", "meaning": "地平线", "level": "N2"}
+    ],
+    "items": [
+      ["fleurs_1634", "<ruby>日本<rt>にほん</rt></ruby>には<ruby>約<rt>やく</rt></ruby>7,000の<ruby>島々<rt>しまじま</rt></ruby>があり、その<ruby>最大<rt>さいだい</rt></ruby>は<ruby>本州列島<rt>ほんしゅうれっとう</rt></ruby>で、<ruby>世界<rt>せかい</rt></ruby>で7<ruby>番目<rt>ばんめ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きい<ruby>島<rt>しま</rt></ruby>とされています。", "日本约有七千个岛屿，其中最大的本州岛被认为是世界第七大岛。"],
+      ["fleurs_1581", "アマゾン<ruby>川<rt>がわ</rt></ruby>は<ruby>地球上<rt>ちきゅうじょう</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>広<rt>ひろ</rt></ruby>い<ruby>川<rt>かわ</rt></ruby>でもあり、<ruby>川幅<rt>かわはば</rt></ruby>が6マイルに<ruby>及<rt>およ</rt></ruby>ぶ<ruby>場所<rt>ばしょ</rt></ruby>もあります。", "亚马逊河也是地球上最宽的河流，有些地段的河面宽度可达六英里。"],
+      ["fleurs_1521", "<ruby>宇宙<rt>うちゅう</rt></ruby>にある<ruby>人工衛星<rt>じんこうえいせい</rt></ruby>は<ruby>通話<rt>つうわ</rt></ruby>を<ruby>受信<rt>じゅしん</rt></ruby>して、ほぼ<ruby>瞬時<rt>しゅんじ</rt></ruby>にそれを<ruby>反映<rt>はんえい</rt></ruby>します。", "位于太空中的人造卫星接收通话信号后，几乎会在瞬间将其传回。"],
+      ["fleurs_1551", "<ruby>彼<rt>かれ</rt></ruby>らは、<ruby>衝突<rt>しょうとつ</rt></ruby>がどのくらいの<ruby>規模<rt>きぼ</rt></ruby>で、<ruby>地球<rt>ちきゅう</rt></ruby>がどのような<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けるのかについて<ruby>現在<rt>げんざい</rt></ruby>も<ruby>調査<rt>ちょうさ</rt></ruby>しています。", "他们目前仍在调查碰撞会有多大规模，以及地球将会受到怎样的影响。"],
+      ["fleurs_1640", "<ruby>雪道<rt>ゆきみち</rt></ruby>や<ruby>凍<rt>こお</rt></ruby>った<ruby>道<rt>みち</rt></ruby>は<ruby>摩擦<rt>まさつ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なく、アスファルト<ruby>道路<rt>どうろ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>るような<ruby>運転<rt>うんてん</rt></ruby>はできません。", "雪地和结冰路面摩擦力很小，无法像在柏油路上那样正常驾驶。"],
+      ["fleurs_1526", "<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>北極<rt>ほっきょく</rt></ruby>や<ruby>南極<rt>なんきょく</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れると、<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>地平線<rt>ちへいせん</rt></ruby>から<ruby>昇<rt>のぼ</rt></ruby>らない「<ruby>極夜<rt>きょくや</rt></ruby>」を<ruby>体験<rt>たいけん</rt></ruby>することができます。", "冬天到访北极或南极，就能体验到太阳不会从地平线升起的“极夜”现象。"]
+    ]
+  },
+  {
+    "id": "n2_02_world_travel",
+    "level": "N2",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["历史文化", "国际观察", "FLEURS"],
+    "titleJa": "歴史・文化・国際社会",
+    "titleTranslated": "N2 历史文化与国际观察（第 2 课）",
+    "summary": "涵盖古代文明、跨文化学习、贸易关税与新闻播报句型，锻炼 N2 听力快速抓取主干。",
+    "vocab": [
+      {"word": "選択肢", "reading": "せんたくし", "meaning": "选项，选择", "level": "N2"},
+      {"word": "関税", "reading": "かんぜい", "meaning": "关税", "level": "N1"},
+      {"word": "驚嘆", "reading": "きょうたん", "meaning": "惊叹", "level": "N1"},
+      {"word": "焦点", "reading": "しょうてん", "meaning": "焦点", "level": "N2"}
+    ],
+    "items": [
+      ["fleurs_1651", "ギャップイヤーを<ruby>計画<rt>けいかく</rt></ruby>している<ruby>学生<rt>がくせい</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で、<ruby>旅行<rt>りょこう</rt></ruby>して<ruby>学<rt>まな</rt></ruby>ぶという<ruby>選択肢<rt>せんたくし</rt></ruby>はますます<ruby>人気<rt>にんき</rt></ruby>です。", "在计划间隔年的学生中间，边旅行边学习这一选择正变得越来越受欢迎。"],
+      ["fleurs_1537", "<ruby>暗闇<rt>くらやみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にピラミッドが<ruby>見<rt>み</rt></ruby>え、<ruby>開演前<rt>かいえんまえ</rt></ruby>には<ruby>沈黙<rt>ちんもく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でピラミッドを<ruby>見学<rt>けんがく</rt></ruby>できます。", "在夜色中可以望见金字塔，开演前还能在静谧之中参观金字塔。"],
+      ["fleurs_1631", "<ruby>新王国<rt>しんおうこく</rt></ruby>の<ruby>古代<rt>こだい</rt></ruby>エジプト<ruby>人<rt>じん</rt></ruby>たちは、<ruby>当時<rt>とうじ</rt></ruby><ruby>千年以上前<rt>せんねんいじょうまえ</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられた<ruby>前身<rt>ぜんしん</rt></ruby>のモニュメントに<ruby>驚嘆<rt>きょうたん</rt></ruby>しました。", "新王国时期的古埃及人对当时已建成一千多年以上的前代纪念碑惊叹不已。"],
+      ["fleurs_1648", "カナンの<ruby>地<rt>ち</rt></ruby>には<ruby>大規模<rt>だいきぼ</rt></ruby>な<ruby>森林<rt>しんりん</rt></ruby>が<ruby>存在<rt>そんざい</rt></ruby>しなかったので<ruby>木材<rt>もくざい</rt></ruby>は<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>高価<rt>こうか</rt></ruby>で<ruby>貴重<rt>きちょう</rt></ruby>なものでした。", "由于迦南地区没有大规模森林，木材在当地是非常昂贵且珍贵的资源。"],
+      ["fleurs_1566", "しかし、こちらの<ruby>商品<rt>しょうひん</rt></ruby>の80%は<ruby>中米諸国<rt>ちゅうべいしょこく</rt></ruby>で<ruby>関税<rt>かんぜい</rt></ruby>をかけられていました。", "不过，这类商品中有 80% 在中美洲各国被征收了关税。"],
+      ["fleurs_1610", "そういったものは、<ruby>実生活<rt>じっせいかつ</rt></ruby>の<ruby>問題解決<rt>もんだいかいけつ</rt></ruby>に<ruby>焦点<rt>しょうてん</rt></ruby>を<ruby>当<rt>あ</rt></ruby>てた<ruby>別<rt>べつ</rt></ruby>の<ruby>分野<rt>ぶんや</rt></ruby>になっています。", "这些内容已经发展成了聚焦于解决现实生活问题的另一门领域。"]
+    ]
+  },
+  {
+    "id": "n2_03_fleurs_travel_tips",
+    "level": "N2",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["旅行实用", "旅游指南", "FLEURS"],
+    "titleJa": "世界の旅と実用ガイド",
+    "titleTranslated": "N2 环球旅行与出行实用指南（第 3 课）",
+    "summary": "涵盖乡村漫步、旅行社联络、外币兑换、水路观光与海滩度假，贴近 JLPT 旅游信息听力题。",
+    "vocab": [
+      {"word": "散策", "reading": "さんさく", "meaning": "漫步，散步观光", "level": "N2"},
+      {"word": "旅行代理店", "reading": "りょこうだいりてん", "meaning": "旅行社", "level": "N3"},
+      {"word": "両替", "reading": "りょうがえ", "meaning": "兑换货币", "level": "N3"},
+      {"word": "恵まれる", "reading": "めぐまれる", "meaning": "得天独厚，享有", "level": "N2"}
+    ],
+    "items": [
+      ["fleurs_1607", "<ruby>興味<rt>きょうみ</rt></ruby>をそそられる<ruby>村<rt>むら</rt></ruby>を30<ruby>分<rt>ぷん</rt></ruby>ほど<ruby>散策<rt>さんさく</rt></ruby>するのは<ruby>価値<rt>かち</rt></ruby>があります。", "花三十分钟左右漫步在这座引人入胜的小村庄里是非常值得的。"],
+      ["fleurs_1657", "しかし、<ruby>変更願<rt>へんこうねが</rt></ruby>いや<ruby>要望<rt>ようぼう</rt></ruby>は、ホテルに<ruby>直接<rt>ちょくせつ</rt></ruby>ではなく、まず<ruby>旅行代理店<rt>りょこうだいりてん</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>してください。", "不过，如有变更申请或需求，请不要直接联系酒店，而应先联系旅行社。"],
+      ["fleurs_1597", "<ruby>両替<rt>りょうがえ</rt></ruby>は、スタンレーにある<ruby>島内<rt>とうない</rt></ruby><ruby>唯一<rt>ゆいいつ</rt></ruby>の<ruby>銀行<rt>ぎんこう</rt></ruby>（FICWestの<ruby>向<rt>む</rt></ruby>かい）でできます。", "货币兑换可以在斯坦利岛内唯一一家银行（FICWest 对面）办理。"],
+      ["fleurs_1624", "<ruby>内陸<rt>ないりく</rt></ruby>の<ruby>水路<rt>すいろ</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>った<ruby>散策<rt>さんさく</rt></ruby>は<ruby>休日<rt>きゅうじつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごすうえで<ruby>面白<rt>おもしろ</rt></ruby>いテーマになるでしょう。", "沿着内陆水路漫步，将会是度过假日的一个有趣主题。"],
+      ["fleurs_1646", "オークランドは2つの<ruby>港<rt>みなと</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれ、ビーチがたくさんあります。<ruby>人気<rt>にんき</rt></ruby>のあるビーチは3つのエリアに<ruby>分<rt>わ</rt></ruby>かれています。", "奥克兰坐拥两座海港，拥有众多海滩。热门海滩分为三个区域。"],
+      ["fleurs_1528", "フェスティバルによっては、<ruby>幼<rt>おさな</rt></ruby>いお<ruby>子供連<rt>こどもづ</rt></ruby>れ<ruby>家族向<rt>かぞくむ</rt></ruby>けに<ruby>特別<rt>とくべつ</rt></ruby>なキャンプ<ruby>場<rt>じょう</rt></ruby>を<ruby>設<rt>もう</rt></ruby>けているところもあります。", "有些音乐节还会为带年幼孩子的家庭专门设立露营区。"]
+    ]
+  },
+  {
+    "id": "n2_04_fleurs_food_culture",
+    "level": "N2",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["美食语言", "世界风俗", "FLEURS"],
+    "titleJa": "世界の食文化・言葉・伝統",
+    "titleTranslated": "N2 世界美食、语言与风俗（第 4 课）",
+    "summary": "介绍咖喱分类、意大利语发音、日本最初的赏花礼仪、地中海料理与手工艺品定义。",
+    "vocab": [
+      {"word": "分類", "reading": "ぶんるい", "meaning": "分类", "level": "N2"},
+      {"word": "比較的", "reading": "ひかくてき", "meaning": "相对，比较", "level": "N3"},
+      {"word": "貴族", "reading": "きぞく", "meaning": "贵族", "level": "N2"},
+      {"word": "骨董品", "reading": "こっとうひん", "meaning": "古董", "level": "N1"},
+      {"word": "多用", "reading": "たよう", "meaning": "大量使用", "level": "N2"}
+    ],
+    "items": [
+      ["fleurs_1545", "カレーは<ruby>水分量<rt>すいぶんりょう</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて「ドライ」か「ウェット」のどちらかに<ruby>分類<rt>ぶんるい</rt></ruby>されます。", "咖喱会根据水分含量被归类为“干式”或“湿式”两种之一。"],
+      ["fleurs_1559", "イタリア<ruby>語<rt>ご</rt></ruby>の<ruby>発音<rt>はつおん</rt></ruby>は<ruby>比較的<rt>ひかくてき</rt></ruby><ruby>簡単<rt>かんたん</rt></ruby>で、ほとんどの<ruby>単語<rt>たんご</rt></ruby>は<ruby>文字通<rt>もじどお</rt></ruby>りに<ruby>発音<rt>はつおん</rt></ruby>されます。", "意大利语的发音相对简单，大多数单词都是按拼写直接发音的。"],
+      ["fleurs_1649", "<ruby>日本<rt>にほん</rt></ruby>で<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>かれた<ruby>花見<rt>はなみ</rt></ruby>は、<ruby>天皇<rt>てんのう</rt></ruby>が<ruby>自<rt>みずか</rt></ruby>らと<ruby>朝廷<rt>ちょうてい</rt></ruby><ruby>周辺<rt>しゅうへん</rt></ruby>に<ruby>住<rt>す</rt></ruby>まう<ruby>貴族<rt>きぞく</rt></ruby>のためだけに<ruby>主催<rt>しゅさい</rt></ruby>したものでした。", "日本最早举办的赏花会，是天皇专门为自己和朝廷周边贵族主办的。"],
+      ["fleurs_1602", "マヨルカ<ruby>島<rt>とう</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>は、<ruby>地中海<rt>ちちゅうかい</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>と<ruby>同様<rt>どうよう</rt></ruby>に、パン、<ruby>野菜<rt>やさい</rt></ruby>、<ruby>肉<rt>にく</rt></ruby>（<ruby>特<rt>とく</rt></ruby>に<ruby>豚肉<rt>ぶたにく</rt></ruby>）を<ruby>主<rt>おも</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>とし、オリーブオイルを<ruby>多用<rt>たよう</rt></ruby>します。", "马略卡岛的料理与其他地中海地区一样，以面包、蔬菜和肉类（特别是猪肉）为主食材，并大量使用橄榄油。"],
+      ["fleurs_1628", "<ruby>手工芸品<rt>しゅこうげいひん</rt></ruby>は、<ruby>大量生産<rt>たいりょうせいさん</rt></ruby>された<ruby>類似品<rt>るいじひん</rt></ruby>よりも<ruby>歴史<rt>れきし</rt></ruby>は<ruby>浅<rt>あさ</rt></ruby>いのですが、<ruby>骨董品<rt>こっとうひん</rt></ruby>と<ruby>定義<rt>ていぎ</rt></ruby>されることもあります。", "手工艺品虽然比批量生产的同类制品历史更短，但有时也会被定义为古董。"],
+      ["fleurs_1590", "<ruby>主<rt>おも</rt></ruby>な<ruby>地<rt>じ</rt></ruby>ビールは「ナンバーワン」という<ruby>名称<rt>めいしょう</rt></ruby>で、<ruby>手<rt>て</rt></ruby>の<ruby>込<rt>こ</rt></ruby>んだビールではないものの、<ruby>爽<rt>さわ</rt></ruby>やかで<ruby>飲<rt>の</rt></ruby>み<ruby>心地<rt>ごこち</rt></ruby>がスッキリとしたビールです。もう1つの<ruby>地<rt>じ</rt></ruby>ビールは「マンタ」という<ruby>名称<rt>めいしょう</rt></ruby>です。", "当地主打精酿啤酒名为“Number One”，虽然不算繁复精致，但口感清爽顺口；另一款当地啤酒叫做“Manta”。"]
+    ]
+  },
+  {
+    "id": "n2_05_fleurs_nature_wildlife",
+    "level": "N2",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["野生动物", "生态气候", "FLEURS"],
+    "titleJa": "野生動物・気候・自然保護区",
+    "titleTranslated": "N2 野生动物、气候与自然保护（第 5 课）",
+    "summary": "覆盖非洲草原观兽、加拉帕戈斯象龟、河口鳄鱼、体感温度与国家公园生态圈。",
+    "vocab": [
+      {"word": "目玉", "reading": "めだま", "meaning": "看点，主打亮点", "level": "N2"},
+      {"word": "哺乳類", "reading": "ほにゅうるい", "meaning": "哺乳动物", "level": "N2"},
+      {"word": "生息地", "reading": "せいそくち", "meaning": "栖息地", "level": "N2"},
+      {"word": "氷点下", "reading": "ひょうてんか", "meaning": "零下，冰点以下", "level": "N2"},
+      {"word": "傾向", "reading": "けいこう", "meaning": "倾向，趋势", "level": "N3"}
+    ],
+    "items": [
+      ["fleurs_1638", "サファリはおそらくアフリカで<ruby>最高<rt>さいこう</rt></ruby>の<ruby>観光名所<rt>かんこうめいしょ</rt></ruby>であり、<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>にとって<ruby>観光<rt>かんこう</rt></ruby>の<ruby>目玉<rt>めだま</rt></ruby>です。", "野生动物园游览或许是非洲最顶级的旅游名胜，对许多游客而言都是行程的重头戏。"],
+      ["fleurs_1605", "<ruby>大陸<rt>たいりく</rt></ruby>から<ruby>離<rt>はな</rt></ruby>れているため、<ruby>哺乳類<rt>ほにゅうるい</rt></ruby>は<ruby>旅<rt>たび</rt></ruby>をすることができず、ゾウガメはガラパゴスの<ruby>主要<rt>しゅよう</rt></ruby>な<ruby>草食動物<rt>そうしょくどうぶつ</rt></ruby>になりました。", "由于远离大陆，哺乳动物无法迁徙过来，象龟便成了加拉帕戈斯群岛最主要的草食动物。"],
+      ["fleurs_1650", "<ruby>塩水<rt>えんすい</rt></ruby>クロコダイルは<ruby>海<rt>うみ</rt></ruby>を<ruby>活動<rt>かつどう</rt></ruby>の<ruby>場<rt>ば</rt></ruby>としているわけではなく、<ruby>主<rt>おも</rt></ruby>な<ruby>生息地<rt>せいそくち</rt></ruby>はロックハンプトンから<ruby>北<rt>きた</rt></ruby>にある<ruby>川<rt>かわ</rt></ruby>の<ruby>河口域<rt>かこういき</rt></ruby>です。", "咸水鳄并非把大海当作主要活动场所，它们的主要栖息地位于罗克汉普顿以北河流的河口区域。"],
+      ["fleurs_1594", "<ruby>象<rt>ぞう</rt></ruby>やキリンなど、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>車<rt>くるま</rt></ruby>に<ruby>近寄<rt>ちかよ</rt></ruby>ってくる<ruby>傾向<rt>けいこう</rt></ruby>があるので、<ruby>標準的<rt>ひょうじゅんてき</rt></ruby>な<ruby>機器<rt>きき</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>すればはっきりと<ruby>観察<rt>かんさつ</rt></ruby>できます。", "大象和长颈鹿等部分动物有靠近车辆的习性，因此使用常规器材就能清晰地观察到它们。"],
+      ["fleurs_1574", "<ruby>気温<rt>きおん</rt></ruby>が<ruby>氷点下<rt>ひょうてんか</rt></ruby>になることはめったにありませんが、<ruby>風<rt>かぜ</rt></ruby>と<ruby>湿度<rt>しつど</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>で<ruby>温度計<rt>おんどけい</rt></ruby>が<ruby>示<rt>しめ</rt></ruby>す<ruby>気温<rt>きおん</rt></ruby>よりも<ruby>寒<rt>さむ</rt></ruby>く<ruby>感<rt>かん</rt></ruby>じることがあります。", "气温很少降至零下，但由于风力和湿度的影响，体感可能会比温度计显示的更冷。"],
+      ["fleurs_1643", "<ruby>公園<rt>こうえん</rt></ruby>の<ruby>面積<rt>めんせき</rt></ruby>は19,500km2にわたり、14の<ruby>生態圏<rt>せいたいけん</rt></ruby>に<ruby>分<rt>わ</rt></ruby>かれており、<ruby>各圏<rt>かくけん</rt></ruby>に<ruby>異<rt>こと</rt></ruby>なる<ruby>野生生物<rt>やせいせいぶつ</rt></ruby>が<ruby>生息<rt>せいそく</rt></ruby>しています。", "该公园面积达 19,500 平方公里，划分为 14 个生态区，每个区域都栖息着不同的野生生物。"]
+    ]
+  },
+  {
+    "id": "n2_06_fleurs_sports_tech",
+    "level": "N2",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["科技交通", "体育赛事", "FLEURS"],
+    "titleJa": "テクノロジー・交通・スポーツニュース",
+    "titleTranslated": "N2 科技发明、交通与体育竞技（第 6 课）",
+    "summary": "Wi-Fi 门铃、卫星通话、日产中巴与国际体育赛事播报，训练新闻数字与专有名词抓取。",
+    "vocab": [
+      {"word": "経由", "reading": "けいゆ", "meaning": "经由，通过", "level": "N2"},
+      {"word": "頑丈", "reading": "がんじょう", "meaning": "结实，坚固", "level": "N2"},
+      {"word": "終止符", "reading": "しゅうしふ", "meaning": "休止符，句号", "level": "N1"},
+      {"word": "授与", "reading": "じゅよ", "meaning": "授予，颁发", "level": "N1"},
+      {"word": "表彰台", "reading": "ひょうしょうだい", "meaning": "领奖台", "level": "N2"}
+    ],
+    "items": [
+      ["fleurs_1554", "<ruby>彼<rt>かれ</rt></ruby>はWi-Fiで<ruby>鳴<rt>な</rt></ruby>るドアベルを<ruby>作<rt>つく</rt></ruby>ったそうです。", "听说他做了一个通过 Wi-Fi 响铃的门铃。"],
+      ["fleurs_1548", "<ruby>何千<rt>なんぜん</rt></ruby>マイルも<ruby>離<rt>はな</rt></ruby>れた<ruby>場所<rt>ばしょ</rt></ruby>にいる<ruby>相手<rt>あいて</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>をかけると<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>衛星<rt>えいせい</rt></ruby>を<ruby>経由<rt>けいゆ</rt></ruby>した<ruby>通話<rt>つうわ</rt></ruby>になります。", "向相隔数千英里外的对方拨打电话时，通话会自动经由卫星中转。"],
+      ["fleurs_1561", "ほとんどの<ruby>地区<rt>ちく</rt></ruby>には<ruby>日本製<rt>にほんせい</rt></ruby>のコースターバスが<ruby>運行<rt>うんこう</rt></ruby>し、いずれも<ruby>快適<rt>かいてき</rt></ruby>で<ruby>頑丈<rt>がんじょう</rt></ruby>な<ruby>小型<rt>こがた</rt></ruby>バスです。", "大多数地区都运行着日本制造的考斯特中巴，它们都是舒适且结实的小型巴士。"],
+      ["fleurs_1513", "アルゼンチンは、<ruby>世界最高<rt>せかいさいこう</rt></ruby>のポロチームとポロ<ruby>競技選手<rt>きょうぎせんしゅ</rt></ruby>を<ruby>擁<rt>よう</rt></ruby>することで<ruby>有名<rt>ゆうめい</rt></ruby>です。", "阿根廷以拥有世界顶级的马球队和马球运动员而闻名。"],
+      ["fleurs_1523", "<ruby>最終<rt>さいしゅう</rt></ruby>スコア21<ruby>対<rt>たい</rt></ruby>20の1<ruby>点差<rt>てんさ</rt></ruby><ruby>勝利<rt>しょうり</rt></ruby>で、オールブラックスの15<ruby>連勝<rt>れんしょう</rt></ruby>に<ruby>終止符<rt>しゅうしふ</rt></ruby>が<ruby>打<rt>う</rt></ruby>たれました。", "凭借 21 比 20 的一分险胜，全黑队的 15 连胜就此画上了句号。"],
+      ["fleurs_1658", "1<ruby>日<rt>にち</rt></ruby>に<ruby>授与<rt>じゅよ</rt></ruby>されるメダルは18<ruby>個<rt>こ</rt></ruby>のみなので、<ruby>多<rt>おお</rt></ruby>くの<ruby>国<rt>くに</rt></ruby>が<ruby>表彰台<rt>ひょうしょうだい</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がれませんでした。", "由于每天仅颁发 18 枚奖牌，许多国家都没能站上领奖台。"]
+    ]
+  },
+  {
+    "id": "n1_01_science_inquiry",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["科研学术", "生命演化", "FLEURS"],
+    "titleJa": "科学的方法と生態研究",
+    "titleTranslated": "N1 科学方法与生命演化（第 1 课）",
+    "summary": "高密度 N1 书面学术口播训练，涵盖「〜にもかかわらず」「〜を示唆する」「〜が挙げられる」等高频核心结构。",
+    "vocab": [
+      {"word": "解明", "reading": "かいめい", "meaning": "阐明，查明", "level": "N1"},
+      {"word": "指針", "reading": "ししん", "meaning": "方针，指南", "level": "N1"},
+      {"word": "示唆", "reading": "しさ", "meaning": "暗示，提示，表明", "level": "N1"},
+      {"word": "回避", "reading": "かいひ", "meaning": "回避，躲避", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1565", "<ruby>科学<rt>かがく</rt></ruby>の<ruby>主<rt>おも</rt></ruby>な<ruby>目的<rt>もくてき</rt></ruby>は、<ruby>科学的方法<rt>かがくてきほうほう</rt></ruby>によって<ruby>世界<rt>せかい</rt></ruby>の<ruby>仕組<rt>しく</rt></ruby>みを<ruby>解明<rt>かいめい</rt></ruby>することです。<ruby>実際<rt>じっさい</rt></ruby>、この<ruby>方法<rt>ほうほう</rt></ruby>はほとんどの<ruby>科学研究<rt>かがくけんきゅう</rt></ruby>の<ruby>指針<rt>ししん</rt></ruby>となっています。", "科学的主要目的是通过科学方法来阐明世界的运行机制。事实上，这种方法已成为绝大多数科学研究的指导方针。"],
+      ["fleurs_1544", "<ruby>昆虫<rt>こんちゅう</rt></ruby>は<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んだ<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>でした。<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>ぶ<ruby>能力<rt>のうりょく</rt></ruby>は、<ruby>敵<rt>てき</rt></ruby>を<ruby>回避<rt>かいひ</rt></ruby>したり、<ruby>餌<rt>えさ</rt></ruby>や<ruby>仲間<rt>なかま</rt></ruby>を<ruby>効率<rt>こうりつ</rt></ruby>よく<ruby>見<rt>み</rt></ruby>つけるのに<ruby>役立<rt>やくだ</rt></ruby>ちました。", "昆虫是最早飞上天空的动物。飞行能力有助于它们躲避天敌，并更高效地寻找食物和同伴。"],
+      ["fleurs_1563", "<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>らは、この<ruby>標本<rt>ひょうほん</rt></ruby>が<ruby>若<rt>わか</rt></ruby>い<ruby>恐竜<rt>きょうりゅう</rt></ruby>の<ruby>尻尾<rt>しっぽ</rt></ruby>であるにもかかわらず、ひなの<ruby>羽毛<rt>うもう</rt></ruby>ではなく<ruby>大人<rt>おとな</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>が<ruby>生<rt>は</rt></ruby>えていることを<ruby>示唆<rt>しさ</rt></ruby>している。", "研究者们指出，尽管该标本属于一只幼年恐龙的尾巴，但其上生长的并非雏鸟般的绒羽，而是成体羽毛。"],
+      ["fleurs_1600", "<ruby>現地<rt>げんち</rt></ruby>での<ruby>活動<rt>かつどう</rt></ruby>の<ruby>例<rt>れい</rt></ruby>としては、<ruby>狩猟<rt>しゅりょう</rt></ruby>、<ruby>釣<rt>つ</rt></ruby>り、<ruby>写真撮影<rt>しゃしんさつえい</rt></ruby>、バードウォッチング、<ruby>公園<rt>こうえん</rt></ruby>の<ruby>見学<rt>けんがく</rt></ruby>や<ruby>生態系<rt>せいたいけい</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>情報調査<rt>じょうほうちょうさ</rt></ruby>などが<ruby>挙<rt>あ</rt></ruby>げられます。", "当地活动的例子包括狩猎、垂钓、摄影、观鸟、参观公园以及开展有关生态系统的信息调研等。"],
+      ["fleurs_1533", "<ruby>一般的<rt>いっぱんてき</rt></ruby>な<ruby>記録形式<rt>きろくけいしき</rt></ruby>（<ruby>例<rt>たと</rt></ruby>えば、APS<ruby>系<rt>けい</rt></ruby>の<ruby>記録形式<rt>きろくけいしき</rt></ruby>）の<ruby>多<rt>おお</rt></ruby>くは、このアスペクト<ruby>比<rt>ひ</rt></ruby>と<ruby>同等<rt>どうとう</rt></ruby>かそれに<ruby>近<rt>ちか</rt></ruby>いものです。", "许多常见的记录格式（例如 APS 系列格式）大多与这一长宽比相同或非常接近。"],
+      ["fleurs_1549", "これらの<ruby>理論<rt>りろん</rt></ruby>は、<ruby>人々<rt>ひとびと</rt></ruby>が<ruby>成人期<rt>せいじんき</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えて<ruby>成熟<rt>せいじゅく</rt></ruby>するにつれて<ruby>内在化<rt>ないざいか</rt></ruby>した<ruby>特定<rt>とくてい</rt></ruby>のニーズや<ruby>欲望<rt>よくぼう</rt></ruby>を<ruby>抱<rt>いだ</rt></ruby>いていることを<ruby>示唆<rt>しさ</rt></ruby>しています。", "这些理论表明，随着人们步入成年并走向成熟，内心会逐渐形成特定的内在化需求与欲望。"]
+    ]
+  },
+  {
+    "id": "n1_02_society_culture",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["人文思辨", "社会评论", "FLEURS"],
+    "titleJa": "思想・文化・政策論述",
+    "titleTranslated": "N1 人文哲学与社会评论（第 2 课）",
+    "summary": "挑战 N1 级别抽象概念、长定语从句与新闻深度评论，适合高阶影子跟读与口译热身。",
+    "vocab": [
+      {"word": "象徴的", "reading": "しょうちょうてき", "meaning": "象征性的", "level": "N1"},
+      {"word": "隠語", "reading": "いんご", "meaning": "黑话，行话，隐语", "level": "N1"},
+      {"word": "冒頭", "reading": "ぼうとう", "meaning": "开头，开篇", "level": "N1"},
+      {"word": "形成", "reading": "けいせい", "meaning": "形成", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1539", "サブカルチャーのメンバーはしばしば、ファッション、マンネリズム、<ruby>隠語<rt>いんご</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む<ruby>象徴的<rt>しょうちょうてき</rt></ruby>な<ruby>独特<rt>どくとく</rt></ruby>のスタイルで、<ruby>自分<rt>じぶん</rt></ruby>がその<ruby>一員<rt>いちいん</rt></ruby>であることを<ruby>示<rt>しめ</rt></ruby>します。", "亚文化群体的成员常常通过包含服饰、习惯动作和内部行话在内的象征性独特风格，来表明自己的成员身份。"],
+      ["fleurs_1596", "<ruby>自然主義者<rt>しぜんしゅぎしゃ</rt></ruby>や<ruby>哲学者<rt>てつがくしゃ</rt></ruby>たちは、<ruby>古典書<rt>こてんしょ</rt></ruby>、<ruby>特<rt>とく</rt></ruby>にラテン<ruby>語<rt>ご</rt></ruby>で<ruby>書<rt>か</rt></ruby>かれた<ruby>聖書<rt>せいしょ</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>していました。", "自然主义者和哲学家们非常关注古典文献，尤其是用拉丁语写成的圣经。"],
+      ["fleurs_1569", "<ruby>報告書<rt>ほうこくしょ</rt></ruby>の<ruby>冒頭<rt>ぼうとう</rt></ruby>は、<ruby>公開討論<rt>こうかいとうろん</rt></ruby>と<ruby>中東政策<rt>ちゅうとうせいさく</rt></ruby>について<ruby>米国内<rt>べいこくない</rt></ruby>のコンセンサス<ruby>形成<rt>けいせい</rt></ruby>を<ruby>嘆願<rt>たんがん</rt></ruby>する<ruby>一節<rt>いっせつ</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まっています。", "报告的开篇以一段呼吁展开公开讨论、并在美国国内就中东政策形成共识的文字拉开序幕。"],
+      ["fleurs_1519", "<ruby>多<rt>おお</rt></ruby>くの<ruby>場合<rt>ばあい</rt></ruby>、<ruby>海外<rt>かいがい</rt></ruby>のギャップイヤーコースに<ruby>入学<rt>にゅうがく</rt></ruby>することで、<ruby>帰国後<rt>きこくご</rt></ruby>に<ruby>実際<rt>じっさい</rt></ruby>に<ruby>大学<rt>だいがく</rt></ruby>に<ruby>進学<rt>しんがく</rt></ruby>しやすくなります。", "在许多情况下，参加海外间隔年课程能让学生回国后更容易顺利升入大学。"],
+      ["fleurs_1555", "<ruby>教会<rt>きょうかい</rt></ruby>の<ruby>墓地<rt>ぼち</rt></ruby>では、<ruby>興味深<rt>きょうみぶか</rt></ruby>い<ruby>大理石製<rt>だいりせきせい</rt></ruby>の<ruby>鳩<rt>はと</rt></ruby>の<ruby>彫刻<rt>ちょうこく</rt></ruby>が<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>墓<rt>はか</rt></ruby>に<ruby>飾<rt>かざ</rt></ruby>られています。", "在教堂墓地里，一些墓碑上装饰着颇具特色的白色大理石鸽子雕像。"],
+      ["fleurs_1621", "<ruby>当初<rt>とうしょ</rt></ruby>の<ruby>装<rt>よそお</rt></ruby>いは<ruby>東方<rt>とうほう</rt></ruby>のビザンチン<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>く<ruby>受<rt>う</rt></ruby>けたものでした。", "最初的服饰风格深受东方拜占庭文化的强烈影响。"]
+    ]
+  },
+  {
+    "id": "n1_03_fleurs_ai_innovation",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["人工智能", "组织创新", "FLEURS"],
+    "titleJa": "AI研究・イノベーション・情報社会",
+    "titleTranslated": "N1 人工智能、组织创新与未来科技（第 3 课）",
+    "summary": "探讨 AI 自动化、创新型组织文化、卫星航空管制与网络写作生态，直击 N1 科技与职场论说文。",
+    "vocab": [
+      {"word": "革新的", "reading": "かくしんてき", "meaning": "革新性的，创新的", "level": "N1"},
+      {"word": "対照的", "reading": "たいしょうてき", "meaning": "成对比的，截然相反的", "level": "N1"},
+      {"word": "管制官", "reading": "かんせいかん", "meaning": "空中交通管制员", "level": "N1"},
+      {"word": "動機", "reading": "どうき", "meaning": "动机", "level": "N1"},
+      {"word": "批判的", "reading": "ひはんてき", "meaning": "批判性的", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1517", "AI<ruby>研究<rt>けんきゅう</rt></ruby>には、<ruby>知能<rt>ちのう</rt></ruby>を<ruby>必要<rt>ひつよう</rt></ruby>とする<ruby>行動<rt>こうどう</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められるタスクを<ruby>自動化<rt>じどうか</rt></ruby>する<ruby>機械<rt>きかい</rt></ruby>の<ruby>製作<rt>せいさく</rt></ruby>が<ruby>関<rt>かか</rt></ruby>わってきます。", "人工智能研究涉及制造能够自动化执行需要智能行为的任务的机器。"],
+      ["fleurs_1558", "<ruby>組織<rt>そしき</rt></ruby>が<ruby>革新的<rt>かくしんてき</rt></ruby>であるためには、リーダーシップにより、<ruby>知識<rt>ちしき</rt></ruby>の<ruby>共有<rt>きょうゆう</rt></ruby>や<ruby>組織学習<rt>そしきがくしゅう</rt></ruby>だけでなく、イノベーション<ruby>文化<rt>ぶんか</rt></ruby>を<ruby>創造<rt>そうぞう</rt></ruby>しなければなりません。", "一个组织要具备创新力，必须通过领导力不仅推动知识共享与组织学习，还要营造创新文化。"],
+      ["fleurs_1535", "<ruby>従来<rt>じゅうらい</rt></ruby>の<ruby>地上<rt>ちじょう</rt></ruby>レーダー<ruby>型技術<rt>がたぎじゅつ</rt></ruby>とは<ruby>対照的<rt>たいしょうてき</rt></ruby>な<ruby>衛星型技術<rt>えいせいがたぎじゅつ</rt></ruby>を<ruby>採用<rt>さいよう</rt></ruby>しており、<ruby>管制官<rt>かんせいかん</rt></ruby>がより<ruby>正確<rt>せいかく</rt></ruby>に<ruby>航空機<rt>こうくうき</rt></ruby>を<ruby>特定<rt>とくてい</rt></ruby>し、より<ruby>正確<rt>せいかく</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>操縦士<rt>そうじゅうし</rt></ruby>に<ruby>提供<rt>ていきょう</rt></ruby>できるようになっている。", "系统采用与传统地面雷达截然不同的卫星技术，使管制员能够更精准地定位飞机，并向飞行员提供更准确的信息。"],
+      ["fleurs_1633", "このダイナミックな<ruby>往復輸送<rt>おうふくゆそう</rt></ruby>においては、<ruby>誰<rt>だれ</rt></ruby>もが<ruby>自家用車<rt>じかようしゃ</rt></ruby>をベースにした<ruby>輸送系<rt>ゆそうけい</rt></ruby>と<ruby>何<rt>なん</rt></ruby>らかの<ruby>形<rt>かたち</rt></ruby>でつながり、それを<ruby>支<rt>ささ</rt></ruby>えています。", "在这种动态往返运输中，每个人都以某种方式与基于私家车的交通体系相连并支撑着它。"],
+      ["fleurs_1655", "<ruby>例<rt>たと</rt></ruby>えば、インターネット<ruby>利用<rt>りよう</rt></ruby>の<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>動機<rt>どうき</rt></ruby>として「<ruby>学習<rt>がくしゅう</rt></ruby>」や「<ruby>社会化<rt>しゃかいか</rt></ruby>」が<ruby>示唆<rt>しさ</rt></ruby>されています(Jamesetal.,1995)。", "例如，研究指出“学习”与“社交化”是使用互联网的重要动机。"],
+      ["fleurs_1639", "<ruby>学生<rt>がくせい</rt></ruby>は<ruby>最<rt>もっと</rt></ruby>も<ruby>批判的<rt>ひはんてき</rt></ruby>な<ruby>読<rt>よ</rt></ruby>み<ruby>手<rt>て</rt></ruby>であることが<ruby>多<rt>おお</rt></ruby>いので、ブログの<ruby>書<rt>か</rt></ruby>き<ruby>手<rt>て</rt></ruby>は<ruby>批判<rt>ひはん</rt></ruby>を<ruby>避<rt>さ</rt></ruby>けるために<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>しようとする<ruby>努力<rt>どりょく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。", "由于学生往往是最具批判性的读者，博客作者为了避免批评，会开始努力改进自己的文章。"]
+    ]
+  },
+  {
+    "id": "n1_04_fleurs_world_history",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["世界历史", "文明思潮", "FLEURS"],
+    "titleJa": "世界史・古代文明・宗教の系譜",
+    "titleTranslated": "N1 世界史、古代文明与宗教思潮（第 4 课）",
+    "summary": "涵盖古希腊日心说、古罗马饮食史、卡萨布兰卡建城史、铁路演进与藏传佛教思想。",
+    "vocab": [
+      {"word": "取り入れる", "reading": "とりいれる", "meaning": "引进，采纳", "level": "N2"},
+      {"word": "取って代わる", "reading": "とってかわる", "meaning": "取而代之", "level": "N1"},
+      {"word": "再建", "reading": "さいけん", "meaning": "重建", "level": "N1"},
+      {"word": "慈しむ", "reading": "いつくしむ", "meaning": "慈爱，怜爱", "level": "N1"},
+      {"word": "拡張", "reading": "かくちょう", "meaning": "扩展，扩充", "level": "N2"}
+    ],
+    "items": [
+      ["fleurs_1615", "<ruby>何千年<rt>なんぜんねん</rt></ruby>も<ruby>前<rt>まえ</rt></ruby>に、アリスタルコスという<ruby>学者<rt>がくしゃ</rt></ruby>が、<ruby>太陽系<rt>たいようけい</rt></ruby>は<ruby>太陽<rt>たいよう</rt></ruby>の<ruby>周<rt>まわ</rt></ruby>りを<ruby>移動<rt>いどう</rt></ruby>していると<ruby>言<rt>い</rt></ruby>いました。", "数千年前，一位名叫阿里斯塔克斯的学者就提出太阳系是围绕太阳运转的。"],
+      ["fleurs_1627", "<ruby>古代<rt>こだい</rt></ruby>ローマの<ruby>食事<rt>しょくじ</rt></ruby>には、<ruby>後<rt>のち</rt></ruby>の<ruby>数世紀<rt>すうせいき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>にアメリカやアジアから<ruby>欧州<rt>おうしゅう</rt></ruby>に<ruby>渡<rt>わた</rt></ruby>ってきた<ruby>食材<rt>しょくざい</rt></ruby>が<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>い</rt></ruby>れられたはずはありません。", "古罗马人的饮食中不可能包含后来数个世纪才从美洲和亚洲传入欧洲的食材。"],
+      ["fleurs_1606", "ポルトガル<ruby>人<rt>じん</rt></ruby>はそれを<ruby>壊<rt>こわ</rt></ruby>し、<ruby>再建<rt>さいけん</rt></ruby>してカサ・ブランカと<ruby>命名<rt>めいめい</rt></ruby>しましたが、1755<ruby>年<rt>ねん</rt></ruby>に<ruby>発生<rt>はっせい</rt></ruby>した<ruby>地震<rt>じしん</rt></ruby>の<ruby>後<rt>のち</rt></ruby>に<ruby>結局<rt>けっきょく</rt></ruby><ruby>街<rt>まち</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てて<ruby>去<rt>さ</rt></ruby>りました。", "葡萄牙人摧毁了那里，重建后命名为卡萨布兰卡，但在 1755 年地震之后最终弃城而去。"],
+      ["fleurs_1593", "<ruby>最終的<rt>さいしゅうてき</rt></ruby>に、<ruby>木製<rt>もくせい</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>は<ruby>鉄製<rt>てっせい</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>に<ruby>取<rt>と</rt></ruby>って<ruby>代<rt>か</rt></ruby>わられました。1767<ruby>年<rt>ねん</rt></ruby>、<ruby>総鉄製<rt>そうてっせい</rt></ruby>レールが<ruby>初<rt>はじ</rt></ruby>めて<ruby>導入<rt>どうにゅう</rt></ruby>されました。", "最终，木制车轮被铁制车轮取而代之。1767 年，全铁制铁轨首次投入使用。"],
+      ["fleurs_1595", "チベット<ruby>仏教<rt>ぶっきょう</rt></ruby>はブッダの<ruby>教<rt>おし</rt></ruby>えに<ruby>基<rt>もと</rt></ruby>づく<ruby>信仰<rt>しんこう</rt></ruby>ですが、<ruby>大乗仏教<rt>だいじょうぶっきょう</rt></ruby>の<ruby>慈悲<rt>じひ</rt></ruby>やインドのヨガから<ruby>多<rt>おお</rt></ruby>くの<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>い</rt></ruby>れて<ruby>拡張<rt>かくちょう</rt></ruby>されています。", "藏传佛教是以佛陀教义为基础的信仰，并吸收融合了大乘佛教的慈悲理念与印度瑜伽的诸多修持方法。"],
+      ["fleurs_1540", "<ruby>原則<rt>げんそく</rt></ruby>として、チベット<ruby>仏教<rt>ぶっきょう</rt></ruby>は<ruby>非常<rt>ひじょう</rt></ruby>にシンプルです。クンダリーニヨガ、<ruby>瞑想<rt>めいそう</rt></ruby>、そしてすべてを<ruby>慈<rt>いつく</rt></ruby>しむ<ruby>愛<rt>あい</rt></ruby>の<ruby>道<rt>みち</rt></ruby>で<ruby>構成<rt>こうせい</rt></ruby>されています。", "从根本上说，藏传佛教非常纯粹，由昆达里尼瑜伽、冥想以及慈爱万物之道构成。"]
+    ]
+  },
+  {
+    "id": "n1_05_fleurs_environment_earth",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["气候政策", "生态保护", "FLEURS"],
+    "titleJa": "地球温暖化・環境保護・大自然",
+    "titleTranslated": "N1 地球生态、气候政策与环境行动（第 5 课）",
+    "summary": "围绕联合国气候基金、环保行动、原始红树林生态、南极最高峰与森林司法保护。",
+    "vocab": [
+      {"word": "被る", "reading": "こうむる", "meaning": "遭受，蒙受", "level": "N1"},
+      {"word": "軽減", "reading": "けいげん", "meaning": "减轻，缓解", "level": "N1"},
+      {"word": "覆う", "reading": "おおう", "meaning": "覆盖，遮盖", "level": "N2"},
+      {"word": "そびえる", "reading": "そびえる", "meaning": "耸立，高耸", "level": "N1"},
+      {"word": "伐採", "reading": "ばっさい", "meaning": "砍伐，采伐", "level": "N1"}
+    ],
+    "items": [
+      ["fleurs_1510", "また、<ruby>国連<rt>こくれん</rt></ruby>では、<ruby>地球温暖化<rt>ちきゅうおんだんか</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>被<rt>こうむ</rt></ruby>っている<ruby>国々<rt>くにぐに</rt></ruby>がその<ruby>影響<rt>えいきょう</rt></ruby>に<ruby>対処<rt>たいしょ</rt></ruby>できるように<ruby>支援<rt>しえん</rt></ruby>するための<ruby>基金<rt>ききん</rt></ruby>について<ruby>最終決定<rt>さいしゅうけってい</rt></ruby>したいと<ruby>考<rt>かんが</rt></ruby>えています。", "此外，联合国希望最终敲定一项基金方案，用于援助遭受全球变暖影响的国家应对相关冲击。"],
+      ["fleurs_1635", "もっと<ruby>環境<rt>かんきょう</rt></ruby>に<ruby>優<rt>やさ</rt></ruby>しい<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めてもいいし、<ruby>環境運動<rt>かんきょううんどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>してもいいし、<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しみをある程度<ruby>軽減<rt>けいげん</rt></ruby>するために<ruby>活動家<rt>かつどうか</rt></ruby>になってもいいのです。", "你可以开始更环保的生活方式，也可以参与环保运动，甚至可以成为环保活动家来在一定程度上减轻未来的生态危机。"],
+      ["fleurs_1641", "この<ruby>森林<rt>しんりん</rt></ruby>はただマングローブが<ruby>生<rt>は</rt></ruby>えているだけの<ruby>沼地<rt>ぬまち</rt></ruby>ではありません。<ruby>森林<rt>しんりん</rt></ruby>には、かつてヒンドゥスターン<ruby>平野<rt>へいや</rt></ruby>を<ruby>覆<rt>おお</rt></ruby>っていた<ruby>広大<rt>こうだい</rt></ruby>なジャングルが<ruby>残<rt>のこ</rt></ruby>っている<ruby>最後<rt>さいご</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれています。", "这片森林不只是长着红树林的沼泽地，其中还保留着昔日覆盖印度斯坦平原的广袤丛林最后的遗迹。"],
+      ["fleurs_1618", "<ruby>北部<rt>ほくぶ</rt></ruby>のセンティネル<ruby>山脈<rt>さんみゃく</rt></ruby>には、<ruby>南極大陸<rt>なんきょくたいりく</rt></ruby><ruby>最高峰<rt>さいこうほう</rt></ruby>のヴィンソン<ruby>山脈<rt>さんみゃく</rt></ruby>があり、<ruby>標高<rt>ひょうこう</rt></ruby>4892mのヴィンソン<ruby>山<rt>さん</rt></ruby>がそびえています。", "在北部的森蒂纳尔山脉矗立着南极大陆最高峰所在的文森山块，海拔 4,892 米的文森峰高耸入云。"],
+      ["fleurs_1601", "<ruby>科学者<rt>かがくしゃ</rt></ruby>たちは、オセロットは<ruby>地面<rt>じめん</rt></ruby>の<ruby>匂<rt>にお</rt></ruby>いを<ruby>嗅<rt>か</rt></ruby>いで<ruby>餌<rt>えさ</rt></ruby>になる<ruby>動物<rt>どうぶつ</rt></ruby>（<ruby>獲物<rt>えもの</rt></ruby>）が<ruby>通<rt>とお</rt></ruby>った<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>探<rt>さが</rt></ruby>し、<ruby>追<rt>お</rt></ruby>いかけると<ruby>考<rt>かんが</rt></ruby>えています。", "科学家认为，虎猫会通过嗅闻地面气味寻找猎物经过的踪迹并展开追捕。"],
+      ["fleurs_1530", "ここは<ruby>火曜日<rt>かようび</rt></ruby>に<ruby>伐採<rt>ばっさい</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>だったが、<ruby>裁判所<rt>さいばんしょ</rt></ruby>による<ruby>緊急判決<rt>きんきゅうはんけつ</rt></ruby>によって<ruby>救<rt>すく</rt></ruby>われました。", "这里原本计划在周二被砍伐，但因法院下达的紧急裁决而得以幸免。"]
+    ]
+  },
+  {
+    "id": "n1_06_fleurs_global_society",
+    "level": "N1",
+    "track": "news_wiki",
+    "voiceType": "native_human",
+    "speakerInfo": "认证日本母语者 · FLEURS",
+    "category": "百科新闻",
+    "tags": ["跨文化", "公共时事", "FLEURS"],
+    "titleJa": "言語政策・異文化理解・社会報道",
+    "titleTranslated": "N1 语言政策、跨文化与公共时事（第 6 课）",
+    "summary": "涵盖官方语言法规、隐喻修辞、深度观点评判、海外旅行包容度与公共安全通报，锤炼 N1 听解硬实力。",
+    "vocab": [
+      {"word": "公用語", "reading": "こうようご", "meaning": "官方语言", "level": "N1"},
+      {"word": "相まって", "reading": "あいまって", "meaning": "再加上，相辅相成", "level": "N1"},
+      {"word": "隠喩", "reading": "いんゆ", "meaning": "隐喻，暗喻", "level": "N1"},
+      {"word": "大雑把", "reading": "おおざっぱ", "meaning": "粗略的，笼统的", "level": "N1"},
+      {"word": "自治体", "reading": "じちたい", "meaning": "地方政府，自治团体", "level": "N2"}
+    ],
+    "items": [
+      ["fleurs_1619", "しかし、カタルーニャ<ruby>語<rt>ご</rt></ruby>が<ruby>第一公用語<rt>だいいちこうようご</rt></ruby>として<ruby>法律<rt>ほうりつ</rt></ruby>で<ruby>定<rt>さだ</rt></ruby>められているため、ほとんどの<ruby>標識<rt>ひょうしき</rt></ruby>がカタルーニャ<ruby>語<rt>ご</rt></ruby>のみで<ruby>表示<rt>ひょうじ</rt></ruby>されています。", "不过，由于法律将加泰罗尼亚语定为第一官方语言，绝大多数标识都只用加泰罗尼亚语标注。"],
+      ["fleurs_1534", "「ティンブクトゥ」という<ruby>地名<rt>ちめい</rt></ruby>は、<ruby>簡単<rt>かんたん</rt></ruby>には<ruby>行<rt>い</rt></ruby>けない<ruby>場所<rt>ばしょ</rt></ruby>であることと<ruby>相<rt>あい</rt></ruby>まって、エキゾチックで<ruby>遠<rt>とお</rt></ruby>い<ruby>土地<rt>とち</rt></ruby>の<ruby>隠喩<rt>いんゆ</rt></ruby>として<ruby>使<rt>つか</rt></ruby>われるようになりました。", "“廷巴克图”这一地名加上其难以抵达的特点，逐渐被用作充满异域风情的遥远之地的隐喻。"],
+      ["fleurs_1647", "<ruby>提示<rt>ていじ</rt></ruby>された<ruby>見解<rt>けんかい</rt></ruby>は、<ruby>他<rt>ほか</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>入手可能<rt>にゅうしゅかのう</rt></ruby>なより<ruby>詳細<rt>しょうさい</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>に<ruby>比<rt>くら</rt></ruby>べて、<ruby>大雑把<rt>おおざっぱ</rt></ruby>で<ruby>単純化<rt>たんじゅんか</rt></ruby>されすぎた<ruby>上<rt>うわ</rt></ruby>っ<ruby>面<rt>つら</rt></ruby>だけのものが<ruby>多<rt>おお</rt></ruby>い。", "与其他渠道能获取的更详尽信息相比，所给出的见解大多流于表面，显得粗略且过度简化。"],
+      ["fleurs_1592", "<ruby>初<rt>はじ</rt></ruby>めての<ruby>海外旅行<rt>かいがいりょこう</rt></ruby>なら、おそらく<ruby>周囲<rt>しゅうい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは<ruby>辛抱強<rt>しんぼうづよ</rt></ruby>く、<ruby>理解<rt>りかい</rt></ruby>しようとする<ruby>気持<rt>きも</rt></ruby>ちで<ruby>対応<rt>たいおう</rt></ruby>してくれるでしょう。<ruby>旅行者<rt>りょこうしゃ</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れが<ruby>必要<rt>ひつよう</rt></ruby>だと<ruby>知<rt>し</rt></ruby>っているからです。", "如果是第一次出国旅行，周围的人大概都会耐心地、带着理解的心态对待你，因为他们知道旅行者需要时间适应。"],
+      ["fleurs_1654", "お<ruby>気<rt>き</rt></ruby>づきかどうかわかりませんが、<ruby>中米<rt>ちゅうべい</rt></ruby>からこの<ruby>国<rt>くに</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って<ruby>来<rt>く</rt></ruby>る<ruby>商品<rt>しょうひん</rt></ruby>のほとんどは<ruby>無税<rt>むぜい</rt></ruby>でした。", "不知您是否注意到，从中美洲进入这个国家的商品绝大多数都是免税的。"],
+      ["fleurs_1536", "<ruby>自治体<rt>じちたい</rt></ruby>は、<ruby>原発<rt>げんぱつ</rt></ruby><ruby>周辺<rt>しゅうへん</rt></ruby>の<ruby>住民<rt>じゅうみん</rt></ruby>に<ruby>屋外<rt>おくがい</rt></ruby>に<ruby>出<rt>で</rt></ruby>ないように<ruby>警告<rt>けいこく</rt></ruby>し、エアコンを<ruby>切<rt>き</rt></ruby>り、<ruby>水道水<rt>すいどうすい</rt></ruby>を<ruby>飲<rt>の</rt></ruby>まないように<ruby>警告<rt>けいこく</rt></ruby>しています。", "地方政府警告核电站周边居民不要外出，并提醒他们关闭空调、切勿饮用自来水。"]
+    ]
+  }
+]

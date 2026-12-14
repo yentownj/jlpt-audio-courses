@@ -1,0 +1,197 @@
+{
+  "id": "n3_08_story_gongitsune_03",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "story",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读者 · LibriVox 公版",
+  "category": "名著故事",
+  "tags": [
+    "新美南吉",
+    "连贯精听",
+    "LibriVox"
+  ],
+  "date": "真人原声",
+  "titleJa": "ごん狐（三）いわしと栗のつぐない",
+  "titleTranslated": "N3 名著故事《权狐》第三章 · 沙丁鱼与栗子的补偿",
+  "summary": "得知兵十成了孤身一人后，心怀愧疚的小狐狸权开始偷偷给兵十送沙丁鱼和山里的栗子作为补偿。",
+  "audioPath": "audio/n3_08_story_gongitsune_03.m4a",
+  "audioBytes": 716041,
+  "durationMs": 101830,
+  "attribution": {
+    "author": "新美南吉（原作）/ LibriVox Japanese Reader (um)",
+    "license": "Public Domain (CC0)",
+    "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
+    "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 120,
+      "endMs": 2880,
+      "ja": "兵十が、赤い井戸のところで、麦をといでいました。",
+      "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>が、<ruby>赤<rt>あか</rt></ruby>い<ruby>井戸<rt>いど</rt></ruby>のところで、<ruby>麦<rt>むぎ</rt></ruby>をといでいました。",
+      "translation": "兵十正在红井边淘洗麦子。"
+    },
+    {
+      "index": 1,
+      "startMs": 4060,
+      "endMs": 11240,
+      "ja": "兵十は今まで、おっ母と二人きりで、貧しいくらしをしていたもので、おっ母が死んでしまっては、もう一人ぼっちでした。",
+      "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>は<ruby>今<rt>いま</rt></ruby>まで、おっ<ruby>母<rt>かあ</rt></ruby>と<ruby>二人<rt>ふたり</rt></ruby>きりで、<ruby>貧<rt>まず</rt></ruby>しいくらしをしていたもので、おっ<ruby>母<rt>かあ</rt></ruby>が<ruby>死<rt>し</rt></ruby>んでしまっては、もう<ruby>一人<rt>ひとり</rt></ruby>ぼっちでした。",
+      "translation": "兵十一直和母亲相依为命、过着清贫的日子，如今母亲一去世，他就只剩下孤身一人了。"
+    },
+    {
+      "index": 2,
+      "startMs": 12540,
+      "endMs": 14380,
+      "ja": "「おれと同じ一人ぼっちの兵十か」",
+      "rubyHtml": "「おれと<ruby>同<rt>おな</rt></ruby>じ<ruby>一人<rt>ひとり</rt></ruby>ぼっちの<ruby>兵十<rt>ひょうじゅう</rt></ruby>か」",
+      "translation": "“兵十也变得跟我一样孤零零一个人了吗。”"
+    },
+    {
+      "index": 3,
+      "startMs": 15400,
+      "endMs": 18060,
+      "ja": "こちらの物置の後から見ていたごんは、そう思いました。",
+      "rubyHtml": "こちらの<ruby>物置<rt>ものおき</rt></ruby>の<ruby>後<rt>うしろ</rt></ruby>から<ruby>見<rt>み</rt></ruby>ていたごんは、そう<ruby>思<rt>おも</rt></ruby>いました。",
+      "translation": "躲在杂物间后面观望的权这样想着。"
+    },
+    {
+      "index": 4,
+      "startMs": 19320,
+      "endMs": 25520,
+      "ja": "ごんは物置のそばをはなれて、向うへいきかけますと、どこかで、いわしを売る声がします。",
+      "rubyHtml": "ごんは<ruby>物置<rt>ものおき</rt></ruby>のそばをはなれて、<ruby>向<rt>むこ</rt></ruby>うへいきかけますと、どこかで、いわしを<ruby>売<rt>う</rt></ruby>る<ruby>声<rt>こえ</rt></ruby>がします。",
+      "translation": "权刚离开杂物间准备往那边走，就听见不知哪里传来卖沙丁鱼的吆喝声。"
+    },
+    {
+      "index": 5,
+      "startMs": 26580,
+      "endMs": 29360,
+      "ja": "「いわしのやすうりだアい。いきのいいいわしだアい」",
+      "rubyHtml": "「いわしのやすうりだアい。いきのいいいわしだアい」",
+      "translation": "“便宜卖沙丁鱼啦！新鲜活蹦乱跳的沙丁鱼哟！”"
+    },
+    {
+      "index": 6,
+      "startMs": 30280,
+      "endMs": 33060,
+      "ja": "ごんは、その、いせいのいい声のする方へ走っていきました。",
+      "rubyHtml": "ごんは、その、いせいのいい<ruby>声<rt>こえ</rt></ruby>のする<ruby>方<rt>ほう</rt></ruby>へ<ruby>走<rt>はし</rt></ruby>っていきました。",
+      "translation": "权朝着那阵响亮的吆喝声跑了过去。"
+    },
+    {
+      "index": 7,
+      "startMs": 34100,
+      "endMs": 39080,
+      "ja": "と、弥助のおかみさんが、裏戸口から、「いわしをおくれ。」と言いました。",
+      "rubyHtml": "と、<ruby>弥助<rt>やすけ</rt></ruby>のおかみさんが、<ruby>裏戸口<rt>うらとぐち</rt></ruby>から、「いわしをおくれ。」と<ruby>言<rt>い</rt></ruby>いました。",
+      "translation": "这时，弥助的妻子从后门探出头说：“给我来点沙丁鱼。”"
+    },
+    {
+      "index": 8,
+      "startMs": 40080,
+      "endMs": 48260,
+      "ja": "いわし売は、いわしのかごをつんだ車を、道ばたにおいて、ぴかぴか光るいわしを両手でつかんで、弥助の家の中へもってはいりました。",
+      "rubyHtml": "いわし<ruby>売<rt>うり</rt></ruby>は、いわしのかごをつんだ<ruby>車<rt>くるま</rt></ruby>を、<ruby>道<rt>みち</rt></ruby>ばたにおいて、ぴかぴか<ruby>光<rt>ひか</rt></ruby>るいわしを<ruby>両手<rt>りょうて</rt></ruby>でつかんで、<ruby>弥助<rt>やすけ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へもってはいりました。",
+      "translation": "卖鱼贩把装着鱼筐的推车停在路边，双手捧起闪闪发亮的沙丁鱼走进了弥助家里。"
+    },
+    {
+      "index": 9,
+      "startMs": 49200,
+      "endMs": 55640,
+      "ja": "ごんはそのすきまに、かごの中から、五、六ぴきのいわしをつかみ出して、もと来た方へかけだしました。",
+      "rubyHtml": "ごんはそのすきまに、かごの<ruby>中<rt>なか</rt></ruby>から、<ruby>五<rt>ご</rt></ruby>、<ruby>六<rt>ろっ</rt></ruby>ぴきのいわしをつかみ<ruby>出<rt>だ</rt></ruby>して、もと<ruby>来<rt>き</rt></ruby>た<ruby>方<rt>ほう</rt></ruby>へかけだしました。",
+      "translation": "权趁着这个空当，从筐里抓出五六条沙丁鱼，往原路飞奔而去。"
+    },
+    {
+      "index": 10,
+      "startMs": 57020,
+      "endMs": 63120,
+      "ja": "そして、兵十の家の裏口から、家の中へいわしを投げこんで、穴へ向ってかけもどりました。",
+      "rubyHtml": "そして、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>裏口<rt>うらぐち</rt></ruby>から、<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へいわしを<ruby>投<rt>な</rt></ruby>げこんで、<ruby>穴<rt>あな</rt></ruby>へ<ruby>向<rt>むか</rt></ruby>ってかけもどりました。",
+      "translation": "接着从兵十家的后门把沙丁鱼扔进屋里，转身朝自己的洞穴跑了回去。"
+    },
+    {
+      "index": 11,
+      "startMs": 64200,
+      "endMs": 70580,
+      "ja": "途中の坂の上でふりかえって見ますと、兵十がまだ、井戸のところで麦をといでいるのが小さく見えました。",
+      "rubyHtml": "<ruby>途中<rt>とちゅう</rt></ruby>の<ruby>坂<rt>さか</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>でふりかえって<ruby>見<rt>み</rt></ruby>ますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がまだ、<ruby>井戸<rt>いど</rt></ruby>のところで<ruby>麦<rt>むぎ</rt></ruby>をといでいるのが<ruby>小<rt>ちい</rt></ruby>さく<ruby>見<rt>み</rt></ruby>えました。",
+      "translation": "跑到半路坡顶上回头一看，远远还能望见兵十小小的身影仍在井边淘麦子。"
+    },
+    {
+      "index": 12,
+      "startMs": 71760,
+      "endMs": 76200,
+      "ja": "ごんは、うなぎのつぐないに、まず一つ、いいことをしたと思いました。",
+      "rubyHtml": "ごんは、うなぎのつぐないに、まず<ruby>一<rt>ひと</rt></ruby>つ、いいことをしたと<ruby>思<rt>おも</rt></ruby>いました。",
+      "translation": "权心想，为了补偿那次偷鳗鱼的事，总算先做了一件好事。"
+    },
+    {
+      "index": 13,
+      "startMs": 77500,
+      "endMs": 83580,
+      "ja": "つぎの日には、ごんは山で栗をどっさりひろって、それをかかえて、兵十の家へいきました。",
+      "rubyHtml": "つぎの<ruby>日<rt>ひ</rt></ruby>には、ごんは<ruby>山<rt>やま</rt></ruby>で<ruby>栗<rt>くり</rt></ruby>をどっさりひろって、それをかかえて、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>へいきました。",
+      "translation": "第二天，权在山上捡了一大堆栗子，抱在怀里来到兵十家。"
+    },
+    {
+      "index": 14,
+      "startMs": 84520,
+      "endMs": 92080,
+      "ja": "裏口からのぞいて見ますと、兵十は、午飯をたべかけて、茶椀をもったまま、ぼんやりと考えこんでいました。",
+      "rubyHtml": "<ruby>裏口<rt>うらぐち</rt></ruby>からのぞいて<ruby>見<rt>み</rt></ruby>ますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>は、<ruby>午飯<rt>ひるめし</rt></ruby>をたべかけて、<ruby>茶椀<rt>ちゃわん</rt></ruby>をもったまま、ぼんやりと<ruby>考<rt>かんが</rt></ruby>えこんでいました。",
+      "translation": "从后门往里一瞧，兵十午饭吃到一半，端着饭碗愣愣地出神想着心事。"
+    },
+    {
+      "index": 15,
+      "startMs": 93080,
+      "endMs": 96280,
+      "ja": "へんなことには兵十の頬ぺたに、かすり傷がついています。",
+      "rubyHtml": "へんなことには<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>頬<rt>ほっ</rt></ruby>ぺたに、かすり<ruby>傷<rt>きず</rt></ruby>がついています。",
+      "translation": "奇怪的是，兵十的脸颊上竟有一道擦伤。"
+    },
+    {
+      "index": 16,
+      "startMs": 97220,
+      "endMs": 101580,
+      "ja": "どうしたんだろうと、ごんが思っていますと、兵十がひとりごとをいいました。",
+      "rubyHtml": "どうしたんだろうと、ごんが<ruby>思<rt>おも</rt></ruby>っていますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がひとりごとをいいました。",
+      "translation": "权正纳闷怎么回事时，兵十自言自语了起来。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "一人ぼっち",
+      "reading": "ひとりぼっち",
+      "meaning": "孤零零一个人",
+      "level": "N3"
+    },
+    {
+      "word": "物置",
+      "reading": "ものおき",
+      "meaning": "杂物间，储藏室",
+      "level": "N2"
+    },
+    {
+      "word": "ふりかえる",
+      "reading": "ふりかえる",
+      "meaning": "回头看，回顾",
+      "level": "N3"
+    },
+    {
+      "word": "つぐない",
+      "reading": "つぐない",
+      "meaning": "补偿，赎罪",
+      "level": "N2"
+    },
+    {
+      "word": "ひとりごと",
+      "reading": "ひとりごと",
+      "meaning": "自言自语",
+      "level": "N3"
+    }
+  ]
+}
