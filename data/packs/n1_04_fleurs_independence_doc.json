@@ -1,0 +1,87 @@
+{
+  "id": "n1_04_fleurs_independence_doc",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯历史人文",
+  "tags": [
+    "美国历史",
+    "文献揭秘",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "アメリカ独立宣言書の裏面とダンラップ版",
+  "titleTranslated": "N1 历史：美国《独立宣言》与电影彩蛋揭秘",
+  "summary": "4 句同源趣闻历史：揭秘电影《国家宝藏》里“独立宣言背面藏宝图”的真相，以及连夜赶印、如今仅存 25 份的邓拉普初版。",
+  "audioPath": "audio/n1_04_fleurs_independence_doc.m4a",
+  "audioBytes": 356522,
+  "durationMs": 50890,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12110,
+      "ja": "映画「ナショナル・トレジャー」を見たことがある人は、アメリカ独立宣言書の裏に宝の地図が書かれていると思っているかもしれません。",
+      "rubyHtml": "<ruby>映画<rt>えいが</rt></ruby>「ナショナル・トレジャー」を<ruby>見<rt>み</rt></ruby>たことがある<ruby>人<rt>ひと</rt></ruby>は、アメリカ<ruby>独立宣言書<rt>どくりつせんげんしょ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>宝<rt>たから</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>が<ruby>書<rt>か</rt></ruby>かれていると<ruby>思<rt>おも</rt></ruby>っているかもしれません。",
+      "translation": "看过电影《国家宝藏》的人，或许会以为美国《独立宣言》的背面真的藏着一张藏宝图。"
+    },
+    {
+      "index": 1,
+      "startMs": 12560,
+      "endMs": 21890,
+      "ja": "しかし、そうではありませんでした。裏面に何か書かれていますが宝の地図ではありませんでした。",
+      "rubyHtml": "しかし、そうではありませんでした。<ruby>裏面<rt>うらめん</rt></ruby>に<ruby>何<rt>なに</rt></ruby>か<ruby>書<rt>か</rt></ruby>かれていますが<ruby>宝<rt>たから</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>ではありませんでした。",
+      "translation": "然而事实并非如此。虽然背面写着一些内容，但那并不是藏宝图。"
+    },
+    {
+      "index": 2,
+      "startMs": 22340,
+      "endMs": 34090,
+      "ja": "一晩で150～200枚が複製され、現在では「ダンラップ・ブロードサイド」と呼ばれています。",
+      "rubyHtml": "<ruby>一晩<rt>ひとばん</rt></ruby>で150～200<ruby>枚<rt>まい</rt></ruby>が<ruby>複製<rt>ふくせい</rt></ruby>され、<ruby>現在<rt>げんざい</rt></ruby>では「ダンラップ・ブロードサイド」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+      "translation": "一夜之间印制了150至200份，如今被称为“邓拉普宽幅印本”。"
+    },
+    {
+      "index": 3,
+      "startMs": 34540,
+      "endMs": 50890,
+      "ja": "現存することが知られている25枚のダンラップ・ブロードサイドは、現存する当該文献の最古の写しです。手書きによる原本は現存していません。",
+      "rubyHtml": "<ruby>現存<rt>げんそん</rt></ruby>することが<ruby>知<rt>し</rt></ruby>られている25<ruby>枚<rt>まい</rt></ruby>のダンラップ・ブロードサイドは、<ruby>現存<rt>げんそん</rt></ruby>する<ruby>当該文献<rt>とうがいぶんけん</rt></ruby>の<ruby>最古<rt>さいこ</rt></ruby>の<ruby>写<rt>うつ</rt></ruby>しです。<ruby>手書<rt>てが</rt></ruby>きによる<ruby>原本<rt>げんぽん</rt></ruby>は<ruby>現存<rt>げんそん</rt></ruby>していません。",
+      "translation": "已知存世的 25 份“邓拉普单页印刷版”是《独立宣言》现存最古老的文本副本，最初的手写原稿已不复存在。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "独立宣言",
+      "reading": "どくりつせんげん",
+      "meaning": "独立宣言",
+      "level": "N2"
+    },
+    {
+      "word": "裏面",
+      "reading": "りめん",
+      "meaning": "背面",
+      "level": "N2"
+    },
+    {
+      "word": "複製",
+      "reading": "ふくせい",
+      "meaning": "复制、印制",
+      "level": "N2"
+    },
+    {
+      "word": "原本",
+      "reading": "げんぽん",
+      "meaning": "原稿、原本",
+      "level": "N2"
+    }
+  ]
+}

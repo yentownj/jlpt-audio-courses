@@ -1,0 +1,125 @@
+{
+  "id": "n2_14_fleurs_photo_wifi_tech",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯科技短篇",
+  "tags": [
+    "摄影构图",
+    "Wi-Fi科技",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "写真のフィルム形式・構図とWi-Fi機器の誕生",
+  "titleTranslated": "N2 科技：摄影画幅构图与 Wi-Fi 智能门铃",
+  "summary": "8 句实用科技知识：从 35mm 胶片、3:2 画幅与三分法构图，到 Wi-Fi 802.11n 双频兼容及 Ring 智能门铃的车库创业故事。",
+  "audioPath": "audio/n2_14_fleurs_photo_wifi_tech.m4a",
+  "audioBytes": 773239,
+  "durationMs": 111110,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12370,
+      "ja": "例えば、世界で最も普及している静止画写真のフィルム形式は35mmで、これはアナログフィルム時代の終わり頃には主流のフィルムサイズでした。",
+      "rubyHtml": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>世界<rt>せかい</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>普及<rt>ふきゅう</rt></ruby>している<ruby>静止画写真<rt>せいしがしゃしん</rt></ruby>のフィルム<ruby>形式<rt>けいしき</rt></ruby>は35mmで、これはアナログフィルム<ruby>時代<rt>じだい</rt></ruby>の<ruby>終<rt>お</rt></ruby>わり<ruby>頃<rt>ごろ</rt></ruby>には<ruby>主流<rt>しゅりゅう</rt></ruby>のフィルムサイズでした。",
+      "translation": "例如，全球最普及的静态摄影胶片规格是 35 毫米，在模拟胶片时代末期它是绝对的主流画幅。"
+    },
+    {
+      "index": 1,
+      "startMs": 12820,
+      "endMs": 23120,
+      "ja": "そのため、この形式のアスペクト比（12で割って最も単純な全数比を求める）は3:2と言われています。",
+      "rubyHtml": "そのため、この<ruby>形式<rt>けいしき</rt></ruby>のアスペクト<ruby>比<rt>ひ</rt></ruby>（12で<ruby>割<rt>わ</rt></ruby>って<ruby>最<rt>もっと</rt></ruby>も<ruby>単純<rt>たんじゅん</rt></ruby>な<ruby>全数比<rt>ぜんすうひ</rt></ruby>を<ruby>求<rt>もと</rt></ruby>める）は3:2と<ruby>言<rt>い</rt></ruby>われています。",
+      "translation": "因此，这种格式的宽高比（除以 12 求得最简整数比）通常被称为 3:2。"
+    },
+    {
+      "index": 2,
+      "startMs": 23570,
+      "endMs": 33870,
+      "ja": "一般的な記録形式（例えば、APS系の記録形式）の多くは、このアスペクト比と同等かそれに近いものです。",
+      "rubyHtml": "<ruby>一般的<rt>いっぱんてき</rt></ruby>な<ruby>記録形式<rt>きろくけいしき</rt></ruby>（<ruby>例<rt>たと</rt></ruby>えば、APS<ruby>系<rt>けい</rt></ruby>の<ruby>記録形式<rt>きろくけいしき</rt></ruby>）の<ruby>多<rt>おお</rt></ruby>くは、このアスペクト<ruby>比<rt>ひ</rt></ruby>と<ruby>同等<rt>どうとう</rt></ruby>かそれに<ruby>近<rt>ちか</rt></ruby>いものです。",
+      "translation": "许多常见的记录格式（例如 APS 系列格式）大多与这一长宽比相同或非常接近。"
+    },
+    {
+      "index": 3,
+      "startMs": 34320,
+      "endMs": 54960,
+      "ja": "主な被写体を配置すべき最も効果的な位置は、画像を縦横3分の1ずつに分割した線の交点に囲まれた部分（例を参照）とされます。",
+      "rubyHtml": "<ruby>主<rt>おも</rt></ruby>な<ruby>被写体<rt>ひしゃたい</rt></ruby>を<ruby>配置<rt>はいち</rt></ruby>すべき<ruby>最<rt>もっと</rt></ruby>も<ruby>効果的<rt>こうかてき</rt></ruby>な<ruby>位置<rt>いち</rt></ruby>は、<ruby>画像<rt>がぞう</rt></ruby>を<ruby>縦横<rt>たてよこ</rt></ruby>3<ruby>分<rt>ぶん</rt></ruby>の1ずつに<ruby>分割<rt>ぶんかつ</rt></ruby>した<ruby>線<rt>せん</rt></ruby>の<ruby>交点<rt>こうてん</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>部分<rt>ぶぶん</rt></ruby>（<ruby>例<rt>れい</rt></ruby>を<ruby>参照<rt>さんしょう</rt></ruby>）とされます。",
+      "translation": "摆放主体的最佳构图位置，通常是将画面横纵各三等分后，几条分割线交点所围成的区域（即三分法构图）。"
+    },
+    {
+      "index": 4,
+      "startMs": 55410,
+      "endMs": 70080,
+      "ja": "802.11n規格に準拠していれば、2.4Ghzまたは5.0Ghzのどちらの周波数でも通信可能です。",
+      "rubyHtml": "802.11n<ruby>規格<rt>きかく</rt></ruby>に<ruby>準拠<rt>じゅんきょ</rt></ruby>していれば、2.4Ghzまたは5.0Ghzのどちらの<ruby>周波数<rt>しゅうはすう</rt></ruby>でも<ruby>通信可能<rt>つうしんかのう</rt></ruby>です。",
+      "translation": "只要符合 802.11n 标准，设备就可以在 2.4GHz 或 5.0GHz 任一频段上进行通信。"
+    },
+    {
+      "index": 5,
+      "startMs": 70530,
+      "endMs": 88460,
+      "ja": "これにより、基地局がデュアルバンド無線を搭載していれば、802.11a、802.11b、802.11gとの下位互換性を確保することができます。",
+      "rubyHtml": "これにより、<ruby>基地局<rt>きちきょく</rt></ruby>がデュアルバンド<ruby>無線<rt>むせん</rt></ruby>を<ruby>搭載<rt>とうさい</rt></ruby>していれば、802.11a、802.11b、802.11gとの<ruby>下位互換性<rt>かいごかんせい</rt></ruby>を<ruby>確保<rt>かくほ</rt></ruby>することができます。",
+      "translation": "只要路由器配备了双频无线模块，就能确保向下兼容 802.11a、802.11b 和 802.11g 协议。"
+    },
+    {
+      "index": 6,
+      "startMs": 88910,
+      "endMs": 104130,
+      "ja": "RingのCEOであるジェイミー・スミノフは以前に、玄関の呼び出し音がガレージにある自分店から聞こえなかったことから事業を始めたと述べました。",
+      "rubyHtml": "RingのCEOであるジェイミー・スミノフは<ruby>以前<rt>いぜん</rt></ruby>に、<ruby>玄関<rt>げんかん</rt></ruby>の<ruby>呼<rt>よ</rt></ruby>び<ruby>出<rt>だ</rt></ruby>し<ruby>音<rt>おん</rt></ruby>がガレージにある<ruby>自分店<rt>じぶんみせ</rt></ruby>から<ruby>聞<rt>き</rt></ruby>こえなかったことから<ruby>事業<rt>じぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めたと<ruby>述<rt>の</rt></ruby>べました。",
+      "translation": "Ring 首席执行官杰米·西米诺夫曾表示，自己创业的契机是在车库工作室里听不到大门口的门铃声。"
+    },
+    {
+      "index": 7,
+      "startMs": 104580,
+      "endMs": 111110,
+      "ja": "彼はWi-Fiで鳴るドアベルを作ったそうです。",
+      "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>はWi-Fiで<ruby>鳴<rt>な</rt></ruby>るドアベルを<ruby>作<rt>つく</rt></ruby>ったそうです。",
+      "translation": "听说他做了一个通过 Wi-Fi 响铃的门铃。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "普及",
+      "reading": "ふきゅう",
+      "meaning": "普及",
+      "level": "N2"
+    },
+    {
+      "word": "被写体",
+      "reading": "ひしゃたい",
+      "meaning": "拍摄对象、主体",
+      "level": "N1"
+    },
+    {
+      "word": "周波数",
+      "reading": "しゅうはすう",
+      "meaning": "频率",
+      "level": "N2"
+    },
+    {
+      "word": "下位互換性",
+      "reading": "かいごかんせい",
+      "meaning": "向下兼容性",
+      "level": "N1"
+    },
+    {
+      "word": "事業",
+      "reading": "じぎょう",
+      "meaning": "事业、创业项目",
+      "level": "N2"
+    }
+  ]
+}

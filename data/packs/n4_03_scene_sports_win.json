@@ -1,0 +1,109 @@
+{
+  "id": "n4_03_scene_sports_win",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/M2",
+  "category": "生活场景口语",
+  "tags": [
+    "运动健身",
+    "球赛逆转",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "トレーニングと劇的な逆転勝利",
+  "titleTranslated": "N4 场景：运动健身与球赛逆转（热血篇）",
+  "summary": "从开始慢跑和力量训练、马拉松夺冠，到球场先拔头筹、换投手逆转、决赛绝杀欢呼的热血体育时刻。",
+  "audioPath": "audio/n4_03_scene_sports_win.m4a",
+  "audioBytes": 310065,
+  "durationMs": 42769,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7018,
+      "ja": "最近、ジョギングを始めてから毎日の生活に活力が湧いている！もっと早くから始めればよかった！",
+      "rubyHtml": "<ruby>最近<rt>さいきん</rt></ruby>、ジョギングを<ruby>始<rt>はじ</rt></ruby>めてから<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>活力<rt>かつりょく</rt></ruby>が<ruby>湧<rt>わ</rt></ruby>いている！もっと<ruby>早<rt>はや</rt></ruby>くから<ruby>始<rt>はじ</rt></ruby>めればよかった！",
+      "translation": "最近开始慢跑后，每天的生活都充满了活力！真该早点开始的！"
+    },
+    {
+      "index": 1,
+      "startMs": 7468,
+      "endMs": 14834,
+      "ja": "昨日から筋力トレーニングを始めたんだけど、もう今日は筋肉痛！これからも頑張って鍛えるぞ！",
+      "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>筋力<rt>きんりょく</rt></ruby>トレーニングを<ruby>始<rt>はじ</rt></ruby>めたんだけど、もう<ruby>今日<rt>きょう</rt></ruby>は<ruby>筋肉痛<rt>きんにくつう</rt></ruby>！これからも<ruby>頑張<rt>がんば</rt></ruby>って<ruby>鍛<rt>きた</rt></ruby>えるぞ！",
+      "translation": "昨天刚开始练力量训练，今天就肌肉酸痛了！以后也要继续努力锻炼！"
+    },
+    {
+      "index": 2,
+      "startMs": 15283,
+      "endMs": 20241,
+      "ja": "今日のマラソン大会で、私は自分の全力を出し切って、1位になったんだ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>全力<rt>ぜんりょく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し<ruby>切<rt>き</rt></ruby>って、1<ruby>位<rt>い</rt></ruby>になったんだ！",
+      "translation": "在今天的马拉松比赛中，我拼尽全力拿了第一名！"
+    },
+    {
+      "index": 3,
+      "startMs": 20691,
+      "endMs": 25923,
+      "ja": "私たちのチームが先制ゴールを決めたよ！私たちは勝つことができるはずだ！",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>先制<rt>せんせい</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めたよ！<ruby>私<rt>わたし</rt></ruby>たちは<ruby>勝<rt>か</rt></ruby>つことができるはずだ！",
+      "translation": "我们队率先破门得分啦！我们一定能赢！"
+    },
+    {
+      "index": 4,
+      "startMs": 26373,
+      "endMs": 34078,
+      "ja": "最後のピッチャー交代が功を奏して、我がチームは逆転勝利を手にした！感動的な瞬間だったな。",
+      "rubyHtml": "<ruby>最後<rt>さいご</rt></ruby>のピッチャー<ruby>交代<rt>こうたい</rt></ruby>が<ruby>功<rt>こう</rt></ruby>を<ruby>奏<rt>そう</rt></ruby>して、<ruby>我<rt>わ</rt></ruby>がチームは<ruby>逆転勝利<rt>ぎゃくてんしょうり</rt></ruby>を<ruby>手<rt>て</rt></ruby>にした！<ruby>感動的<rt>かんどうてき</rt></ruby>な<ruby>瞬間<rt>しゅんかん</rt></ruby>だったな。",
+      "translation": "最后的换投奏效了，我们队拿下了逆转胜利！真是令人激动的瞬间啊。"
+    },
+    {
+      "index": 5,
+      "startMs": 34528,
+      "endMs": 42769,
+      "ja": "私たちのチームが決勝ゴールを決めた瞬間は、本当に感動的だったよ。みんなで喜びの声を上げたね。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>決勝<rt>けっしょう</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めた<ruby>瞬間<rt>しゅんかん</rt></ruby>は、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>感動的<rt>かんどうてき</rt></ruby>だったよ。みんなで<ruby>喜<rt>よろこ</rt></ruby>びの<ruby>声<rt>こえ</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げたね。",
+      "translation": "我们队踢进制胜球的那一瞬间，真的太令人感动了。大家一起发出了欢呼声呢。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "活力",
+      "reading": "かつりょく",
+      "meaning": "活力",
+      "level": "N2"
+    },
+    {
+      "word": "筋肉痛",
+      "reading": "きんにくつう",
+      "meaning": "肌肉酸痛",
+      "level": "N3"
+    },
+    {
+      "word": "全力",
+      "reading": "ぜんりょく",
+      "meaning": "全力",
+      "level": "N3"
+    },
+    {
+      "word": "逆転勝利",
+      "reading": "ぎゃくてんしょうり",
+      "meaning": "逆转取胜",
+      "level": "N3"
+    },
+    {
+      "word": "決勝",
+      "reading": "けっしょう",
+      "meaning": "决赛",
+      "level": "N3"
+    }
+  ]
+}

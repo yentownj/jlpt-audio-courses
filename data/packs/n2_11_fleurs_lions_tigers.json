@@ -1,0 +1,101 @@
+{
+  "id": "n2_11_fleurs_lions_tigers",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯自然科普",
+  "tags": [
+    "野生动物",
+    "狮虎习性",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "ライオンの群れと虎の驚くべき運動能力",
+  "titleTranslated": "N2 科普：非洲狮群与猛虎的狩猎习性",
+  "summary": "5 句同源大型猫科动物纪录片解说：剖析狮群（Pride）的社会结构与协作捕猎，对比老虎的攀爬力量与低沉威慑咆哮。",
+  "audioPath": "audio/n2_11_fleurs_lions_tigers.m4a",
+  "audioBytes": 542588,
+  "durationMs": 77170,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12180,
+      "ja": "ライオンは最も社交的なネコ科の動物であり、プライドと呼ばれる大集団で生活しています。",
+      "rubyHtml": "ライオンは<ruby>最<rt>もっと</rt></ruby>も<ruby>社交的<rt>しゃこうてき</rt></ruby>なネコ<ruby>科<rt>か</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>であり、プライドと<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>大集団<rt>だいしゅうだん</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>しています。",
+      "translation": "狮子是最具社交性的猫科动物，生活在被称为“狮群”的大型群体中。"
+    },
+    {
+      "index": 1,
+      "startMs": 12630,
+      "endMs": 23560,
+      "ja": "プライドは、1～3頭の血縁関係にあるオスと30頭余りのメスと子供たちで構成されます。",
+      "rubyHtml": "プライドは、1～3<ruby>頭<rt>とう</rt></ruby>の<ruby>血縁関係<rt>けつえんかんけい</rt></ruby>にあるオスと30<ruby>頭<rt>とう</rt></ruby><ruby>余<rt>あま</rt></ruby>りのメスと<ruby>子供<rt>こども</rt></ruby>たちで<ruby>構成<rt>こうせい</rt></ruby>されます。",
+      "translation": "一个狮群通常由1至3头有血缘关系的雄狮以及30余头雌狮和幼狮组成。"
+    },
+    {
+      "index": 2,
+      "startMs": 24010,
+      "endMs": 39100,
+      "ja": "ライオンのプライドは、狼や犬の群れに似た行動を示し、動物は驚くほど行動のライオン（が、他の大きな猫）に似ていて、獲物を逃さずに仕留めます。",
+      "rubyHtml": "ライオンのプライドは、<ruby>狼<rt>おおかみ</rt></ruby>や<ruby>犬<rt>いぬ</rt></ruby>の<ruby>群<rt>む</rt></ruby>れに<ruby>似<rt>に</rt></ruby>た<ruby>行動<rt>こうどう</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>し、<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>驚<rt>おどろ</rt></ruby>くほど<ruby>行動<rt>こうどう</rt></ruby>のライオン（が、<ruby>他<rt>ほか</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>猫<rt>ねこ</rt></ruby>）に<ruby>似<rt>に</rt></ruby>ていて、<ruby>獲物<rt>えもの</rt></ruby>を<ruby>逃<rt>のが</rt></ruby>さずに<ruby>仕留<rt>しと</rt></ruby>めます。",
+      "translation": "狮群的协作行为与狼群或犬群颇为相似，它们配合默契，能稳准狠地将猎物收入囊中。"
+    },
+    {
+      "index": 3,
+      "startMs": 39550,
+      "endMs": 64750,
+      "ja": "実に均整の取れた体で運動能力の高い虎は、（うまくはないものの）登ったり、泳いだり、長い距離を跳んだり、たくましい人間の5倍の力で引っ張ったりできます。",
+      "rubyHtml": "<ruby>実<rt>じつ</rt></ruby>に<ruby>均整<rt>きんせい</rt></ruby>の<ruby>取<rt>と</rt></ruby>れた<ruby>体<rt>からだ</rt></ruby>で<ruby>運動能力<rt>うんどうのうりょく</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>虎<rt>とら</rt></ruby>は、（うまくはないものの）<ruby>登<rt>のぼ</rt></ruby>ったり、<ruby>泳<rt>およ</rt></ruby>いだり、<ruby>長<rt>なが</rt></ruby>い<ruby>距離<rt>きょり</rt></ruby>を<ruby>跳<rt>と</rt></ruby>んだり、たくましい<ruby>人間<rt>にんげん</rt></ruby>の5<ruby>倍<rt>ばい</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>引<rt>ひ</rt></ruby>っ<ruby>張<rt>ぱ</rt></ruby>ったりできます。",
+      "translation": "体态匀称、运动能力极强的老虎不仅能攀爬、游泳、远跳，拖拽力量更是强壮成年人的五倍。"
+    },
+    {
+      "index": 4,
+      "startMs": 65200,
+      "endMs": 77170,
+      "ja": "虎の咆哮は、ライオンのような雄叫びではなく、どちらかというと威圧的な脅し文句のような咆哮です。",
+      "rubyHtml": "<ruby>虎<rt>とら</rt></ruby>の<ruby>咆哮<rt>ほうこう</rt></ruby>は、ライオンのような<ruby>雄叫<rt>おたけ</rt></ruby>びではなく、どちらかというと<ruby>威圧的<rt>いあつてき</rt></ruby>な<ruby>脅<rt>おど</rt></ruby>し<ruby>文句<rt>もんく</rt></ruby>のような<ruby>咆哮<rt>ほうこう</rt></ruby>です。",
+      "translation": "老虎的咆哮并非像狮子那样的怒吼，而更像是一种极具威慑力的恐吓低吼。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "社交的",
+      "reading": "しゃこうてき",
+      "meaning": "群居的、善交际的",
+      "level": "N2"
+    },
+    {
+      "word": "血縁",
+      "reading": "けつえん",
+      "meaning": "血缘",
+      "level": "N1"
+    },
+    {
+      "word": "獲物",
+      "reading": "えもの",
+      "meaning": "猎物",
+      "level": "N2"
+    },
+    {
+      "word": "均整",
+      "reading": "きんせい",
+      "meaning": "匀称、均衡",
+      "level": "N1"
+    },
+    {
+      "word": "咆哮",
+      "reading": "ほうこう",
+      "meaning": "咆哮、怒吼",
+      "level": "N1"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "n2_02_scene_disaster_safety",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M1/F2/M2/F1",
+  "category": "生活场景口语",
+  "tags": [
+    "地震避难",
+    "日本防灾",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "地震・豪雨・火災の緊急避難フレーズ",
+  "titleTranslated": "N2 场景：日本防灾避险与极端天气",
+  "summary": "旅日与在日生活必备防灾应急句：地震疏散、震后危楼警示、暴雨洪水避难、龙卷风、暴风雨与火灾逃生。",
+  "audioPath": "audio/n2_02_scene_disaster_safety.m4a",
+  "audioBytes": 224675,
+  "durationMs": 30733,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 2090,
+      "ja": "地震だ！早く逃げろ！",
+      "rubyHtml": "<ruby>地震<rt>じしん</rt></ruby>だ！<ruby>早<rt>はや</rt></ruby>く<ruby>逃<rt>に</rt></ruby>げろ！",
+      "translation": "地震了！快跑！"
+    },
+    {
+      "index": 1,
+      "startMs": 2540,
+      "endMs": 9165,
+      "ja": "あの建物は地震の後から不安定のままになっていた、今いるのはとても危険だ。",
+      "rubyHtml": "あの<ruby>建物<rt>たてもの</rt></ruby>は<ruby>地震<rt>じしん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>から<ruby>不安定<rt>ふあんてい</rt></ruby>のままになっていた、<ruby>今<rt>いま</rt></ruby>いるのはとても<ruby>危険<rt>きけん</rt></ruby>だ。",
+      "translation": "那栋建筑自地震之后一直处于不稳固的状态，现在待在里面非常危险。"
+    },
+    {
+      "index": 2,
+      "startMs": 9615,
+      "endMs": 15466,
+      "ja": "この雨が続けば、もしかしたら大洪水になるかもしれない。すぐに避難しなければ。",
+      "rubyHtml": "この<ruby>雨<rt>あめ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>けば、もしかしたら<ruby>大洪水<rt>だいこうずい</rt></ruby>になるかもしれない。すぐに<ruby>避難<rt>ひなん</rt></ruby>しなければ。",
+      "translation": "如果这场雨一直下下去，说不定会引发大洪水。必须立刻去避难。"
+    },
+    {
+      "index": 3,
+      "startMs": 15916,
+      "endMs": 22435,
+      "ja": "あの恐るべき巨大な竜巻が私たちの方に向かって来ています！早く避難しましょう！",
+      "rubyHtml": "あの<ruby>恐<rt>おそ</rt></ruby>るべき<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>竜巻<rt>たつまき</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>たちの<ruby>方<rt>ほう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>来<rt>き</rt></ruby>ています！<ruby>早<rt>はや</rt></ruby>く<ruby>避難<rt>ひなん</rt></ruby>しましょう！",
+      "translation": "那股可怕的巨大龙卷风正朝我们这边袭来！大家快点避难！"
+    },
+    {
+      "index": 4,
+      "startMs": 22885,
+      "endMs": 28033,
+      "ja": "今日の嵐はとても恐ろしいですね。家に帰って避難しなくては！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>嵐<rt>あらし</rt></ruby>はとても<ruby>恐<rt>おそ</rt></ruby>ろしいですね。<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>って<ruby>避難<rt>ひなん</rt></ruby>しなくては！",
+      "translation": "今天的暴风雨真吓人啊。必须赶紧回家躲避！"
+    },
+    {
+      "index": 5,
+      "startMs": 28483,
+      "endMs": 30733,
+      "ja": "火事だ！すぐに避難しましょう！",
+      "rubyHtml": "<ruby>火事<rt>かじ</rt></ruby>だ！すぐに<ruby>避難<rt>ひなん</rt></ruby>しましょう！",
+      "translation": "着火了！请立刻疏散避难！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "避難",
+      "reading": "ひなん",
+      "meaning": "避难、疏散",
+      "level": "N3"
+    },
+    {
+      "word": "不安定",
+      "reading": "ふあんてい",
+      "meaning": "不稳定",
+      "level": "N3"
+    },
+    {
+      "word": "大洪水",
+      "reading": "だいこうずい",
+      "meaning": "大洪水",
+      "level": "N2"
+    },
+    {
+      "word": "竜巻",
+      "reading": "たつまき",
+      "meaning": "龙卷风",
+      "level": "N2"
+    },
+    {
+      "word": "嵐",
+      "reading": "あらし",
+      "meaning": "暴风雨",
+      "level": "N3"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "n3_06_fleurs_giza_pyramids",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯游记短篇",
+  "tags": [
+    "埃及金字塔",
+    "世界奇迹",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "ギザの大ピラミッドと夜の音と光のショー",
+  "titleTranslated": "N3 游记：埃及吉萨金字塔与夜间声光秀",
+  "summary": "6 句同源埃及游记：走近世界七大奇迹中唯一现存的吉萨大金字塔，体验夜幕下如绘本般梦幻的声光秀。",
+  "audioPath": "audio/n3_06_fleurs_giza_pyramids.m4a",
+  "audioBytes": 469877,
+  "durationMs": 67520,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 19050,
+      "ja": "エジプトの死者の谷に広がるギザ高原（ギザの墓地遺跡）には、何基ものピラミッド（その最大がギザの大ピラミッド）、いくつもの小さい墓、神殿、そして偉大なスフィンクスがあります。",
+      "rubyHtml": "エジプトの<ruby>死者<rt>ししゃ</rt></ruby>の<ruby>谷<rt>たに</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がるギザ<ruby>高原<rt>こうげん</rt></ruby>（ギザの<ruby>墓地遺跡<rt>ぼちいせき</rt></ruby>）には、<ruby>何基<rt>なんき</rt></ruby>ものピラミッド（その<ruby>最大<rt>さいだい</rt></ruby>がギザの<ruby>大<rt>だい</rt></ruby>ピラミッド）、いくつもの<ruby>小<rt>ちい</rt></ruby>さい<ruby>墓<rt>はか</rt></ruby>、<ruby>神殿<rt>しんでん</rt></ruby>、そして<ruby>偉大<rt>いだい</rt></ruby>なスフィンクスがあります。",
+      "translation": "延伸在埃及谷地的吉萨高原（吉萨墓葬遗址）上，矗立着多座金字塔（其中最大的是吉萨大金字塔）、众多小型墓葬、神庙以及宏伟的狮身人面像。"
+    },
+    {
+      "index": 1,
+      "startMs": 19500,
+      "endMs": 27950,
+      "ja": "ギザの大ピラミッドは、七不思議の中で唯一現存しているものです。",
+      "rubyHtml": "ギザの<ruby>大<rt>だい</rt></ruby>ピラミッドは、<ruby>七不思議<rt>ななふしぎ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>唯一<rt>ゆいいつ</rt></ruby><ruby>現存<rt>げんそん</rt></ruby>しているものです。",
+      "translation": "吉萨大金字塔是古代世界七大奇迹中唯一现存的一座。"
+    },
+    {
+      "index": 2,
+      "startMs": 28400,
+      "endMs": 37190,
+      "ja": "ピラミッドの音と光のショーは、この観光地で特に子供たちが楽しめる催しの1つです。",
+      "rubyHtml": "ピラミッドの<ruby>音<rt>おと</rt></ruby>と<ruby>光<rt>ひかり</rt></ruby>のショーは、この<ruby>観光地<rt>かんこうち</rt></ruby>で<ruby>特<rt>とく</rt></ruby>に<ruby>子供<rt>こども</rt></ruby>たちが<ruby>楽<rt>たの</rt></ruby>しめる<ruby>催<rt>もよお</rt></ruby>しの1つです。",
+      "translation": "金字塔声光秀是这个旅游景点中尤其受孩子们喜爱的活动之一。"
+    },
+    {
+      "index": 3,
+      "startMs": 37640,
+      "endMs": 47350,
+      "ja": "暗闇の中にピラミッドが見え、開演前には沈黙の中でピラミッドを見学できます。",
+      "rubyHtml": "<ruby>暗闇<rt>くらやみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にピラミッドが<ruby>見<rt>み</rt></ruby>え、<ruby>開演前<rt>かいえんまえ</rt></ruby>には<ruby>沈黙<rt>ちんもく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でピラミッドを<ruby>見学<rt>けんがく</rt></ruby>できます。",
+      "translation": "在夜色中可以望见金字塔，开演前还能在静谧之中参观金字塔。"
+    },
+    {
+      "index": 4,
+      "startMs": 47800,
+      "endMs": 57250,
+      "ja": "夜空の下でピラミッドに映像が浮かび、ピラミッドが次々とライトアップされます。",
+      "rubyHtml": "<ruby>夜空<rt>よぞら</rt></ruby>の<ruby>下<rt>した</rt></ruby>でピラミッドに<ruby>映像<rt>えいぞう</rt></ruby>が<ruby>浮<rt>う</rt></ruby>かび、ピラミッドが<ruby>次々<rt>つぎつぎ</rt></ruby>とライトアップされます。",
+      "translation": "夜空下影像浮现在金字塔表面，一座座金字塔接连被灯光点亮。"
+    },
+    {
+      "index": 5,
+      "startMs": 57700,
+      "endMs": 67520,
+      "ja": "通常、ここではいつも観光客や業者たちが発する音が聞こえてきます。音と光が織りなす物語はまるで絵本のようです。",
+      "rubyHtml": "<ruby>通常<rt>つうじょう</rt></ruby>、ここではいつも<ruby>観光客<rt>かんこうきゃく</rt></ruby>や<ruby>業者<rt>ぎょうしゃ</rt></ruby>たちが<ruby>発<rt>はっ</rt></ruby>する<ruby>音<rt>おと</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえてきます。<ruby>音<rt>おと</rt></ruby>と<ruby>光<rt>ひかり</rt></ruby>が<ruby>織<rt>お</rt></ruby>りなす<ruby>物語<rt>ものがたり</rt></ruby>はまるで<ruby>絵本<rt>えほん</rt></ruby>のようです。",
+      "translation": "平日里这里总是回荡着游客与商贩的声音，声与光交织出的故事宛如一本绘本。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "遺跡",
+      "reading": "いせき",
+      "meaning": "遗迹",
+      "level": "N2"
+    },
+    {
+      "word": "現存",
+      "reading": "げんそん",
+      "meaning": "现存",
+      "level": "N1"
+    },
+    {
+      "word": "催し",
+      "reading": "もよおし",
+      "meaning": "活动、演出",
+      "level": "N2"
+    },
+    {
+      "word": "沈黙",
+      "reading": "ちんもく",
+      "meaning": "沉默、寂静",
+      "level": "N2"
+    },
+    {
+      "word": "織りなす",
+      "reading": "おりなす",
+      "meaning": "交织而成",
+      "level": "N1"
+    }
+  ]
+}

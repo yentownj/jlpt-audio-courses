@@ -1,0 +1,87 @@
+{
+  "id": "n1_07_fleurs_tibetan_yoga",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯文化思想",
+  "tags": [
+    "宗教文化",
+    "瑜伽冥想",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "チベット仏教とクンダリーニヨガ・瞑想",
+  "titleTranslated": "N1 文化：藏传佛教与瑜伽冥想体系",
+  "summary": "4 句同源东方文化短篇：梳理藏传佛教融合大乘慈悲与印度瑜伽的思想脉络，以及昆达里尼瑜伽与观想冥想的核心修法。",
+  "audioPath": "audio/n1_07_fleurs_tibetan_yoga.m4a",
+  "audioBytes": 383709,
+  "durationMs": 54660,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12060,
+      "ja": "チベット仏教はブッダの教えに基づく信仰ですが、大乗仏教の慈悲やインドのヨガから多くの技術を取り入れて拡張されています。",
+      "rubyHtml": "チベット<ruby>仏教<rt>ぶっきょう</rt></ruby>はブッダの<ruby>教<rt>おし</rt></ruby>えに<ruby>基<rt>もと</rt></ruby>づく<ruby>信仰<rt>しんこう</rt></ruby>ですが、<ruby>大乗仏教<rt>だいじょうぶっきょう</rt></ruby>の<ruby>慈悲<rt>じひ</rt></ruby>やインドのヨガから<ruby>多<rt>おお</rt></ruby>くの<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>い</rt></ruby>れて<ruby>拡張<rt>かくちょう</rt></ruby>されています。",
+      "translation": "藏传佛教是以佛陀教义为基础的信仰，并吸收融合了大乘佛教的慈悲理念与印度瑜伽的诸多修持方法。"
+    },
+    {
+      "index": 1,
+      "startMs": 12510,
+      "endMs": 22070,
+      "ja": "原則として、チベット仏教は非常にシンプルです。クンダリーニヨガ、瞑想、そしてすべてを慈しむ愛の道で構成されています。",
+      "rubyHtml": "<ruby>原則<rt>げんそく</rt></ruby>として、チベット<ruby>仏教<rt>ぶっきょう</rt></ruby>は<ruby>非常<rt>ひじょう</rt></ruby>にシンプルです。クンダリーニヨガ、<ruby>瞑想<rt>めいそう</rt></ruby>、そしてすべてを<ruby>慈<rt>いつく</rt></ruby>しむ<ruby>愛<rt>あい</rt></ruby>の<ruby>道<rt>みち</rt></ruby>で<ruby>構成<rt>こうせい</rt></ruby>されています。",
+      "translation": "从根本上说，藏传佛教非常纯粹，由昆达里尼瑜伽、冥想以及慈爱万物之道构成。"
+    },
+    {
+      "index": 2,
+      "startMs": 22520,
+      "endMs": 38500,
+      "ja": "クンダリーニヨガは、ヨガのポーズ、呼吸、マントラ、ムードラなどを組み合わせてクンダリーニ（自己の魂）の覚醒を目指すものです。",
+      "rubyHtml": "クンダリーニヨガは、ヨガのポーズ、<ruby>呼吸<rt>こきゅう</rt></ruby>、マントラ、ムードラなどを<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせてクンダリーニ（<ruby>自己<rt>じこ</rt></ruby>の<ruby>魂<rt>たましい</rt></ruby>）の<ruby>覚醒<rt>かくせい</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>すものです。",
+      "translation": "昆达里尼瑜伽结合体式、呼吸法、真言与手印，旨在唤醒内在的精神能量（昆达里尼）。"
+    },
+    {
+      "index": 3,
+      "startMs": 38950,
+      "endMs": 54660,
+      "ja": "チベット瞑想の中心は神性ヨガです。さまざまな神々を視覚化することで、エネルギーチャネルが浄化され、チャクラが活性化され、悟りの意識が生まれます。",
+      "rubyHtml": "チベット<ruby>瞑想<rt>めいそう</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>は<ruby>神性<rt>しんせい</rt></ruby>ヨガです。さまざまな<ruby>神々<rt>かみがみ</rt></ruby>を<ruby>視覚化<rt>しかくか</rt></ruby>することで、エネルギーチャネルが<ruby>浄化<rt>じょうか</rt></ruby>され、チャクラが<ruby>活性化<rt>かっせいか</rt></ruby>され、<ruby>悟<rt>さと</rt></ruby>りの<ruby>意識<rt>いしき</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれます。",
+      "translation": "藏传冥想的核心是本尊观想瑜伽：通过观想诸佛圣像，净化内在脉轮能量，从而生起觉悟的意识。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "慈悲",
+      "reading": "じひ",
+      "meaning": "慈悲",
+      "level": "N1"
+    },
+    {
+      "word": "瞑想",
+      "reading": "めいそう",
+      "meaning": "冥想",
+      "level": "N1"
+    },
+    {
+      "word": "覚醒",
+      "reading": "かくせい",
+      "meaning": "觉醒",
+      "level": "N1"
+    },
+    {
+      "word": "浄化",
+      "reading": "じょうか",
+      "meaning": "净化",
+      "level": "N1"
+    }
+  ]
+}

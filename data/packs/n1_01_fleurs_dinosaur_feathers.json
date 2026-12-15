@@ -1,0 +1,109 @@
+{
+  "id": "n1_01_fleurs_dinosaur_feathers",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯科学短篇",
+  "tags": [
+    "古生物学",
+    "恐龙演化",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "恐竜の羽毛の発見と鳥類への進化",
+  "titleTranslated": "N1 科学：恐龙羽毛与现代鸟类的演化",
+  "summary": "6 句同源古生物研究报道：从鸟类与恐龙的相似形态切入，解读琥珀/化石标本中的羽毛结构与羽轴演化历程。",
+  "audioPath": "audio/n1_01_fleurs_dinosaur_feathers.m4a",
+  "audioBytes": 548629,
+  "durationMs": 78230,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8220,
+      "ja": "羽を持ち、空を飛べるので、恐竜だと思っていない人も大勢います。",
+      "rubyHtml": "<ruby>羽<rt>はね</rt></ruby>を<ruby>持<rt>も</rt></ruby>ち、<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>べるので、<ruby>恐竜<rt>きょうりゅう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>も<ruby>大勢<rt>おおぜい</rt></ruby>います。",
+      "translation": "因为它们长着羽毛且能在空中飞翔，所以很多人并不认为它们属于恐龙。"
+    },
+    {
+      "index": 1,
+      "startMs": 8670,
+      "endMs": 20940,
+      "ja": "鱗と爪のついた足を持ち、卵胎生であり、ティラノサウルスのように後ろ脚2本で歩きます。",
+      "rubyHtml": "<ruby>鱗<rt>うろこ</rt></ruby>と<ruby>爪<rt>つめ</rt></ruby>のついた<ruby>足<rt>あし</rt></ruby>を<ruby>持<rt>も</rt></ruby>ち、<ruby>卵胎生<rt>らんたいせい</rt></ruby>であり、ティラノサウルスのように<ruby>後<rt>うし</rt></ruby>ろ<ruby>脚<rt>あし</rt></ruby>2<ruby>本<rt>ほん</rt></ruby>で<ruby>歩<rt>ある</rt></ruby>きます。",
+      "translation": "它们长着带鳞片和利爪的脚，属于卵胎生，像霸王龙一样用两条后腿行走。"
+    },
+    {
+      "index": 2,
+      "startMs": 21390,
+      "endMs": 29100,
+      "ja": "しかし、現在も鳥の外観は多くの点で恐竜に似ています。",
+      "rubyHtml": "しかし、<ruby>現在<rt>げんざい</rt></ruby>も<ruby>鳥<rt>とり</rt></ruby>の<ruby>外観<rt>がいかん</rt></ruby>は<ruby>多<rt>おお</rt></ruby>くの<ruby>点<rt>てん</rt></ruby>で<ruby>恐竜<rt>きょうりゅう</rt></ruby>に<ruby>似<rt>に</rt></ruby>ています。",
+      "translation": "然而，如今鸟类的外观在许多方面依然与恐龙相似。"
+    },
+    {
+      "index": 3,
+      "startMs": 29550,
+      "endMs": 46450,
+      "ja": "羽毛の構造から、飛行の目的ではなく、体温調節や視覚的効果に使用されていたと推測されます。研究者らは、これが若い恐竜の尾であるにもかかわらず、標本は大人の羽毛を示しており、ヒヨコの羽毛ではないことを示唆しました。",
+      "rubyHtml": "<ruby>羽毛<rt>うもう</rt></ruby>の<ruby>構造<rt>こうぞう</rt></ruby>から、<ruby>飛行<rt>ひこう</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>ではなく、<ruby>体温調節<rt>たいおんちょうせつ</rt></ruby>や<ruby>視覚的<rt>しかくてき</rt></ruby><ruby>効果<rt>こうか</rt></ruby>に<ruby>使用<rt>しよう</rt></ruby>されていたと<ruby>推測<rt>すいそく</rt></ruby>されます。<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>らは、これが<ruby>若<rt>わか</rt></ruby>い<ruby>恐竜<rt>きょうりゅう</rt></ruby>の<ruby>尾<rt>お</rt></ruby>であるにもかかわらず、<ruby>標本<rt>ひょうほん</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>しており、ヒヨコの<ruby>羽毛<rt>うもう</rt></ruby>ではないことを<ruby>示唆<rt>しさ</rt></ruby>しました。",
+      "translation": "从羽毛结构推测，它并非用于飞行，而是用于调节体温或视觉展示。研究者指出，尽管标本来自幼年恐龙尾巴，其羽毛形态却属于成年羽毛而非雏鸟绒羽。"
+    },
+    {
+      "index": 4,
+      "startMs": 46900,
+      "endMs": 68950,
+      "ja": "恐竜の羽毛には羽軸と呼ばれる十分に発達した軸がないものの、他の羽毛の特徴である綿羽や小羽枝があることから、研究者らは羽軸はこうした他の特徴よりも後に起きた進化であった可能性が高いと推測しています。",
+      "rubyHtml": "<ruby>恐竜<rt>きょうりゅう</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>には<ruby>羽軸<rt>うじく</rt></ruby>と<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>発達<rt>はったつ</rt></ruby>した<ruby>軸<rt>じく</rt></ruby>がないものの、<ruby>他<rt>ほか</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>の<ruby>特徴<rt>とくちょう</rt></ruby>である<ruby>綿羽<rt>めんう</rt></ruby>や<ruby>小羽枝<rt>しょううし</rt></ruby>があることから、<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>らは<ruby>羽軸<rt>うじく</rt></ruby>はこうした<ruby>他<rt>ほか</rt></ruby>の<ruby>特徴<rt>とくちょう</rt></ruby>よりも<ruby>後<rt>あと</rt></ruby>に<ruby>起<rt>お</rt></ruby>きた<ruby>進化<rt>しんか</rt></ruby>であった<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いと<ruby>推測<rt>すいそく</rt></ruby>しています。",
+      "translation": "恐龙羽毛虽尚未长出成熟的羽轴，但已具备羽枝和小羽枝结构，研究者因此推断羽轴很可能是晚于这些特征才演化出来的。"
+    },
+    {
+      "index": 5,
+      "startMs": 69400,
+      "endMs": 78230,
+      "ja": "この発見はまた、鳥類の羽毛の進化について探るための手がかりとなるものでした。",
+      "rubyHtml": "この<ruby>発見<rt>はっけん</rt></ruby>はまた、<ruby>鳥類<rt>ちょうるい</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>の<ruby>進化<rt>しんか</rt></ruby>について<ruby>探<rt>さぐ</rt></ruby>るための<ruby>手<rt>て</rt></ruby>がかりとなるものでした。",
+      "translation": "这一发现也为探索鸟类羽毛的进化过程提供了重要线索。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "外観",
+      "reading": "がいかん",
+      "meaning": "外观",
+      "level": "N2"
+    },
+    {
+      "word": "体温調節",
+      "reading": "たいおんちょうせつ",
+      "meaning": "体温调节",
+      "level": "N2"
+    },
+    {
+      "word": "示唆",
+      "reading": "しさ",
+      "meaning": "暗示、表明",
+      "level": "N1"
+    },
+    {
+      "word": "推測",
+      "reading": "すいそく",
+      "meaning": "推测",
+      "level": "N2"
+    },
+    {
+      "word": "手がかり",
+      "reading": "てがかり",
+      "meaning": "线索",
+      "level": "N2"
+    }
+  ]
+}

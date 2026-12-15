@@ -1,0 +1,109 @@
+{
+  "id": "n5_06_scene_vacation_concert",
+  "sourceType": "librivoxStory",
+  "level": "N5",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/M1/F1",
+  "category": "生活场景口语",
+  "tags": [
+    "休假旅行",
+    "演唱会",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "有休リゾートと大好きなコンサート",
+  "titleTranslated": "N5 场景：假期度假与演唱会追星",
+  "summary": "请年假去夏威夷度假、泳池放松、发现宝藏露营地，再到演唱会抢票、沉浸现场与偶像合影的假日体验。",
+  "audioPath": "audio/n5_06_scene_vacation_concert.m4a",
+  "audioBytes": 286590,
+  "durationMs": 39324,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7691,
+      "ja": "今日から有休をとって、ハワイ旅行に行くぞ！泳いで、日光浴して、最高のリフレッシュをするんだ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>から<ruby>有休<rt>ゆうきゅう</rt></ruby>をとって、ハワイ<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くぞ！<ruby>泳<rt>およ</rt></ruby>いで、<ruby>日光浴<rt>にっこうよく</rt></ruby>して、<ruby>最高<rt>さいこう</rt></ruby>のリフレッシュをするんだ！",
+      "translation": "从今天起休年假去夏威夷旅游啦！游泳、晒日光浴，好好放松一下！"
+    },
+    {
+      "index": 1,
+      "startMs": 8141,
+      "endMs": 16137,
+      "ja": "このリゾートホテルのプールは本当に心地よい。水の温度もちょうどいいし、景色も最高だよ。",
+      "rubyHtml": "このリゾートホテルのプールは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>心地<rt>ここち</rt></ruby>よい。<ruby>水<rt>みず</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>もちょうどいいし、<ruby>景色<rt>けしき</rt></ruby>も<ruby>最高<rt>さいこう</rt></ruby>だよ。",
+      "translation": "这家度假酒店的泳池真舒服。水温刚刚好，风景也绝佳。"
+    },
+    {
+      "index": 2,
+      "startMs": 16587,
+      "endMs": 19946,
+      "ja": "アウトドア派の人にはたまらないキャンプ場を見つけたんです！",
+      "rubyHtml": "アウトドア<ruby>派<rt>は</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にはたまらないキャンプ<ruby>場<rt>じょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけたんです！",
+      "translation": "我找到了一个让户外爱好者欲罢不能的露营地！"
+    },
+    {
+      "index": 3,
+      "startMs": 20396,
+      "endMs": 26560,
+      "ja": "もうチケットが売り切れてしまったの？あのアーティストのコンサートは本当に人気があるんだね。",
+      "rubyHtml": "もうチケットが<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまったの？あのアーティストのコンサートは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>があるんだね。",
+      "translation": "门票已经卖光了吗？那位艺人的演唱会真是太有人气了啊。"
+    },
+    {
+      "index": 4,
+      "startMs": 27010,
+      "endMs": 32401,
+      "ja": "今日のコンサートは最高だった！あの歌手は本当に才能があるね。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のコンサートは<ruby>最高<rt>さいこう</rt></ruby>だった！あの<ruby>歌手<rt>かしゅ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>才能<rt>さいのう</rt></ruby>があるね。",
+      "translation": "今天的演唱会太棒了！那位歌手真的很有才华呢。"
+    },
+    {
+      "index": 5,
+      "startMs": 32851,
+      "endMs": 39324,
+      "ja": "私の友達が有名なアーティストと一緒に写真を撮ってくれたんだ！これで私も有名人と写真が撮れた！",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>なアーティストと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってくれたんだ！これで<ruby>私<rt>わたし</rt></ruby>も<ruby>有名人<rt>ゆうめいじん</rt></ruby>と<ruby>写真<rt>しゃしん</rt></ruby>が<ruby>撮<rt>と</rt></ruby>れた！",
+      "translation": "我朋友帮我和著名艺人拍了合照！这下我也和名人合上影啦！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "有休",
+      "reading": "ゆうきゅう",
+      "meaning": "带薪年假",
+      "level": "N3"
+    },
+    {
+      "word": "心地よい",
+      "reading": "ここちよい",
+      "meaning": "舒适惬意的",
+      "level": "N3"
+    },
+    {
+      "word": "売り切れる",
+      "reading": "うりきれる",
+      "meaning": "售罄、卖完",
+      "level": "N4"
+    },
+    {
+      "word": "才能",
+      "reading": "さいのう",
+      "meaning": "才能、天赋",
+      "level": "N3"
+    },
+    {
+      "word": "有名人",
+      "reading": "ゆうめいじん",
+      "meaning": "名人",
+      "level": "N4"
+    }
+  ]
+}

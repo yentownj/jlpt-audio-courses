@@ -1,0 +1,87 @@
+{
+  "id": "n1_06_fleurs_railway_history",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯历史人文",
+  "tags": [
+    "工业革命",
+    "铁路演化",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "枕木から鉄製レールへ・鉄道交通の誕生",
+  "titleTranslated": "N1 历史：从木轮到铁轨的铁路演化史",
+  "summary": "4 句同源交通工业史：从早期铺设枕木固定轨道、铁条加剧木轮磨损，到 1767 年全铁车轮与铁轨问世并催生现代列车。",
+  "audioPath": "audio/n1_06_fleurs_railway_history.m4a",
+  "audioBytes": 355926,
+  "durationMs": 49990,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 16500,
+      "ja": "枕木は、線路を所定の位置に固定するためにかなり早い段階で導入されました。やがて、上部に鉄製の先端部を設けると効率がよいことが徐々にわかってきました。",
+      "rubyHtml": "<ruby>枕木<rt>まくらぎ</rt></ruby>は、<ruby>線路<rt>せんろ</rt></ruby>を<ruby>所定<rt>しょてい</rt></ruby>の<ruby>位置<rt>いち</rt></ruby>に<ruby>固定<rt>こてい</rt></ruby>するためにかなり<ruby>早<rt>はや</rt></ruby>い<ruby>段階<rt>だんかい</rt></ruby>で<ruby>導入<rt>どうにゅう</rt></ruby>されました。やがて、<ruby>上部<rt>じょうぶ</rt></ruby>に<ruby>鉄製<rt>てっせい</rt></ruby>の<ruby>先端部<rt>せんたんぶ</rt></ruby>を<ruby>設<rt>もう</rt></ruby>けると<ruby>効率<rt>こうりつ</rt></ruby>がよいことが<ruby>徐々<rt>じょじょ</rt></ruby>にわかってきました。",
+      "translation": "为了将轨道牢牢固定在原位，枕木很早就被引入使用。随后人们逐渐发现，在轨道顶部加装铁条能大幅提高运输效率。"
+    },
+    {
+      "index": 1,
+      "startMs": 16950,
+      "endMs": 27240,
+      "ja": "これが一般的になりましたが、鉄は馬車の木製車輪の摩耗が進む原因になりました。",
+      "rubyHtml": "これが<ruby>一般的<rt>いっぱんてき</rt></ruby>になりましたが、<ruby>鉄<rt>てつ</rt></ruby>は<ruby>馬車<rt>ばしゃ</rt></ruby>の<ruby>木製<rt>もくせい</rt></ruby><ruby>車輪<rt>しゃりん</rt></ruby>の<ruby>摩耗<rt>まもう</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む<ruby>原因<rt>げんいん</rt></ruby>になりました。",
+      "translation": "这种做法后来变得普遍，但铁质部件却加剧了马车木制车轮的磨损。"
+    },
+    {
+      "index": 2,
+      "startMs": 27690,
+      "endMs": 41620,
+      "ja": "最終的に、木製の車輪は鉄製の車輪に取って代わられました。1767年、総鉄製レールが初めて導入されました。",
+      "rubyHtml": "<ruby>最終的<rt>さいしゅうてき</rt></ruby>に、<ruby>木製<rt>もくせい</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>は<ruby>鉄製<rt>てっせい</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>に<ruby>取<rt>と</rt></ruby>って<ruby>代<rt>か</rt></ruby>わられました。1767<ruby>年<rt>ねん</rt></ruby>、<ruby>総鉄製<rt>そうてっせい</rt></ruby>レールが<ruby>初<rt>はじ</rt></ruby>めて<ruby>導入<rt>どうにゅう</rt></ruby>されました。",
+      "translation": "最终，木制车轮被铁制车轮取而代之。1767 年，全铁制铁轨首次投入使用。"
+    },
+    {
+      "index": 3,
+      "startMs": 42070,
+      "endMs": 49990,
+      "ja": "列車、車、その他の多くの交通手段がそこから生まれました。",
+      "rubyHtml": "<ruby>列車<rt>れっしゃ</rt></ruby>、<ruby>車<rt>くるま</rt></ruby>、その<ruby>他<rt>た</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>交通手段<rt>こうつうしゅだん</rt></ruby>がそこから<ruby>生<rt>う</rt></ruby>まれました。",
+      "translation": "火车、汽车以及其他许多交通工具都由此诞生。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "枕木",
+      "reading": "まくらぎ",
+      "meaning": "枕木",
+      "level": "N1"
+    },
+    {
+      "word": "摩耗",
+      "reading": "まもう",
+      "meaning": "磨损",
+      "level": "N1"
+    },
+    {
+      "word": "取って代わる",
+      "reading": "とってかわる",
+      "meaning": "取而代之",
+      "level": "N1"
+    },
+    {
+      "word": "導入",
+      "reading": "どうにゅう",
+      "meaning": "引入、采用",
+      "level": "N2"
+    }
+  ]
+}

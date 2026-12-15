@@ -1,0 +1,87 @@
+{
+  "id": "n1_08_fleurs_vatican_city",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯世界人文",
+  "tags": [
+    "梵蒂冈",
+    "欧洲文化",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "世界最小の独立国バチカン市国と言語・儀式",
+  "titleTranslated": "N1 人文：世界最小国梵蒂冈与宗教盛典",
+  "summary": "4 句同源欧洲人文短篇：走进人口约 800 人的世界最小独立国梵蒂冈，了解其日常意语与仪式拉丁语及圣彼得广场盛典。",
+  "audioPath": "audio/n1_08_fleurs_vatican_city.m4a",
+  "audioBytes": 309946,
+  "durationMs": 44190,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 10180,
+      "ja": "バチカン市国の人口は約800人です。世界最小の独立国であり、最も人口が少ない国でもあります。",
+      "rubyHtml": "バチカン<ruby>市国<rt>しこく</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>800<ruby>人<rt>にん</rt></ruby>です。<ruby>世界最小<rt>せかいさいしょう</rt></ruby>の<ruby>独立国<rt>どくりつこく</rt></ruby>であり、<ruby>最<rt>もっと</rt></ruby>も<ruby>人口<rt>じんこう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない<ruby>国<rt>くに</rt></ruby>でもあります。",
+      "translation": "梵蒂冈城国的人口约为 800 人，它既是世界上面积最小的独立国家，也是人口最少的国家。"
+    },
+    {
+      "index": 1,
+      "startMs": 10630,
+      "endMs": 23240,
+      "ja": "バチカン市国で働く人々のほとんどが日常的に使用する言語はイタリア語であり、宗教的な儀式ではラテン語がよく使用されています。",
+      "rubyHtml": "バチカン<ruby>市国<rt>しこく</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く<ruby>人々<rt>ひとびと</rt></ruby>のほとんどが<ruby>日常的<rt>にちじょうてき</rt></ruby>に<ruby>使用<rt>しよう</rt></ruby>する<ruby>言語<rt>げんご</rt></ruby>はイタリア<ruby>語<rt>ご</rt></ruby>であり、<ruby>宗教的<rt>しゅうきょうてき</rt></ruby>な<ruby>儀式<rt>ぎしき</rt></ruby>ではラテン<ruby>語<rt>ご</rt></ruby>がよく<ruby>使用<rt>しよう</rt></ruby>されています。",
+      "translation": "在梵蒂冈城国工作的人日常大多使用意大利语，而在正式宗教仪式中则常使用拉丁语。"
+    },
+    {
+      "index": 2,
+      "startMs": 23690,
+      "endMs": 34090,
+      "ja": "参列者の数が多すぎて、全員がサンピエトロ広場での葬儀に参加することは不可能でした。",
+      "rubyHtml": "<ruby>参列者<rt>さんれつしゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>多<rt>おお</rt></ruby>すぎて、<ruby>全員<rt>ぜんいん</rt></ruby>がサンピエトロ<ruby>広場<rt>ひろば</rt></ruby>での<ruby>葬儀<rt>そうぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>することは<ruby>不可能<rt>ふかのう</rt></ruby>でした。",
+      "translation": "由于吊唁人数过于庞大，不可能让所有人都在圣彼得广场参加葬礼。"
+    },
+    {
+      "index": 3,
+      "startMs": 34540,
+      "endMs": 44190,
+      "ja": "ローマの各所には、人々に式典を見てもらおうと、大型テレビ画面がいくつも設置されていました。",
+      "rubyHtml": "ローマの<ruby>各所<rt>かくしょ</rt></ruby>には、<ruby>人々<rt>ひとびと</rt></ruby>に<ruby>式典<rt>しきてん</rt></ruby>を<ruby>見<rt>み</rt></ruby>てもらおうと、<ruby>大型<rt>おおがた</rt></ruby>テレビ<ruby>画面<rt>がめん</rt></ruby>がいくつも<ruby>設置<rt>せっち</rt></ruby>されていました。",
+      "translation": "为了让民众观看仪式，罗马各处设置了多块大型电视屏幕。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "独立国",
+      "reading": "どくりつこく",
+      "meaning": "独立国家",
+      "level": "N2"
+    },
+    {
+      "word": "儀式",
+      "reading": "ぎしき",
+      "meaning": "仪式、典礼",
+      "level": "N2"
+    },
+    {
+      "word": "参列者",
+      "reading": "さんれつしゃ",
+      "meaning": "出席者、参加者",
+      "level": "N1"
+    },
+    {
+      "word": "設置",
+      "reading": "せっち",
+      "meaning": "设置、安装",
+      "level": "N2"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "n2_03_scene_entertainment_tech",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M1/F2/M2",
+  "category": "生活场景口语",
+  "tags": [
+    "影视动漫",
+    "游戏科技",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "新作映画・アニメ・ゲームと最新アプリ",
+  "titleTranslated": "N2 场景：影视、游戏与科技新品聊不停",
+  "summary": "聊新片豪华阵容与名家配乐、惊叹动画声优阵容、讨论游戏攻略，以及夸赞 App 极速更新与一键生成图表。",
+  "audioPath": "audio/n2_03_scene_entertainment_tech.m4a",
+  "audioBytes": 264318,
+  "durationMs": 36354,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7888,
+      "ja": "この映画は豪華キャストが出演していて、もうすぐ公開されるんだ。私は今から楽しみにしているよ！",
+      "rubyHtml": "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>豪華<rt>ごうか</rt></ruby>キャストが<ruby>出演<rt>しゅつえん</rt></ruby>していて、もうすぐ<ruby>公開<rt>こうかい</rt></ruby>されるんだ。<ruby>私<rt>わたし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>から<ruby>楽<rt>たの</rt></ruby>しみにしているよ！",
+      "translation": "这部电影演员阵容超豪华，马上就要上映了。我现在就已经满怀期待了！"
+    },
+    {
+      "index": 1,
+      "startMs": 8338,
+      "endMs": 13735,
+      "ja": "あの新しい映画の音楽は有名な作曲家が作ったんですか？素晴らしい！",
+      "rubyHtml": "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>映画<rt>えいが</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>作曲家<rt>さっきょくか</rt></ruby>が<ruby>作<rt>つく</rt></ruby>ったんですか？<ruby>素晴<rt>すば</rt></ruby>らしい！",
+      "translation": "那部新电影的配乐是著名作曲家创作的吗？太棒了！"
+    },
+    {
+      "index": 2,
+      "startMs": 14185,
+      "endMs": 18901,
+      "ja": "そのアニメの主人公の声優さんはこの人なんですか？！知らなかった！",
+      "rubyHtml": "そのアニメの<ruby>主人公<rt>しゅじんこう</rt></ruby>の<ruby>声優<rt>せいゆう</rt></ruby>さんはこの<ruby>人<rt>ひと</rt></ruby>なんですか？！<ruby>知<rt>し</rt></ruby>らなかった！",
+      "translation": "那部动漫主角的声优原来是这位啊？！我完全不知道！"
+    },
+    {
+      "index": 3,
+      "startMs": 19351,
+      "endMs": 22818,
+      "ja": "あのゲームの攻略法を知っているんですか？すごい！",
+      "rubyHtml": "あのゲームの<ruby>攻略法<rt>こうりゃくほう</rt></ruby>を<ruby>知<rt>し</rt></ruby>っているんですか？すごい！",
+      "translation": "你知道那个游戏的攻略方法吗？太厉害了！"
+    },
+    {
+      "index": 4,
+      "startMs": 23268,
+      "endMs": 29306,
+      "ja": "このアプリの更新速度が早い！たった数日で新しい機能が追加されるとは。",
+      "rubyHtml": "このアプリの<ruby>更新<rt>こうしん</rt></ruby><ruby>速度<rt>そくど</rt></ruby>が<ruby>早<rt>はや</rt></ruby>い！たった<ruby>数日<rt>すうじつ</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>機能<rt>きのう</rt></ruby>が<ruby>追加<rt>ついか</rt></ruby>されるとは。",
+      "translation": "这款应用的更新速度真快！短短几天就加上了新功能。"
+    },
+    {
+      "index": 5,
+      "startMs": 29756,
+      "endMs": 36354,
+      "ja": "このアプリはボタン一つで自動的に美しいグラフを生成できるんですか？すごい技術ですね！",
+      "rubyHtml": "このアプリはボタン<ruby>一<rt>ひと</rt></ruby>つで<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>美<rt>うつく</rt></ruby>しいグラフを<ruby>生成<rt>せいせい</rt></ruby>できるんですか？すごい<ruby>技術<rt>ぎじゅつ</rt></ruby>ですね！",
+      "translation": "这款应用按一下按钮就能自动生成漂亮的图表吗？技术真厉害！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "豪華",
+      "reading": "ごうか",
+      "meaning": "豪华的",
+      "level": "N2"
+    },
+    {
+      "word": "作曲家",
+      "reading": "さっきょくか",
+      "meaning": "作曲家",
+      "level": "N3"
+    },
+    {
+      "word": "声優",
+      "reading": "せいゆう",
+      "meaning": "配音演员、声优",
+      "level": "N3"
+    },
+    {
+      "word": "攻略法",
+      "reading": "こうりゃくほう",
+      "meaning": "攻略方法",
+      "level": "N2"
+    },
+    {
+      "word": "生成",
+      "reading": "せいせい",
+      "meaning": "生成",
+      "level": "N2"
+    }
+  ]
+}

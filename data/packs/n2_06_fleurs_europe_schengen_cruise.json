@@ -1,0 +1,109 @@
+{
+  "id": "n2_06_fleurs_europe_schengen_cruise",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯游记短篇",
+  "tags": [
+    "欧洲签证",
+    "邮轮攻略",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "シェンゲンビザ・欧州クルーズと海外旅行の心得",
+  "titleTranslated": "N2 游记：欧洲申根签证、邮轮与文化休克",
+  "summary": "6 句同源欧洲出行攻略：申根签证一签通行优势、圣彼得堡免签邮轮与柏林港口距离提醒，以及归国逆文化休克。",
+  "audioPath": "audio/n2_06_fleurs_europe_schengen_cruise.m4a",
+  "audioBytes": 595857,
+  "durationMs": 85130,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8210,
+      "ja": "しかし、シェンゲン圏は、この点では一国のように機能します。",
+      "rubyHtml": "しかし、シェンゲン<ruby>圏<rt>けん</rt></ruby>は、この<ruby>点<rt>てん</rt></ruby>では<ruby>一国<rt>いっこく</rt></ruby>のように<ruby>機能<rt>きのう</rt></ruby>します。",
+      "translation": "不过，申根区在这一点上如同一个国家般运作。"
+    },
+    {
+      "index": 1,
+      "startMs": 8660,
+      "endMs": 20420,
+      "ja": "同じように、シェンゲンビザさえ取得すれば、シェンゲン加盟国のビザを個別に申請する必要がなくなり、時間、費用、事務処理の手間が相当に省けます。",
+      "rubyHtml": "<ruby>同<rt>おな</rt></ruby>じように、シェンゲンビザさえ<ruby>取得<rt>しゅとく</rt></ruby>すれば、シェンゲン<ruby>加盟国<rt>かめいこく</rt></ruby>のビザを<ruby>個別<rt>こべつ</rt></ruby>に<ruby>申請<rt>しんせい</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>がなくなり、<ruby>時間<rt>じかん</rt></ruby>、<ruby>費用<rt>ひよう</rt></ruby>、<ruby>事務処理<rt>じむしょり</rt></ruby>の<ruby>手間<rt>てま</rt></ruby>が<ruby>相当<rt>そうとう</rt></ruby>に<ruby>省<rt>はぶ</rt></ruby>けます。",
+      "translation": "同样，只要办好申根签证，就无需逐个申请各申根成员国签证，能省下大量时间、费用和手续。"
+    },
+    {
+      "index": 2,
+      "startMs": 20870,
+      "endMs": 40310,
+      "ja": "サンクトペテルブルクのクルーズには街での滞在時間が含まれています。クルーズの乗客はビザが免除されます（条件を確認してください）。",
+      "rubyHtml": "サンクトペテルブルクのクルーズには<ruby>街<rt>まち</rt></ruby>での<ruby>滞在時間<rt>たいざいじかん</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれています。クルーズの<ruby>乗客<rt>じょうきゃく</rt></ruby>はビザが<ruby>免除<rt>めんじょ</rt></ruby>されます（<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください）。",
+      "translation": "圣彼得堡邮轮行程包含市区停留时间。邮轮乘客可享受免签入境（请提前确认适用条件）。"
+    },
+    {
+      "index": 3,
+      "startMs": 40760,
+      "endMs": 57780,
+      "ja": "クルーズによっては案内書にドイツのベルリンが載っています。上の地図からおわかりのように、ベルリンは海から離れており、市街観光はクルーズ料金とは別になります。",
+      "rubyHtml": "クルーズによっては<ruby>案内書<rt>あんないしょ</rt></ruby>にドイツのベルリンが<ruby>載<rt>の</rt></ruby>っています。<ruby>上<rt>うえ</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>からおわかりのように、ベルリンは<ruby>海<rt>うみ</rt></ruby>から<ruby>離<rt>はな</rt></ruby>れており、<ruby>市街観光<rt>しがいかんこう</rt></ruby>はクルーズ<ruby>料金<rt>りょうきん</rt></ruby>とは<ruby>別<rt>べつ</rt></ruby>になります。",
+      "translation": "部分邮轮手册里会写到德国柏林。但从上方地图可以看出，柏林离海很远，市区观光费用通常不包含在船票内。"
+    },
+    {
+      "index": 4,
+      "startMs": 58230,
+      "endMs": 71820,
+      "ja": "初めての海外旅行なら、おそらく周囲の人たちは辛抱強く、理解しようとする気持ちで対応してくれるでしょう。旅行者に慣れが必要だと知っているからです。",
+      "rubyHtml": "<ruby>初<rt>はじ</rt></ruby>めての<ruby>海外旅行<rt>かいがいりょこう</rt></ruby>なら、おそらく<ruby>周囲<rt>しゅうい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは<ruby>辛抱強<rt>しんぼうづよ</rt></ruby>く、<ruby>理解<rt>りかい</rt></ruby>しようとする<ruby>気持<rt>きも</rt></ruby>ちで<ruby>対応<rt>たいおう</rt></ruby>してくれるでしょう。<ruby>旅行者<rt>りょこうしゃ</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れが<ruby>必要<rt>ひつよう</rt></ruby>だと<ruby>知<rt>し</rt></ruby>っているからです。",
+      "translation": "如果是第一次出国旅行，周围的人大概都会耐心地、带着理解的心态对待你，因为他们知道旅行者需要时间适应。"
+    },
+    {
+      "index": 5,
+      "startMs": 72270,
+      "endMs": 85130,
+      "ja": "再入国ショックは（新婚旅行の時期が少ない）カルチャーショックよりも早く訪れ、長引き、より症状が悪化することがあります。",
+      "rubyHtml": "<ruby>再入国<rt>さいにゅうこく</rt></ruby>ショックは（<ruby>新婚旅行<rt>しんこんりょこう</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない）カルチャーショックよりも<ruby>早<rt>はや</rt></ruby>く<ruby>訪<rt>おとず</rt></ruby>れ、<ruby>長引<rt>ながび</rt></ruby>き、より<ruby>症状<rt>しょうじょう</rt></ruby>が<ruby>悪化<rt>あっか</rt></ruby>することがあります。",
+      "translation": "归国后的“逆文化冲击”往往比出国时的文化冲击来得更快（蜜月期很短）、持续更久，且不适感可能更强烈。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "加盟国",
+      "reading": "かめいこく",
+      "meaning": "成员国",
+      "level": "N2"
+    },
+    {
+      "word": "手間",
+      "reading": "てま",
+      "meaning": "工夫、手续麻烦",
+      "level": "N2"
+    },
+    {
+      "word": "免除",
+      "reading": "めんじょ",
+      "meaning": "免除、豁免",
+      "level": "N1"
+    },
+    {
+      "word": "辛抱強い",
+      "reading": "しんぼうづよい",
+      "meaning": "有耐心的",
+      "level": "N2"
+    },
+    {
+      "word": "長引く",
+      "reading": "ながびく",
+      "meaning": "拖延、持续很久",
+      "level": "N2"
+    }
+  ]
+}

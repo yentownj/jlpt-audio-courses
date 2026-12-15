@@ -1,0 +1,109 @@
+{
+  "id": "n3_01_scene_relationship_rift",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M2/F1/M1/F2",
+  "category": "生活场景口语",
+  "tags": [
+    "情感摩擦",
+    "分手挽留",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "すれ違い・別れと後悔の気持ち",
+  "titleTranslated": "N3 场景：恋爱分手与情感摩擦",
+  "summary": "从争吵不断、决定分居、临别伤感，到失恋不甘、分手后的留恋与后悔当初口不择言，体味真实情感语气。",
+  "audioPath": "audio/n3_01_scene_relationship_rift.m4a",
+  "audioBytes": 404900,
+  "durationMs": 56354,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 6282,
+      "ja": "何度も夫婦喧嘩してどうするんだ？話し合いができないなら、別れた方がいいんじゃないか。",
+      "rubyHtml": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>夫婦喧嘩<rt>ふうふげんか</rt></ruby>してどうするんだ？<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いができないなら、<ruby>別<rt>わか</rt></ruby>れた<ruby>方<rt>ほう</rt></ruby>がいいんじゃないか。",
+      "translation": "老是夫妻吵架有什么用？要是没法好好沟通，不如分开算了。"
+    },
+    {
+      "index": 1,
+      "startMs": 6732,
+      "endMs": 16479,
+      "ja": "最近夫婦喧嘩が増えて、とうとう別居することになった。寂しくて泣きたくなる。",
+      "rubyHtml": "<ruby>最近<rt>さいきん</rt></ruby><ruby>夫婦喧嘩<rt>ふうふげんか</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、とうとう<ruby>別居<rt>べっきょ</rt></ruby>することになった。<ruby>寂<rt>さび</rt></ruby>しくて<ruby>泣<rt>な</rt></ruby>きたくなる。",
+      "translation": "最近夫妻吵架越来越多，最后还是决定分居了。好寂寞，真想哭。"
+    },
+    {
+      "index": 2,
+      "startMs": 16929,
+      "endMs": 28817,
+      "ja": "別れが近づいているのに、どうして彼は全然悲しんでいないんだろう。私だけが一人きりで切ない思いをしている。",
+      "rubyHtml": "<ruby>別<rt>わか</rt></ruby>れが<ruby>近<rt>ちか</rt></ruby>づいているのに、どうして<ruby>彼<rt>かれ</rt></ruby>は<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>悲<rt>かな</rt></ruby>しんでいないんだろう。<ruby>私<rt>わたし</rt></ruby>だけが<ruby>一人<rt>ひとり</rt></ruby>きりで<ruby>切<rt>せつ</rt></ruby>ない<ruby>思<rt>おも</rt></ruby>いをしている。",
+      "translation": "离别明明近在眼前，他为什么一点都不难过呢。只有我独自一人怀着酸楚的心情。"
+    },
+    {
+      "index": 3,
+      "startMs": 29267,
+      "endMs": 37037,
+      "ja": "彼女にフラれたのは本当に悔しい。こんなに愛しているのに、どうして私とは一緒にいたくないのか。",
+      "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>にフラれたのは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悔<rt>くや</rt></ruby>しい。こんなに<ruby>愛<rt>あい</rt></ruby>しているのに、どうして<ruby>私<rt>わたし</rt></ruby>とは<ruby>一緒<rt>いっしょ</rt></ruby>にいたくないのか。",
+      "translation": "被她甩了真的好不甘心。我这么爱她，为什么她不愿和我在一起呢？"
+    },
+    {
+      "index": 4,
+      "startMs": 37487,
+      "endMs": 48385,
+      "ja": "彼と別れたけど、未練がまだあって、ずっと彼のことを考えてしまって、もう一度やり直したいと思うけど、もう無理だろうな。",
+      "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>と<ruby>別<rt>わか</rt></ruby>れたけど、<ruby>未練<rt>みれん</rt></ruby>がまだあって、ずっと<ruby>彼<rt>かれ</rt></ruby>のことを<ruby>考<rt>かんが</rt></ruby>えてしまって、もう<ruby>一度<rt>いちど</rt></ruby>やり<ruby>直<rt>なお</rt></ruby>したいと<ruby>思<rt>おも</rt></ruby>うけど、もう<ruby>無理<rt>むり</rt></ruby>だろうな。",
+      "translation": "虽然和他分手了，但我心里还有留恋，总忍不住想起他，很想重新来过，大概已经不可能了吧。"
+    },
+    {
+      "index": 5,
+      "startMs": 48835,
+      "endMs": 56354,
+      "ja": "あの時あんなこと言わなければよかった。今さら後悔しても仕方ないけど、悔しさで胸がいっぱいだ。",
+      "rubyHtml": "あの<ruby>時<rt>とき</rt></ruby>あんなこと<ruby>言<rt>い</rt></ruby>わなければよかった。<ruby>今<rt>いま</rt></ruby>さら<ruby>後悔<rt>こうかい</rt></ruby>しても<ruby>仕方<rt>しかた</rt></ruby>ないけど、<ruby>悔<rt>くや</rt></ruby>しさで<ruby>胸<rt>むね</rt></ruby>がいっぱいだ。",
+      "translation": "那时候要是不说那种话就好了。虽然事到如今后悔也没用，但心里满是懊悔。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "夫婦喧嘩",
+      "reading": "ふうふげんか",
+      "meaning": "夫妻吵架",
+      "level": "N3"
+    },
+    {
+      "word": "別居",
+      "reading": "べっきょ",
+      "meaning": "分居",
+      "level": "N2"
+    },
+    {
+      "word": "切ない",
+      "reading": "せつない",
+      "meaning": "苦闷、伤感",
+      "level": "N3"
+    },
+    {
+      "word": "未練",
+      "reading": "みれん",
+      "meaning": "留恋、恋恋不舍",
+      "level": "N2"
+    },
+    {
+      "word": "後悔",
+      "reading": "こうかい",
+      "meaning": "后悔",
+      "level": "N3"
+    }
+  ]
+}

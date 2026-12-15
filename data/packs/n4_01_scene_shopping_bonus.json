@@ -1,0 +1,109 @@
+{
+  "id": "n4_01_scene_shopping_bonus",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/M2/F1/M1",
+  "category": "生活场景口语",
+  "tags": [
+    "购物捡漏",
+    "工资奖金",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "ボーナスとお得なショッピング",
+  "titleTranslated": "N4 场景：发奖金、购物捡漏与理财",
+  "summary": "发奖金、工资超预期、超市意外返现、600日元捡漏好书、买新手机到信用卡里程兑换的消费小确幸。",
+  "audioPath": "audio/n4_01_scene_shopping_bonus.m4a",
+  "audioBytes": 277223,
+  "durationMs": 38183,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 4305,
+      "ja": "今日はボーナスが出たよ！これで旅行に行くお金が貯まるぞ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>はボーナスが<ruby>出<rt>で</rt></ruby>たよ！これで<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くお<ruby>金<rt>かね</rt></ruby>が<ruby>貯<rt>た</rt></ruby>まるぞ！",
+      "translation": "今天发奖金啦！这下就能攒够去旅行的钱了！"
+    },
+    {
+      "index": 1,
+      "startMs": 4755,
+      "endMs": 12546,
+      "ja": "今月のお給料は思ったよりも多くて、とっても嬉しい！新しい服を買ったり、友達と旅行に行ったりできるね。",
+      "rubyHtml": "<ruby>今月<rt>こんげつ</rt></ruby>のお<ruby>給料<rt>きゅうりょう</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったよりも<ruby>多<rt>おお</rt></ruby>くて、とっても<ruby>嬉<rt>うれ</rt></ruby>しい！<ruby>新<rt>あたら</rt></ruby>しい<ruby>服<rt>ふく</rt></ruby>を<ruby>買<rt>か</rt></ruby>ったり、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったりできるね。",
+      "translation": "这个月的工资比预想的还要多，真开心！可以买新衣服，还可以和朋友去旅行呢。"
+    },
+    {
+      "index": 2,
+      "startMs": 12996,
+      "endMs": 19365,
+      "ja": "今日はスーパーで買い物したら、予想外にキャッシュバックがもらえたんだ！ラッキー！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>はスーパーで<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>したら、<ruby>予想外<rt>よそうがい</rt></ruby>にキャッシュバックがもらえたんだ！ラッキー！",
+      "translation": "今天在超市买东西，没想到还拿到了现金返现！真走运！"
+    },
+    {
+      "index": 3,
+      "startMs": 19815,
+      "endMs": 24449,
+      "ja": "この本が本当に６００円で買えるんですか？安すぎますね！",
+      "rubyHtml": "この<ruby>本<rt>ほん</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>に６００<ruby>円<rt>えん</rt></ruby>で<ruby>買<rt>か</rt></ruby>えるんですか？<ruby>安<rt>やす</rt></ruby>すぎますね！",
+      "translation": "这本书真的六百日元就能买到吗？太便宜了吧！"
+    },
+    {
+      "index": 4,
+      "startMs": 24899,
+      "endMs": 33088,
+      "ja": "お正月にもらったお年玉で新しいスマホを買っちゃった！もう写真撮るのが楽しくて楽しくて！",
+      "rubyHtml": "お<ruby>正月<rt>しょうがつ</rt></ruby>にもらったお<ruby>年玉<rt>としだま</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しいスマホを<ruby>買<rt>か</rt></ruby>っちゃった！もう<ruby>写真<rt>しゃしん</rt></ruby><ruby>撮<rt>と</rt></ruby>るのが<ruby>楽<rt>たの</rt></ruby>しくて<ruby>楽<rt>たの</rt></ruby>しくて！",
+      "translation": "用过年收到的压岁钱买了新手机！现在拍照拍得开心得停不下来！"
+    },
+    {
+      "index": 5,
+      "startMs": 33538,
+      "endMs": 38183,
+      "ja": "こんなにたくさんのマイルを換金できるなんて、クレジットカードってすごいですね！",
+      "rubyHtml": "こんなにたくさんのマイルを<ruby>換金<rt>かんきん</rt></ruby>できるなんて、クレジットカードってすごいですね！",
+      "translation": "这么多里程竟然都能折现，信用卡真是太厉害了！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "給料",
+      "reading": "きゅうりょう",
+      "meaning": "工资、薪水",
+      "level": "N4"
+    },
+    {
+      "word": "予想外",
+      "reading": "よそうがい",
+      "meaning": "意料之外",
+      "level": "N3"
+    },
+    {
+      "word": "お年玉",
+      "reading": "おとしだま",
+      "meaning": "压岁钱",
+      "level": "N4"
+    },
+    {
+      "word": "貯まる",
+      "reading": "たまる",
+      "meaning": "积攒、存下",
+      "level": "N4"
+    },
+    {
+      "word": "換金",
+      "reading": "かんきん",
+      "meaning": "兑换现金",
+      "level": "N2"
+    }
+  ]
+}

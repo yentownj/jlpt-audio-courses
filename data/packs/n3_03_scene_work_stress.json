@@ -1,0 +1,109 @@
+{
+  "id": "n3_03_scene_work_stress",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/M2/M1",
+  "category": "生活场景口语",
+  "tags": [
+    "职场加班",
+    "上下级沟通",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "遅刻・残業・上司とのすれ違いとミス",
+  "titleTranslated": "N3 场景：职场高压、加班与失误崩盘",
+  "summary": "从早上睡过头迟到、天天加班难陪家人、面对专横上司不敢发声、提案被驳回，到误删关键数据的职场高压写照。",
+  "audioPath": "audio/n3_03_scene_work_stress.m4a",
+  "audioBytes": 327748,
+  "durationMs": 45484,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 4176,
+      "ja": "今日も寝坊してしまって、会社に遅刻しちゃった。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>も<ruby>寝坊<rt>ねぼう</rt></ruby>してしまって、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>しちゃった。",
+      "translation": "今天又睡过头了，上班迟到了。"
+    },
+    {
+      "index": 1,
+      "startMs": 4626,
+      "endMs": 13391,
+      "ja": "毎日残業が続いて疲れるばかりで、家族と過ごす時間も減ってしまって、悲しい気持ちでいっぱいです。",
+      "rubyHtml": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>残業<rt>ざんぎょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いて<ruby>疲<rt>つか</rt></ruby>れるばかりで、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>も<ruby>減<rt>へ</rt></ruby>ってしまって、<ruby>悲<rt>かな</rt></ruby>しい<ruby>気持<rt>きも</rt></ruby>ちでいっぱいです。",
+      "translation": "每天连续加班，只觉得筋疲力尽，陪家人的时间也变少了，心里满是难过。"
+    },
+    {
+      "index": 2,
+      "startMs": 13841,
+      "endMs": 18280,
+      "ja": "上司には逆らえなくて、自分の意見さえいえない。",
+      "rubyHtml": "<ruby>上司<rt>じょうし</rt></ruby>には<ruby>逆<rt>さか</rt></ruby>らえなくて、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>さえいえない。",
+      "translation": "不敢违抗上司，连自己的意见都说不出口。"
+    },
+    {
+      "index": 3,
+      "startMs": 18730,
+      "endMs": 28179,
+      "ja": "あの専横な上司には本当に辟易としてしまいます。仕事ができるとは言え、人間性が欠如していると思います。",
+      "rubyHtml": "あの<ruby>専横<rt>せんおう</rt></ruby>な<ruby>上司<rt>じょうし</rt></ruby>には<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>辟易<rt>へきえき</rt></ruby>としてしまいます。<ruby>仕事<rt>しごと</rt></ruby>ができるとは<ruby>言<rt>い</rt></ruby>え、<ruby>人間性<rt>にんげんせい</rt></ruby>が<ruby>欠如<rt>けつじょ</rt></ruby>していると<ruby>思<rt>おも</rt></ruby>います。",
+      "translation": "对那位专横独断的上司我真是受够了。虽然业务能力强，但我觉得他缺乏基本的人情味。"
+    },
+    {
+      "index": 4,
+      "startMs": 28629,
+      "endMs": 34181,
+      "ja": "私たちの提案が却下されたって本当ですか？もっと真剣に検討してくださいよ。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちの<ruby>提案<rt>ていあん</rt></ruby>が<ruby>却下<rt>きゃっか</rt></ruby>されたって<ruby>本当<rt>ほんとう</rt></ruby>ですか？もっと<ruby>真剣<rt>しんけん</rt></ruby>に<ruby>検討<rt>けんとう</rt></ruby>してくださいよ。",
+      "translation": "我们的提案被驳回了吗，真的假的？请再认真考虑一下吧！"
+    },
+    {
+      "index": 5,
+      "startMs": 34631,
+      "endMs": 45484,
+      "ja": "今日のプロジェクトでヘマをしてしまい、大切なデータを消してしまった。修復する方法がないと思うと、悲しくてたまらない。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のプロジェクトでヘマをしてしまい、<ruby>大切<rt>たいせつ</rt></ruby>なデータを<ruby>消<rt>け</rt></ruby>してしまった。<ruby>修復<rt>しゅうふく</rt></ruby>する<ruby>方法<rt>ほうほう</rt></ruby>がないと<ruby>思<rt>おも</rt></ruby>うと、<ruby>悲<rt>かな</rt></ruby>しくてたまらない。",
+      "translation": "今天在项目里出了大纰漏，把重要数据删掉了。想到没法恢复，难过得不行。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "寝坊",
+      "reading": "ねぼう",
+      "meaning": "睡过头",
+      "level": "N4"
+    },
+    {
+      "word": "残業",
+      "reading": "ざんぎょう",
+      "meaning": "加班",
+      "level": "N3"
+    },
+    {
+      "word": "逆らう",
+      "reading": "さからう",
+      "meaning": "违抗、顶撞",
+      "level": "N2"
+    },
+    {
+      "word": "却下",
+      "reading": "きゃっか",
+      "meaning": "驳回、否决",
+      "level": "N1"
+    },
+    {
+      "word": "修復",
+      "reading": "しゅうふく",
+      "meaning": "修复、恢复",
+      "level": "N2"
+    }
+  ]
+}

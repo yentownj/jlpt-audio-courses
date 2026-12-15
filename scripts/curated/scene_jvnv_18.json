@@ -1,0 +1,1437 @@
+[
+  {
+    "id": "n5_03_scene_food_dinner",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "美食晚餐",
+      "做饭点评",
+      "声优原声"
+    ],
+    "titleJa": "おいしい食事と晩ごはんの時間",
+    "titleTranslated": "N5 场景：美食与晚餐时光",
+    "summary": "围绕晚餐聚餐、手工披萨、牛排大餐与解锁新菜谱的 6 句真人声优口语，连贯练透美食评价表达。",
+    "items": [
+      [
+        "happy_regular_05",
+        "<ruby>今日<rt>きょう</rt></ruby>は<ruby>手頃<rt>てごろ</rt></ruby>な<ruby>価格<rt>かかく</rt></ruby>で<ruby>美味<rt>おい</rt></ruby>しい<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しめたんだ！",
+        "今天用实惠的价格享受到了一顿美味的餐点！"
+      ],
+      [
+        "happy_regular_14",
+        "<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕飯<rt>ゆうはん</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>手作<rt>てづく</rt></ruby>りのピザとデザートがあって、お<ruby>腹<rt>なか</rt></ruby>も<ruby>心<rt>こころ</rt></ruby>も<ruby>満<rt>み</rt></ruby>たされた<ruby>感<rt>かん</rt></ruby>じがして<ruby>最高<rt>さいこう</rt></ruby>に<ruby>満足感<rt>まんぞくかん</rt></ruby>があるよ。",
+        "今天的晚饭太棒了！有手工披萨和甜点，胃和心都被填满了，超有满足感。"
+      ],
+      [
+        "happy_regular_45",
+        "<ruby>今日<rt>きょう</rt></ruby>のディナーはとっても<ruby>美味<rt>おい</rt></ruby>しかった！お<ruby>腹<rt>なか</rt></ruby>いっぱいで<ruby>満足<rt>まんぞく</rt></ruby>だよ！",
+        "今天的晚餐太好吃了！吃得饱饱的，真满足！"
+      ],
+      [
+        "happy_regular_72",
+        "<ruby>今夜<rt>こんや</rt></ruby>の<ruby>晩御飯<rt>ばんごはん</rt></ruby>は<ruby>豪勢<rt>ごうせい</rt></ruby>に<ruby>牛<rt>ぎゅう</rt></ruby>ステーキを<ruby>食<rt>た</rt></ruby>べたんだ！<ruby>贅沢<rt>ぜいたく</rt></ruby>すぎる！",
+        "今晚的晚饭奢侈地吃了牛排！太享受了！"
+      ],
+      [
+        "happy_regular_74",
+        "<ruby>私<rt>わたし</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>のレパートリーが<ruby>増<rt>ふ</rt></ruby>えたよ！<ruby>新<rt>あたら</rt></ruby>しいレシピを<ruby>試<rt>ため</rt></ruby>してみたら、<ruby>美味<rt>おい</rt></ruby>しくできたんだ。",
+        "我的拿手菜谱又增加了！试着做了新食谱，做得很美味。"
+      ],
+      [
+        "happy_free_09",
+        "<ruby>今日<rt>きょう</rt></ruby>はフランス<ruby>料理<rt>りょうり</rt></ruby>のお<ruby>店<rt>みせ</rt></ruby>で、デュパンのクロワッサンを<ruby>食<rt>た</rt></ruby>べたよ！あんな<ruby>美味<rt>おい</rt></ruby>しいクロワッサンは<ruby>初<rt>はじ</rt></ruby>めてだった！",
+        "今天在一家法国餐厅吃了牛角包！头一次吃到那么美味的牛角包！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "手頃",
+        "reading": "てごろ",
+        "meaning": "实惠、适中",
+        "level": "N4"
+      },
+      {
+        "word": "手作り",
+        "reading": "てづくり",
+        "meaning": "手工制作",
+        "level": "N5"
+      },
+      {
+        "word": "満足",
+        "reading": "まんぞく",
+        "meaning": "满足",
+        "level": "N4"
+      },
+      {
+        "word": "晩御飯",
+        "reading": "ばんごはん",
+        "meaning": "晚饭",
+        "level": "N5"
+      },
+      {
+        "word": "贅沢",
+        "reading": "ぜいたく",
+        "meaning": "奢侈、豪华享受",
+        "level": "N3"
+      }
+    ]
+  },
+  {
+    "id": "n5_04_scene_home_walk",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "居家整理",
+      "天气散步",
+      "声优原声"
+    ],
+    "titleJa": "部屋の片付けから夕方の散歩まで",
+    "titleTranslated": "N5 场景：居家整理与好天气散步",
+    "summary": "从催促收拾房间、整理完神清气爽，到傍晚凉风散步看夕阳、夜晚盖暖毛毯，串联完整一天的日常口语。",
+    "items": [
+      [
+        "anger_regular_19",
+        "なぜあなたはいつも<ruby>部屋<rt>へや</rt></ruby>を<ruby>汚<rt>よご</rt></ruby>すの？もう<ruby>一度<rt>いちど</rt></ruby>やったら、<ruby>怒<rt>いか</rt></ruby>りがおさまらないわよ。",
+        "你为什么总是把房间弄脏？要是再弄脏一次，我可真的要发火了。"
+      ],
+      [
+        "anger_regular_28",
+        "こん<ruby>汚<rt>きたな</rt></ruby>い<ruby>部屋<rt>へや</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>するつもりなの？<ruby>早<rt>はや</rt></ruby>く<ruby>片付<rt>かたづ</rt></ruby>けなさい！",
+        "你打算在这么脏的房间里过日子吗？赶紧收拾干净！"
+      ],
+      [
+        "happy_regular_68",
+        "<ruby>部屋<rt>へや</rt></ruby>の<ruby>片付<rt>かたづ</rt></ruby>けが<ruby>終<rt>お</rt></ruby>わった！これで<ruby>気持<rt>きも</rt></ruby>ちがすっきりした。",
+        "房间收拾完了！这下心情清爽多了。"
+      ],
+      [
+        "happy_regular_48",
+        "<ruby>今日<rt>きょう</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>、ちょうどいい<ruby>感<rt>かん</rt></ruby>じだね！<ruby>風<rt>かぜ</rt></ruby>も<ruby>涼<rt>すず</rt></ruby>しくて<ruby>最高<rt>さいこう</rt></ruby>！<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>散歩<rt>さんぽ</rt></ruby>しよう。",
+        "今天的天气刚刚好呢！风也很凉爽，太棒了！一起去散步吧。"
+      ],
+      [
+        "happy_regular_47",
+        "<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕陽<rt>ゆうひ</rt></ruby>は<ruby>麗<rt>うるわ</rt></ruby>しい！こんなに<ruby>美<rt>うつく</rt></ruby>しい<ruby>光景<rt>こうけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができて、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せだね。",
+        "今天的夕阳真瑰丽！能看到这么美丽的景象，真是太幸福了。"
+      ],
+      [
+        "happy_regular_86",
+        "この<ruby>毛布<rt>もうふ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にぬくもりがあって、<ruby>寒<rt>さむ</rt></ruby>い<ruby>夜<rt>よる</rt></ruby>でも<ruby>心地<rt>ここち</rt></ruby>よく<ruby>眠<rt>ねむ</rt></ruby>れる！",
+        "这条毛毯真的很暖和，就算在寒冷的夜晚也能睡得很舒服！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "片付ける",
+        "reading": "かたづける",
+        "meaning": "整理、收拾",
+        "level": "N4"
+      },
+      {
+        "word": "すっきり",
+        "reading": "すっきり",
+        "meaning": "清爽、痛快",
+        "level": "N4"
+      },
+      {
+        "word": "散歩",
+        "reading": "さんぽ",
+        "meaning": "散步",
+        "level": "N5"
+      },
+      {
+        "word": "夕陽",
+        "reading": "ゆうひ",
+        "meaning": "夕阳",
+        "level": "N4"
+      },
+      {
+        "word": "毛布",
+        "reading": "もうふ",
+        "meaning": "毛毯",
+        "level": "N4"
+      }
+    ]
+  },
+  {
+    "id": "n5_05_scene_outdoor_beach",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "登山徒步",
+      "海边度假",
+      "声优原声"
+    ],
+    "titleJa": "週末のハイキングと海辺の休日",
+    "titleTranslated": "N5 场景：周末户外登山与海边",
+    "summary": "从出发前期待周末旅行，到登山顶看绝景、海边初体验冲浪、海泳吹风与烧烤，尽情感受轻快声优语调。",
+    "items": [
+      [
+        "happy_regular_50",
+        "<ruby>今度<rt>こんど</rt></ruby>の<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>するんだ！<ruby>楽<rt>たの</rt></ruby>しみすぎて<ruby>今<rt>いま</rt></ruby>からワクワクしてる！",
+        "这个周末要和朋友一起去旅行！太期待了，现在就开始激动啦！"
+      ],
+      [
+        "happy_regular_01",
+        "<ruby>今日<rt>きょう</rt></ruby>の<ruby>山登<rt>やまのぼ</rt></ruby>りは<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>山頂<rt>さんちょう</rt></ruby>で<ruby>見<rt>み</rt></ruby>た<ruby>景色<rt>けしき</rt></ruby>は<ruby>言葉<rt>ことば</rt></ruby>に<ruby>表<rt>あらわ</rt></ruby>せないほど<ruby>美<rt>うつく</rt></ruby>しかった！<ruby>絶頂<rt>ぜっちょう</rt></ruby>の<ruby>喜<rt>よろこ</rt></ruby>びが<ruby>胸<rt>むね</rt></ruby>に<ruby>溢<rt>あふ</rt></ruby>れるよ！",
+        "今天的登山太棒了！在山顶看到的景色美得难以言喻！满心洋溢着无比的喜悦！"
+      ],
+      [
+        "happy_regular_55",
+        "<ruby>今日<rt>きょう</rt></ruby>のハイキングで<ruby>見<rt>み</rt></ruby>た<ruby>山頂<rt>さんちょう</rt></ruby>からの<ruby>絶景<rt>ぜっけい</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>素晴<rt>すば</rt></ruby>らしかった！<ruby>空気<rt>くうき</rt></ruby>も<ruby>澄<rt>す</rt></ruby>んでいて、<ruby>心<rt>こころ</rt></ruby>が<ruby>洗<rt>あら</rt></ruby>われた<ruby>感<rt>かん</rt></ruby>じがする。",
+        "今天徒步从山顶望见的绝景真是美极了！空气也很澄净，感觉心灵都被洗涤了一番。"
+      ],
+      [
+        "happy_regular_06",
+        "<ruby>昨日<rt>きのう</rt></ruby>、サーフィンを<ruby>初<rt>はじ</rt></ruby>めて<ruby>体験<rt>たいけん</rt></ruby>してきたよ！<ruby>波<rt>なみ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る<ruby>感覚<rt>かんかく</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！",
+        "昨天第一次体验了冲浪！乘风破浪的感觉太棒了！"
+      ],
+      [
+        "happy_regular_09",
+        "<ruby>今日<rt>きょう</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぐのが<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>気持<rt>きも</rt></ruby>ちがいい！さっきまで<ruby>暑<rt>あつ</rt></ruby>かったのに、<ruby>海<rt>うみ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ったら<ruby>涼<rt>すず</rt></ruby>しい<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いて<ruby>最高<rt>さいこう</rt></ruby>だったよ。",
+        "今天在海里游泳真是太舒服了！刚才还很热，一下海就吹来凉爽的海风，惬意极了。"
+      ],
+      [
+        "happy_free_06",
+        "<ruby>今日<rt>きょう</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>海<rt>うみ</rt></ruby>に<ruby>行<rt>い</rt></ruby>って、<ruby>泳<rt>およ</rt></ruby>いで、バーベキューして、とっても<ruby>愉<rt>たの</rt></ruby>しい<ruby>時間<rt>じかん</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしたよ！",
+        "今天和朋友一起去了海边，游泳又烧烤，度过了非常愉快的时光！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "meaning": "周末",
+        "level": "N5"
+      },
+      {
+        "word": "山頂",
+        "reading": "さんちょう",
+        "meaning": "山顶",
+        "level": "N3"
+      },
+      {
+        "word": "景色",
+        "reading": "けしき",
+        "meaning": "风景",
+        "level": "N4"
+      },
+      {
+        "word": "体験",
+        "reading": "たいけん",
+        "meaning": "体验",
+        "level": "N4"
+      },
+      {
+        "word": "涼しい",
+        "reading": "すずしい",
+        "meaning": "凉爽的",
+        "level": "N5"
+      }
+    ]
+  },
+  {
+    "id": "n5_06_scene_vacation_concert",
+    "level": "N5",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "休假旅行",
+      "演唱会",
+      "声优原声"
+    ],
+    "titleJa": "有休リゾートと大好きなコンサート",
+    "titleTranslated": "N5 场景：假期度假与演唱会追星",
+    "summary": "请年假去夏威夷度假、泳池放松、发现宝藏露营地，再到演唱会抢票、沉浸现场与偶像合影的假日体验。",
+    "items": [
+      [
+        "happy_regular_82",
+        "<ruby>今日<rt>きょう</rt></ruby>から<ruby>有休<rt>ゆうきゅう</rt></ruby>をとって、ハワイ<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くぞ！<ruby>泳<rt>およ</rt></ruby>いで、<ruby>日光浴<rt>にっこうよく</rt></ruby>して、<ruby>最高<rt>さいこう</rt></ruby>のリフレッシュをするんだ！",
+        "从今天起休年假去夏威夷旅游啦！游泳、晒日光浴，好好放松一下！"
+      ],
+      [
+        "happy_regular_15",
+        "このリゾートホテルのプールは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>心地<rt>ここち</rt></ruby>よい。<ruby>水<rt>みず</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>もちょうどいいし、<ruby>景色<rt>けしき</rt></ruby>も<ruby>最高<rt>さいこう</rt></ruby>だよ。",
+        "这家度假酒店的泳池真舒服。水温刚刚好，风景也绝佳。"
+      ],
+      [
+        "surprise_regular_64",
+        "アウトドア<ruby>派<rt>は</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にはたまらないキャンプ<ruby>場<rt>じょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけたんです！",
+        "我找到了一个让户外爱好者欲罢不能的露营地！"
+      ],
+      [
+        "surprise_regular_15",
+        "もうチケットが<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまったの？あのアーティストのコンサートは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>があるんだね。",
+        "门票已经卖光了吗？那位艺人的演唱会真是太有人气了啊。"
+      ],
+      [
+        "happy_regular_84",
+        "<ruby>今日<rt>きょう</rt></ruby>のコンサートは<ruby>最高<rt>さいこう</rt></ruby>だった！あの<ruby>歌手<rt>かしゅ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>才能<rt>さいのう</rt></ruby>があるね。",
+        "今天的演唱会太棒了！那位歌手真的很有才华呢。"
+      ],
+      [
+        "happy_regular_37",
+        "<ruby>私<rt>わたし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>なアーティストと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってくれたんだ！これで<ruby>私<rt>わたし</rt></ruby>も<ruby>有名人<rt>ゆうめいじん</rt></ruby>と<ruby>写真<rt>しゃしん</rt></ruby>が<ruby>撮<rt>と</rt></ruby>れた！",
+        "我朋友帮我和著名艺人拍了合照！这下我也和名人合上影啦！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "有休",
+        "reading": "ゆうきゅう",
+        "meaning": "带薪年假",
+        "level": "N3"
+      },
+      {
+        "word": "心地よい",
+        "reading": "ここちよい",
+        "meaning": "舒适惬意的",
+        "level": "N3"
+      },
+      {
+        "word": "売り切れる",
+        "reading": "うりきれる",
+        "meaning": "售罄、卖完",
+        "level": "N4"
+      },
+      {
+        "word": "才能",
+        "reading": "さいのう",
+        "meaning": "才能、天赋",
+        "level": "N3"
+      },
+      {
+        "word": "有名人",
+        "reading": "ゆうめいじん",
+        "meaning": "名人",
+        "level": "N4"
+      }
+    ]
+  },
+  {
+    "id": "n4_01_scene_shopping_bonus",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "购物捡漏",
+      "工资奖金",
+      "声优原声"
+    ],
+    "titleJa": "ボーナスとお得なショッピング",
+    "titleTranslated": "N4 场景：发奖金、购物捡漏与理财",
+    "summary": "发奖金、工资超预期、超市意外返现、600日元捡漏好书、买新手机到信用卡里程兑换的消费小确幸。",
+    "items": [
+      [
+        "happy_regular_83",
+        "<ruby>今日<rt>きょう</rt></ruby>はボーナスが<ruby>出<rt>で</rt></ruby>たよ！これで<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くお<ruby>金<rt>かね</rt></ruby>が<ruby>貯<rt>た</rt></ruby>まるぞ！",
+        "今天发奖金啦！这下就能攒够去旅行的钱了！"
+      ],
+      [
+        "happy_free_05",
+        "<ruby>今月<rt>こんげつ</rt></ruby>のお<ruby>給料<rt>きゅうりょう</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったよりも<ruby>多<rt>おお</rt></ruby>くて、とっても<ruby>嬉<rt>うれ</rt></ruby>しい！<ruby>新<rt>あたら</rt></ruby>しい<ruby>服<rt>ふく</rt></ruby>を<ruby>買<rt>か</rt></ruby>ったり、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったりできるね。",
+        "这个月的工资比预想的还要多，真开心！可以买新衣服，还可以和朋友去旅行呢。"
+      ],
+      [
+        "happy_regular_29",
+        "<ruby>今日<rt>きょう</rt></ruby>はスーパーで<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>したら、<ruby>予想外<rt>よそうがい</rt></ruby>にキャッシュバックがもらえたんだ！ラッキー！",
+        "今天在超市买东西，没想到还拿到了现金返现！真走运！"
+      ],
+      [
+        "surprise_regular_22",
+        "この<ruby>本<rt>ほん</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>に６００<ruby>円<rt>えん</rt></ruby>で<ruby>買<rt>か</rt></ruby>えるんですか？<ruby>安<rt>やす</rt></ruby>すぎますね！",
+        "这本书真的六百日元就能买到吗？太便宜了吧！"
+      ],
+      [
+        "happy_regular_12",
+        "お<ruby>正月<rt>しょうがつ</rt></ruby>にもらったお<ruby>年玉<rt>としだま</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しいスマホを<ruby>買<rt>か</rt></ruby>っちゃった！もう<ruby>写真<rt>しゃしん</rt></ruby><ruby>撮<rt>と</rt></ruby>るのが<ruby>楽<rt>たの</rt></ruby>しくて<ruby>楽<rt>たの</rt></ruby>しくて！",
+        "用过年收到的压岁钱买了新手机！现在拍照拍得开心得停不下来！"
+      ],
+      [
+        "surprise_regular_90",
+        "こんなにたくさんのマイルを<ruby>換金<rt>かんきん</rt></ruby>できるなんて、クレジットカードってすごいですね！",
+        "这么多里程竟然都能折现，信用卡真是太厉害了！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "給料",
+        "reading": "きゅうりょう",
+        "meaning": "工资、薪水",
+        "level": "N4"
+      },
+      {
+        "word": "予想外",
+        "reading": "よそうがい",
+        "meaning": "意料之外",
+        "level": "N3"
+      },
+      {
+        "word": "お年玉",
+        "reading": "おとしだま",
+        "meaning": "压岁钱",
+        "level": "N4"
+      },
+      {
+        "word": "貯まる",
+        "reading": "たまる",
+        "meaning": "积攒、存下",
+        "level": "N4"
+      },
+      {
+        "word": "換金",
+        "reading": "かんきん",
+        "meaning": "兑换现金",
+        "level": "N2"
+      }
+    ]
+  },
+  {
+    "id": "n4_02_scene_shopping_trouble",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "消费踩雷",
+      "退货维权",
+      "声优原声"
+    ],
+    "titleJa": "無駄遣い注意と買い物トラブル",
+    "titleTranslated": "N4 场景：购物踩雷与消费吐槽",
+    "summary": "从劝告少乱花钱、质疑黑心商家、怒怼假冒伪劣商品要求退钱，到感慨物价上涨的真实消费维权语气。",
+    "items": [
+      [
+        "anger_regular_34",
+        "<ruby>無駄遣<rt>むだづか</rt></ruby>いばかりして<ruby>何<rt>なに</rt></ruby>が<ruby>楽<rt>たの</rt></ruby>しいの？<ruby>金<rt>かね</rt></ruby>を<ruby>大事<rt>だいじ</rt></ruby>にしろよ。",
+        "老是乱花钱到底有什么好玩的？珍惜一点钱吧。"
+      ],
+      [
+        "anger_regular_35",
+        "こんなに<ruby>如何<rt>いかが</rt></ruby>わしい<ruby>商売<rt>しょうばい</rt></ruby>しているとは<ruby>知<rt>し</rt></ruby>らなかったよ！<ruby>信用<rt>しんよう</rt></ruby>していたのに。",
+        "真没想到你在做这么不正经的生意！我本来还那么信任你。"
+      ],
+      [
+        "anger_regular_51",
+        "こんなインチキ<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>売<rt>う</rt></ruby>っているとは<ruby>何事<rt>なにごと</rt></ruby>だ！お<ruby>金<rt>かね</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>せ！",
+        "卖这种假冒伪劣商品算怎么回事！快把钱退回来！"
+      ],
+      [
+        "disgust_regular_59",
+        "<ruby>本物<rt>ほんもの</rt></ruby>と<ruby>思<rt>おも</rt></ruby>ったら<ruby>偽者<rt>にせもの</rt></ruby>だったなんて<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>信<rt>しん</rt></ruby>じられない。<ruby>気持<rt>きも</rt></ruby>ち<ruby>悪<rt>わる</rt></ruby>い！",
+        "以为是正品结果竟然是假货，真是难以置信。太恶心了！"
+      ],
+      [
+        "fear_regular_48",
+        "<ruby>国<rt>くに</rt></ruby>の<ruby>通貨<rt>つうか</rt></ruby><ruby>危機<rt>きき</rt></ruby>で<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>暴騰<rt>ぼうとう</rt></ruby>して、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>ができなくなるかもしれない。",
+        "受国家货币危机影响，物价暴涨，说不定以后都买不起东西了。"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "無駄遣い",
+        "reading": "むだづかい",
+        "meaning": "乱花钱、浪费",
+        "level": "N3"
+      },
+      {
+        "word": "商売",
+        "reading": "しょうばい",
+        "meaning": "生意、买卖",
+        "level": "N3"
+      },
+      {
+        "word": "商品",
+        "reading": "しょうひん",
+        "meaning": "商品",
+        "level": "N4"
+      },
+      {
+        "word": "偽者",
+        "reading": "にせもの",
+        "meaning": "假货、冒牌货",
+        "level": "N3"
+      },
+      {
+        "word": "物価",
+        "reading": "ぶっか",
+        "meaning": "物价",
+        "level": "N3"
+      }
+    ]
+  },
+  {
+    "id": "n4_03_scene_sports_win",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "运动健身",
+      "球赛逆转",
+      "声优原声"
+    ],
+    "titleJa": "トレーニングと劇的な逆転勝利",
+    "titleTranslated": "N4 场景：运动健身与球赛逆转（热血篇）",
+    "summary": "从开始慢跑和力量训练、马拉松夺冠，到球场先拔头筹、换投手逆转、决赛绝杀欢呼的热血体育时刻。",
+    "items": [
+      [
+        "happy_regular_71",
+        "<ruby>最近<rt>さいきん</rt></ruby>、ジョギングを<ruby>始<rt>はじ</rt></ruby>めてから<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>活力<rt>かつりょく</rt></ruby>が<ruby>湧<rt>わ</rt></ruby>いている！もっと<ruby>早<rt>はや</rt></ruby>くから<ruby>始<rt>はじ</rt></ruby>めればよかった！",
+        "最近开始慢跑后，每天的生活都充满了活力！真该早点开始的！"
+      ],
+      [
+        "happy_regular_89",
+        "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>筋力<rt>きんりょく</rt></ruby>トレーニングを<ruby>始<rt>はじ</rt></ruby>めたんだけど、もう<ruby>今日<rt>きょう</rt></ruby>は<ruby>筋肉痛<rt>きんにくつう</rt></ruby>！これからも<ruby>頑張<rt>がんば</rt></ruby>って<ruby>鍛<rt>きた</rt></ruby>えるぞ！",
+        "昨天刚开始练力量训练，今天就肌肉酸痛了！以后也要继续努力锻炼！"
+      ],
+      [
+        "happy_regular_79",
+        "<ruby>今日<rt>きょう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>全力<rt>ぜんりょく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し<ruby>切<rt>き</rt></ruby>って、1<ruby>位<rt>い</rt></ruby>になったんだ！",
+        "在今天的马拉松比赛中，我拼尽全力拿了第一名！"
+      ],
+      [
+        "happy_regular_78",
+        "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>先制<rt>せんせい</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めたよ！<ruby>私<rt>わたし</rt></ruby>たちは<ruby>勝<rt>か</rt></ruby>つことができるはずだ！",
+        "我们队率先破门得分啦！我们一定能赢！"
+      ],
+      [
+        "happy_regular_36",
+        "<ruby>最後<rt>さいご</rt></ruby>のピッチャー<ruby>交代<rt>こうたい</rt></ruby>が<ruby>功<rt>こう</rt></ruby>を<ruby>奏<rt>そう</rt></ruby>して、<ruby>我<rt>わ</rt></ruby>がチームは<ruby>逆転勝利<rt>ぎゃくてんしょうり</rt></ruby>を<ruby>手<rt>て</rt></ruby>にした！<ruby>感動的<rt>かんどうてき</rt></ruby>な<ruby>瞬間<rt>しゅんかん</rt></ruby>だったな。",
+        "最后的换投奏效了，我们队拿下了逆转胜利！真是令人激动的瞬间啊。"
+      ],
+      [
+        "happy_regular_07",
+        "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>決勝<rt>けっしょう</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めた<ruby>瞬間<rt>しゅんかん</rt></ruby>は、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>感動的<rt>かんどうてき</rt></ruby>だったよ。みんなで<ruby>喜<rt>よろこ</rt></ruby>びの<ruby>声<rt>こえ</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げたね。",
+        "我们队踢进制胜球的那一瞬间，真的太令人感动了。大家一起发出了欢呼声呢。"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "活力",
+        "reading": "かつりょく",
+        "meaning": "活力",
+        "level": "N2"
+      },
+      {
+        "word": "筋肉痛",
+        "reading": "きんにくつう",
+        "meaning": "肌肉酸痛",
+        "level": "N3"
+      },
+      {
+        "word": "全力",
+        "reading": "ぜんりょく",
+        "meaning": "全力",
+        "level": "N3"
+      },
+      {
+        "word": "逆転勝利",
+        "reading": "ぎゃくてんしょうり",
+        "meaning": "逆转取胜",
+        "level": "N3"
+      },
+      {
+        "word": "決勝",
+        "reading": "けっしょう",
+        "meaning": "决赛",
+        "level": "N3"
+      }
+    ]
+  },
+  {
+    "id": "n4_04_scene_sports_loss",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "比赛遗憾",
+      "社团青春",
+      "声优原声"
+    ],
+    "titleJa": "悔しい敗戦と部活動の思い出",
+    "titleTranslated": "N4 场景：比赛失利与社团青春（低谷篇）",
+    "summary": "马拉松中途放弃、被逆转失利、惨败不甘、自责拖后腿到决心加练，以及面对社团废部的青春不舍。",
+    "items": [
+      [
+        "sad_regular_25",
+        "<ruby>昨日<rt>きのう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で<ruby>体力不足<rt>たいりょくぶそく</rt></ruby>でゴールできなかった。みんなに<ruby>失望<rt>しつぼう</rt></ruby>された<ruby>気<rt>き</rt></ruby>がする。",
+        "昨天的马拉松比赛因为体力不支没能跑到终点。感觉让大家失望了。"
+      ],
+      [
+        "sad_regular_02",
+        "<ruby>今日<rt>きょう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は<ruby>逆転<rt>ぎゃくてん</rt></ruby><ruby>負<rt>ま</rt></ruby>けで、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悔<rt>くや</rt></ruby>しい。<ruby>頑張<rt>がんば</rt></ruby>ったのに、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>勝<rt>か</rt></ruby>てなかったのはつらい。",
+        "今天的比赛被逆转输掉了，真的好不甘心。明明那么努力，却没能赢到最后，太难受了。"
+      ],
+      [
+        "sad_regular_17",
+        "<ruby>今日<rt>きょう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>惨敗<rt>ざんぱい</rt></ruby>だった。<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>勝<rt>か</rt></ruby>てる<ruby>気<rt>き</rt></ruby>がしなかったけど、やっぱり<ruby>負<rt>ま</rt></ruby>けるとこんなに<ruby>悔<rt>くや</rt></ruby>しいんだな。",
+        "今天的比赛真是惨败。虽然本来就觉得赢不了，但真输了还是好不甘心啊。"
+      ],
+      [
+        "sad_regular_39",
+        "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>今日<rt>きょう</rt></ruby><ruby>大敗<rt>たいはい</rt></ruby>した。<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>が<ruby>足<rt>あし</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>っ<ruby>張<rt>ぱ</rt></ruby>ってしまったことをとても<ruby>悔<rt>くや</rt></ruby>しく<ruby>思<rt>おも</rt></ruby>う。",
+        "我们队今天惨败了。我对自己拖了大家的后腿感到非常懊悔。"
+      ],
+      [
+        "sad_regular_53",
+        "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>で<ruby>負<rt>ま</rt></ruby>けたので<ruby>落胆<rt>らくたん</rt></ruby>している。もっと<ruby>練習<rt>れんしゅう</rt></ruby>しないといけないと<ruby>感<rt>かん</rt></ruby>じています。",
+        "这次比赛输了，心里很失落。觉得必须再多加练习才行。"
+      ],
+      [
+        "sad_free_03",
+        "この<ruby>部活動<rt>ぶかつどう</rt></ruby>が<ruby>廃部<rt>はいぶ</rt></ruby>になると<ruby>聞<rt>き</rt></ruby>いた<ruby>時<rt>とき</rt></ruby>、<ruby>胸<rt>むね</rt></ruby>が<ruby>締<rt>し</rt></ruby>め<ruby>付<rt>つ</rt></ruby>けられる<ruby>思<rt>おも</rt></ruby>いがした。もう<ruby>二度<rt>にど</rt></ruby>とこの<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>汗<rt>あせ</rt></ruby>をかいたり、<ruby>笑<rt>わら</rt></ruby>ったりすることができないんだ。",
+        "听说这个社团要解散时，心里像被揪紧一样难受。再也不能在这里和朋友们一起挥洒汗水、开怀大笑了。"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "体力不足",
+        "reading": "たいりょくぶそく",
+        "meaning": "体力不足",
+        "level": "N3"
+      },
+      {
+        "word": "悔しい",
+        "reading": "くやしい",
+        "meaning": "不甘心、懊悔",
+        "level": "N3"
+      },
+      {
+        "word": "足を引っ張る",
+        "reading": "あしをひっぱる",
+        "meaning": "拖后腿",
+        "level": "N2"
+      },
+      {
+        "word": "落胆",
+        "reading": "らくたん",
+        "meaning": "沮丧、失望",
+        "level": "N2"
+      },
+      {
+        "word": "部活動",
+        "reading": "ぶかつどう",
+        "meaning": "社团活动",
+        "level": "N4"
+      }
+    ]
+  },
+  {
+    "id": "n4_05_scene_study_exam",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "校园学习",
+      "备考合格",
+      "声优原声"
+    ],
+    "titleJa": "受験勉強と合格通知の瞬間",
+    "titleTranslated": "N4 场景：校园备考、考证与升学",
+    "summary": "埋头学习一整天的充实感、测验进步、英语资格合格、收到大学录取通知书的狂喜，以及考砸后的焦虑心声。",
+    "items": [
+      [
+        "happy_regular_81",
+        "<ruby>今日<rt>きょう</rt></ruby>は<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、とても<ruby>充実感<rt>じゅうじつかん</rt></ruby>がある！<ruby>自分<rt>じぶん</rt></ruby>を<ruby>褒<rt>ほ</rt></ruby>めてあげたい。",
+        "今天学了一整天，特别有充实感！真想夸夸自己。"
+      ],
+      [
+        "happy_regular_87",
+        "<ruby>私<rt>わたし</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>のテストで<ruby>学力<rt>がくりょく</rt></ruby>がアップしていることがわかったよ。",
+        "我从今天的测验中发现自己的学业水平提升了。"
+      ],
+      [
+        "happy_regular_21",
+        "<ruby>私<rt>わたし</rt></ruby>はついに<ruby>英語<rt>えいご</rt></ruby>の<ruby>資格試験<rt>しかくしけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>して、<ruby>認定<rt>にんてい</rt></ruby>されたよ！これで<ruby>英語<rt>えいご</rt></ruby>がもっと<ruby>話<rt>はな</rt></ruby>せるようになるぞ。",
+        "我终于通过了英语资格考试并拿到了认证！这下英语能说得更流利了。"
+      ],
+      [
+        "happy_regular_16",
+        "<ruby>今<rt>いま</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>の<ruby>合格通知<rt>ごうかくつうち</rt></ruby>をもらったんだ！<ruby>歓喜<rt>かんき</rt></ruby>のあまり<ruby>飛<rt>と</rt></ruby>び<ruby>跳<rt>は</rt></ruby>ねたくなるぐらいうれしい！",
+        "我刚刚收到了大学录取通知书！高兴得简直想跳起来！"
+      ],
+      [
+        "happy_regular_34",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、ついに<ruby>大学<rt>だいがく</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>したんだ！<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>頑張<rt>がんば</rt></ruby>りが<ruby>報<rt>むく</rt></ruby>われて、とても<ruby>嬉<rt>うれ</rt></ruby>しいよ！",
+        "她拼命学习，终于考上了大学！她的努力得到了回报，真替她高兴！"
+      ],
+      [
+        "sad_regular_42",
+        "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>の<ruby>点数<rt>てんすう</rt></ruby>は<ruby>絶望的<rt>ぜつぼうてき</rt></ruby>に<ruby>低<rt>ひく</rt></ruby>くて、もう<ruby>何<rt>なに</rt></ruby>もできないと<ruby>思<rt>おも</rt></ruby>ってしまう。",
+        "这次考试的分数低得令人绝望，总觉得自己什么都做不到了。"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "充実感",
+        "reading": "じゅうじつかん",
+        "meaning": "充实感",
+        "level": "N3"
+      },
+      {
+        "word": "学力",
+        "reading": "がくりょく",
+        "meaning": "学业水平",
+        "level": "N3"
+      },
+      {
+        "word": "資格試験",
+        "reading": "しかくしけん",
+        "meaning": "资格考试",
+        "level": "N3"
+      },
+      {
+        "word": "合格通知",
+        "reading": "ごうかくつうち",
+        "meaning": "录取通知书",
+        "level": "N3"
+      },
+      {
+        "word": "報われる",
+        "reading": "むくわれる",
+        "meaning": "得到回报",
+        "level": "N2"
+      }
+    ]
+  },
+  {
+    "id": "n4_06_scene_romance_friends",
+    "level": "N4",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "恋爱约会",
+      "好友重逢",
+      "声优原声"
+    ],
+    "titleJa": "ロマンティックなデートと友人との再会",
+    "titleTranslated": "N4 场景：约会浪漫与老友温情",
+    "summary": "挑到完美生日礼物、浪漫夜景牵手约会、被温柔微笑治愈，以及和久违老友畅聊、感谢帮忙并相约下周再聚。",
+    "items": [
+      [
+        "happy_regular_30",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>プレゼント、ぴったりのものを<ruby>見<rt>み</rt></ruby>つけたんだ！<ruby>喜<rt>よろこ</rt></ruby>んでもらえるといいな。",
+        "我找到了特别适合她的生日礼物！希望她会喜欢。"
+      ],
+      [
+        "happy_regular_27",
+        "<ruby>今日<rt>きょう</rt></ruby>のデートはロマンティックだった！<ruby>夜景<rt>やけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>ながら<ruby>手<rt>て</rt></ruby>を<ruby>繋<rt>つな</rt></ruby>いで、とても<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>気持<rt>きも</rt></ruby>ちになったよ。",
+        "今天的约会好浪漫！一边看夜景一边牵着手，感觉特别幸福。"
+      ],
+      [
+        "happy_regular_25",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>にほほ<ruby>笑<rt>え</rt></ruby>みを<ruby>浮<rt>う</rt></ruby>かべてくれたとき、とっても<ruby>嬉<rt>うれ</rt></ruby>しかったんだ。<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>気持<rt>きも</rt></ruby>ちでいっぱいだ。",
+        "当她朝我露出微笑的时候，我真的好开心。心里满满都是幸福感。"
+      ],
+      [
+        "happy_regular_08",
+        "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>った<ruby>友人<rt>ゆうじん</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>会話<rt>かいわ</rt></ruby>も<ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>がって、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>楽<rt>たの</rt></ruby>しかった！",
+        "和久违的朋友一起度过的时光太棒了！聊得特别投机，真的好开心！"
+      ],
+      [
+        "happy_regular_17",
+        "<ruby>今日<rt>きょう</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>にたくさん<ruby>手伝<rt>てつだ</rt></ruby>ってもらって、とっても<ruby>感謝<rt>かんしゃ</rt></ruby>してるんだ。<ruby>本当<rt>ほんとう</rt></ruby>にありがたい！",
+        "今天朋友们帮了我好多忙，心里特别感激。真是太感谢了！"
+      ],
+      [
+        "happy_regular_35",
+        "<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>が<ruby>良<rt>よ</rt></ruby>くて、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>楽<rt>たの</rt></ruby>しく<ruby>過<rt>す</rt></ruby>ごせた！<ruby>本当<rt>ほんとう</rt></ruby>にいい<ruby>気持<rt>きも</rt></ruby>ちだよね！また<ruby>来週<rt>らいしゅう</rt></ruby>も<ruby>会<rt>あ</rt></ruby>おう！",
+        "今天天气很好，和朋友玩得很开心！心情真舒畅啊！下周再聚吧！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "ぴったり",
+        "reading": "ぴったり",
+        "meaning": "正合适、恰如其分",
+        "level": "N4"
+      },
+      {
+        "word": "夜景",
+        "reading": "やけい",
+        "meaning": "夜景",
+        "level": "N3"
+      },
+      {
+        "word": "ほほ笑み",
+        "reading": "ほほえみ",
+        "meaning": "微笑",
+        "level": "N3"
+      },
+      {
+        "word": "盛り上がる",
+        "reading": "もりあがる",
+        "meaning": "气氛热烈、聊得起劲",
+        "level": "N3"
+      },
+      {
+        "word": "感謝",
+        "reading": "かんしゃ",
+        "meaning": "感谢",
+        "level": "N4"
+      }
+    ]
+  },
+  {
+    "id": "n3_01_scene_relationship_rift",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "情感摩擦",
+      "分手挽留",
+      "声优原声"
+    ],
+    "titleJa": "すれ違い・別れと後悔の気持ち",
+    "titleTranslated": "N3 场景：恋爱分手与情感摩擦",
+    "summary": "从争吵不断、决定分居、临别伤感，到失恋不甘、分手后的留恋与后悔当初口不择言，体味真实情感语气。",
+    "items": [
+      [
+        "anger_regular_43",
+        "<ruby>何度<rt>なんど</rt></ruby>も<ruby>夫婦喧嘩<rt>ふうふげんか</rt></ruby>してどうするんだ？<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いができないなら、<ruby>別<rt>わか</rt></ruby>れた<ruby>方<rt>ほう</rt></ruby>がいいんじゃないか。",
+        "老是夫妻吵架有什么用？要是没法好好沟通，不如分开算了。"
+      ],
+      [
+        "sad_regular_37",
+        "<ruby>最近<rt>さいきん</rt></ruby><ruby>夫婦喧嘩<rt>ふうふげんか</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、とうとう<ruby>別居<rt>べっきょ</rt></ruby>することになった。<ruby>寂<rt>さび</rt></ruby>しくて<ruby>泣<rt>な</rt></ruby>きたくなる。",
+        "最近夫妻吵架越来越多，最后还是决定分居了。好寂寞，真想哭。"
+      ],
+      [
+        "sad_regular_20",
+        "<ruby>別<rt>わか</rt></ruby>れが<ruby>近<rt>ちか</rt></ruby>づいているのに、どうして<ruby>彼<rt>かれ</rt></ruby>は<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>悲<rt>かな</rt></ruby>しんでいないんだろう。<ruby>私<rt>わたし</rt></ruby>だけが<ruby>一人<rt>ひとり</rt></ruby>きりで<ruby>切<rt>せつ</rt></ruby>ない<ruby>思<rt>おも</rt></ruby>いをしている。",
+        "离别明明近在眼前，他为什么一点都不难过呢。只有我独自一人怀着酸楚的心情。"
+      ],
+      [
+        "sad_regular_19",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>にフラれたのは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悔<rt>くや</rt></ruby>しい。こんなに<ruby>愛<rt>あい</rt></ruby>しているのに、どうして<ruby>私<rt>わたし</rt></ruby>とは<ruby>一緒<rt>いっしょ</rt></ruby>にいたくないのか。",
+        "被她甩了真的好不甘心。我这么爱她，为什么她不愿和我在一起呢？"
+      ],
+      [
+        "sad_regular_63",
+        "<ruby>彼<rt>かれ</rt></ruby>と<ruby>別<rt>わか</rt></ruby>れたけど、<ruby>未練<rt>みれん</rt></ruby>がまだあって、ずっと<ruby>彼<rt>かれ</rt></ruby>のことを<ruby>考<rt>かんが</rt></ruby>えてしまって、もう<ruby>一度<rt>いちど</rt></ruby>やり<ruby>直<rt>なお</rt></ruby>したいと<ruby>思<rt>おも</rt></ruby>うけど、もう<ruby>無理<rt>むり</rt></ruby>だろうな。",
+        "虽然和他分手了，但我心里还有留恋，总忍不住想起他，很想重新来过，大概已经不可能了吧。"
+      ],
+      [
+        "sad_regular_60",
+        "あの<ruby>時<rt>とき</rt></ruby>あんなこと<ruby>言<rt>い</rt></ruby>わなければよかった。<ruby>今<rt>いま</rt></ruby>さら<ruby>後悔<rt>こうかい</rt></ruby>しても<ruby>仕方<rt>しかた</rt></ruby>ないけど、<ruby>悔<rt>くや</rt></ruby>しさで<ruby>胸<rt>むね</rt></ruby>がいっぱいだ。",
+        "那时候要是不说那种话就好了。虽然事到如今后悔也没用，但心里满是懊悔。"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "夫婦喧嘩",
+        "reading": "ふうふげんか",
+        "meaning": "夫妻吵架",
+        "level": "N3"
+      },
+      {
+        "word": "別居",
+        "reading": "べっきょ",
+        "meaning": "分居",
+        "level": "N2"
+      },
+      {
+        "word": "切ない",
+        "reading": "せつない",
+        "meaning": "苦闷、伤感",
+        "level": "N3"
+      },
+      {
+        "word": "未練",
+        "reading": "みれん",
+        "meaning": "留恋、恋恋不舍",
+        "level": "N2"
+      },
+      {
+        "word": "後悔",
+        "reading": "こうかい",
+        "meaning": "后悔",
+        "level": "N3"
+      }
+    ]
+  },
+  {
+    "id": "n3_02_scene_work_onboarding",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "新入职",
+      "职场高光",
+      "声优原声"
+    ],
+    "titleJa": "新しい職場となじんだ仲間・昇進の喜び",
+    "titleTranslated": "N3 场景：新入职与职场高光时刻",
+    "summary": "入职第一天虽紧张但很快融入友善团队，遇到诚实同事，到 PPT 演讲获赞、成功升职、项目收官收获成就感。",
+    "items": [
+      [
+        "happy_regular_77",
+        "<ruby>新<rt>あたら</rt></ruby>しい<ruby>職場<rt>しょくば</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めての<ruby>日<rt>ひ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>緊張<rt>きんちょう</rt></ruby>したけど、<ruby>周<rt>まわ</rt></ruby>りの<ruby>人<rt>ひと</rt></ruby>たちがとても<ruby>優<rt>やさ</rt></ruby>しくて、すぐになじめたんだ！",
+        "在新职场的第一天有点紧张，但周围的人都很友善，我很快就融入进去了！"
+      ],
+      [
+        "happy_regular_44",
+        "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にフレンドリーで、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>仕事<rt>しごと</rt></ruby>するのが<ruby>楽<rt>たの</rt></ruby>しいんだ！",
+        "那位新同事真的特别友好，一起工作很开心！"
+      ],
+      [
+        "happy_regular_62",
+        "<ruby>私<rt>わたし</rt></ruby>が<ruby>今日<rt>きょう</rt></ruby><ruby>会<rt>あ</rt></ruby>った<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は、とても<ruby>誠実<rt>せいじつ</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>でした。こんなに<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>人<rt>ひと</rt></ruby>と<ruby>出会<rt>であ</rt></ruby>えたことに<ruby>感謝<rt>かんしゃ</rt></ruby>します。",
+        "我今天见到的新同事是一位非常真诚的人。很感激能遇到这么优秀的人。"
+      ],
+      [
+        "happy_regular_46",
+        "<ruby>今日<rt>きょう</rt></ruby>のプレゼンテーションはとても<ruby>素晴<rt>すば</rt></ruby>らしかった！ナイスな<ruby>仕事<rt>しごと</rt></ruby>だったね。",
+        "今天的演示汇报非常精彩！干得漂亮。"
+      ],
+      [
+        "surprise_regular_04",
+        "<ruby>彼<rt>かれ</rt></ruby>のプレゼンテーションが<ruby>評価<rt>ひょうか</rt></ruby>されて、<ruby>昇進<rt>しょうしん</rt></ruby>したんですか？すごい！",
+        "他的演示汇报受到好评，因此升职了吗？太厉害了！"
+      ],
+      [
+        "happy_regular_42",
+        "<ruby>今日<rt>きょう</rt></ruby>はプロジェクトを<ruby>完成<rt>かんせい</rt></ruby>させたんだ！<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>大変<rt>たいへん</rt></ruby>だったけど、クライアントからのフィードバックを<ruby>聞<rt>き</rt></ruby>いて、この<ruby>仕事<rt>しごと</rt></ruby>にやりがいを<ruby>感<rt>かん</rt></ruby>じているよ！",
+        "今天终于把项目做完了！虽然过程很辛苦，但听到客户的反馈后，我觉得这份工作特别有成就感！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "なじむ",
+        "reading": "なじむ",
+        "meaning": "融入、适应",
+        "level": "N3"
+      },
+      {
+        "word": "同僚",
+        "reading": "どうりょう",
+        "meaning": "同事",
+        "level": "N3"
+      },
+      {
+        "word": "誠実",
+        "reading": "せいじつ",
+        "meaning": "诚实、真诚",
+        "level": "N2"
+      },
+      {
+        "word": "昇進",
+        "reading": "しょうしん",
+        "meaning": "升职、晋升",
+        "level": "N2"
+      },
+      {
+        "word": "やりがい",
+        "reading": "やりがい",
+        "meaning": "干劲、成就感",
+        "level": "N3"
+      }
+    ]
+  },
+  {
+    "id": "n3_03_scene_work_stress",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "职场加班",
+      "上下级沟通",
+      "声优原声"
+    ],
+    "titleJa": "遅刻・残業・上司とのすれ違いとミス",
+    "titleTranslated": "N3 场景：职场高压、加班与失误崩盘",
+    "summary": "从早上睡过头迟到、天天加班难陪家人、面对专横上司不敢发声、提案被驳回，到误删关键数据的职场高压写照。",
+    "items": [
+      [
+        "sad_regular_43",
+        "<ruby>今日<rt>きょう</rt></ruby>も<ruby>寝坊<rt>ねぼう</rt></ruby>してしまって、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>しちゃった。",
+        "今天又睡过头了，上班迟到了。"
+      ],
+      [
+        "sad_regular_06",
+        "<ruby>毎日<rt>まいにち</rt></ruby><ruby>残業<rt>ざんぎょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いて<ruby>疲<rt>つか</rt></ruby>れるばかりで、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>も<ruby>減<rt>へ</rt></ruby>ってしまって、<ruby>悲<rt>かな</rt></ruby>しい<ruby>気持<rt>きも</rt></ruby>ちでいっぱいです。",
+        "每天连续加班，只觉得筋疲力尽，陪家人的时间也变少了，心里满是难过。"
+      ],
+      [
+        "sad_regular_18",
+        "<ruby>上司<rt>じょうし</rt></ruby>には<ruby>逆<rt>さか</rt></ruby>らえなくて、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>さえいえない。",
+        "不敢违抗上司，连自己的意见都说不出口。"
+      ],
+      [
+        "disgust_regular_10",
+        "あの<ruby>専横<rt>せんおう</rt></ruby>な<ruby>上司<rt>じょうし</rt></ruby>には<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>辟易<rt>へきえき</rt></ruby>としてしまいます。<ruby>仕事<rt>しごと</rt></ruby>ができるとは<ruby>言<rt>い</rt></ruby>え、<ruby>人間性<rt>にんげんせい</rt></ruby>が<ruby>欠如<rt>けつじょ</rt></ruby>していると<ruby>思<rt>おも</rt></ruby>います。",
+        "对那位专横独断的上司我真是受够了。虽然业务能力强，但我觉得他缺乏基本的人情味。"
+      ],
+      [
+        "anger_regular_59",
+        "<ruby>私<rt>わたし</rt></ruby>たちの<ruby>提案<rt>ていあん</rt></ruby>が<ruby>却下<rt>きゃっか</rt></ruby>されたって<ruby>本当<rt>ほんとう</rt></ruby>ですか？もっと<ruby>真剣<rt>しんけん</rt></ruby>に<ruby>検討<rt>けんとう</rt></ruby>してくださいよ。",
+        "我们的提案被驳回了吗，真的假的？请再认真考虑一下吧！"
+      ],
+      [
+        "sad_regular_49",
+        "<ruby>今日<rt>きょう</rt></ruby>のプロジェクトでヘマをしてしまい、<ruby>大切<rt>たいせつ</rt></ruby>なデータを<ruby>消<rt>け</rt></ruby>してしまった。<ruby>修復<rt>しゅうふく</rt></ruby>する<ruby>方法<rt>ほうほう</rt></ruby>がないと<ruby>思<rt>おも</rt></ruby>うと、<ruby>悲<rt>かな</rt></ruby>しくてたまらない。",
+        "今天在项目里出了大纰漏，把重要数据删掉了。想到没法恢复，难过得不行。"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "寝坊",
+        "reading": "ねぼう",
+        "meaning": "睡过头",
+        "level": "N4"
+      },
+      {
+        "word": "残業",
+        "reading": "ざんぎょう",
+        "meaning": "加班",
+        "level": "N3"
+      },
+      {
+        "word": "逆らう",
+        "reading": "さからう",
+        "meaning": "违抗、顶撞",
+        "level": "N2"
+      },
+      {
+        "word": "却下",
+        "reading": "きゃっか",
+        "meaning": "驳回、否决",
+        "level": "N1"
+      },
+      {
+        "word": "修復",
+        "reading": "しゅうふく",
+        "meaning": "修复、恢复",
+        "level": "N2"
+      }
+    ]
+  },
+  {
+    "id": "n3_04_scene_business_growth",
+    "level": "N3",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "商务业绩",
+      "团队合作",
+      "声优原声"
+    ],
+    "titleJa": "新製品のヒットとチームの躍進",
+    "titleTranslated": "N3 场景：团队业绩与公司成长",
+    "summary": "新产品走红、月销售额环比大涨 20%、营收翻倍启动新项目、凭借出色领导力获客户致谢并迈向全球市场。",
+    "items": [
+      [
+        "happy_regular_04",
+        "<ruby>私<rt>わたし</rt></ruby>たちの<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>製品<rt>せいひん</rt></ruby>のおかげで<ruby>知名度<rt>ちめいど</rt></ruby>が<ruby>急上昇<rt>きゅうじょうしょう</rt></ruby>しているんだ！<ruby>顧客<rt>こきゃく</rt></ruby>からの<ruby>反応<rt>はんのう</rt></ruby>もすごく<ruby>良<rt>よ</rt></ruby>くて、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>嬉<rt>うれ</rt></ruby>しいよ！",
+        "托新产品的福，我们公司的知名度正在急速上升！客户反响也特别好，真开心！"
+      ],
+      [
+        "happy_regular_67",
+        "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げを<ruby>前月比<rt>ぜんげつひ</rt></ruby>で２０％<ruby>向上<rt>こうじょう</rt></ruby>させたんだ！",
+        "我们团队把本月的销售额环比提升了 20%！"
+      ],
+      [
+        "happy_regular_59",
+        "<ruby>私<rt>わたし</rt></ruby>たちのビジネスが<ruby>成長<rt>せいちょう</rt></ruby>して、<ruby>収益<rt>しゅうえき</rt></ruby>が<ruby>倍増<rt>ばいぞう</rt></ruby>したんだ！これで<ruby>新<rt>あたら</rt></ruby>しいプロジェクトを<ruby>始<rt>はじ</rt></ruby>めることができるよ！",
+        "我们的业务不断成长，营收翻了一倍！这下可以启动新项目了！"
+      ],
+      [
+        "happy_regular_80",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>のリーダーシップがあってこのプロジェクトが<ruby>成功<rt>せいこう</rt></ruby>したんだ！<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>素晴<rt>すば</rt></ruby>らしい！",
+        "多亏了她的领导力，这个项目才取得了成功！我们的团队真棒！"
+      ],
+      [
+        "happy_regular_40",
+        "お<ruby>客様<rt>きゃくさま</rt></ruby>からとても<ruby>感謝<rt>かんしゃ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>をもらったよ！<ruby>私<rt>わたし</rt></ruby>たちのサービスがお<ruby>客様<rt>きゃくさま</rt></ruby>にとって<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>っていると<ruby>知<rt>し</rt></ruby>って、とっても<ruby>嬉<rt>うれ</rt></ruby>しい！",
+        "收到了客户非常诚挚的感谢！得知我们的服务帮到了客户，真是太开心了！"
+      ],
+      [
+        "happy_regular_31",
+        "ついに<ruby>私<rt>わたし</rt></ruby>たちの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>世界進出<rt>せかいしんしゅつ</rt></ruby>することになったんだ！<ruby>私<rt>わたし</rt></ruby>たちは<ruby>世界中<rt>せかいじゅう</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>にサービスを<ruby>提供<rt>ていきょう</rt></ruby>できるんだ！",
+        "我们公司终于要进军海外市场了！我们可以为全世界的人提供服务啦！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "知名度",
+        "reading": "ちめいど",
+        "meaning": "知名度",
+        "level": "N2"
+      },
+      {
+        "word": "前月比",
+        "reading": "ぜんげつひ",
+        "meaning": "环比上月",
+        "level": "N2"
+      },
+      {
+        "word": "倍増",
+        "reading": "ばいぞう",
+        "meaning": "翻倍增长",
+        "level": "N2"
+      },
+      {
+        "word": "顧客",
+        "reading": "こきゃく",
+        "meaning": "客户、顾客",
+        "level": "N2"
+      },
+      {
+        "word": "世界進出",
+        "reading": "せかいしんしゅつ",
+        "meaning": "进军国际市场",
+        "level": "N2"
+      }
+    ]
+  },
+  {
+    "id": "n2_01_scene_health_recovery",
+    "level": "N2",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "健康体检",
+      "就医康复",
+      "声优原声"
+    ],
+    "titleJa": "健康不安・通院治療から快復まで",
+    "titleTranslated": "N2 场景：身体健康、就医与康复",
+    "summary": "从缺乏运动查出高血脂、担心细菌感染赶紧就医、术后住院熬过低谷，到药效显现疼痛缓解、家人彻底康复。",
+    "items": [
+      [
+        "sad_regular_50",
+        "<ruby>最近<rt>さいきん</rt></ruby><ruby>運動不足<rt>うんどうぶそく</rt></ruby>と<ruby>食生活<rt>しょくせいかつ</rt></ruby>の<ruby>乱<rt>みだ</rt></ruby>れで、<ruby>医者<rt>いしゃ</rt></ruby>から<ruby>高脂血症<rt>こうしけっしょう</rt></ruby>と<ruby>診断<rt>しんだん</rt></ruby>された。<ruby>自分<rt>じぶん</rt></ruby>がこんなに<ruby>健康<rt>けんこう</rt></ruby>を<ruby>害<rt>がい</rt></ruby>しているのを<ruby>思<rt>おも</rt></ruby>うと、<ruby>悲<rt>かな</rt></ruby>しくなってしまう。",
+        "最近因为缺乏运动、饮食不规律，被医生诊断出高脂血症。想到自己把身体糟蹋成这样，心里真难过。"
+      ],
+      [
+        "fear_regular_10",
+        "ばい<ruby>菌<rt>きん</rt></ruby>に<ruby>感染<rt>かんせん</rt></ruby>してしまったら<ruby>大変<rt>たいへん</rt></ruby>なことになる！<ruby>早<rt>はや</rt></ruby>く<ruby>医者<rt>いしゃ</rt></ruby>に<ruby>診<rt>み</rt></ruby>てもらわなきゃ。",
+        "要是被细菌感染就麻烦了！得赶紧让医生看看。"
+      ],
+      [
+        "fear_regular_23",
+        "<ruby>傷口<rt>きずぐち</rt></ruby>から<ruby>細菌<rt>さいきん</rt></ruby>が<ruby>入<rt>はい</rt></ruby>って<ruby>敗血症<rt>はいけつしょう</rt></ruby>になったら、もう<ruby>手遅<rt>ておく</rt></ruby>れになってしまうかもしれない。<ruby>早<rt>はや</rt></ruby>く<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>かなければ。",
+        "万一细菌从伤口进入引发败血症，可能就来不及了。必须赶紧去医院。"
+      ],
+      [
+        "sad_regular_54",
+        "<ruby>手術後<rt>しゅじゅつご</rt></ruby>に<ruby>合併症<rt>がっぺいしょう</rt></ruby>が<ruby>起<rt>お</rt></ruby>きてしまって、また<ruby>入院<rt>にゅういん</rt></ruby>しなければならなくなった。こんなに<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごすのは<ruby>辛<rt>つら</rt></ruby>い。",
+        "手术后出现了并发症，不得不再次住院。要在医院里度过这么长时间，真的太煎熬了。"
+      ],
+      [
+        "happy_regular_85",
+        "この<ruby>薬<rt>くすり</rt></ruby>が<ruby>奏効<rt>そうこう</rt></ruby>して<ruby>痛<rt>いた</rt></ruby>みが<ruby>和<rt>やわ</rt></ruby>らいだ！もう<ruby>少<rt>すこ</rt></ruby>しで<ruby>快復<rt>かいふく</rt></ruby>できそうだ！",
+        "这药见效了，疼痛缓和了下来！看样子再过不久就能康复了！"
+      ],
+      [
+        "happy_regular_20",
+        "<ruby>私<rt>わたし</rt></ruby>の<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>後<rt>あと</rt></ruby>、ついに<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>治癒<rt>ちゆ</rt></ruby>したんだ！<ruby>元気<rt>げんき</rt></ruby>いっぱいになって<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>良<rt>よ</rt></ruby>かった！",
+        "我奶奶做完手术后终于完全康复啦！看到她重新变得精神满满，真是太好了！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "食生活",
+        "reading": "しょくせいかつ",
+        "meaning": "饮食生活",
+        "level": "N3"
+      },
+      {
+        "word": "感染",
+        "reading": "かんせん",
+        "meaning": "感染",
+        "level": "N2"
+      },
+      {
+        "word": "合併症",
+        "reading": "がっぺいしょう",
+        "meaning": "并发症",
+        "level": "N1"
+      },
+      {
+        "word": "和らぐ",
+        "reading": "やわらぐ",
+        "meaning": "缓和、减轻",
+        "level": "N2"
+      },
+      {
+        "word": "治癒",
+        "reading": "ちゆ",
+        "meaning": "痊愈、治愈",
+        "level": "N1"
+      }
+    ]
+  },
+  {
+    "id": "n2_02_scene_disaster_safety",
+    "level": "N2",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "地震避难",
+      "日本防灾",
+      "声优原声"
+    ],
+    "titleJa": "地震・豪雨・火災の緊急避難フレーズ",
+    "titleTranslated": "N2 场景：日本防灾避险与极端天气",
+    "summary": "旅日与在日生活必备防灾应急句：地震疏散、震后危楼警示、暴雨洪水避难、龙卷风、暴风雨与火灾逃生。",
+    "items": [
+      [
+        "fear_regular_03",
+        "<ruby>地震<rt>じしん</rt></ruby>だ！<ruby>早<rt>はや</rt></ruby>く<ruby>逃<rt>に</rt></ruby>げろ！",
+        "地震了！快跑！"
+      ],
+      [
+        "fear_regular_34",
+        "あの<ruby>建物<rt>たてもの</rt></ruby>は<ruby>地震<rt>じしん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>から<ruby>不安定<rt>ふあんてい</rt></ruby>のままになっていた、<ruby>今<rt>いま</rt></ruby>いるのはとても<ruby>危険<rt>きけん</rt></ruby>だ。",
+        "那栋建筑自地震之后一直处于不稳固的状态，现在待在里面非常危险。"
+      ],
+      [
+        "fear_regular_25",
+        "この<ruby>雨<rt>あめ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>けば、もしかしたら<ruby>大洪水<rt>だいこうずい</rt></ruby>になるかもしれない。すぐに<ruby>避難<rt>ひなん</rt></ruby>しなければ。",
+        "如果这场雨一直下下去，说不定会引发大洪水。必须立刻去避难。"
+      ],
+      [
+        "fear_regular_21",
+        "あの<ruby>恐<rt>おそ</rt></ruby>るべき<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>竜巻<rt>たつまき</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>たちの<ruby>方<rt>ほう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>来<rt>き</rt></ruby>ています！<ruby>早<rt>はや</rt></ruby>く<ruby>避難<rt>ひなん</rt></ruby>しましょう！",
+        "那股可怕的巨大龙卷风正朝我们这边袭来！大家快点避难！"
+      ],
+      [
+        "fear_regular_76",
+        "<ruby>今日<rt>きょう</rt></ruby>の<ruby>嵐<rt>あらし</rt></ruby>はとても<ruby>恐<rt>おそ</rt></ruby>ろしいですね。<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>って<ruby>避難<rt>ひなん</rt></ruby>しなくては！",
+        "今天的暴风雨真吓人啊。必须赶紧回家躲避！"
+      ],
+      [
+        "fear_free_06",
+        "<ruby>火事<rt>かじ</rt></ruby>だ！すぐに<ruby>避難<rt>ひなん</rt></ruby>しましょう！",
+        "着火了！请立刻疏散避难！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "避難",
+        "reading": "ひなん",
+        "meaning": "避难、疏散",
+        "level": "N3"
+      },
+      {
+        "word": "不安定",
+        "reading": "ふあんてい",
+        "meaning": "不稳定",
+        "level": "N3"
+      },
+      {
+        "word": "大洪水",
+        "reading": "だいこうずい",
+        "meaning": "大洪水",
+        "level": "N2"
+      },
+      {
+        "word": "竜巻",
+        "reading": "たつまき",
+        "meaning": "龙卷风",
+        "level": "N2"
+      },
+      {
+        "word": "嵐",
+        "reading": "あらし",
+        "meaning": "暴风雨",
+        "level": "N3"
+      }
+    ]
+  },
+  {
+    "id": "n2_03_scene_entertainment_tech",
+    "level": "N2",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "影视动漫",
+      "游戏科技",
+      "声优原声"
+    ],
+    "titleJa": "新作映画・アニメ・ゲームと最新アプリ",
+    "titleTranslated": "N2 场景：影视、游戏与科技新品聊不停",
+    "summary": "聊新片豪华阵容与名家配乐、惊叹动画声优阵容、讨论游戏攻略，以及夸赞 App 极速更新与一键生成图表。",
+    "items": [
+      [
+        "happy_free_04",
+        "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>豪華<rt>ごうか</rt></ruby>キャストが<ruby>出演<rt>しゅつえん</rt></ruby>していて、もうすぐ<ruby>公開<rt>こうかい</rt></ruby>されるんだ。<ruby>私<rt>わたし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>から<ruby>楽<rt>たの</rt></ruby>しみにしているよ！",
+        "这部电影演员阵容超豪华，马上就要上映了。我现在就已经满怀期待了！"
+      ],
+      [
+        "surprise_regular_60",
+        "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>映画<rt>えいが</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>作曲家<rt>さっきょくか</rt></ruby>が<ruby>作<rt>つく</rt></ruby>ったんですか？<ruby>素晴<rt>すば</rt></ruby>らしい！",
+        "那部新电影的配乐是著名作曲家创作的吗？太棒了！"
+      ],
+      [
+        "surprise_regular_70",
+        "そのアニメの<ruby>主人公<rt>しゅじんこう</rt></ruby>の<ruby>声優<rt>せいゆう</rt></ruby>さんはこの<ruby>人<rt>ひと</rt></ruby>なんですか？！<ruby>知<rt>し</rt></ruby>らなかった！",
+        "那部动漫主角的声优原来是这位啊？！我完全不知道！"
+      ],
+      [
+        "surprise_regular_51",
+        "あのゲームの<ruby>攻略法<rt>こうりゃくほう</rt></ruby>を<ruby>知<rt>し</rt></ruby>っているんですか？すごい！",
+        "你知道那个游戏的攻略方法吗？太厉害了！"
+      ],
+      [
+        "surprise_regular_20",
+        "このアプリの<ruby>更新<rt>こうしん</rt></ruby><ruby>速度<rt>そくど</rt></ruby>が<ruby>早<rt>はや</rt></ruby>い！たった<ruby>数日<rt>すうじつ</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>機能<rt>きのう</rt></ruby>が<ruby>追加<rt>ついか</rt></ruby>されるとは。",
+        "这款应用的更新速度真快！短短几天就加上了新功能。"
+      ],
+      [
+        "surprise_regular_39",
+        "このアプリはボタン<ruby>一<rt>ひと</rt></ruby>つで<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>美<rt>うつく</rt></ruby>しいグラフを<ruby>生成<rt>せいせい</rt></ruby>できるんですか？すごい<ruby>技術<rt>ぎじゅつ</rt></ruby>ですね！",
+        "这款应用按一下按钮就能自动生成漂亮的图表吗？技术真厉害！"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "豪華",
+        "reading": "ごうか",
+        "meaning": "豪华的",
+        "level": "N2"
+      },
+      {
+        "word": "作曲家",
+        "reading": "さっきょくか",
+        "meaning": "作曲家",
+        "level": "N3"
+      },
+      {
+        "word": "声優",
+        "reading": "せいゆう",
+        "meaning": "配音演员、声优",
+        "level": "N3"
+      },
+      {
+        "word": "攻略法",
+        "reading": "こうりゃくほう",
+        "meaning": "攻略方法",
+        "level": "N2"
+      },
+      {
+        "word": "生成",
+        "reading": "せいせい",
+        "meaning": "生成",
+        "level": "N2"
+      }
+    ]
+  },
+  {
+    "id": "n2_04_scene_neighbors_manners",
+    "level": "N2",
+    "track": "conversational",
+    "voiceType": "native_human",
+    "speakerInfo": "专业日本声优 · JVNV",
+    "category": "生活场景口语",
+    "tags": [
+      "邻里噪音",
+      "公共礼仪",
+      "声优原声"
+    ],
+    "titleJa": "騒音トラブル・人ごみと公共マナー",
+    "titleTranslated": "N2 场景：邻里生活与公共礼仪吐槽",
+    "summary": "邻居深夜开吵闹派对影响睡眠、音乐太吵难集中、拥挤人群寸步难行，以及维护公共礼仪与个人隐私边界。",
+    "items": [
+      [
+        "disgust_free_07",
+        "<ruby>隣人<rt>りんじん</rt></ruby>たちは<ruby>毎晩<rt>まいばん</rt></ruby><ruby>騒騒<rt>そうぞう</rt></ruby>しいパーティーを<ruby>開<rt>ひら</rt></ruby>いて、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>睡眠<rt>すいみん</rt></ruby>を<ruby>妨<rt>さまた</rt></ruby>げている。<ruby>本当<rt>ほんとう</rt></ruby>にうんざりだ。",
+        "邻居们每晚都开吵闹的派对，吵得我们根本睡不着。真是烦透了。"
+      ],
+      [
+        "disgust_regular_57",
+        "この<ruby>音楽<rt>おんがく</rt></ruby>、<ruby>騒<rt>さわ</rt></ruby>がしすぎて<ruby>集中<rt>しゅうちゅう</rt></ruby>できないよ。",
+        "这音乐太吵了，根本没法集中精力啊。"
+      ],
+      [
+        "disgust_regular_26",
+        "あんなにたくさんの<ruby>人<rt>ひと</rt></ruby>がいる<ruby>人<rt>ひと</rt></ruby>ごみに<ruby>入<rt>はい</rt></ruby>るなんて<ruby>嫌<rt>いや</rt></ruby>です。<ruby>息苦<rt>いきぐる</rt></ruby>しくて<ruby>動<rt>うご</rt></ruby>けないし、<ruby>汗<rt>あせ</rt></ruby>でベタベタして<ruby>不快感<rt>ふかいかん</rt></ruby>しかありません。",
+        "我可不想挤进那么多人的大队伍里。既憋闷得动弹不得，又浑身黏糊糊的，只觉得难受。"
+      ],
+      [
+        "disgust_regular_58",
+        "<ruby>何<rt>なん</rt></ruby>でこんなに<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いんだよ！もう<ruby>一歩<rt>いっぽ</rt></ruby>も<ruby>動<rt>うご</rt></ruby>けないじゃないか！",
+        "为什么人这么多啊！简直寸步难行了！"
+      ],
+      [
+        "anger_regular_46",
+        "<ruby>最低<rt>さいてい</rt></ruby>な<ruby>態度<rt>たいど</rt></ruby>だよ。もう<ruby>少<rt>すこ</rt></ruby>しマナーを<ruby>守<rt>まも</rt></ruby>れよ。",
+        "这态度太差劲了。稍微讲点礼貌规矩吧。"
+      ],
+      [
+        "anger_regular_40",
+        "<ruby>私<rt>わたし</rt></ruby>のプライバシーを<ruby>侵害<rt>しんがい</rt></ruby>するなんて、どういうつもりだ？",
+        "侵犯我的隐私，你到底是什么意思？"
+      ]
+    ],
+    "vocab": [
+      {
+        "word": "隣人",
+        "reading": "りんじん",
+        "meaning": "邻居",
+        "level": "N2"
+      },
+      {
+        "word": "妨げる",
+        "reading": "さまたげる",
+        "meaning": "妨碍、阻碍",
+        "level": "N2"
+      },
+      {
+        "word": "息苦しい",
+        "reading": "いきぐるしい",
+        "meaning": "憋闷、透不过气",
+        "level": "N2"
+      },
+      {
+        "word": "マナー",
+        "reading": "まなー",
+        "meaning": "礼仪、规矩",
+        "level": "N3"
+      },
+      {
+        "word": "侵害",
+        "reading": "しんがい",
+        "meaning": "侵害、侵犯",
+        "level": "N1"
+      }
+    ]
+  }
+]

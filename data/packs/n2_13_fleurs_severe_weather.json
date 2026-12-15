@@ -1,0 +1,87 @@
+{
+  "id": "n2_13_fleurs_severe_weather",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯自然科普",
+  "tags": [
+    "极端天气",
+    "气象防灾",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "悪天候の定義と激しい気象現象への備え",
+  "titleTranslated": "N2 科普：极端天气与防灾气象常识",
+  "summary": "4 句同源气象科普：准确定义极端恶劣天气，列举暴风雪、冰雹、龙卷风与山火成因，并提醒出行关注气象风险。",
+  "audioPath": "audio/n2_13_fleurs_severe_weather.m4a",
+  "audioBytes": 376593,
+  "durationMs": 53770,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 13160,
+      "ja": "悪天候とは、物理的被害、深刻な社会的混乱、人命に関わる被害につながりうる危険な気象現象の総称です。",
+      "rubyHtml": "<ruby>悪天候<rt>あくてんこう</rt></ruby>とは、<ruby>物理的<rt>ぶつりてき</rt></ruby><ruby>被害<rt>ひがい</rt></ruby>、<ruby>深刻<rt>しんこく</rt></ruby>な<ruby>社会的<rt>しゃかいてき</rt></ruby><ruby>混乱<rt>こんらん</rt></ruby>、<ruby>人命<rt>じんめい</rt></ruby>に<ruby>関<rt>かか</rt></ruby>わる<ruby>被害<rt>ひがい</rt></ruby>につながりうる<ruby>危険<rt>きけん</rt></ruby>な<ruby>気象現象<rt>きしょうげんしょう</rt></ruby>の<ruby>総称<rt>そうしょう</rt></ruby>です。",
+      "translation": "极端恶劣天气是指可能造成财产损毁、严重社会秩序混乱乃至危及生命安全的危险气象现象总称。"
+    },
+    {
+      "index": 1,
+      "startMs": 13610,
+      "endMs": 24210,
+      "ja": "地域的・季節的な厳しい気象現象としては、吹雪、吹雪、暴氷、砂嵐などがあります。",
+      "rubyHtml": "<ruby>地域的<rt>ちいきてき</rt></ruby>・<ruby>季節的<rt>きせつてき</rt></ruby>な<ruby>厳<rt>きび</rt></ruby>しい<ruby>気象現象<rt>きしょうげんしょう</rt></ruby>としては、<ruby>吹雪<rt>ふぶき</rt></ruby>、<ruby>吹雪<rt>ふぶき</rt></ruby>、<ruby>暴氷<rt>ぼうひょう</rt></ruby>、<ruby>砂嵐<rt>すなあらし</rt></ruby>などがあります。",
+      "translation": "区域性、季节性的恶劣气象现象包括暴风雪、冰暴和沙尘暴等。"
+    },
+    {
+      "index": 2,
+      "startMs": 24660,
+      "endMs": 39050,
+      "ja": "強風、ひょう、過度の降水量、および山火事は、雷雨、竜巻、水噴き、およびサイクロンなどの厳しい気象形態やその影響によるものです。",
+      "rubyHtml": "<ruby>強風<rt>きょうふう</rt></ruby>、ひょう、<ruby>過度<rt>かど</rt></ruby>の<ruby>降水量<rt>こうすいりょう</rt></ruby>、および<ruby>山火事<rt>やまかじ</rt></ruby>は、<ruby>雷雨<rt>らいう</rt></ruby>、<ruby>竜巻<rt>たつまき</rt></ruby>、<ruby>水噴<rt>みずふ</rt></ruby>き、およびサイクロンなどの<ruby>厳<rt>きび</rt></ruby>しい<ruby>気象形態<rt>きしょうけいたい</rt></ruby>やその<ruby>影響<rt>えいきょう</rt></ruby>によるものです。",
+      "translation": "大风、冰雹、强降水及山火，均由雷暴、龙卷风、水龙卷和气旋等剧烈天气系统及其连锁影响所引发。"
+    },
+    {
+      "index": 3,
+      "startMs": 39500,
+      "endMs": 53770,
+      "ja": "旅行計画に影響を及ぼすことがあるので、旅行者の方々には、旅先の地域に影響を及ぼしうる悪天候のリスクを認識することを強くお勧めします。",
+      "rubyHtml": "<ruby>旅行計画<rt>りょこうけいかく</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>及<rt>およ</rt></ruby>ぼすことがあるので、<ruby>旅行者<rt>りょこうしゃ</rt></ruby>の<ruby>方々<rt>かたがた</rt></ruby>には、<ruby>旅先<rt>たびさき</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>及<rt>およ</rt></ruby>ぼしうる<ruby>悪天候<rt>あくてんこう</rt></ruby>のリスクを<ruby>認識<rt>にんしき</rt></ruby>することを<ruby>強<rt>つよ</rt></ruby>くお<ruby>勧<rt>すす</rt></ruby>めします。",
+      "translation": "由于恶劣天气可能打乱行程，强烈建议出行游客提前了解目的地可能面临的极端天气风险。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "悪天候",
+      "reading": "あくてんこう",
+      "meaning": "恶劣天气",
+      "level": "N2"
+    },
+    {
+      "word": "総称",
+      "reading": "そうしょう",
+      "meaning": "总称",
+      "level": "N1"
+    },
+    {
+      "word": "降水量",
+      "reading": "こうすいりょう",
+      "meaning": "降水量",
+      "level": "N2"
+    },
+    {
+      "word": "及ぼす",
+      "reading": "およぼす",
+      "meaning": "施加、带来（影响）",
+      "level": "N2"
+    }
+  ]
+}

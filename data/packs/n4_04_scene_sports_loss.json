@@ -1,0 +1,109 @@
+{
+  "id": "n4_04_scene_sports_loss",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F1/M2/M1/F2",
+  "category": "生活场景口语",
+  "tags": [
+    "比赛遗憾",
+    "社团青春",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "悔しい敗戦と部活動の思い出",
+  "titleTranslated": "N4 场景：比赛失利与社团青春（低谷篇）",
+  "summary": "马拉松中途放弃、被逆转失利、惨败不甘、自责拖后腿到决心加练，以及面对社团废部的青春不舍。",
+  "audioPath": "audio/n4_04_scene_sports_loss.m4a",
+  "audioBytes": 417800,
+  "durationMs": 58098,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7258,
+      "ja": "昨日のマラソン大会で体力不足でゴールできなかった。みんなに失望された気がする。",
+      "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で<ruby>体力不足<rt>たいりょくぶそく</rt></ruby>でゴールできなかった。みんなに<ruby>失望<rt>しつぼう</rt></ruby>された<ruby>気<rt>き</rt></ruby>がする。",
+      "translation": "昨天的马拉松比赛因为体力不支没能跑到终点。感觉让大家失望了。"
+    },
+    {
+      "index": 1,
+      "startMs": 7708,
+      "endMs": 16565,
+      "ja": "今日の試合は逆転負けで、本当に悔しい。頑張ったのに、最後まで勝てなかったのはつらい。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は<ruby>逆転<rt>ぎゃくてん</rt></ruby><ruby>負<rt>ま</rt></ruby>けで、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悔<rt>くや</rt></ruby>しい。<ruby>頑張<rt>がんば</rt></ruby>ったのに、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>勝<rt>か</rt></ruby>てなかったのはつらい。",
+      "translation": "今天的比赛被逆转输掉了，真的好不甘心。明明那么努力，却没能赢到最后，太难受了。"
+    },
+    {
+      "index": 2,
+      "startMs": 17015,
+      "endMs": 25524,
+      "ja": "今日の試合は本当に惨敗だった。全然勝てる気がしなかったけど、やっぱり負けるとこんなに悔しいんだな。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>惨敗<rt>ざんぱい</rt></ruby>だった。<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>勝<rt>か</rt></ruby>てる<ruby>気<rt>き</rt></ruby>がしなかったけど、やっぱり<ruby>負<rt>ま</rt></ruby>けるとこんなに<ruby>悔<rt>くや</rt></ruby>しいんだな。",
+      "translation": "今天的比赛真是惨败。虽然本来就觉得赢不了，但真输了还是好不甘心啊。"
+    },
+    {
+      "index": 3,
+      "startMs": 25974,
+      "endMs": 36432,
+      "ja": "私たちのチームは今日大敗した。私は自分が足を引っ張ってしまったことをとても悔しく思う。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>今日<rt>きょう</rt></ruby><ruby>大敗<rt>たいはい</rt></ruby>した。<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>が<ruby>足<rt>あし</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>っ<ruby>張<rt>ぱ</rt></ruby>ってしまったことをとても<ruby>悔<rt>くや</rt></ruby>しく<ruby>思<rt>おも</rt></ruby>う。",
+      "translation": "我们队今天惨败了。我对自己拖了大家的后腿感到非常懊悔。"
+    },
+    {
+      "index": 4,
+      "startMs": 36882,
+      "endMs": 43592,
+      "ja": "今回の試合で負けたので落胆している。もっと練習しないといけないと感じています。",
+      "rubyHtml": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>で<ruby>負<rt>ま</rt></ruby>けたので<ruby>落胆<rt>らくたん</rt></ruby>している。もっと<ruby>練習<rt>れんしゅう</rt></ruby>しないといけないと<ruby>感<rt>かん</rt></ruby>じています。",
+      "translation": "这次比赛输了，心里很失落。觉得必须再多加练习才行。"
+    },
+    {
+      "index": 5,
+      "startMs": 44042,
+      "endMs": 58098,
+      "ja": "この部活動が廃部になると聞いた時、胸が締め付けられる思いがした。もう二度とこの場所で、友達と一緒に汗をかいたり、笑ったりすることができないんだ。",
+      "rubyHtml": "この<ruby>部活動<rt>ぶかつどう</rt></ruby>が<ruby>廃部<rt>はいぶ</rt></ruby>になると<ruby>聞<rt>き</rt></ruby>いた<ruby>時<rt>とき</rt></ruby>、<ruby>胸<rt>むね</rt></ruby>が<ruby>締<rt>し</rt></ruby>め<ruby>付<rt>つ</rt></ruby>けられる<ruby>思<rt>おも</rt></ruby>いがした。もう<ruby>二度<rt>にど</rt></ruby>とこの<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>汗<rt>あせ</rt></ruby>をかいたり、<ruby>笑<rt>わら</rt></ruby>ったりすることができないんだ。",
+      "translation": "听说这个社团要解散时，心里像被揪紧一样难受。再也不能在这里和朋友们一起挥洒汗水、开怀大笑了。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "体力不足",
+      "reading": "たいりょくぶそく",
+      "meaning": "体力不足",
+      "level": "N3"
+    },
+    {
+      "word": "悔しい",
+      "reading": "くやしい",
+      "meaning": "不甘心、懊悔",
+      "level": "N3"
+    },
+    {
+      "word": "足を引っ張る",
+      "reading": "あしをひっぱる",
+      "meaning": "拖后腿",
+      "level": "N2"
+    },
+    {
+      "word": "落胆",
+      "reading": "らくたん",
+      "meaning": "沮丧、失望",
+      "level": "N2"
+    },
+    {
+      "word": "部活動",
+      "reading": "ぶかつどう",
+      "meaning": "社团活动",
+      "level": "N4"
+    }
+  ]
+}

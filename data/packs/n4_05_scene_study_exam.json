@@ -1,0 +1,109 @@
+{
+  "id": "n4_05_scene_study_exam",
+  "sourceType": "librivoxStory",
+  "level": "N4",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/M2/F1",
+  "category": "生活场景口语",
+  "tags": [
+    "校园学习",
+    "备考合格",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "受験勉強と合格通知の瞬間",
+  "titleTranslated": "N4 场景：校园备考、考证与升学",
+  "summary": "埋头学习一整天的充实感、测验进步、英语资格合格、收到大学录取通知书的狂喜，以及考砸后的焦虑心声。",
+  "audioPath": "audio/n4_05_scene_study_exam.m4a",
+  "audioBytes": 309560,
+  "durationMs": 42571,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 5564,
+      "ja": "今日は一日中勉強して、とても充実感がある！自分を褒めてあげたい。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、とても<ruby>充実感<rt>じゅうじつかん</rt></ruby>がある！<ruby>自分<rt>じぶん</rt></ruby>を<ruby>褒<rt>ほ</rt></ruby>めてあげたい。",
+      "translation": "今天学了一整天，特别有充实感！真想夸夸自己。"
+    },
+    {
+      "index": 1,
+      "startMs": 6014,
+      "endMs": 10175,
+      "ja": "私は今日のテストで学力がアップしていることがわかったよ。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>のテストで<ruby>学力<rt>がくりょく</rt></ruby>がアップしていることがわかったよ。",
+      "translation": "我从今天的测验中发现自己的学业水平提升了。"
+    },
+    {
+      "index": 2,
+      "startMs": 10625,
+      "endMs": 17708,
+      "ja": "私はついに英語の資格試験に合格して、認定されたよ！これで英語がもっと話せるようになるぞ。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>はついに<ruby>英語<rt>えいご</rt></ruby>の<ruby>資格試験<rt>しかくしけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>して、<ruby>認定<rt>にんてい</rt></ruby>されたよ！これで<ruby>英語<rt>えいご</rt></ruby>がもっと<ruby>話<rt>はな</rt></ruby>せるようになるぞ。",
+      "translation": "我终于通过了英语资格考试并拿到了认证！这下英语能说得更流利了。"
+    },
+    {
+      "index": 3,
+      "startMs": 18158,
+      "endMs": 25165,
+      "ja": "今、私は大学の合格通知をもらったんだ！歓喜のあまり飛び跳ねたくなるぐらいうれしい！",
+      "rubyHtml": "<ruby>今<rt>いま</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>の<ruby>合格通知<rt>ごうかくつうち</rt></ruby>をもらったんだ！<ruby>歓喜<rt>かんき</rt></ruby>のあまり<ruby>飛<rt>と</rt></ruby>び<ruby>跳<rt>は</rt></ruby>ねたくなるぐらいうれしい！",
+      "translation": "我刚刚收到了大学录取通知书！高兴得简直想跳起来！"
+    },
+    {
+      "index": 4,
+      "startMs": 25615,
+      "endMs": 34430,
+      "ja": "彼女は一生懸命勉強して、ついに大学に合格したんだ！彼女の頑張りが報われて、とても嬉しいよ！",
+      "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、ついに<ruby>大学<rt>だいがく</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>したんだ！<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>頑張<rt>がんば</rt></ruby>りが<ruby>報<rt>むく</rt></ruby>われて、とても<ruby>嬉<rt>うれ</rt></ruby>しいよ！",
+      "translation": "她拼命学习，终于考上了大学！她的努力得到了回报，真替她高兴！"
+    },
+    {
+      "index": 5,
+      "startMs": 34880,
+      "endMs": 42571,
+      "ja": "今回の試験の点数は絶望的に低くて、もう何もできないと思ってしまう。",
+      "rubyHtml": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>の<ruby>点数<rt>てんすう</rt></ruby>は<ruby>絶望的<rt>ぜつぼうてき</rt></ruby>に<ruby>低<rt>ひく</rt></ruby>くて、もう<ruby>何<rt>なに</rt></ruby>もできないと<ruby>思<rt>おも</rt></ruby>ってしまう。",
+      "translation": "这次考试的分数低得令人绝望，总觉得自己什么都做不到了。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "充実感",
+      "reading": "じゅうじつかん",
+      "meaning": "充实感",
+      "level": "N3"
+    },
+    {
+      "word": "学力",
+      "reading": "がくりょく",
+      "meaning": "学业水平",
+      "level": "N3"
+    },
+    {
+      "word": "資格試験",
+      "reading": "しかくしけん",
+      "meaning": "资格考试",
+      "level": "N3"
+    },
+    {
+      "word": "合格通知",
+      "reading": "ごうかくつうち",
+      "meaning": "录取通知书",
+      "level": "N3"
+    },
+    {
+      "word": "報われる",
+      "reading": "むくわれる",
+      "meaning": "得到回报",
+      "level": "N2"
+    }
+  ]
+}

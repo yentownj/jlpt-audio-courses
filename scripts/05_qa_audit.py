@@ -39,8 +39,8 @@ def main():
         index = json.load(f)
 
     courses = index.get("courses", [])
-    if len(courses) != 100:
-        errors.append(f"Expected 100 courses, found {len(courses)}")
+    if len(courses) != 62:
+        errors.append(f"Expected 62 courses, found {len(courses)}")
 
     level_counts = {}
     track_counts = {}
@@ -137,7 +137,7 @@ def main():
         if fname.endswith(".m4a") and fname[:-4] not in seen_ids:
             errors.append(f"Orphan audio file: {fname}")
 
-    expected_levels = {"N5": 10, "N4": 18, "N3": 20, "N2": 28, "N1": 24}
+    expected_levels = {"N5": 6, "N4": 8, "N3": 18, "N2": 20, "N1": 10}
     if level_counts != expected_levels:
         errors.append(f"Level counts {level_counts} != expected {expected_levels}")
 

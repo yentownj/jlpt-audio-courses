@@ -1,0 +1,109 @@
+{
+  "id": "n3_02_scene_work_onboarding",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/F1/M1",
+  "category": "生活场景口语",
+  "tags": [
+    "新入职",
+    "职场高光",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "新しい職場となじんだ仲間・昇進の喜び",
+  "titleTranslated": "N3 场景：新入职与职场高光时刻",
+  "summary": "入职第一天虽紧张但很快融入友善团队，遇到诚实同事，到 PPT 演讲获赞、成功升职、项目收官收获成就感。",
+  "audioPath": "audio/n3_02_scene_work_onboarding.m4a",
+  "audioBytes": 303673,
+  "durationMs": 41760,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 7353,
+      "ja": "新しい職場で初めての日は少し緊張したけど、周りの人たちがとても優しくて、すぐになじめたんだ！",
+      "rubyHtml": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>職場<rt>しょくば</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めての<ruby>日<rt>ひ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>緊張<rt>きんちょう</rt></ruby>したけど、<ruby>周<rt>まわ</rt></ruby>りの<ruby>人<rt>ひと</rt></ruby>たちがとても<ruby>優<rt>やさ</rt></ruby>しくて、すぐになじめたんだ！",
+      "translation": "在新职场的第一天有点紧张，但周围的人都很友善，我很快就融入进去了！"
+    },
+    {
+      "index": 1,
+      "startMs": 7803,
+      "endMs": 12899,
+      "ja": "あの新しい同僚は本当にフレンドリーで、一緒に仕事するのが楽しいんだ！",
+      "rubyHtml": "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にフレンドリーで、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>仕事<rt>しごと</rt></ruby>するのが<ruby>楽<rt>たの</rt></ruby>しいんだ！",
+      "translation": "那位新同事真的特别友好，一起工作很开心！"
+    },
+    {
+      "index": 2,
+      "startMs": 13349,
+      "endMs": 21194,
+      "ja": "私が今日会った新しい同僚は、とても誠実な人でした。こんなに素晴らしい人と出会えたことに感謝します。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>が<ruby>今日<rt>きょう</rt></ruby><ruby>会<rt>あ</rt></ruby>った<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は、とても<ruby>誠実<rt>せいじつ</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>でした。こんなに<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>人<rt>ひと</rt></ruby>と<ruby>出会<rt>であ</rt></ruby>えたことに<ruby>感謝<rt>かんしゃ</rt></ruby>します。",
+      "translation": "我今天见到的新同事是一位非常真诚的人。很感激能遇到这么优秀的人。"
+    },
+    {
+      "index": 3,
+      "startMs": 21644,
+      "endMs": 26240,
+      "ja": "今日のプレゼンテーションはとても素晴らしかった！ナイスな仕事だったね。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のプレゼンテーションはとても<ruby>素晴<rt>すば</rt></ruby>らしかった！ナイスな<ruby>仕事<rt>しごと</rt></ruby>だったね。",
+      "translation": "今天的演示汇报非常精彩！干得漂亮。"
+    },
+    {
+      "index": 4,
+      "startMs": 26690,
+      "endMs": 31698,
+      "ja": "彼のプレゼンテーションが評価されて、昇進したんですか？すごい！",
+      "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>のプレゼンテーションが<ruby>評価<rt>ひょうか</rt></ruby>されて、<ruby>昇進<rt>しょうしん</rt></ruby>したんですか？すごい！",
+      "translation": "他的演示汇报受到好评，因此升职了吗？太厉害了！"
+    },
+    {
+      "index": 5,
+      "startMs": 32148,
+      "endMs": 41760,
+      "ja": "今日はプロジェクトを完成させたんだ！本当に大変だったけど、クライアントからのフィードバックを聞いて、この仕事にやりがいを感じているよ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>はプロジェクトを<ruby>完成<rt>かんせい</rt></ruby>させたんだ！<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>大変<rt>たいへん</rt></ruby>だったけど、クライアントからのフィードバックを<ruby>聞<rt>き</rt></ruby>いて、この<ruby>仕事<rt>しごと</rt></ruby>にやりがいを<ruby>感<rt>かん</rt></ruby>じているよ！",
+      "translation": "今天终于把项目做完了！虽然过程很辛苦，但听到客户的反馈后，我觉得这份工作特别有成就感！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "なじむ",
+      "reading": "なじむ",
+      "meaning": "融入、适应",
+      "level": "N3"
+    },
+    {
+      "word": "同僚",
+      "reading": "どうりょう",
+      "meaning": "同事",
+      "level": "N3"
+    },
+    {
+      "word": "誠実",
+      "reading": "せいじつ",
+      "meaning": "诚实、真诚",
+      "level": "N2"
+    },
+    {
+      "word": "昇進",
+      "reading": "しょうしん",
+      "meaning": "升职、晋升",
+      "level": "N2"
+    },
+    {
+      "word": "やりがい",
+      "reading": "やりがい",
+      "meaning": "干劲、成就感",
+      "level": "N3"
+    }
+  ]
+}

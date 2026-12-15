@@ -1,0 +1,109 @@
+{
+  "id": "n2_01_scene_health_recovery",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M2/F1/M1/F2",
+  "category": "生活场景口语",
+  "tags": [
+    "健康体检",
+    "就医康复",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "健康不安・通院治療から快復まで",
+  "titleTranslated": "N2 场景：身体健康、就医与康复",
+  "summary": "从缺乏运动查出高血脂、担心细菌感染赶紧就医、术后住院熬过低谷，到药效显现疼痛缓解、家人彻底康复。",
+  "audioPath": "audio/n2_01_scene_health_recovery.m4a",
+  "audioBytes": 370189,
+  "durationMs": 51193,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 10662,
+      "ja": "最近運動不足と食生活の乱れで、医者から高脂血症と診断された。自分がこんなに健康を害しているのを思うと、悲しくなってしまう。",
+      "rubyHtml": "<ruby>最近<rt>さいきん</rt></ruby><ruby>運動不足<rt>うんどうぶそく</rt></ruby>と<ruby>食生活<rt>しょくせいかつ</rt></ruby>の<ruby>乱<rt>みだ</rt></ruby>れで、<ruby>医者<rt>いしゃ</rt></ruby>から<ruby>高脂血症<rt>こうしけっしょう</rt></ruby>と<ruby>診断<rt>しんだん</rt></ruby>された。<ruby>自分<rt>じぶん</rt></ruby>がこんなに<ruby>健康<rt>けんこう</rt></ruby>を<ruby>害<rt>がい</rt></ruby>しているのを<ruby>思<rt>おも</rt></ruby>うと、<ruby>悲<rt>かな</rt></ruby>しくなってしまう。",
+      "translation": "最近因为缺乏运动、饮食不规律，被医生诊断出高脂血症。想到自己把身体糟蹋成这样，心里真难过。"
+    },
+    {
+      "index": 1,
+      "startMs": 11112,
+      "endMs": 17811,
+      "ja": "ばい菌に感染してしまったら大変なことになる！早く医者に診てもらわなきゃ。",
+      "rubyHtml": "ばい<ruby>菌<rt>きん</rt></ruby>に<ruby>感染<rt>かんせん</rt></ruby>してしまったら<ruby>大変<rt>たいへん</rt></ruby>なことになる！<ruby>早<rt>はや</rt></ruby>く<ruby>医者<rt>いしゃ</rt></ruby>に<ruby>診<rt>み</rt></ruby>てもらわなきゃ。",
+      "translation": "要是被细菌感染就麻烦了！得赶紧让医生看看。"
+    },
+    {
+      "index": 2,
+      "startMs": 18261,
+      "endMs": 26286,
+      "ja": "傷口から細菌が入って敗血症になったら、もう手遅れになってしまうかもしれない。早く病院に行かなければ。",
+      "rubyHtml": "<ruby>傷口<rt>きずぐち</rt></ruby>から<ruby>細菌<rt>さいきん</rt></ruby>が<ruby>入<rt>はい</rt></ruby>って<ruby>敗血症<rt>はいけつしょう</rt></ruby>になったら、もう<ruby>手遅<rt>ておく</rt></ruby>れになってしまうかもしれない。<ruby>早<rt>はや</rt></ruby>く<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>かなければ。",
+      "translation": "万一细菌从伤口进入引发败血症，可能就来不及了。必须赶紧去医院。"
+    },
+    {
+      "index": 3,
+      "startMs": 26736,
+      "endMs": 36831,
+      "ja": "手術後に合併症が起きてしまって、また入院しなければならなくなった。こんなに長い間、病院で過ごすのは辛い。",
+      "rubyHtml": "<ruby>手術後<rt>しゅじゅつご</rt></ruby>に<ruby>合併症<rt>がっぺいしょう</rt></ruby>が<ruby>起<rt>お</rt></ruby>きてしまって、また<ruby>入院<rt>にゅういん</rt></ruby>しなければならなくなった。こんなに<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごすのは<ruby>辛<rt>つら</rt></ruby>い。",
+      "translation": "手术后出现了并发症，不得不再次住院。要在医院里度过这么长时间，真的太煎熬了。"
+    },
+    {
+      "index": 4,
+      "startMs": 37281,
+      "endMs": 42960,
+      "ja": "この薬が奏効して痛みが和らいだ！もう少しで快復できそうだ！",
+      "rubyHtml": "この<ruby>薬<rt>くすり</rt></ruby>が<ruby>奏効<rt>そうこう</rt></ruby>して<ruby>痛<rt>いた</rt></ruby>みが<ruby>和<rt>やわ</rt></ruby>らいだ！もう<ruby>少<rt>すこ</rt></ruby>しで<ruby>快復<rt>かいふく</rt></ruby>できそうだ！",
+      "translation": "这药见效了，疼痛缓和了下来！看样子再过不久就能康复了！"
+    },
+    {
+      "index": 5,
+      "startMs": 43410,
+      "endMs": 51193,
+      "ja": "私の祖母は手術を受けた後、ついに完全に治癒したんだ！元気いっぱいになって本当に良かった！",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>後<rt>あと</rt></ruby>、ついに<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>治癒<rt>ちゆ</rt></ruby>したんだ！<ruby>元気<rt>げんき</rt></ruby>いっぱいになって<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>良<rt>よ</rt></ruby>かった！",
+      "translation": "我奶奶做完手术后终于完全康复啦！看到她重新变得精神满满，真是太好了！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "食生活",
+      "reading": "しょくせいかつ",
+      "meaning": "饮食生活",
+      "level": "N3"
+    },
+    {
+      "word": "感染",
+      "reading": "かんせん",
+      "meaning": "感染",
+      "level": "N2"
+    },
+    {
+      "word": "合併症",
+      "reading": "がっぺいしょう",
+      "meaning": "并发症",
+      "level": "N1"
+    },
+    {
+      "word": "和らぐ",
+      "reading": "やわらぐ",
+      "meaning": "缓和、减轻",
+      "level": "N2"
+    },
+    {
+      "word": "治癒",
+      "reading": "ちゆ",
+      "meaning": "痊愈、治愈",
+      "level": "N1"
+    }
+  ]
+}

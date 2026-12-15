@@ -1,0 +1,87 @@
+{
+  "id": "n3_11_fleurs_hongkong_harbour",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯游记短篇",
+  "tags": [
+    "香港观光",
+    "维多利亚港",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "香港島とビクトリア・ハーバーの絶景",
+  "titleTranslated": "N3 游记：香港岛与维多利亚港观光",
+  "summary": "4 句同源香港旅行短篇：探访香港岛的历史印记，远眺维多利亚港璀璨摩天楼天际线与九龙海滨全景。",
+  "audioPath": "audio/n3_11_fleurs_hongkong_harbour.m4a",
+  "audioBytes": 390058,
+  "durationMs": 55910,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 11450,
+      "ja": "香港島は、その名のとおり香港の領土であり、観光の目玉として多くの観光客が訪れる場所です。",
+      "rubyHtml": "<ruby>香港島<rt>ほんこんとう</rt></ruby>は、その<ruby>名<rt>な</rt></ruby>のとおり<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>領土<rt>りょうど</rt></ruby>であり、<ruby>観光<rt>かんこう</rt></ruby>の<ruby>目玉<rt>めだま</rt></ruby>として<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる<ruby>場所<rt>ばしょ</rt></ruby>です。",
+      "translation": "香港岛顾名思义是香港的组成部分，也是作为旅游亮点吸引众多游客造访的地方。"
+    },
+    {
+      "index": 1,
+      "startMs": 11900,
+      "endMs": 30200,
+      "ja": "ここはイギリスの植民地支配者が自分たちの領土とした場所なので、植民地時代の証拠を探そうとする方は、ここから始めるのが良いでしょう。",
+      "rubyHtml": "ここはイギリスの<ruby>植民地<rt>しょくみんち</rt></ruby><ruby>支配者<rt>しはいしゃ</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>たちの<ruby>領土<rt>りょうど</rt></ruby>とした<ruby>場所<rt>ばしょ</rt></ruby>なので、<ruby>植民地時代<rt>しょくみんちじだい</rt></ruby>の<ruby>証拠<rt>しょうこ</rt></ruby>を<ruby>探<rt>さが</rt></ruby>そうとする<ruby>方<rt>かた</rt></ruby>は、ここから<ruby>始<rt>はじ</rt></ruby>めるのが<ruby>良<rt>よ</rt></ruby>いでしょう。",
+      "translation": "这里曾是英国殖民统治者划为领土的区域，因此想探寻殖民时期历史印记的游客，最好从这里开始游览。"
+    },
+    {
+      "index": 2,
+      "startMs": 30650,
+      "endMs": 45890,
+      "ja": "香港の地平線を描いて立ち並ぶビル群は、ビクトリア・ハーバーの水の存在によって、きらびやかな棒グラフに例えられています。",
+      "rubyHtml": "<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>地平線<rt>ちへいせん</rt></ruby>を<ruby>描<rt>えが</rt></ruby>いて<ruby>立<rt>た</rt></ruby>ち<ruby>並<rt>なら</rt></ruby>ぶビル<ruby>群<rt>ぐん</rt></ruby>は、ビクトリア・ハーバーの<ruby>水<rt>みず</rt></ruby>の<ruby>存在<rt>そんざい</rt></ruby>によって、きらびやかな<ruby>棒<rt>ぼう</rt></ruby>グラフに<ruby>例<rt>たと</rt></ruby>えられています。",
+      "translation": "勾勒出香港天际线的林立高楼，在维多利亚港水面的映衬下，常被比作璀璨耀眼的柱状图。"
+    },
+    {
+      "index": 3,
+      "startMs": 46340,
+      "endMs": 55910,
+      "ja": "香港の最高の景色を見るには、島から出て九龍のウォーターフロントに向かいましょう。",
+      "rubyHtml": "<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>最高<rt>さいこう</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>を<ruby>見<rt>み</rt></ruby>るには、<ruby>島<rt>しま</rt></ruby>から<ruby>出<rt>で</rt></ruby>て<ruby>九龍<rt>きゅうりゅう</rt></ruby>のウォーターフロントに<ruby>向<rt>む</rt></ruby>かいましょう。",
+      "translation": "想要欣赏香港最迷人的景致，就离开香港岛，前往九龙海滨吧。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "領土",
+      "reading": "りょうど",
+      "meaning": "领土",
+      "level": "N2"
+    },
+    {
+      "word": "目玉",
+      "reading": "めだま",
+      "meaning": "最大亮点、招牌",
+      "level": "N2"
+    },
+    {
+      "word": "地平線",
+      "reading": "ちへいせん",
+      "meaning": "地平线",
+      "level": "N2"
+    },
+    {
+      "word": "立ち並ぶ",
+      "reading": "たちならぶ",
+      "meaning": "林立、并排矗立",
+      "level": "N2"
+    }
+  ]
+}

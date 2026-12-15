@@ -1,0 +1,117 @@
+{
+  "id": "n3_13_fleurs_cooking_chemistry",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯生活科普",
+  "tags": [
+    "烘焙烹饪",
+    "厨房化学",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "生地づくり・カレーと紫キャベツの科学",
+  "titleTranslated": "N3 科普：厨房烘焙、咖喱分类与化学 pH 实验",
+  "summary": "7 句生活美食与厨房科学：揉面团控温防焦技巧、干湿咖喱分类，以及用紫甘蓝汁测试溶液酸碱度的趣味实验。",
+  "audioPath": "audio/n3_13_fleurs_cooking_chemistry.m4a",
+  "audioBytes": 527447,
+  "durationMs": 75240,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 10270,
+      "ja": "乾いた粉を2つ合わせてくるくるとこね回し、清潔な濡れた手でぎゅっと握ります。",
+      "rubyHtml": "<ruby>乾<rt>かわ</rt></ruby>いた<ruby>粉<rt>こな</rt></ruby>を2つ<ruby>合<rt>あ</rt></ruby>わせてくるくるとこね<ruby>回<rt>まわ</rt></ruby>し、<ruby>清潔<rt>せいけつ</rt></ruby>な<ruby>濡<rt>ぬ</rt></ruby>れた<ruby>手<rt>て</rt></ruby>でぎゅっと<ruby>握<rt>にぎ</rt></ruby>ります。",
+      "translation": "把两种干粉混在一起来回揉匀，再用干净湿润的手紧紧攥实。"
+    },
+    {
+      "index": 1,
+      "startMs": 10720,
+      "endMs": 22720,
+      "ja": "手についた水分が外側の層と反応し、妙な感触になり、一種の殻のようなものを形成します。",
+      "rubyHtml": "<ruby>手<rt>て</rt></ruby>についた<ruby>水分<rt>すいぶん</rt></ruby>が<ruby>外側<rt>そとがわ</rt></ruby>の<ruby>層<rt>そう</rt></ruby>と<ruby>反応<rt>はんのう</rt></ruby>し、<ruby>妙<rt>みょう</rt></ruby>な<ruby>感触<rt>かんしょく</rt></ruby>になり、<ruby>一種<rt>いっしゅ</rt></ruby>の<ruby>殻<rt>から</rt></ruby>のようなものを<ruby>形成<rt>けいせい</rt></ruby>します。",
+      "translation": "手上的水分与外层发生反应，带来奇妙的触感，并形成一种类似外壳的物质。"
+    },
+    {
+      "index": 2,
+      "startMs": 23170,
+      "endMs": 34860,
+      "ja": "生地の温度が上がりすぎないように気を付けてください（縮みの原因になったり、極端な場合は焦げ付きの原因になります）。",
+      "rubyHtml": "<ruby>生地<rt>きじ</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりすぎないように<ruby>気<rt>き</rt></ruby>を<ruby>付<rt>つ</rt></ruby>けてください（<ruby>縮<rt>ちぢ</rt></ruby>みの<ruby>原因<rt>げんいん</rt></ruby>になったり、<ruby>極端<rt>きょくたん</rt></ruby>な<ruby>場合<rt>ばあい</rt></ruby>は<ruby>焦<rt>こ</rt></ruby>げ<ruby>付<rt>つ</rt></ruby>きの<ruby>原因<rt>げんいん</rt></ruby>になります）。",
+      "translation": "请注意不要让布料温度过高，否则可能导致缩水，极端情况下甚至会烫焦。"
+    },
+    {
+      "index": 3,
+      "startMs": 35310,
+      "endMs": 44970,
+      "ja": "カレーは水分量に応じて「ドライ」か「ウェット」のどちらかに分類されます。",
+      "rubyHtml": "カレーは<ruby>水分量<rt>すいぶんりょう</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて「ドライ」か「ウェット」のどちらかに<ruby>分類<rt>ぶんるい</rt></ruby>されます。",
+      "translation": "咖喱会根据水分含量被归类为“干式”或“湿式”两种之一。"
+    },
+    {
+      "index": 4,
+      "startMs": 45420,
+      "endMs": 52950,
+      "ja": "カレーは、ハーブやスパイスをベースに、肉や野菜を煮込む料理です。",
+      "rubyHtml": "カレーは、ハーブやスパイスをベースに、<ruby>肉<rt>にく</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>を<ruby>煮込<rt>にこ</rt></ruby>む<ruby>料理<rt>りょうり</rt></ruby>です。",
+      "translation": "咖喱是以香草和香料为基底，加入肉类和蔬菜炖煮而成的料理。"
+    },
+    {
+      "index": 5,
+      "startMs": 53400,
+      "endMs": 65160,
+      "ja": "キャベツの汁は化学物質に反応し、酸性かアルカリ性（塩基性）かによって色が変わります。",
+      "rubyHtml": "キャベツの<ruby>汁<rt>しる</rt></ruby>は<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>に<ruby>反応<rt>はんのう</rt></ruby>し、<ruby>酸性<rt>さんせい</rt></ruby>かアルカリ<ruby>性<rt>せい</rt></ruby>（<ruby>塩基性<rt>えんきせい</rt></ruby>）かによって<ruby>色<rt>いろ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
+      "translation": "卷心菜汁会与化学物质发生反应，并根据其呈酸性还是碱性而改变颜色。"
+    },
+    {
+      "index": 6,
+      "startMs": 65610,
+      "endMs": 75240,
+      "ja": "これを化学物質のpHといいます。紫キャベツの絞り汁で試験紙を作ることができます。",
+      "rubyHtml": "これを<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>のpHといいます。<ruby>紫<rt>むらさき</rt></ruby>キャベツの<ruby>絞<rt>しぼ</rt></ruby>り<ruby>汁<rt>じる</rt></ruby>で<ruby>試験紙<rt>しけんし</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ることができます。",
+      "translation": "这被称为化学物质的pH值。可以用紫甘蓝榨出的汁液来制作试纸。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "生地",
+      "reading": "きじ",
+      "meaning": "面团；布料",
+      "level": "N3"
+    },
+    {
+      "word": "焦げ付き",
+      "reading": "こげつき",
+      "meaning": "烧焦、粘锅",
+      "level": "N2"
+    },
+    {
+      "word": "煮込む",
+      "reading": "にこむ",
+      "meaning": "慢炖、熬煮",
+      "level": "N3"
+    },
+    {
+      "word": "反応",
+      "reading": "はんのう",
+      "meaning": "反应",
+      "level": "N3"
+    },
+    {
+      "word": "絞り汁",
+      "reading": "しぼりじる",
+      "meaning": "榨出的汁液",
+      "level": "N2"
+    }
+  ]
+}

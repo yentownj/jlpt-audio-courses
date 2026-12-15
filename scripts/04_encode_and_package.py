@@ -110,37 +110,26 @@ def encode_m4a(samples: list[int], m4a_path: str) -> int:
 
 
 def main():
-    # Load clip maps (Phase A + Phase C)
+    # Load clip maps (Tatoeba + scene-refactored JVNV & FLEURS)
     clip_map = {}
     with open(os.path.join(CACHE, "tatoeba_catalog.json"), encoding="utf-8") as f:
         for c in json.load(f):
             clip_map[c["uid"]] = c
-    for fn in ["fleurs_catalog.json", "fleurs_test_catalog.json"]:
-        p = os.path.join(CACHE, fn)
-        if os.path.exists(p):
-            with open(p, encoding="utf-8") as f:
-                for c in json.load(f):
-                    clip_map[c["uid"]] = c
-    for fn in ["jvnv_selected_120.json", "jvnv_phase_c_extra.json"]:
-        p = os.path.join(CACHE, fn)
-        if os.path.exists(p):
-            with open(p, encoding="utf-8") as f:
-                for c in json.load(f):
-                    clip_map[c["script_id"]] = c
+    scene_cat_path = os.path.join(CACHE, "scene_refactor_clips.json")
+    with open(scene_cat_path, encoding="utf-8") as f:
+        for k, c in json.load(f).items():
+            clip_map[k] = c
 
-    # Load curated definitions (Phase A + Phase C)
+    # Load scene-refactored curated definitions (2 basics + 18 JVNV scenes + 22 cohesive FLEURS = 42)
     concat_courses = []
     for fn in [
-        "curated_n5_n4.json",
-        "curated_n3_n2_n1.json",
-        "curated_phase_c_jvnv_12.json",
-        "curated_phase_c_fleurs_n3n2_18.json",
-        "curated_phase_c_fleurs_n1_16.json",
+        "scene_basics_2.json",
+        "scene_jvnv_18.json",
+        "scene_fleurs_22.json",
     ]:
         p = os.path.join(CURATED_DIR, fn)
-        if os.path.exists(p):
-            with open(p, encoding="utf-8") as f:
-                concat_courses.extend(json.load(f))
+        with open(p, encoding="utf-8") as f:
+            concat_courses.extend(json.load(f))
 
     story_courses = []
     for fn in [

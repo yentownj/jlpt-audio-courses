@@ -1,0 +1,109 @@
+{
+  "id": "n2_04_scene_neighbors_manners",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · M1/F2/M2",
+  "category": "生活场景口语",
+  "tags": [
+    "邻里噪音",
+    "公共礼仪",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "騒音トラブル・人ごみと公共マナー",
+  "titleTranslated": "N2 场景：邻里生活与公共礼仪吐槽",
+  "summary": "邻居深夜开吵闹派对影响睡眠、音乐太吵难集中、拥挤人群寸步难行，以及维护公共礼仪与个人隐私边界。",
+  "audioPath": "audio/n2_04_scene_neighbors_manners.m4a",
+  "audioBytes": 257469,
+  "durationMs": 35538,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8350,
+      "ja": "隣人たちは毎晩騒騒しいパーティーを開いて、私たちの睡眠を妨げている。本当にうんざりだ。",
+      "rubyHtml": "<ruby>隣人<rt>りんじん</rt></ruby>たちは<ruby>毎晩<rt>まいばん</rt></ruby><ruby>騒騒<rt>そうぞう</rt></ruby>しいパーティーを<ruby>開<rt>ひら</rt></ruby>いて、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>睡眠<rt>すいみん</rt></ruby>を<ruby>妨<rt>さまた</rt></ruby>げている。<ruby>本当<rt>ほんとう</rt></ruby>にうんざりだ。",
+      "translation": "邻居们每晚都开吵闹的派对，吵得我们根本睡不着。真是烦透了。"
+    },
+    {
+      "index": 1,
+      "startMs": 8800,
+      "endMs": 12728,
+      "ja": "この音楽、騒がしすぎて集中できないよ。",
+      "rubyHtml": "この<ruby>音楽<rt>おんがく</rt></ruby>、<ruby>騒<rt>さわ</rt></ruby>がしすぎて<ruby>集中<rt>しゅうちゅう</rt></ruby>できないよ。",
+      "translation": "这音乐太吵了，根本没法集中精力啊。"
+    },
+    {
+      "index": 2,
+      "startMs": 13178,
+      "endMs": 20877,
+      "ja": "あんなにたくさんの人がいる人ごみに入るなんて嫌です。息苦しくて動けないし、汗でベタベタして不快感しかありません。",
+      "rubyHtml": "あんなにたくさんの<ruby>人<rt>ひと</rt></ruby>がいる<ruby>人<rt>ひと</rt></ruby>ごみに<ruby>入<rt>はい</rt></ruby>るなんて<ruby>嫌<rt>いや</rt></ruby>です。<ruby>息苦<rt>いきぐる</rt></ruby>しくて<ruby>動<rt>うご</rt></ruby>けないし、<ruby>汗<rt>あせ</rt></ruby>でベタベタして<ruby>不快感<rt>ふかいかん</rt></ruby>しかありません。",
+      "translation": "我可不想挤进那么多人的大队伍里。既憋闷得动弹不得，又浑身黏糊糊的，只觉得难受。"
+    },
+    {
+      "index": 3,
+      "startMs": 21327,
+      "endMs": 26803,
+      "ja": "何でこんなに人が多いんだよ！もう一歩も動けないじゃないか！",
+      "rubyHtml": "<ruby>何<rt>なん</rt></ruby>でこんなに<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いんだよ！もう<ruby>一歩<rt>いっぽ</rt></ruby>も<ruby>動<rt>うご</rt></ruby>けないじゃないか！",
+      "translation": "为什么人这么多啊！简直寸步难行了！"
+    },
+    {
+      "index": 4,
+      "startMs": 27253,
+      "endMs": 30950,
+      "ja": "最低な態度だよ。もう少しマナーを守れよ。",
+      "rubyHtml": "<ruby>最低<rt>さいてい</rt></ruby>な<ruby>態度<rt>たいど</rt></ruby>だよ。もう<ruby>少<rt>すこ</rt></ruby>しマナーを<ruby>守<rt>まも</rt></ruby>れよ。",
+      "translation": "这态度太差劲了。稍微讲点礼貌规矩吧。"
+    },
+    {
+      "index": 5,
+      "startMs": 31400,
+      "endMs": 35538,
+      "ja": "私のプライバシーを侵害するなんて、どういうつもりだ？",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>のプライバシーを<ruby>侵害<rt>しんがい</rt></ruby>するなんて、どういうつもりだ？",
+      "translation": "侵犯我的隐私，你到底是什么意思？"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "隣人",
+      "reading": "りんじん",
+      "meaning": "邻居",
+      "level": "N2"
+    },
+    {
+      "word": "妨げる",
+      "reading": "さまたげる",
+      "meaning": "妨碍、阻碍",
+      "level": "N2"
+    },
+    {
+      "word": "息苦しい",
+      "reading": "いきぐるしい",
+      "meaning": "憋闷、透不过气",
+      "level": "N2"
+    },
+    {
+      "word": "マナー",
+      "reading": "まなー",
+      "meaning": "礼仪、规矩",
+      "level": "N3"
+    },
+    {
+      "word": "侵害",
+      "reading": "しんがい",
+      "meaning": "侵害、侵犯",
+      "level": "N1"
+    }
+  ]
+}

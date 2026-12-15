@@ -1,0 +1,109 @@
+{
+  "id": "n5_05_scene_outdoor_beach",
+  "sourceType": "librivoxStory",
+  "level": "N5",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/F1/M2/M1",
+  "category": "生活场景口语",
+  "tags": [
+    "登山徒步",
+    "海边度假",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "週末のハイキングと海辺の休日",
+  "titleTranslated": "N5 场景：周末户外登山与海边",
+  "summary": "从出发前期待周末旅行，到登山顶看绝景、海边初体验冲浪、海泳吹风与烧烤，尽情感受轻快声优语调。",
+  "audioPath": "audio/n5_05_scene_outdoor_beach.m4a",
+  "audioBytes": 342655,
+  "durationMs": 47643,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 5816,
+      "ja": "今度の週末は友達と旅行するんだ！楽しみすぎて今からワクワクしてる！",
+      "rubyHtml": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>するんだ！<ruby>楽<rt>たの</rt></ruby>しみすぎて<ruby>今<rt>いま</rt></ruby>からワクワクしてる！",
+      "translation": "这个周末要和朋友一起去旅行！太期待了，现在就开始激动啦！"
+    },
+    {
+      "index": 1,
+      "startMs": 6265,
+      "endMs": 15668,
+      "ja": "今日の山登りは最高だった！山頂で見た景色は言葉に表せないほど美しかった！絶頂の喜びが胸に溢れるよ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>山登<rt>やまのぼ</rt></ruby>りは<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>山頂<rt>さんちょう</rt></ruby>で<ruby>見<rt>み</rt></ruby>た<ruby>景色<rt>けしき</rt></ruby>は<ruby>言葉<rt>ことば</rt></ruby>に<ruby>表<rt>あらわ</rt></ruby>せないほど<ruby>美<rt>うつく</rt></ruby>しかった！<ruby>絶頂<rt>ぜっちょう</rt></ruby>の<ruby>喜<rt>よろこ</rt></ruby>びが<ruby>胸<rt>むね</rt></ruby>に<ruby>溢<rt>あふ</rt></ruby>れるよ！",
+      "translation": "今天的登山太棒了！在山顶看到的景色美得难以言喻！满心洋溢着无比的喜悦！"
+    },
+    {
+      "index": 2,
+      "startMs": 16118,
+      "endMs": 24641,
+      "ja": "今日のハイキングで見た山頂からの絶景は本当に素晴らしかった！空気も澄んでいて、心が洗われた感じがする。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のハイキングで<ruby>見<rt>み</rt></ruby>た<ruby>山頂<rt>さんちょう</rt></ruby>からの<ruby>絶景<rt>ぜっけい</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>素晴<rt>すば</rt></ruby>らしかった！<ruby>空気<rt>くうき</rt></ruby>も<ruby>澄<rt>す</rt></ruby>んでいて、<ruby>心<rt>こころ</rt></ruby>が<ruby>洗<rt>あら</rt></ruby>われた<ruby>感<rt>かん</rt></ruby>じがする。",
+      "translation": "今天徒步从山顶望见的绝景真是美极了！空气也很澄净，感觉心灵都被洗涤了一番。"
+    },
+    {
+      "index": 3,
+      "startMs": 25091,
+      "endMs": 31259,
+      "ja": "昨日、サーフィンを初めて体験してきたよ！波に乗る感覚は最高だった！",
+      "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>、サーフィンを<ruby>初<rt>はじ</rt></ruby>めて<ruby>体験<rt>たいけん</rt></ruby>してきたよ！<ruby>波<rt>なみ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る<ruby>感覚<rt>かんかく</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！",
+      "translation": "昨天第一次体验了冲浪！乘风破浪的感觉太棒了！"
+    },
+    {
+      "index": 4,
+      "startMs": 31709,
+      "endMs": 40331,
+      "ja": "今日は海で泳ぐのが本当に気持ちがいい！さっきまで暑かったのに、海に入ったら涼しい風が吹いて最高だったよ。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぐのが<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>気持<rt>きも</rt></ruby>ちがいい！さっきまで<ruby>暑<rt>あつ</rt></ruby>かったのに、<ruby>海<rt>うみ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ったら<ruby>涼<rt>すず</rt></ruby>しい<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いて<ruby>最高<rt>さいこう</rt></ruby>だったよ。",
+      "translation": "今天在海里游泳真是太舒服了！刚才还很热，一下海就吹来凉爽的海风，惬意极了。"
+    },
+    {
+      "index": 5,
+      "startMs": 40781,
+      "endMs": 47643,
+      "ja": "今日は友達と一緒に海に行って、泳いで、バーベキューして、とっても愉しい時間を過ごしたよ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>海<rt>うみ</rt></ruby>に<ruby>行<rt>い</rt></ruby>って、<ruby>泳<rt>およ</rt></ruby>いで、バーベキューして、とっても<ruby>愉<rt>たの</rt></ruby>しい<ruby>時間<rt>じかん</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしたよ！",
+      "translation": "今天和朋友一起去了海边，游泳又烧烤，度过了非常愉快的时光！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "週末",
+      "reading": "しゅうまつ",
+      "meaning": "周末",
+      "level": "N5"
+    },
+    {
+      "word": "山頂",
+      "reading": "さんちょう",
+      "meaning": "山顶",
+      "level": "N3"
+    },
+    {
+      "word": "景色",
+      "reading": "けしき",
+      "meaning": "风景",
+      "level": "N4"
+    },
+    {
+      "word": "体験",
+      "reading": "たいけん",
+      "meaning": "体验",
+      "level": "N4"
+    },
+    {
+      "word": "涼しい",
+      "reading": "すずしい",
+      "meaning": "凉爽的",
+      "level": "N5"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "n1_03_fleurs_ai_edu_blogs",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯科技教育",
+  "tags": [
+    "人工智能",
+    "数字教育",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "AI研究・仮想見学と学生ブログの学習効果",
+  "titleTranslated": "N1 科技教育：人工智能与数字化校园学习",
+  "summary": "7 句同源科技与教育论述：人工智能的学科定位、教室虚拟社会实践，以及学生写博客如何倒逼写作规范与批判性思维。",
+  "audioPath": "audio/n1_03_fleurs_ai_edu_blogs.m4a",
+  "audioBytes": 785568,
+  "durationMs": 112570,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 10800,
+      "ja": "AI研究には、知能を必要とする行動が求められるタスクを自動化する機械の製作が関わってきます。",
+      "rubyHtml": "AI<ruby>研究<rt>けんきゅう</rt></ruby>には、<ruby>知能<rt>ちのう</rt></ruby>を<ruby>必要<rt>ひつよう</rt></ruby>とする<ruby>行動<rt>こうどう</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められるタスクを<ruby>自動化<rt>じどうか</rt></ruby>する<ruby>機械<rt>きかい</rt></ruby>の<ruby>製作<rt>せいさく</rt></ruby>が<ruby>関<rt>かか</rt></ruby>わってきます。",
+      "translation": "人工智能研究涉及制造能够自动化执行需要智能行为的任务的机器。"
+    },
+    {
+      "index": 1,
+      "startMs": 11250,
+      "endMs": 26480,
+      "ja": "AIはSF的な意味合いが強いものの、コンピュータサイエンスにおける非常に重要な分野を形成しており、行動、学習、知的適応を機械で処理します。",
+      "rubyHtml": "AIはSF<ruby>的<rt>てき</rt></ruby>な<ruby>意味合<rt>いみあ</rt></ruby>いが<ruby>強<rt>つよ</rt></ruby>いものの、コンピュータサイエンスにおける<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>分野<rt>ぶんや</rt></ruby>を<ruby>形成<rt>けいせい</rt></ruby>しており、<ruby>行動<rt>こうどう</rt></ruby>、<ruby>学習<rt>がくしゅう</rt></ruby>、<ruby>知的適応<rt>ちてきてきおう</rt></ruby>を<ruby>機械<rt>きかい</rt></ruby>で<ruby>処理<rt>しょり</rt></ruby>します。",
+      "translation": "人工智能听起来虽充满科幻色彩，却已成为计算机科学中极其核心的领域，致力于用机器实现行动、学习与智能适应。"
+    },
+    {
+      "index": 2,
+      "startMs": 26930,
+      "endMs": 45220,
+      "ja": "技術は、仮想社会科見学による学習方法を提供します。生徒たちは、教室に居ながらにして、博物館の工芸品を見たり、水族館を訪れたり、美しい芸術を鑑賞したりできます。",
+      "rubyHtml": "<ruby>技術<rt>ぎじゅつ</rt></ruby>は、<ruby>仮想<rt>かそう</rt></ruby><ruby>社会科見学<rt>しゃかいかけんがく</rt></ruby>による<ruby>学習方法<rt>がくしゅうほうほう</rt></ruby>を<ruby>提供<rt>ていきょう</rt></ruby>します。<ruby>生徒<rt>せいと</rt></ruby>たちは、<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>居<rt>い</rt></ruby>ながらにして、<ruby>博物館<rt>はくぶつかん</rt></ruby>の<ruby>工芸品<rt>こうげいひん</rt></ruby>を<ruby>見<rt>み</rt></ruby>たり、<ruby>水族館<rt>すいぞくかん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れたり、<ruby>美<rt>うつく</rt></ruby>しい<ruby>芸術<rt>げいじゅつ</rt></ruby>を<ruby>鑑賞<rt>かんしょう</rt></ruby>したりできます。",
+      "translation": "现代科技带来了“虚拟社会实践”的新学习方式。学生们足不出教室，就能参观博物馆藏品、游览水族馆并欣赏精美艺术。"
+    },
+    {
+      "index": 3,
+      "startMs": 45670,
+      "endMs": 57300,
+      "ja": "また、校外学習を仮想的に共有することは、旅行を振り返るとともに、今後の授業で経験を共有するうえですばらしい方法です。",
+      "rubyHtml": "また、<ruby>校外学習<rt>こうがいがくしゅう</rt></ruby>を<ruby>仮想的<rt>かそうてき</rt></ruby>に<ruby>共有<rt>きょうゆう</rt></ruby>することは、<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>振<rt>ふ</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>るとともに、<ruby>今後<rt>こんご</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>で<ruby>経験<rt>けいけん</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>するうえですばらしい<ruby>方法<rt>ほうほう</rt></ruby>です。",
+      "translation": "此外，通过线上虚拟方式分享校外实践经历，既能复盘旅程收获，也是今后课堂共享见闻的绝佳途径。"
+    },
+    {
+      "index": 4,
+      "startMs": 57750,
+      "endMs": 74640,
+      "ja": "ブログは生徒の文章力を向上させるのにも役立ちます。ブログを書き始めたばかりの学生は文法もつづりもいい加減になりがちですが、読み手がいることでそこに変化が生まれます。",
+      "rubyHtml": "ブログは<ruby>生徒<rt>せいと</rt></ruby>の<ruby>文章力<rt>ぶんしょうりょく</rt></ruby>を<ruby>向上<rt>こうじょう</rt></ruby>させるのにも<ruby>役立<rt>やくだ</rt></ruby>ちます。ブログを<ruby>書<rt>か</rt></ruby>き<ruby>始<rt>はじ</rt></ruby>めたばかりの<ruby>学生<rt>がくせい</rt></ruby>は<ruby>文法<rt>ぶんぽう</rt></ruby>もつづりもいい<ruby>加減<rt>かげん</rt></ruby>になりがちですが、<ruby>読<rt>よ</rt></ruby>み<ruby>手<rt>て</rt></ruby>がいることでそこに<ruby>変化<rt>へんか</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれます。",
+      "translation": "写博客也有助于提升学生的写作能力。刚开始写博客的学生常常疏忽语法和拼写，但一旦有了真实读者，这种习惯就会明显改善。"
+    },
+    {
+      "index": 5,
+      "startMs": 75090,
+      "endMs": 89130,
+      "ja": "学生は最も批判的な読み手であることが多いので、ブログの書き手は批判を避けるために文章を改善しようとする努力を始めます。",
+      "rubyHtml": "<ruby>学生<rt>がくせい</rt></ruby>は<ruby>最<rt>もっと</rt></ruby>も<ruby>批判的<rt>ひはんてき</rt></ruby>な<ruby>読<rt>よ</rt></ruby>み<ruby>手<rt>て</rt></ruby>であることが<ruby>多<rt>おお</rt></ruby>いので、ブログの<ruby>書<rt>か</rt></ruby>き<ruby>手<rt>て</rt></ruby>は<ruby>批判<rt>ひはん</rt></ruby>を<ruby>避<rt>さ</rt></ruby>けるために<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>しようとする<ruby>努力<rt>どりょく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。",
+      "translation": "由于学生往往是最具批判性的读者，博客作者为了避免批评，会开始努力改进自己的文章。"
+    },
+    {
+      "index": 6,
+      "startMs": 89580,
+      "endMs": 112570,
+      "ja": "ブログを適切に使用することで、「学生たちの分析力や批判力が向上する。インターネット素材に積極的に対応することで、学生たちは他者が書いた文脈で自己の立場を定義し、具体的な問題について自己の見解を示すことができる」（Oravec,2002）。",
+      "rubyHtml": "ブログを<ruby>適切<rt>てきせつ</rt></ruby>に<ruby>使用<rt>しよう</rt></ruby>することで、「<ruby>学生<rt>がくせい</rt></ruby>たちの<ruby>分析力<rt>ぶんせきりょく</rt></ruby>や<ruby>批判力<rt>ひはんりょく</rt></ruby>が<ruby>向上<rt>こうじょう</rt></ruby>する。インターネット<ruby>素材<rt>そざい</rt></ruby>に<ruby>積極的<rt>せっきょくてき</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>することで、<ruby>学生<rt>がくせい</rt></ruby>たちは<ruby>他者<rt>たしゃ</rt></ruby>が<ruby>書<rt>か</rt></ruby>いた<ruby>文脈<rt>ぶんみゃく</rt></ruby>で<ruby>自己<rt>じこ</rt></ruby>の<ruby>立場<rt>たちば</rt></ruby>を<ruby>定義<rt>ていぎ</rt></ruby>し、<ruby>具体的<rt>ぐたいてき</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>について<ruby>自己<rt>じこ</rt></ruby>の<ruby>見解<rt>けんかい</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>すことができる」（Oravec,2002）。",
+      "translation": "善用博客能提升学生的分析与批判能力：积极接触网络资料能帮助他们在他人论述的语境中确立立场，并针对具体议题表达独立见解（Oravec, 2002）。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "自動化",
+      "reading": "じどうか",
+      "meaning": "自动化",
+      "level": "N2"
+    },
+    {
+      "word": "知的適応",
+      "reading": "ちてきてきおう",
+      "meaning": "智能适应",
+      "level": "N1"
+    },
+    {
+      "word": "仮想",
+      "reading": "かそう",
+      "meaning": "虚拟的",
+      "level": "N2"
+    },
+    {
+      "word": "批判的",
+      "reading": "ひはんてき",
+      "meaning": "批判性的",
+      "level": "N1"
+    },
+    {
+      "word": "文脈",
+      "reading": "ぶんみゃく",
+      "meaning": "语境、上下文",
+      "level": "N1"
+    }
+  ]
+}

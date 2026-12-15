@@ -1,0 +1,101 @@
+{
+  "id": "n2_12_fleurs_plants_ecology",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯自然科普",
+  "tags": [
+    "植物生态",
+    "环境保护",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "植物の光合成と私たちの暮らし・環境保護",
+  "titleTranslated": "N2 科普：植物光合作用与生态保护",
+  "summary": "5 句同源自然生态短篇：植物如何通过光合作用供氧吸碳、支撑人类衣食住行，以及保护野生植物与低碳行动倡议。",
+  "audioPath": "audio/n2_12_fleurs_plants_ecology.m4a",
+  "audioBytes": 454473,
+  "durationMs": 65110,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 8830,
+      "ja": "植物は光合成によって太陽から養分を作りだします。日陰も作ってくれます。",
+      "rubyHtml": "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>光合成<rt>こうごうせい</rt></ruby>によって<ruby>太陽<rt>たいよう</rt></ruby>から<ruby>養分<rt>ようぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りだします。<ruby>日陰<rt>ひかげ</rt></ruby>も<ruby>作<rt>つく</rt></ruby>ってくれます。",
+      "translation": "植物通过光合作用从太阳获取能量制造养分，同时还能为我们提供阴凉。"
+    },
+    {
+      "index": 1,
+      "startMs": 9280,
+      "endMs": 19840,
+      "ja": "植物は人間が吸う酸素を作り、人間が（息として）吐き出す二酸化炭素を取り込んでいます。",
+      "rubyHtml": "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>人間<rt>にんげん</rt></ruby>が<ruby>吸<rt>す</rt></ruby>う<ruby>酸素<rt>さんそ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り、<ruby>人間<rt>にんげん</rt></ruby>が（<ruby>息<rt>いき</rt></ruby>として）<ruby>吐<rt>は</rt></ruby>き<ruby>出<rt>だ</rt></ruby>す<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>込<rt>こ</rt></ruby>んでいます。",
+      "translation": "植物制造人类呼吸所需的氧气，同时吸收人类呼出的二氧化碳。"
+    },
+    {
+      "index": 2,
+      "startMs": 20290,
+      "endMs": 38580,
+      "ja": "私たちは植物で家を造り、植物から衣類を作ります。日々食べる食材の多くが植物です。植物がなければ動物は生きていけません。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>植物<rt>しょくぶつ</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>造<rt>つく</rt></ruby>り、<ruby>植物<rt>しょくぶつ</rt></ruby>から<ruby>衣類<rt>いるい</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。<ruby>日々<rt>ひび</rt></ruby><ruby>食<rt>た</rt></ruby>べる<ruby>食材<rt>しょくざい</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くが<ruby>植物<rt>しょくぶつ</rt></ruby>です。<ruby>植物<rt>しょくぶつ</rt></ruby>がなければ<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>生<rt>い</rt></ruby>きていけません。",
+      "translation": "我们用植物建造房屋、制作衣物，日常所吃的许多食材也来自植物。没有植物，动物就无法生存。"
+    },
+    {
+      "index": 3,
+      "startMs": 39030,
+      "endMs": 52640,
+      "ja": "植物は自然環境にあるときに最も見栄えがするのですから、「1本だけ」ならと標本に持ち帰りたい誘惑に負けないでください。",
+      "rubyHtml": "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>自然環境<rt>しぜんかんきょう</rt></ruby>にあるときに<ruby>最<rt>もっと</rt></ruby>も<ruby>見栄<rt>みば</rt></ruby>えがするのですから、「1<ruby>本<rt>ぽん</rt></ruby>だけ」ならと<ruby>標本<rt>ひょうほん</rt></ruby>に<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>りたい<ruby>誘惑<rt>ゆうわく</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けないでください。",
+      "translation": "植物唯有生长在自然环境中才最具美感，请务必抵制住“只采一株做标本带回去”的诱惑。"
+    },
+    {
+      "index": 4,
+      "startMs": 53090,
+      "endMs": 65110,
+      "ja": "もっと環境に優しい生活を始めてもいいし、環境運動に参加してもいいし、将来の苦しみをある程度軽減するために活動家になってもいいのです。",
+      "rubyHtml": "もっと<ruby>環境<rt>かんきょう</rt></ruby>に<ruby>優<rt>やさ</rt></ruby>しい<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めてもいいし、<ruby>環境運動<rt>かんきょううんどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>してもいいし、<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しみをある程度<ruby>軽減<rt>けいげん</rt></ruby>するために<ruby>活動家<rt>かつどうか</rt></ruby>になってもいいのです。",
+      "translation": "你可以开始更环保的生活方式，也可以参与环保运动，甚至可以成为环保活动家来在一定程度上减轻未来的生态危机。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "光合成",
+      "reading": "こうごうせい",
+      "meaning": "光合作用",
+      "level": "N2"
+    },
+    {
+      "word": "二酸化炭素",
+      "reading": "にさんかたんそ",
+      "meaning": "二氧化碳",
+      "level": "N2"
+    },
+    {
+      "word": "標本",
+      "reading": "ひょうほん",
+      "meaning": "标本",
+      "level": "N2"
+    },
+    {
+      "word": "誘惑",
+      "reading": "ゆうわく",
+      "meaning": "诱惑",
+      "level": "N2"
+    },
+    {
+      "word": "軽減",
+      "reading": "けいげん",
+      "meaning": "减轻、缓解",
+      "level": "N1"
+    }
+  ]
+}

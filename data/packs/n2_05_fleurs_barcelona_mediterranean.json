@@ -1,0 +1,95 @@
+{
+  "id": "n2_05_fleurs_barcelona_mediterranean",
+  "sourceType": "librivoxStory",
+  "level": "N2",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯游记短篇",
+  "tags": [
+    "巴塞罗那",
+    "地中海美食",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "バルセロナの言語事情と地中海料理",
+  "titleTranslated": "N2 游记：巴塞罗那双语城市与地中海美食",
+  "summary": "5 句同源西班牙游记：了解加泰罗尼亚语与西班牙语的双语招牌、地铁多语应急播报，以及马略卡岛橄榄油面包美食。",
+  "audioPath": "audio/n2_05_fleurs_barcelona_mediterranean.m4a",
+  "audioBytes": 575569,
+  "durationMs": 82150,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 13100,
+      "ja": "バルセロナの公用語はカタルーニャ語とスペイン語です。約半数がカタルーニャ語を好み、大多数がカタルーニャ語を理解し、ほぼ全員がスペイン語を知っています。",
+      "rubyHtml": "バルセロナの<ruby>公用語<rt>こうようご</rt></ruby>はカタルーニャ<ruby>語<rt>ご</rt></ruby>とスペイン<ruby>語<rt>ご</rt></ruby>です。<ruby>約半数<rt>やくはんすう</rt></ruby>がカタルーニャ<ruby>語<rt>ご</rt></ruby>を<ruby>好<rt>この</rt></ruby>み、<ruby>大多数<rt>だいたすう</rt></ruby>がカタルーニャ<ruby>語<rt>ご</rt></ruby>を<ruby>理解<rt>りかい</rt></ruby>し、ほぼ<ruby>全員<rt>ぜんいん</rt></ruby>がスペイン<ruby>語<rt>ご</rt></ruby>を<ruby>知<rt>し</rt></ruby>っています。",
+      "translation": "巴塞罗那的官方语言是加泰罗尼亚语和西班牙语。约半数居民偏好使用加泰罗尼亚语，大多数人能听懂它，且几乎人人都会西班牙语。"
+    },
+    {
+      "index": 1,
+      "startMs": 13550,
+      "endMs": 27220,
+      "ja": "しかし、カタルーニャ語が第一公用語として法律で定められているため、ほとんどの標識がカタルーニャ語のみで表示されています。",
+      "rubyHtml": "しかし、カタルーニャ<ruby>語<rt>ご</rt></ruby>が<ruby>第一公用語<rt>だいいちこうようご</rt></ruby>として<ruby>法律<rt>ほうりつ</rt></ruby>で<ruby>定<rt>さだ</rt></ruby>められているため、ほとんどの<ruby>標識<rt>ひょうしき</rt></ruby>がカタルーニャ<ruby>語<rt>ご</rt></ruby>のみで<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
+      "translation": "不过，由于法律将加泰罗尼亚语定为第一官方语言，绝大多数标识都只用加泰罗尼亚语标注。"
+    },
+    {
+      "index": 2,
+      "startMs": 27670,
+      "endMs": 54310,
+      "ja": "メトロの構内や車内の定期アナウンスはカタルーニャ語のみですが、事故による遅延などの際には自動システムによってスペイン語、英語、フランス語、アラビア語、日本語といった各言語でアナウンスされます。",
+      "rubyHtml": "メトロの<ruby>構内<rt>こうない</rt></ruby>や<ruby>車内<rt>しゃない</rt></ruby>の<ruby>定期<rt>ていき</rt></ruby>アナウンスはカタルーニャ<ruby>語<rt>ご</rt></ruby>のみですが、<ruby>事故<rt>じこ</rt></ruby>による<ruby>遅延<rt>ちえん</rt></ruby>などの<ruby>際<rt>さい</rt></ruby>には<ruby>自動<rt>じどう</rt></ruby>システムによってスペイン<ruby>語<rt>ご</rt></ruby>、<ruby>英語<rt>えいご</rt></ruby>、フランス<ruby>語<rt>ご</rt></ruby>、アラビア<ruby>語<rt>ご</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>といった<ruby>各言語<rt>かくげんご</rt></ruby>でアナウンスされます。",
+      "translation": "地铁站内和车厢里的常规广播只用加泰罗尼亚语，但在发生事故延误等情况时，自动系统会用西班牙语、英语、法语、阿拉伯语、日语等多种语言播报。"
+    },
+    {
+      "index": 3,
+      "startMs": 54760,
+      "endMs": 69330,
+      "ja": "マヨルカ島の料理は、地中海の他の地域と同様に、パン、野菜、肉（特に豚肉）を主な食材とし、オリーブオイルを多用します。",
+      "rubyHtml": "マヨルカ<ruby>島<rt>とう</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>は、<ruby>地中海<rt>ちちゅうかい</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>と<ruby>同様<rt>どうよう</rt></ruby>に、パン、<ruby>野菜<rt>やさい</rt></ruby>、<ruby>肉<rt>にく</rt></ruby>（<ruby>特<rt>とく</rt></ruby>に<ruby>豚肉<rt>ぶたにく</rt></ruby>）を<ruby>主<rt>おも</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>とし、オリーブオイルを<ruby>多用<rt>たよう</rt></ruby>します。",
+      "translation": "马略卡岛的料理与其他地中海地区一样，以面包、蔬菜和肉类（特别是猪肉）为主食材，并大量使用橄榄油。"
+    },
+    {
+      "index": 4,
+      "startMs": 69780,
+      "endMs": 82150,
+      "ja": "特に夏場には、オリーブオイルを塗ったパンにトマトとチーズ、チューナなどの調味料を加えた「パンボリ」というシンプルな料理が人気です。",
+      "rubyHtml": "<ruby>特<rt>とく</rt></ruby>に<ruby>夏場<rt>なつば</rt></ruby>には、オリーブオイルを<ruby>塗<rt>ぬ</rt></ruby>ったパンにトマトとチーズ、チューナなどの<ruby>調味料<rt>ちょうみりょう</rt></ruby>を<ruby>加<rt>くわ</rt></ruby>えた「パンボリ」というシンプルな<ruby>料理<rt>りょうり</rt></ruby>が<ruby>人気<rt>にんき</rt></ruby>です。",
+      "translation": "尤其是在夏季，一种名为“油涂面包（Pa amb oli）”的简约美食颇受欢迎——在抹上橄榄油的面包上搭配番茄、奶酪、金枪鱼等配料即可享用。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "公用語",
+      "reading": "こうようご",
+      "meaning": "官方语言",
+      "level": "N2"
+    },
+    {
+      "word": "遅延",
+      "reading": "ちえん",
+      "meaning": "延误、晚点",
+      "level": "N2"
+    },
+    {
+      "word": "食材",
+      "reading": "しょくざい",
+      "meaning": "食材",
+      "level": "N3"
+    },
+    {
+      "word": "調味料",
+      "reading": "ちょうみりょう",
+      "meaning": "调味料",
+      "level": "N3"
+    }
+  ]
+}

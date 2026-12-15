@@ -1,0 +1,109 @@
+{
+  "id": "n5_03_scene_food_dinner",
+  "sourceType": "librivoxStory",
+  "level": "N5",
+  "track": "conversational",
+  "voiceType": "native_human",
+  "speakerInfo": "专业日本声优 · F2/M2/F1",
+  "category": "生活场景口语",
+  "tags": [
+    "美食晚餐",
+    "做饭点评",
+    "声优原声"
+  ],
+  "date": "真人原声",
+  "titleJa": "おいしい食事と晩ごはんの時間",
+  "titleTranslated": "N5 场景：美食与晚餐时光",
+  "summary": "围绕晚餐聚餐、手工披萨、牛排大餐与解锁新菜谱的 6 句真人声优口语，连贯练透美食评价表达。",
+  "audioPath": "audio/n5_03_scene_food_dinner.m4a",
+  "audioBytes": 277235,
+  "durationMs": 38102,
+  "attribution": {
+    "author": "JVNV Corpus (University of Tokyo, F1/F2/M1/M2)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 3729,
+      "ja": "今日は手頃な価格で美味しい食事を楽しめたんだ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>手頃<rt>てごろ</rt></ruby>な<ruby>価格<rt>かかく</rt></ruby>で<ruby>美味<rt>おい</rt></ruby>しい<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しめたんだ！",
+      "translation": "今天用实惠的价格享受到了一顿美味的餐点！"
+    },
+    {
+      "index": 1,
+      "startMs": 4179,
+      "endMs": 13644,
+      "ja": "今日の夕飯は最高だった！手作りのピザとデザートがあって、お腹も心も満たされた感じがして最高に満足感があるよ。",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕飯<rt>ゆうはん</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>手作<rt>てづく</rt></ruby>りのピザとデザートがあって、お<ruby>腹<rt>なか</rt></ruby>も<ruby>心<rt>こころ</rt></ruby>も<ruby>満<rt>み</rt></ruby>たされた<ruby>感<rt>かん</rt></ruby>じがして<ruby>最高<rt>さいこう</rt></ruby>に<ruby>満足感<rt>まんぞくかん</rt></ruby>があるよ。",
+      "translation": "今天的晚饭太棒了！有手工披萨和甜点，胃和心都被填满了，超有满足感。"
+    },
+    {
+      "index": 2,
+      "startMs": 14094,
+      "endMs": 18579,
+      "ja": "今日のディナーはとっても美味しかった！お腹いっぱいで満足だよ！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のディナーはとっても<ruby>美味<rt>おい</rt></ruby>しかった！お<ruby>腹<rt>なか</rt></ruby>いっぱいで<ruby>満足<rt>まんぞく</rt></ruby>だよ！",
+      "translation": "今天的晚餐太好吃了！吃得饱饱的，真满足！"
+    },
+    {
+      "index": 3,
+      "startMs": 19029,
+      "endMs": 24014,
+      "ja": "今夜の晩御飯は豪勢に牛ステーキを食べたんだ！贅沢すぎる！",
+      "rubyHtml": "<ruby>今夜<rt>こんや</rt></ruby>の<ruby>晩御飯<rt>ばんごはん</rt></ruby>は<ruby>豪勢<rt>ごうせい</rt></ruby>に<ruby>牛<rt>ぎゅう</rt></ruby>ステーキを<ruby>食<rt>た</rt></ruby>べたんだ！<ruby>贅沢<rt>ぜいたく</rt></ruby>すぎる！",
+      "translation": "今晚的晚饭奢侈地吃了牛排！太享受了！"
+    },
+    {
+      "index": 4,
+      "startMs": 24464,
+      "endMs": 30226,
+      "ja": "私の料理のレパートリーが増えたよ！新しいレシピを試してみたら、美味しくできたんだ。",
+      "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>のレパートリーが<ruby>増<rt>ふ</rt></ruby>えたよ！<ruby>新<rt>あたら</rt></ruby>しいレシピを<ruby>試<rt>ため</rt></ruby>してみたら、<ruby>美味<rt>おい</rt></ruby>しくできたんだ。",
+      "translation": "我的拿手菜谱又增加了！试着做了新食谱，做得很美味。"
+    },
+    {
+      "index": 5,
+      "startMs": 30676,
+      "endMs": 38102,
+      "ja": "今日はフランス料理のお店で、デュパンのクロワッサンを食べたよ！あんな美味しいクロワッサンは初めてだった！",
+      "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>はフランス<ruby>料理<rt>りょうり</rt></ruby>のお<ruby>店<rt>みせ</rt></ruby>で、デュパンのクロワッサンを<ruby>食<rt>た</rt></ruby>べたよ！あんな<ruby>美味<rt>おい</rt></ruby>しいクロワッサンは<ruby>初<rt>はじ</rt></ruby>めてだった！",
+      "translation": "今天在一家法国餐厅吃了牛角包！头一次吃到那么美味的牛角包！"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "手頃",
+      "reading": "てごろ",
+      "meaning": "实惠、适中",
+      "level": "N4"
+    },
+    {
+      "word": "手作り",
+      "reading": "てづくり",
+      "meaning": "手工制作",
+      "level": "N5"
+    },
+    {
+      "word": "満足",
+      "reading": "まんぞく",
+      "meaning": "满足",
+      "level": "N4"
+    },
+    {
+      "word": "晩御飯",
+      "reading": "ばんごはん",
+      "meaning": "晚饭",
+      "level": "N5"
+    },
+    {
+      "word": "贅沢",
+      "reading": "ぜいたく",
+      "meaning": "奢侈、豪华享受",
+      "level": "N3"
+    }
+  ]
+}

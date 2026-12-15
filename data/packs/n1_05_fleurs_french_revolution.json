@@ -1,0 +1,87 @@
+{
+  "id": "n1_05_fleurs_french_revolution",
+  "sourceType": "librivoxStory",
+  "level": "N1",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯历史人文",
+  "tags": [
+    "法国大革命",
+    "世界史",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "フランス革命の転換点と社会への影響",
+  "titleTranslated": "N1 历史：法国大革命的转折与历史影响",
+  "summary": "4 句同源近代史短篇：重温 1789 年路易十六一家被押回巴黎的瞬间，剖析公制普及、共和理念与职业公募制的历史变局。",
+  "audioPath": "audio/n1_05_fleurs_french_revolution.m4a",
+  "audioBytes": 454327,
+  "durationMs": 65100,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 20920,
+      "ja": "1789年10月6日、恐怖におびえた国王ルイ16世、王妃マリー・アントワネットと2人の幼い子供たち（11歳のマリー・テレーズと4歳のルイ＝シャルル）、そして国王の妹であるエリザベス王女は、暴徒と化した市場の女性たちによってヴェルサイユ宮殿からパリへと強制的に戻されました。",
+      "rubyHtml": "1789<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>6<ruby>日<rt>にち</rt></ruby>、<ruby>恐怖<rt>きょうふ</rt></ruby>におびえた<ruby>国王<rt>こくおう</rt></ruby>ルイ16<ruby>世<rt>せい</rt></ruby>、<ruby>王妃<rt>おうひ</rt></ruby>マリー・アントワネットと2<ruby>人<rt>にん</rt></ruby>の<ruby>幼<rt>おさな</rt></ruby>い<ruby>子供<rt>こども</rt></ruby>たち（11<ruby>歳<rt>さい</rt></ruby>のマリー・テレーズと4<ruby>歳<rt>さい</rt></ruby>のルイ＝シャルル）、そして<ruby>国王<rt>こくおう</rt></ruby>の<ruby>妹<rt>いもうと</rt></ruby>であるエリザベス<ruby>王女<rt>おうじょ</rt></ruby>は、<ruby>暴徒<rt>ぼうと</rt></ruby>と<ruby>化<rt>か</rt></ruby>した<ruby>市場<rt>いちば</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>たちによってヴェルサイユ<ruby>宮殿<rt>きゅうでん</rt></ruby>からパリへと<ruby>強制的<rt>きょうせいてき</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>されました。",
+      "translation": "1789年10月6日，惊恐不安的路易十六国王、玛丽·安托瓦内特王后及两名年幼子女与国王之妹伊丽莎白公主，被冲进凡尔赛宫的巴黎市场妇女强行押回巴黎。"
+    },
+    {
+      "index": 1,
+      "startMs": 21370,
+      "endMs": 34480,
+      "ja": "馬車に乗った彼らは、国王と王妃に向かって叫び、脅しの言葉を浴びせる暴徒に囲まれてパリに戻りました。",
+      "rubyHtml": "<ruby>馬車<rt>ばしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>った<ruby>彼<rt>かれ</rt></ruby>らは、<ruby>国王<rt>こくおう</rt></ruby>と<ruby>王妃<rt>おうひ</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>叫<rt>さけ</rt></ruby>び、<ruby>脅<rt>おど</rt></ruby>しの<ruby>言葉<rt>ことば</rt></ruby>を<ruby>浴<rt>あ</rt></ruby>びせる<ruby>暴徒<rt>ぼうと</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれてパリに<ruby>戻<rt>もど</rt></ruby>りました。",
+      "translation": "坐在马车里的他们，在冲着国王与王后大喊大叫、不断叫嚣恐吓的暴徒包围下返回了巴黎。"
+    },
+    {
+      "index": 2,
+      "startMs": 34930,
+      "endMs": 52180,
+      "ja": "メートル法の採用、絶対主義から共和主義への移行、愛国心、そして国は単独支配者ではなく国民のものであるという信念など、多くの社会的政治的影響がありました。",
+      "rubyHtml": "メートル<ruby>法<rt>ほう</rt></ruby>の<ruby>採用<rt>さいよう</rt></ruby>、<ruby>絶対主義<rt>ぜったいしゅぎ</rt></ruby>から<ruby>共和主義<rt>きょうわしゅぎ</rt></ruby>への<ruby>移行<rt>いこう</rt></ruby>、<ruby>愛国心<rt>あいこくしん</rt></ruby>、そして<ruby>国<rt>くに</rt></ruby>は<ruby>単独<rt>たんどく</rt></ruby><ruby>支配者<rt>しはいしゃ</rt></ruby>ではなく<ruby>国民<rt>こくみん</rt></ruby>のものであるという<ruby>信念<rt>しんねん</rt></ruby>など、<ruby>多<rt>おお</rt></ruby>くの<ruby>社会的<rt>しゃかいてき</rt></ruby><ruby>政治的<rt>せいじてき</rt></ruby><ruby>影響<rt>えいきょう</rt></ruby>がありました。",
+      "translation": "法国大革命带来了深远的社会政治影响，包括推行公制、从君主专制转向共和制、激发爱国热情，以及确立“国家属于全体国民而非独裁者”的理念。"
+    },
+    {
+      "index": 3,
+      "startMs": 52630,
+      "endMs": 65100,
+      "ja": "革命後は職業も公募制になって男性全員に応募資格があり、最も意欲があって勝ち抜いた者が職に就けるようになりました。",
+      "rubyHtml": "<ruby>革命後<rt>かくめいご</rt></ruby>は<ruby>職業<rt>しょくぎょう</rt></ruby>も<ruby>公募制<rt>こうぼせい</rt></ruby>になって<ruby>男性<rt>だんせい</rt></ruby><ruby>全員<rt>ぜんいん</rt></ruby>に<ruby>応募資格<rt>おうぼしかく</rt></ruby>があり、<ruby>最<rt>もっと</rt></ruby>も<ruby>意欲<rt>いよく</rt></ruby>があって<ruby>勝<rt>か</rt></ruby>ち<ruby>抜<rt>ぬ</rt></ruby>いた<ruby>者<rt>もの</rt></ruby>が<ruby>職<rt>しょく</rt></ruby>に<ruby>就<rt>つ</rt></ruby>けるようになりました。",
+      "translation": "革命后许多公职改为公开招考，所有男性公民皆有资格竞争，最有进取心并脱颖而出者得以任职。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "絶対主義",
+      "reading": "ぜったいしゅぎ",
+      "meaning": "专制主义",
+      "level": "N1"
+    },
+    {
+      "word": "移行",
+      "reading": "いこう",
+      "meaning": "过渡、转变",
+      "level": "N1"
+    },
+    {
+      "word": "信念",
+      "reading": "しんねん",
+      "meaning": "信念",
+      "level": "N1"
+    },
+    {
+      "word": "公募制",
+      "reading": "こうぼせい",
+      "meaning": "公开招考制",
+      "level": "N1"
+    }
+  ]
+}

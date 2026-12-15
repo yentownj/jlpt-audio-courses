@@ -1,0 +1,125 @@
+{
+  "id": "n3_05_fleurs_kruger_safari",
+  "sourceType": "librivoxStory",
+  "level": "N3",
+  "track": "news_wiki",
+  "voiceType": "native_human",
+  "speakerInfo": "日本母语朗读 · Google FLEURS",
+  "category": "连贯游记短篇",
+  "tags": [
+    "南非游猎",
+    "国家公园",
+    "同源连贯"
+  ],
+  "date": "真人原声",
+  "titleJa": "南アフリカ・クルーガー国立公園サファリ案内",
+  "titleTranslated": "N3 游记：南非克鲁格国家公园游猎指南",
+  "summary": "8 句同源非洲游记：从非洲游猎的定义、近距离观赏大象长颈鹿，到克鲁格公园地理、14 个生态圈与 Wild Card 通票攻略。",
+  "audioPath": "audio/n3_05_fleurs_kruger_safari.m4a",
+  "audioBytes": 731049,
+  "durationMs": 104520,
+  "attribution": {
+    "author": "Google FLEURS (ja_jp)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
+    "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "startMs": 0,
+      "endMs": 12000,
+      "ja": "サファリはおそらくアフリカで最高の観光名所であり、多くの観光客にとって観光の目玉です。",
+      "rubyHtml": "サファリはおそらくアフリカで<ruby>最高<rt>さいこう</rt></ruby>の<ruby>観光名所<rt>かんこうめいしょ</rt></ruby>であり、<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>にとって<ruby>観光<rt>かんこう</rt></ruby>の<ruby>目玉<rt>めだま</rt></ruby>です。",
+      "translation": "野生动物园游览或许是非洲最顶级的旅游名胜，对许多游客而言都是行程的重头戏。"
+    },
+    {
+      "index": 1,
+      "startMs": 12450,
+      "endMs": 22730,
+      "ja": "サファリとは、アフリカの野生動物、特にサバンナにいる野生動物の観察を目的とした陸路での旅行を指します。",
+      "rubyHtml": "サファリとは、アフリカの<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>、<ruby>特<rt>とく</rt></ruby>にサバンナにいる<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>の<ruby>観察<rt>かんさつ</rt></ruby>を<ruby>目的<rt>もくてき</rt></ruby>とした<ruby>陸路<rt>りくろ</rt></ruby>での<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>指<rt>さ</rt></ruby>します。",
+      "translation": "所谓“萨法里”，是指以观察非洲野生动物——尤其是热带草原野生动物——为目的的陆路旅行。"
+    },
+    {
+      "index": 2,
+      "startMs": 23180,
+      "endMs": 38270,
+      "ja": "象やキリンなど、一部の動物は車に近寄ってくる傾向があるので、標準的な機器を利用すればはっきりと観察できます。",
+      "rubyHtml": "<ruby>象<rt>ぞう</rt></ruby>やキリンなど、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>車<rt>くるま</rt></ruby>に<ruby>近寄<rt>ちかよ</rt></ruby>ってくる<ruby>傾向<rt>けいこう</rt></ruby>があるので、<ruby>標準的<rt>ひょうじゅんてき</rt></ruby>な<ruby>機器<rt>きき</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>すればはっきりと<ruby>観察<rt>かんさつ</rt></ruby>できます。",
+      "translation": "大象和长颈鹿等部分动物有靠近车辆的习性，因此使用常规器材就能清晰地观察到它们。"
+    },
+    {
+      "index": 3,
+      "startMs": 38720,
+      "endMs": 53620,
+      "ja": "クルーガー国立公園（KNP）は、南アフリカの北東部に位置し、東はモザンビーク、北はジンバブエとの国境に沿って走り、南の国境はクロコダイル川になっています。",
+      "rubyHtml": "クルーガー<ruby>国立公園<rt>こくりつこうえん</rt></ruby>（KNP）は、<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>北東部<rt>ほくとうぶ</rt></ruby>に<ruby>位置<rt>いち</rt></ruby>し、<ruby>東<rt>ひがし</rt></ruby>はモザンビーク、<ruby>北<rt>きた</rt></ruby>はジンバブエとの<ruby>国境<rt>こっきょう</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>って<ruby>走<rt>はし</rt></ruby>り、<ruby>南<rt>みなみ</rt></ruby>の<ruby>国境<rt>こっきょう</rt></ruby>はクロコダイル<ruby>川<rt>がわ</rt></ruby>になっています。",
+      "translation": "克鲁格国家公园（KNP）位于南非东北部，东接莫桑比克、北邻津巴布韦边境，南界为鳄鱼河。"
+    },
+    {
+      "index": 4,
+      "startMs": 54070,
+      "endMs": 66750,
+      "ja": "公園の面積は19,500km2にわたり、14の生態圏に分かれており、各圏に異なる野生生物が生息しています。",
+      "rubyHtml": "<ruby>公園<rt>こうえん</rt></ruby>の<ruby>面積<rt>めんせき</rt></ruby>は19,500km2にわたり、14の<ruby>生態圏<rt>せいたいけん</rt></ruby>に<ruby>分<rt>わ</rt></ruby>かれており、<ruby>各圏<rt>かくけん</rt></ruby>に<ruby>異<rt>こと</rt></ruby>なる<ruby>野生生物<rt>やせいせいぶつ</rt></ruby>が<ruby>生息<rt>せいそく</rt></ruby>しています。",
+      "translation": "该公园面积达 19,500 平方公里，划分为 14 个生态区，每个区域都栖息着不同的野生生物。"
+    },
+    {
+      "index": 5,
+      "startMs": 67200,
+      "endMs": 78790,
+      "ja": "ここは南アフリカの主な観光地の1つであり、南アフリカ国立公園（SANParks）の目玉とされています。",
+      "rubyHtml": "ここは<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>主<rt>おも</rt></ruby>な<ruby>観光地<rt>かんこうち</rt></ruby>の1つであり、<ruby>南<rt>みなみ</rt></ruby>アフリカ<ruby>国立公園<rt>こくりつこうえん</rt></ruby>（SANParks）の<ruby>目玉<rt>めだま</rt></ruby>とされています。",
+      "translation": "这里是南非主要的旅游胜地之一，被视为南非国家公园管理局（SANParks）的招牌景点。"
+    },
+    {
+      "index": 6,
+      "startMs": 79240,
+      "endMs": 89370,
+      "ja": "南アフリカにあるすべての国立公園と同様に、この公園には毎日保護費と入園料がかかります。",
+      "rubyHtml": "<ruby>南<rt>みなみ</rt></ruby>アフリカにあるすべての<ruby>国立公園<rt>こくりつこうえん</rt></ruby>と<ruby>同様<rt>どうよう</rt></ruby>に、この<ruby>公園<rt>こうえん</rt></ruby>には<ruby>毎日<rt>まいにち</rt></ruby><ruby>保護費<rt>ほごひ</rt></ruby>と<ruby>入園料<rt>にゅうえんりょう</rt></ruby>がかかります。",
+      "translation": "与南非所有的国家公园一样，进入这座公园每天都需要缴纳生态保护费和门票费。"
+    },
+    {
+      "index": 7,
+      "startMs": 89820,
+      "endMs": 104520,
+      "ja": "ワイルドカードを購入するとお得な場合があります。南アフリカの主な公園または南アフリカのすべての国立公園に入場できます。",
+      "rubyHtml": "ワイルドカードを<ruby>購入<rt>こうにゅう</rt></ruby>するとお<ruby>得<rt>とく</rt></ruby>な<ruby>場合<rt>ばあい</rt></ruby>があります。<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>主<rt>おも</rt></ruby>な<ruby>公園<rt>こうえん</rt></ruby>または<ruby>南<rt>みなみ</rt></ruby>アフリカのすべての<ruby>国立公園<rt>こくりつこうえん</rt></ruby>に<ruby>入場<rt>にゅうじょう</rt></ruby>できます。",
+      "translation": "购买 Wild Card 通票有时非常划算，凭此卡可畅游南非主要公园乃至全国所有国家公园。"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "観光名所",
+      "reading": "かんこうめいしょ",
+      "meaning": "旅游胜地",
+      "level": "N3"
+    },
+    {
+      "word": "野生動物",
+      "reading": "やせいどうぶつ",
+      "meaning": "野生动物",
+      "level": "N3"
+    },
+    {
+      "word": "観察",
+      "reading": "かんさつ",
+      "meaning": "观察",
+      "level": "N3"
+    },
+    {
+      "word": "国境",
+      "reading": "こっきょう",
+      "meaning": "国境、边界",
+      "level": "N3"
+    },
+    {
+      "word": "入園料",
+      "reading": "にゅうえんりょう",
+      "meaning": "入园门票费",
+      "level": "N3"
+    }
+  ]
+}

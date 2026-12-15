@@ -1,0 +1,170 @@
+[
+  {
+    "id": "n5_01_tatoeba_phrases",
+    "level": "N5",
+    "track": "basics",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语者 · fal",
+    "category": "单句语调热身",
+    "tags": [
+      "入门热身",
+      "问候请求",
+      "Tatoeba"
+    ],
+    "titleJa": "ネイティブの基本フレーズ8選",
+    "titleTranslated": "N5 热身：母语者高频极短句（8 句）",
+    "summary": "独立极短句热身训练：母语者真实发音的 8 句日常高频短句，专注掌握疑问升调与自然停顿。",
+    "vocab": [
+      {
+        "word": "彼女",
+        "reading": "かのじょ",
+        "meaning": "她；女朋友",
+        "level": "N5"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "meaning": "老师",
+        "level": "N5"
+      },
+      {
+        "word": "お疲れ様",
+        "reading": "おつかれさま",
+        "meaning": "辛苦了",
+        "level": "N4"
+      },
+      {
+        "word": "十分",
+        "reading": "じゅうぶん",
+        "meaning": "足够，充分",
+        "level": "N4"
+      }
+    ],
+    "items": [
+      [
+        "tatoeba_1283521",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>です。",
+        "她是一位老师。"
+      ],
+      [
+        "tatoeba_1283522",
+        "<ruby>行<rt>い</rt></ruby>くの？",
+        "你要去吗？"
+      ],
+      [
+        "tatoeba_1283526",
+        "<ruby>何<rt>なに</rt></ruby>を<ruby>食<rt>た</rt></ruby>べた？",
+        "你吃了什么？"
+      ],
+      [
+        "tatoeba_1283528",
+        "<ruby>電話<rt>でんわ</rt></ruby>して。",
+        "给我打个电话。"
+      ],
+      [
+        "tatoeba_1283533",
+        "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>。",
+        "辛苦了。"
+      ],
+      [
+        "tatoeba_1283538",
+        "<ruby>十分<rt>じゅうぶん</rt></ruby>です。",
+        "已经足够了。"
+      ],
+      [
+        "tatoeba_1283541",
+        "それじゃ。",
+        "那就这样吧（再见）。"
+      ],
+      [
+        "tatoeba_1283547",
+        "お<ruby>金<rt>かね</rt></ruby>はどこ？",
+        "钱在哪里？"
+      ]
+    ]
+  },
+  {
+    "id": "n5_02_tatoeba_reactions",
+    "level": "N5",
+    "track": "basics",
+    "voiceType": "native_human",
+    "speakerInfo": "日本母语者 · fal",
+    "category": "单句语调热身",
+    "tags": [
+      "语气语调",
+      "简短回应",
+      "Tatoeba"
+    ],
+    "titleJa": "短い返事と気持ちの表現",
+    "titleTranslated": "N5 热身：简短反问与情绪回应（8 句）",
+    "summary": "独立短句语调对比：听辨「行くの？／行くのか。／行くか？」等真实尾音差别，建立母语语感。",
+    "vocab": [
+      {
+        "word": "怖い",
+        "reading": "こわい",
+        "meaning": "害怕的，可怕的",
+        "level": "N5"
+      },
+      {
+        "word": "お互い",
+        "reading": "おたがい",
+        "meaning": "互相，彼此",
+        "level": "N3"
+      },
+      {
+        "word": "正しい",
+        "reading": "ただしい",
+        "meaning": "正确的",
+        "level": "N4"
+      },
+      {
+        "word": "翻訳",
+        "reading": "ほんやく",
+        "meaning": "翻译",
+        "level": "N4"
+      }
+    ],
+    "items": [
+      [
+        "tatoeba_1283525",
+        "なんだこれ？",
+        "这是什么呀？"
+      ],
+      [
+        "tatoeba_1283529",
+        "<ruby>先生<rt>せんせい</rt></ruby>です。",
+        "是老师。"
+      ],
+      [
+        "tatoeba_1283531",
+        "<ruby>行<rt>い</rt></ruby>くのか。",
+        "原来要去啊。"
+      ],
+      [
+        "tatoeba_1283532",
+        "<ruby>行<rt>い</rt></ruby>くか？",
+        "要走吗？"
+      ],
+      [
+        "tatoeba_1283523",
+        "<ruby>怖<rt>こわ</rt></ruby>かった。",
+        "好吓人啊。"
+      ],
+      [
+        "tatoeba_1283540",
+        "お<ruby>互<rt>たが</rt></ruby>いに。",
+        "彼此彼此。"
+      ],
+      [
+        "tatoeba_1283542",
+        "<ruby>正<rt>ただ</rt></ruby>しく。",
+        "正确地。"
+      ],
+      [
+        "tatoeba_1283546",
+        "<ruby>翻訳<rt>ほんやく</rt></ruby>された!",
+        "被翻译了！"
+      ]
+    ]
+  }
+]
