@@ -31,7 +31,17 @@
       "endMs": 12370,
       "ja": "例えば、世界で最も普及している静止画写真のフィルム形式は35mmで、これはアナログフィルム時代の終わり頃には主流のフィルムサイズでした。",
       "rubyHtml": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>世界<rt>せかい</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>普及<rt>ふきゅう</rt></ruby>している<ruby>静止画写真<rt>せいしがしゃしん</rt></ruby>のフィルム<ruby>形式<rt>けいしき</rt></ruby>は35mmで、これはアナログフィルム<ruby>時代<rt>じだい</rt></ruby>の<ruby>終<rt>お</rt></ruby>わり<ruby>頃<rt>ごろ</rt></ruby>には<ruby>主流<rt>しゅりゅう</rt></ruby>のフィルムサイズでした。",
-      "translation": "例如，全球最普及的静态摄影胶片规格是 35 毫米，在模拟胶片时代末期它是绝对的主流画幅。"
+      "translation": "例如，全球最普及的静态摄影胶片规格是 35 毫米，在模拟胶片时代末期它是绝对的主流画幅。",
+      "translations": {
+        "zh-Hans": "例如，全球最普及的静态摄影胶片规格是 35 毫米，在模拟胶片时代末期它是绝对的主流画幅。",
+        "zh-Hant": "例如，全球最普及的靜態攝影底片規格是 35 毫米，在類比底片時代末期它是絕對的主流畫幅。",
+        "en": "For example, the world's most widely used film format for still photography is 35mm, which was the dominant film size toward the end of the analog film era.",
+        "ja": "例えば、世界でいちばん広く使われている写真のフィルム形式は35mmで、アナログフィルム時代の終わりごろには最も一般的なサイズでした。",
+        "ko": "예를 들어, 세계에서 가장 널리 보급된 스틸 사진 필름 규격은 35mm로, 아날로그 필름 시대 말기에는 주류 필름 크기였습니다.",
+        "vi": "Chẳng hạn, định dạng phim chụp ảnh tĩnh phổ biến nhất thế giới là 35mm; đây là kích thước phim chủ đạo vào giai đoạn cuối của kỷ nguyên phim tương tự.",
+        "th": "ตัวอย่างเช่น ฟอร์แมตฟิล์มถ่ายภาพนิ่งที่แพร่หลายที่สุดในโลกคือ 35 มม. ซึ่งเป็นขนาดฟิล์มกระแสหลักในช่วงปลายยุคฟิล์มแอนะล็อก",
+        "id": "Sebagai contoh, format film fotografi diam yang paling luas digunakan di dunia adalah 35mm, yang menjadi ukuran film utama menjelang berakhirnya era film analog."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 23120,
       "ja": "そのため、この形式のアスペクト比（12で割って最も単純な全数比を求める）は3:2と言われています。",
       "rubyHtml": "そのため、この<ruby>形式<rt>けいしき</rt></ruby>のアスペクト<ruby>比<rt>ひ</rt></ruby>（12で<ruby>割<rt>わ</rt></ruby>って<ruby>最<rt>もっと</rt></ruby>も<ruby>単純<rt>たんじゅん</rt></ruby>な<ruby>全数比<rt>ぜんすうひ</rt></ruby>を<ruby>求<rt>もと</rt></ruby>める）は3:2と<ruby>言<rt>い</rt></ruby>われています。",
-      "translation": "因此，这种格式的宽高比（除以 12 求得最简整数比）通常被称为 3:2。"
+      "translation": "因此，这种格式的宽高比（除以 12 求得最简整数比）通常被称为 3:2。",
+      "translations": {
+        "zh-Hans": "因此，这种格式的宽高比（除以 12 求得最简整数比）通常被称为 3:2。",
+        "zh-Hant": "因此，這種格式的寬高比（除以 12 求得最簡整數比）通常被稱為 3:2。",
+        "en": "Accordingly, the aspect ratio of this format—found in its simplest whole-number terms by dividing by 12—is known as 3:2.",
+        "ja": "そのため、この形式の縦横の比率は（12で割っていちばん簡単な整数の比にすると）3:2と呼ばれています。",
+        "ko": "따라서 이 규격의 화면비(12로 나누어 가장 간단한 정수비로 구함)는 보통 3:2라고 불립니다.",
+        "vi": "Vì vậy, tỉ lệ khung hình của định dạng này (chia cho 12 để ra tỉ số nguyên tối giản nhất) thường được gọi là 3:2.",
+        "th": "ดังนั้น อัตราส่วนภาพของฟอร์แมตนี้ (ซึ่งหารด้วย 12 เพื่อให้ได้อัตราส่วนจำนวนเต็มอย่างง่ายที่สุด) จึงเรียกว่า 3:2",
+        "id": "Oleh karena itu, rasio aspek dari format ini (dibagi 12 untuk mendapatkan perbandingan bilangan bulat paling sederhana) dikenal sebagai 3:2."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 33870,
       "ja": "一般的な記録形式（例えば、APS系の記録形式）の多くは、このアスペクト比と同等かそれに近いものです。",
       "rubyHtml": "<ruby>一般的<rt>いっぱんてき</rt></ruby>な<ruby>記録形式<rt>きろくけいしき</rt></ruby>（<ruby>例<rt>たと</rt></ruby>えば、APS<ruby>系<rt>けい</rt></ruby>の<ruby>記録形式<rt>きろくけいしき</rt></ruby>）の<ruby>多<rt>おお</rt></ruby>くは、このアスペクト<ruby>比<rt>ひ</rt></ruby>と<ruby>同等<rt>どうとう</rt></ruby>かそれに<ruby>近<rt>ちか</rt></ruby>いものです。",
-      "translation": "许多常见的记录格式（例如 APS 系列格式）大多与这一长宽比相同或非常接近。"
+      "translation": "许多常见的记录格式（例如 APS 系列格式）大多与这一长宽比相同或非常接近。",
+      "translations": {
+        "zh-Hans": "许多常见的记录格式（例如 APS 系列格式）大多与这一长宽比相同或非常接近。",
+        "zh-Hant": "許多常見的記錄格式（例如 APS 系列格式）大多與這一長寬比相同或非常接近。",
+        "en": "Many common recording formats, such as APS-type formats, have an aspect ratio identical or very close to this.",
+        "ja": "APS系などの一般的な記録形式の多くは、この縦横比と同じか、ほとんど同じです。",
+        "ko": "APS 계열과 같은 일반적인 기록 형식 대부분은 이 화면비와 같거나 매우 가깝습니다.",
+        "vi": "Nhiều định dạng ghi hình phổ biến (chẳng hạn như dòng APS) có tỉ lệ khung hình giống hệt hoặc rất gần với tỉ lệ này.",
+        "th": "รูปแบบการบันทึกภาพทั่วไปจำนวนมาก (เช่น ตระกูล APS) มักมีอัตราส่วนภาพเท่ากันหรือใกล้เคียงกับอัตราส่วนนี้",
+        "id": "Banyak format perekaman umum (seperti seri APS) memiliki rasio aspek yang sama atau sangat dekat dengan rasio ini."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 54960,
       "ja": "主な被写体を配置すべき最も効果的な位置は、画像を縦横3分の1ずつに分割した線の交点に囲まれた部分（例を参照）とされます。",
       "rubyHtml": "<ruby>主<rt>おも</rt></ruby>な<ruby>被写体<rt>ひしゃたい</rt></ruby>を<ruby>配置<rt>はいち</rt></ruby>すべき<ruby>最<rt>もっと</rt></ruby>も<ruby>効果的<rt>こうかてき</rt></ruby>な<ruby>位置<rt>いち</rt></ruby>は、<ruby>画像<rt>がぞう</rt></ruby>を<ruby>縦横<rt>たてよこ</rt></ruby>3<ruby>分<rt>ぶん</rt></ruby>の1ずつに<ruby>分割<rt>ぶんかつ</rt></ruby>した<ruby>線<rt>せん</rt></ruby>の<ruby>交点<rt>こうてん</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>部分<rt>ぶぶん</rt></ruby>（<ruby>例<rt>れい</rt></ruby>を<ruby>参照<rt>さんしょう</rt></ruby>）とされます。",
-      "translation": "摆放主体的最佳构图位置，通常是将画面横纵各三等分后，几条分割线交点所围成的区域（即三分法构图）。"
+      "translation": "摆放主体的最佳构图位置，通常是将画面横纵各三等分后，几条分割线交点所围成的区域（即三分法构图）。",
+      "translations": {
+        "zh-Hans": "摆放主体的最佳构图位置，通常是将画面横纵各三等分后，几条分割线交点所围成的区域（即三分法构图）。",
+        "zh-Hant": "擺放主體的最佳構圖位置，通常是將畫面橫縱各三等分後，幾條分割線交點所圍成的區域（即三分法構圖）。",
+        "en": "The most effective area to place the main subject is considered to be the region bounded by the intersections of lines dividing the image into thirds vertically and horizontally (see example).",
+        "ja": "主な被写体を置くのにいちばん良い場所は、画面を縦と横に3等分した線の交わる点に囲まれたあたりだとされています。",
+        "ko": "주요 피사체를 배치하기에 가장 효과적인 위치는 화면을 가로세로 각각 3등분한 선들의 교차점으로 둘러싸인 영역으로 여겨집니다.",
+        "vi": "Vị trí hiệu quả nhất để đặt chủ thể chính được cho là vùng nằm giữa các giao điểm của những đường chia khung hình thành ba phần bằng nhau theo chiều dọc và chiều ngang.",
+        "th": "ตำแหน่งที่มีประสิทธิภาพที่สุดในการจัดวางวัตถุหลัก คือบริเวณที่ล้อมรอบด้วยจุดตัดของเส้นซึ่งแบ่งภาพออกเป็นสามส่วนเท่าๆ กันทั้งแนวตั้งและแนวนอน",
+        "id": "Posisi paling efektif untuk menempatkan subjek utama dianggap berada di area yang dikelilingi titik potong garis pembagi gambar menjadi tiga bagian sama besar secara vertikal dan horizontal."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 70080,
       "ja": "802.11n規格に準拠していれば、2.4Ghzまたは5.0Ghzのどちらの周波数でも通信可能です。",
       "rubyHtml": "802.11n<ruby>規格<rt>きかく</rt></ruby>に<ruby>準拠<rt>じゅんきょ</rt></ruby>していれば、2.4Ghzまたは5.0Ghzのどちらの<ruby>周波数<rt>しゅうはすう</rt></ruby>でも<ruby>通信可能<rt>つうしんかのう</rt></ruby>です。",
-      "translation": "只要符合 802.11n 标准，设备就可以在 2.4GHz 或 5.0GHz 任一频段上进行通信。"
+      "translation": "只要符合 802.11n 标准，设备就可以在 2.4GHz 或 5.0GHz 任一频段上进行通信。",
+      "translations": {
+        "zh-Hans": "只要符合 802.11n 标准，设备就可以在 2.4GHz 或 5.0GHz 任一频段上进行通信。",
+        "zh-Hant": "只要符合 802.11n 標準，裝置就可以在 2.4GHz 或 5.0GHz 任一頻段上進行通訊。",
+        "en": "Devices that comply with the 802.11n standard can communicate on either the 2.4 GHz or 5.0 GHz frequency band.",
+        "ja": "802.11nの規格に合っていれば、2.4GHzでも5.0GHzでも通信できます。",
+        "ko": "802.11n 규격을 준수한다면 2.4GHz 또는 5.0GHz 중 어느 주파수 대역으로도 통신할 수 있습니다.",
+        "vi": "Miễn là tuân thủ chuẩn 802.11n, thiết bị có thể truyền dữ liệu trên cả hai băng tần 2,4 GHz hoặc 5,0 GHz.",
+        "th": "หากเป็นไปตามมาตรฐาน 802.11n อุปกรณ์จะสามารถสื่อสารได้ทั้งบนย่านความถี่ 2.4 GHz หรือ 5.0 GHz",
+        "id": "Selama mematuhi standar 802.11n, perangkat dapat berkomunikasi pada frekuensi 2,4 GHz maupun 5,0 GHz."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 88460,
       "ja": "これにより、基地局がデュアルバンド無線を搭載していれば、802.11a、802.11b、802.11gとの下位互換性を確保することができます。",
       "rubyHtml": "これにより、<ruby>基地局<rt>きちきょく</rt></ruby>がデュアルバンド<ruby>無線<rt>むせん</rt></ruby>を<ruby>搭載<rt>とうさい</rt></ruby>していれば、802.11a、802.11b、802.11gとの<ruby>下位互換性<rt>かいごかんせい</rt></ruby>を<ruby>確保<rt>かくほ</rt></ruby>することができます。",
-      "translation": "只要路由器配备了双频无线模块，就能确保向下兼容 802.11a、802.11b 和 802.11g 协议。"
+      "translation": "只要路由器配备了双频无线模块，就能确保向下兼容 802.11a、802.11b 和 802.11g 协议。",
+      "translations": {
+        "zh-Hans": "只要路由器配备了双频无线模块，就能确保向下兼容 802.11a、802.11b 和 802.11g 协议。",
+        "zh-Hant": "只要路由器配備了雙頻無線模組，就能確保向下相容 802.11a、802.11b 和 802.11g 協定。",
+        "en": "As a result, if a base station is equipped with dual-band radios, it can guarantee backward compatibility with 802.11a, 802.11b, and 802.11g.",
+        "ja": "そのため、基地局にデュアルバンド無線が入っていれば、古い規格の802.11a・b・gとも問題なくつなげられます。",
+        "ko": "이에 따라 기지국에 듀얼 밴드 무선이 탑재되어 있으면 802.11a, 802.11b, 802.11g와의 하위 호환성을 확보할 수 있습니다.",
+        "vi": "Nhờ vậy, chỉ cần bộ phát sóng được trang bị vô tuyến băng tần kép, nó có thể đảm bảo khả năng tương thích ngược với các chuẩn 802.11a, 802.11b và 802.11g.",
+        "th": "ด้วยเหตุนี้ หากสถานีฐานติดตั้งระบบไร้สายแบบดูอัลแบนด์ ก็จะสามารถรับรองความเข้ากันได้ย้อนหลังกับมาตรฐาน 802.11a, 802.11b และ 802.11g ได้",
+        "id": "Dengan demikian, apabila stasiun pemancar dilengkapi radio dual-band, kompatibilitas mundur dengan 802.11a, 802.11b, dan 802.11g dapat terjamin."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 104130,
       "ja": "RingのCEOであるジェイミー・スミノフは以前に、玄関の呼び出し音がガレージにある自分店から聞こえなかったことから事業を始めたと述べました。",
       "rubyHtml": "RingのCEOであるジェイミー・スミノフは<ruby>以前<rt>いぜん</rt></ruby>に、<ruby>玄関<rt>げんかん</rt></ruby>の<ruby>呼<rt>よ</rt></ruby>び<ruby>出<rt>だ</rt></ruby>し<ruby>音<rt>おん</rt></ruby>がガレージにある<ruby>自分店<rt>じぶんみせ</rt></ruby>から<ruby>聞<rt>き</rt></ruby>こえなかったことから<ruby>事業<rt>じぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めたと<ruby>述<rt>の</rt></ruby>べました。",
-      "translation": "Ring 首席执行官杰米·西米诺夫曾表示，自己创业的契机是在车库工作室里听不到大门口的门铃声。"
+      "translation": "Ring 首席执行官杰米·西米诺夫曾表示，自己创业的契机是在车库工作室里听不到大门口的门铃声。",
+      "translations": {
+        "zh-Hans": "Ring 首席执行官杰米·西米诺夫曾表示，自己创业的契机是在车库工作室里听不到大门口的门铃声。",
+        "zh-Hant": "Ring 執行長傑米・西米諾夫曾表示，自己創業的契機是在車庫工作室裡聽不到大門口的門鈴聲。",
+        "en": "Ring CEO Jamie Siminoff previously stated that he started the business because he couldn't hear the front doorbell from his workspace in the garage.",
+        "ja": "RingのCEOジェイミー・スミノフ氏は以前、ガレージの仕事場にいると玄関のチャイムが聞こえなかったことがきっかけで会社を始めたと話しました。",
+        "ko": "Ring의 CEO 제이미 시미노프는 과거 차고에 있는 자신의 작업실에서 현관 초인종 소리가 들리지 않았던 것을 계기로 사업을 시작했다고 밝혔습니다.",
+        "vi": "Giám đốc điều hành Ring là Jamie Siminoff từng chia sẻ rằng ông bắt đầu khởi nghiệp vì không thể nghe thấy tiếng chuông cửa trước từ xưởng làm việc trong nhà để xe của mình.",
+        "th": "เจมี ซิมินอฟฟ์ ซีอีโอของ Ring เคยกล่าวไว้ว่าเขาเริ่มต้นธุรกิจนี้เพราะไม่ได้ยินเสียงกริ่งหน้าบ้านจากห้องทำงานของตนในโรงรถ",
+        "id": "CEO Ring, Jamie Siminoff, sebelumnya mengatakan bahwa ia memulai bisnisnya karena tidak bisa mendengar bunyi bel pintu depan dari bengkel kerjanya di garasi."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 111110,
       "ja": "彼はWi-Fiで鳴るドアベルを作ったそうです。",
       "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>はWi-Fiで<ruby>鳴<rt>な</rt></ruby>るドアベルを<ruby>作<rt>つく</rt></ruby>ったそうです。",
-      "translation": "听说他做了一个通过 Wi-Fi 响铃的门铃。"
+      "translation": "听说他做了一个通过 Wi-Fi 响铃的门铃。",
+      "translations": {
+        "zh-Hans": "听说他做了一个通过 Wi-Fi 响铃的门铃。",
+        "zh-Hant": "聽說他做了一個透過 Wi-Fi 響鈴的門鈴。",
+        "en": "Apparently, he built a doorbell that rings over Wi-Fi.",
+        "ja": "彼はWi-Fiで知らせてくれるドアベルを作ったそうです。",
+        "ko": "그는 Wi-Fi로 울리는 초인종을 만들었다고 합니다.",
+        "vi": "Nghe nói ông ấy đã chế tạo ra một chiếc chuông cửa đổ chuông qua Wi-Fi.",
+        "th": "ว่ากันว่าเขาได้สร้างกริ่งประตูที่ส่งเสียงแจ้งเตือนผ่าน Wi-Fi ขึ้นมา",
+        "id": "Kabarnya, ia membuat bel pintu yang berbunyi melalui Wi-Fi."
+      }
     }
   ],
   "vocab": [
@@ -95,31 +175,101 @@
       "word": "普及",
       "reading": "ふきゅう",
       "meaning": "普及",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "普及",
+        "zh-Hant": "普及",
+        "en": "widespread adoption, diffusion, popularization",
+        "ja": "世の中に広く行き渡ること",
+        "ko": "보급, 널리 퍼짐",
+        "vi": "phổ cập, phổ biến rộng rãi",
+        "th": "การแพร่หลาย, การใช้กันอย่างกว้างขวาง",
+        "id": "penyebaran luas, popularisasi"
+      }
     },
     {
       "word": "被写体",
       "reading": "ひしゃたい",
       "meaning": "拍摄对象、主体",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "拍摄对象、主体",
+        "zh-Hant": "拍攝對象、主體",
+        "en": "photographic subject",
+        "ja": "写真や映像で写される対象",
+        "ko": "피사체, 촬영 대상",
+        "vi": "chủ thể chụp ảnh, đối tượng chụp",
+        "th": "วัตถุหรือบุคคลที่ถูกถ่ายภาพ, ตัวแบบ",
+        "id": "subjek foto, objek pemotretan"
+      }
     },
     {
       "word": "周波数",
       "reading": "しゅうはすう",
       "meaning": "频率",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "频率",
+        "zh-Hant": "頻率",
+        "en": "frequency",
+        "ja": "電波や音などが1秒間に振動する回数",
+        "ko": "주파수, 진동수",
+        "vi": "tần số",
+        "th": "ความถี่",
+        "id": "frekuensi"
+      }
     },
     {
       "word": "下位互換性",
       "reading": "かいごかんせい",
       "meaning": "向下兼容性",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "向下兼容性",
+        "zh-Hant": "向下相容性",
+        "en": "backward compatibility",
+        "ja": "新しい機器や規格が古いものをそのまま使える性質",
+        "ko": "하위 호환성",
+        "vi": "khả năng tương thích ngược",
+        "th": "ความเข้ากันได้ย้อนหลัง",
+        "id": "kompatibilitas mundur"
+      }
     },
     {
       "word": "事業",
       "reading": "じぎょう",
       "meaning": "事业、创业项目",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "事业、创业项目",
+        "zh-Hant": "事業、創業專案",
+        "en": "business, enterprise, venture",
+        "ja": "仕事として行う大きな取り組みやビジネス",
+        "ko": "사업, 비즈니스",
+        "vi": "sự nghiệp, doanh nghiệp, dự án kinh doanh",
+        "th": "ธุรกิจ, กิจการ",
+        "id": "bisnis, usaha, proyek"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 科技：摄影画幅构图与 Wi-Fi 智能门铃",
+    "zh-Hant": "N2 科技：攝影畫幅構圖與 Wi-Fi 智慧門鈴",
+    "en": "N2 Tech: Photography Film Formats, Composition, and the Birth of Wi-Fi Doorbells",
+    "ja": "写真のフィルム形式・構図とWi-Fi機器の誕生",
+    "ko": "N2 기술: 사진 필름 규격·구도와 Wi-Fi 스마트 초인종의 탄생",
+    "vi": "N2 Công nghệ: Khổ phim, bố cục nhiếp ảnh và sự ra đời của chuông cửa Wi-Fi",
+    "th": "N2 เทคโนโลยี: ฟอร์แมตฟิล์ม การจัดองค์ประกอบภาพ และกำเนิดกริ่งประตู Wi-Fi",
+    "id": "N2 Teknologi: Format Film & Komposisi Foto serta Lahirnya Bel Pintu Wi-Fi"
+  },
+  "summary_i18n": {
+    "zh-Hans": "8 句实用科技知识：从 35mm 胶片、3:2 画幅与三分法构图，到 Wi-Fi 802.11n 双频兼容及 Ring 智能门铃的车库创业故事。",
+    "zh-Hant": "8 句實用科技知識：從 35mm 底片、3:2 畫幅與三分法構圖，到 Wi-Fi 802.11n 雙頻相容及 Ring 智慧門鈴的車庫創業故事。",
+    "en": "8 practical tech sentences covering 35mm film, the 3:2 aspect ratio and rule of thirds, dual-band Wi-Fi 802.11n backward compatibility, and the garage startup story behind the Ring smart doorbell.",
+    "ja": "35mmフィルムや3:2の比率・三分割構図から、Wi-Fi 802.11nのデュアルバンド互換性、Ringのスマートドアベル誕生秘話までを学ぶ実用的な科学技術フレーズ8文です。",
+    "ko": "35mm 필름과 3:2 화면비·삼분할 구도부터 Wi-Fi 802.11n 듀얼 밴드 하위 호환성, Ring 스마트 초인종의 차고 창업 이야기까지 담은 실용 기술 문장 8개입니다.",
+    "vi": "8 câu kiến thức công nghệ thực tế: từ phim 35mm, tỉ lệ khung hình 3:2 và bố cục một phần ba, đến Wi-Fi 802.11n băng tần kép tương thích ngược và câu chuyện khởi nghiệp chuông cửa thông minh Ring từ nhà để xe.",
+    "th": "8 ประโยคความรู้ด้านเทคโนโลยีที่ใช้ได้จริง ตั้งแต่ฟิล์ม 35 มม. อัตราส่วน 3:2 และกฎสามส่วน ไปจนถึงความเข้ากันได้ย้อนหลังของ Wi-Fi 802.11n แบบดูอัลแบนด์ และเรื่องราวการก่อตั้งกริ่งประตูอัจฉริยะ Ring ในโรงรถ",
+    "id": "8 kalimat pengetahuan teknologi praktis: mulai dari film 35mm, rasio 3:2, dan aturan sepertiga, hingga kompatibilitas mundur Wi-Fi 802.11n dual-band serta kisah startup garasi bel pintu pintar Ring."
+  }
 }

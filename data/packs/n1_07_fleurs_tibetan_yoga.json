@@ -31,7 +31,17 @@
       "endMs": 12060,
       "ja": "チベット仏教はブッダの教えに基づく信仰ですが、大乗仏教の慈悲やインドのヨガから多くの技術を取り入れて拡張されています。",
       "rubyHtml": "チベット<ruby>仏教<rt>ぶっきょう</rt></ruby>はブッダの<ruby>教<rt>おし</rt></ruby>えに<ruby>基<rt>もと</rt></ruby>づく<ruby>信仰<rt>しんこう</rt></ruby>ですが、<ruby>大乗仏教<rt>だいじょうぶっきょう</rt></ruby>の<ruby>慈悲<rt>じひ</rt></ruby>やインドのヨガから<ruby>多<rt>おお</rt></ruby>くの<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>い</rt></ruby>れて<ruby>拡張<rt>かくちょう</rt></ruby>されています。",
-      "translation": "藏传佛教是以佛陀教义为基础的信仰，并吸收融合了大乘佛教的慈悲理念与印度瑜伽的诸多修持方法。"
+      "translation": "藏传佛教是以佛陀教义为基础的信仰，并吸收融合了大乘佛教的慈悲理念与印度瑜伽的诸多修持方法。",
+      "translations": {
+        "zh-Hans": "藏传佛教是以佛陀教义为基础的信仰，并吸收融合了大乘佛教的慈悲理念与印度瑜伽的诸多修持方法。",
+        "zh-Hant": "藏傳佛教是以佛陀教義為基礎的信仰，並吸收融合了大乘佛教的慈悲理念與印度瑜珈的諸多修持方法。",
+        "en": "Tibetan Buddhism is a faith grounded in the teachings of the Buddha, expanded by incorporating Mahayana Buddhist compassion and many techniques from Indian yoga.",
+        "ja": "チベット仏教はブッダの教えをもとにする信仰ですが、大乗仏教の思いやりの心やインドのヨガの方法を多く取り入れて発展してきました。",
+        "ko": "티베트 불교는 부처의 가르침에 바탕을 둔 신앙이지만, 대승불교의 자비 사상과 인도 요가의 다양한 수행 기법을 받아들여 확장되었습니다.",
+        "vi": "Phật giáo Tây Tạng là tín ngưỡng dựa trên giáo lý của Đức Phật, đồng thời tiếp thu và mở rộng bằng tinh thần từ bi của Phật giáo Đại thừa cùng nhiều phương pháp tu tập từ yoga Ấn Độ.",
+        "th": "พุทธศาสนาทิเบตเป็นความเชื่อที่มีพื้นฐานจากคำสอนของพระพุทธเจ้า แต่ได้ขยายขอบเขตด้วยการรับเอาหลักความเมตตากรุณาของพุทธศาสนามหายานและเทคนิคจำนวนมากจากโยคะของอินเดียเข้ามาผสานด้วย",
+        "id": "Buddhisme Tibet adalah keyakinan yang berlandaskan ajaran Buddha, namun diperluas dengan menyerap semangat welas asih Buddhisme Mahayana serta berbagai teknik dari yoga India."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 22070,
       "ja": "原則として、チベット仏教は非常にシンプルです。クンダリーニヨガ、瞑想、そしてすべてを慈しむ愛の道で構成されています。",
       "rubyHtml": "<ruby>原則<rt>げんそく</rt></ruby>として、チベット<ruby>仏教<rt>ぶっきょう</rt></ruby>は<ruby>非常<rt>ひじょう</rt></ruby>にシンプルです。クンダリーニヨガ、<ruby>瞑想<rt>めいそう</rt></ruby>、そしてすべてを<ruby>慈<rt>いつく</rt></ruby>しむ<ruby>愛<rt>あい</rt></ruby>の<ruby>道<rt>みち</rt></ruby>で<ruby>構成<rt>こうせい</rt></ruby>されています。",
-      "translation": "从根本上说，藏传佛教非常纯粹，由昆达里尼瑜伽、冥想以及慈爱万物之道构成。"
+      "translation": "从根本上说，藏传佛教非常纯粹，由昆达里尼瑜伽、冥想以及慈爱万物之道构成。",
+      "translations": {
+        "zh-Hans": "从根本上说，藏传佛教非常纯粹，由昆达里尼瑜伽、冥想以及慈爱万物之道构成。",
+        "zh-Hant": "從根本上說，藏傳佛教非常純粹，由昆達里尼瑜珈、冥想以及慈愛萬物之道構成。",
+        "en": "In principle, Tibetan Buddhism is remarkably simple: it consists of Kundalini yoga, meditation, and the path of loving-kindness toward all beings.",
+        "ja": "基本として、チベット仏教はとてもシンプルです。クンダリーニヨガと瞑想、そしてすべてのものを大切にする愛の道から成り立っています。",
+        "ko": "원칙적으로 티베트 불교는 매우 단순합니다. 쿤달리니 요가, 명상, 그리고 모든 존재를 아끼는 사랑의 길로 이루어져 있습니다.",
+        "vi": "Về cơ bản, Phật giáo Tây Tạng rất giản dị: nó được cấu thành từ yoga Kundalini, thiền định và con đường yêu thương muôn loài.",
+        "th": "โดยหลักการแล้ว พุทธศาสนาทิเบตนั้นเรียบง่ายมาก ประกอบด้วยกุณฑาลินีโยคะ การทำสมาธิ และวิถีแห่งความรักความเมตตาต่อสรรพสิ่ง",
+        "id": "Pada prinsipnya, Buddhisme Tibet sangat sederhana; ajarannya terdiri atas yoga Kundalini, meditasi, serta jalan kasih sayang bagi seluruh makhluk."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 38500,
       "ja": "クンダリーニヨガは、ヨガのポーズ、呼吸、マントラ、ムードラなどを組み合わせてクンダリーニ（自己の魂）の覚醒を目指すものです。",
       "rubyHtml": "クンダリーニヨガは、ヨガのポーズ、<ruby>呼吸<rt>こきゅう</rt></ruby>、マントラ、ムードラなどを<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせてクンダリーニ（<ruby>自己<rt>じこ</rt></ruby>の<ruby>魂<rt>たましい</rt></ruby>）の<ruby>覚醒<rt>かくせい</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>すものです。",
-      "translation": "昆达里尼瑜伽结合体式、呼吸法、真言与手印，旨在唤醒内在的精神能量（昆达里尼）。"
+      "translation": "昆达里尼瑜伽结合体式、呼吸法、真言与手印，旨在唤醒内在的精神能量（昆达里尼）。",
+      "translations": {
+        "zh-Hans": "昆达里尼瑜伽结合体式、呼吸法、真言与手印，旨在唤醒内在的精神能量（昆达里尼）。",
+        "zh-Hant": "昆達里尼瑜珈結合體式、呼吸法、真言與手印，旨在喚醒內在的精神能量（昆達里尼）。",
+        "en": "Kundalini yoga combines yoga postures, breathing techniques, mantras, and mudras to awaken Kundalini—one's inner spiritual energy.",
+        "ja": "クンダリーニヨガは、体のポーズや呼吸、唱える言葉や手の形を組み合わせて、自分の内側にある魂の力を目覚めさせることを目指します。",
+        "ko": "쿤달리니 요가는 요가 자세, 호흡, 만트라, 무드라 등을 조합해 쿤달리니(자기 내면의 영혼 에너지)의 각성을 목표로 합니다.",
+        "vi": "Yoga Kundalini kết hợp các tư thế yoga, phép thở, thần chú và thủ ấn nhằm đánh thức Kundalini (nguồn năng lượng tinh thần bên trong bản thân).",
+        "th": "กุณฑาลินีโยคะผสมผสานท่าโยคะ การหายใจ มนตรา และมุทรา เพื่อมุ่งปลุกพลังกุณฑาลินี (จิตวิญญาณภายในตนเอง) ให้ตื่นขึ้น",
+        "id": "Yoga Kundalini memadukan pose yoga, pernapasan, mantra, dan mudra untuk membangkitkan Kundalini (energi spiritual batin seseorang)."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 54660,
       "ja": "チベット瞑想の中心は神性ヨガです。さまざまな神々を視覚化することで、エネルギーチャネルが浄化され、チャクラが活性化され、悟りの意識が生まれます。",
       "rubyHtml": "チベット<ruby>瞑想<rt>めいそう</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>は<ruby>神性<rt>しんせい</rt></ruby>ヨガです。さまざまな<ruby>神々<rt>かみがみ</rt></ruby>を<ruby>視覚化<rt>しかくか</rt></ruby>することで、エネルギーチャネルが<ruby>浄化<rt>じょうか</rt></ruby>され、チャクラが<ruby>活性化<rt>かっせいか</rt></ruby>され、<ruby>悟<rt>さと</rt></ruby>りの<ruby>意識<rt>いしき</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれます。",
-      "translation": "藏传冥想的核心是本尊观想瑜伽：通过观想诸佛圣像，净化内在脉轮能量，从而生起觉悟的意识。"
+      "translation": "藏传冥想的核心是本尊观想瑜伽：通过观想诸佛圣像，净化内在脉轮能量，从而生起觉悟的意识。",
+      "translations": {
+        "zh-Hans": "藏传冥想的核心是本尊观想瑜伽：通过观想诸佛圣像，净化内在脉轮能量，从而生起觉悟的意识。",
+        "zh-Hant": "藏傳冥想的核心是本尊觀想瑜珈：透過觀想諸佛聖像，淨化內在脈輪能量，從而生起覺悟的意識。",
+        "en": "At the heart of Tibetan meditation is deity yoga: by visualizing various enlightened deities, the energy channels are purified, the chakras are activated, and awakened awareness arises.",
+        "ja": "チベット瞑想の中心にあるのは神性ヨガです。さまざまな神仏の姿を心の中に思い浮かべることで、体のエネルギーの通り道が清められ、チャクラが活発になり、悟りの意識が生まれます。",
+        "ko": "티베트 명상의 중심은 본존 관상 요가입니다. 여러 신성한 존재를 마음속으로 시각화함으로써 에너지 통로가 정화되고 차크라가 활성화되며 깨달음의 의식이 피어납니다.",
+        "vi": "Trọng tâm của thiền Tây Tạng là yoga quán tưởng bản tôn: bằng cách hình dung các vị thần Phật trong tâm trí, các kinh mạch năng lượng được thanh lọc, luân xa được kích hoạt và ý thức giác ngộ sinh khởi.",
+        "th": "หัวใจของสมาธิแบบทิเบตคือเทวตาโยคะ การน้อมจิตเห็นภาพองค์เทพและพระพุทธเจ้าต่างๆ จะช่วยชำระล้างเส้นทางพลังงาน กระตุ้นจักระ และก่อให้เกิดจิตสำนึกแห่งการตรัสรู้",
+        "id": "Inti dari meditasi Tibet adalah yoga dewa (deity yoga): dengan memvisualisasikan berbagai sosok suci, saluran energi dimurnikan, cakra diaktifkan, dan kesadaran pencerahan pun muncul."
+      }
     }
   ],
   "vocab": [
@@ -63,25 +103,85 @@
       "word": "慈悲",
       "reading": "じひ",
       "meaning": "慈悲",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "慈悲",
+        "zh-Hant": "慈悲",
+        "en": "compassion, mercy",
+        "ja": "すべての生き物を深く思いやり、苦しみを取り除こうとする心",
+        "ko": "자비",
+        "vi": "lòng từ bi",
+        "th": "ความเมตตากรุณา",
+        "id": "welas asih"
+      }
     },
     {
       "word": "瞑想",
       "reading": "めいそう",
       "meaning": "冥想",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "冥想",
+        "zh-Hant": "冥想",
+        "en": "meditation",
+        "ja": "目を閉じて心を静め、深く集中すること",
+        "ko": "명상",
+        "vi": "thiền định",
+        "th": "การทำสมาธิ",
+        "id": "meditasi"
+      }
     },
     {
       "word": "覚醒",
       "reading": "かくせい",
       "meaning": "觉醒",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "觉醒",
+        "zh-Hant": "覺醒",
+        "en": "awakening, enlightenment",
+        "ja": "眠っていた意識や力がはっきり目覚めること",
+        "ko": "각성",
+        "vi": "giác ngộ, thức tỉnh",
+        "th": "การตื่นรู้",
+        "id": "kebangkitan kesadaran, pencerahan"
+      }
     },
     {
       "word": "浄化",
       "reading": "じょうか",
       "meaning": "净化",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "净化",
+        "zh-Hant": "淨化",
+        "en": "purification, cleansing",
+        "ja": "汚れや悪いものを取り除いてきれいにすること",
+        "ko": "정화",
+        "vi": "thanh lọc, làm sạch",
+        "th": "การชำระล้างให้บริสุทธิ์",
+        "id": "pemurnian, penyucian"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 文化：藏传佛教与瑜伽冥想体系",
+    "zh-Hant": "N1 文化：藏傳佛教與瑜珈冥想體系",
+    "en": "N1 Culture: Tibetan Buddhism, Kundalini Yoga & Meditation",
+    "ja": "チベット仏教とクンダリーニヨガ・瞑想",
+    "ko": "N1 문화: 티베트 불교와 쿤달리니 요가·명상",
+    "vi": "N1 Văn hóa: Phật giáo Tây Tạng và hệ thống Yoga – Thiền định",
+    "th": "N1 วัฒนธรรม: พุทธศาสนาทิเบต กุณฑาลินีโยคะ และการทำสมาธิ",
+    "id": "N1 Budaya: Buddhisme Tibet, Yoga Kundalini & Meditasi"
+  },
+  "summary_i18n": {
+    "zh-Hans": "4 句同源东方文化短篇：梳理藏传佛教融合大乘慈悲与印度瑜伽的思想脉络，以及昆达里尼瑜伽与观想冥想的核心修法。",
+    "zh-Hant": "4 句同源東方文化短篇：梳理藏傳佛教融合大乘慈悲與印度瑜珈的思想脈絡，以及昆達里尼瑜珈與觀想冥想的核心修法。",
+    "en": "Four concise passages on Eastern spirituality: outlining how Tibetan Buddhism integrates Mahayana compassion and Indian yogic techniques, along with the core practices of Kundalini yoga and deity visualization meditation.",
+    "ja": "東洋文化に関する4つの短文です。大乗仏教の慈悲とインドのヨガを取り入れたチベット仏教の成り立ち、クンダリーニヨガや瞑想の核となる実践法を解説します。",
+    "ko": "동양 문화에 관한 4문장 단편입니다. 대승불교의 자비와 인도 요가를 융합한 티베트 불교의 사상적 맥락과 쿤달리니 요가 및 관상 명상의 핵심 수행법을 정리합니다.",
+    "vi": "4 đoạn ngắn về văn hóa phương Đông: khái quát sự dung hợp giữa lòng từ bi của Phật giáo Đại thừa và kỹ thuật yoga Ấn Độ trong Phật giáo Tây Tạng, cùng cốt lõi của yoga Kundalini và thiền quán tưởng.",
+    "th": "4 ประโยคสั้นเกี่ยวกับวัฒนธรรมตะวันออก: อธิบายแนวคิดของพุทธศาสนาทิเบตที่ผสานความเมตตากรุณาแบบมหายานเข้ากับศาสตร์โยคะของอินเดีย รวมถึงหลักปฏิบัติของกุณฑาลินีโยคะและสมาธิแบบการน้อมจิตเห็นภาพ",
+    "id": "4 kalimat singkat tentang budaya Timur: menguraikan perpaduan welas asih Buddhisme Mahayana dan teknik yoga India dalam Buddhisme Tibet, serta inti praktik yoga Kundalini dan meditasi visualisasi."
+  }
 }

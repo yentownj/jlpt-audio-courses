@@ -31,7 +31,17 @@
       "endMs": 5240,
       "ja": "杜子春は一日の内に、洛陽の都でも唯一人という大金持になりました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>一日<rt>いちにち</rt></ruby>の<ruby>内<rt>うち</rt></ruby>に、<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby>でも<ruby>唯<rt>ただ</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>という<ruby>大金持<rt>おおがねもち</rt></ruby>になりました。",
-      "translation": "仅仅一天功夫，杜子春就成了洛阳城中独一无二的大富豪。"
+      "translation": "仅仅一天功夫，杜子春就成了洛阳城中独一无二的大富豪。",
+      "translations": {
+        "zh-Hans": "仅仅一天功夫，杜子春就成了洛阳城中独一无二的大富豪。",
+        "zh-Hant": "僅僅一天功夫，杜子春就成了洛陽城中獨一無二的大富豪。",
+        "en": "Within a single day, Toshishun became the single richest man in all the capital of Luoyang.",
+        "ja": "杜子春はたった一日のうちに、洛陽の都で一番の大金持ちになりました。",
+        "ko": "두자춘은 단 하루 만에 낙양 도성에서도 둘째가라면 서러울 큰 부자가 되었습니다.",
+        "vi": "Chỉ trong vòng một ngày, Đỗ Tử Xuân đã trở thành bậc đại phú hào độc nhất vô nhị ở kinh đô Lạc Dương.",
+        "th": "ภายในวันเดียว โทชิชุนก็กลายเป็นมหาเศรษฐีอันดับหนึ่งที่ไม่มีใครเทียบได้ในเมืองหลวงลั่วหยาง",
+        "id": "Hanya dalam satu hari, Toshishun menjadi orang terkaya yang tiada tandingannya di ibu kota Luoyang."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 17100,
       "ja": "あの老人の言葉通り、夕日に影を映して見て、その頭に当る所を、夜中にそっと掘って見たら、大きな車にも余る位、黄金が一山出て来たのです。",
       "rubyHtml": "あの<ruby>老人<rt>ろうじん</rt></ruby>の<ruby>言葉通<rt>ことばどお</rt></ruby>り、<ruby>夕日<rt>ゆうひ</rt></ruby>に<ruby>影<rt>かげ</rt></ruby>を<ruby>映<rt>うつ</rt></ruby>して<ruby>見<rt>み</rt></ruby>て、その<ruby>頭<rt>あたま</rt></ruby>に<ruby>当<rt>あた</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>を、<ruby>夜中<rt>よなか</rt></ruby>にそっと<ruby>掘<rt>ほ</rt></ruby>って<ruby>見<rt>み</rt></ruby>たら、<ruby>大<rt>おお</rt></ruby>きな<ruby>車<rt>くるま</rt></ruby>にも<ruby>余<rt>あま</rt></ruby>る<ruby>位<rt>くらい</rt></ruby>、<ruby>黄金<rt>おうごん</rt></ruby>が<ruby>一山<rt>ひとやま</rt></ruby><ruby>出<rt>で</rt></ruby>て<ruby>来<rt>き</rt></ruby>たのです。",
-      "translation": "照那位老人所说，他在夕阳下映出自己的影子，半夜悄悄挖开影头所在之处，竟挖出一大车都装不下的金山。"
+      "translation": "照那位老人所说，他在夕阳下映出自己的影子，半夜悄悄挖开影头所在之处，竟挖出一大车都装不下的金山。",
+      "translations": {
+        "zh-Hans": "照那位老人所说，他在夕阳下映出自己的影子，半夜悄悄挖开影头所在之处，竟挖出一大车都装不下的金山。",
+        "zh-Hant": "照那位老人所說，他在夕陽下映出自己的影子，半夜悄悄挖開影頭所在之處，竟挖出一大車都裝不下的金山。",
+        "en": "Just as the old man had said, he cast his shadow in the setting sun and quietly dug at the spot where his head fell in the middle of the night, unearthing a mountain of gold too big for even a large cart to hold.",
+        "ja": "あの老人が言ったとおり、夕日に自分の影を映して、夜中にその頭の部分をこっそり掘ってみると、大きな車に乗せきれないほどの黄金が出てきたのです。",
+        "ko": "그 노인의 말대로 석양에 그림자를 비추어 보고, 한밤중에 그림자의 머리가 닿던 곳을 몰래 파 보았더니 큰 수레에도 다 싣지 못할 만큼 산더미 같은 황금이 나온 것입니다.",
+        "vi": "Đúng như lời ông lão nói, chàng đứng dưới ánh hoàng hôn để bóng mình in xuống đất, rồi nửa đêm lén đào chỗ đầu chiếc bóng, quả nhiên đào ra cả một núi vàng chất đầy một cỗ xe lớn vẫn còn dư.",
+        "th": "ตามคำพูดของชายชราคนนั้น เขาลองทอดเงาตัวเองใต้แสงอาทิตย์ยามเย็น แล้วแอบขุดตรงตำแหน่งศีรษะของเงาในตอนกลางดึก ก็พบทองคำกองโตมากจนรถเข็นคันใหญ่ยังขนไม่หมด",
+        "id": "Sesuai perkataan lelaki tua itu, ia memproyeksikan bayangannya di bawah matahari senja, lalu diam-diam menggali tempat kepala bayangannya jatuh di tengah malam, dan muncullah segunung emas yang bahkan tak muat diangkut kereta besar."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 25280,
       "ja": "大金持になった杜子春は、すぐに立派な家を買って、玄宗皇帝にも負けない位、贅沢な暮しをし始めました。",
       "rubyHtml": "<ruby>大金持<rt>おおがねもち</rt></ruby>になった<ruby>杜子春<rt>とししゅん</rt></ruby>は、すぐに<ruby>立派<rt>りっぱ</rt></ruby>な<ruby>家<rt>うち</rt></ruby>を<ruby>買<rt>か</rt></ruby>って、<ruby>玄宗<rt>げんそう</rt></ruby><ruby>皇帝<rt>こうてい</rt></ruby>にも<ruby>負<rt>ま</rt></ruby>けない<ruby>位<rt>くらい</rt></ruby>、<ruby>贅沢<rt>ぜいたく</rt></ruby>な<ruby>暮<rt>くら</rt></ruby>しをし<ruby>始<rt>はじ</rt></ruby>めました。",
-      "translation": "暴富后的杜子春立刻购置豪宅，过起了连玄宗皇帝都自愧不如的奢华生活。"
+      "translation": "暴富后的杜子春立刻购置豪宅，过起了连玄宗皇帝都自愧不如的奢华生活。",
+      "translations": {
+        "zh-Hans": "暴富后的杜子春立刻购置豪宅，过起了连玄宗皇帝都自愧不如的奢华生活。",
+        "zh-Hant": "暴富後的杜子春立刻購置豪宅，過起了連玄宗皇帝都自愧不如的奢華生活。",
+        "en": "Having become enormously wealthy, Toshishun immediately bought a magnificent mansion and began living in a luxury rivaling even Emperor Xuanzong.",
+        "ja": "大金持ちになった杜子春はすぐにりっぱな家を買って、玄宗皇帝にも負けないくらいのぜいたくな暮らしを始めました。",
+        "ko": "큰 부자가 된 두자춘은 곧바로 으리으리한 저택을 사들여 현종 황제에게도 뒤지지 않을 만큼 사치스러운 생활을 시작했습니다.",
+        "vi": "Trở thành đại phú hào, Đỗ Tử Xuân lập tức mua một dinh thự nguy nga và bắt đầu cuộc sống xa hoa đến mức ngay cả Hoàng đế Huyền Tông cũng khó bì kịp.",
+        "th": "เมื่อกลายเป็นมหาเศรษฐี โทชิชุนก็รีบซื้อคฤหาสน์อันหรูหราและเริ่มใช้ชีวิตอย่างฟุ่มเฟือยชนิดที่ไม่แพ้แม้แต่จักรพรรดิเสวียนจง",
+        "id": "Setelah menjadi kaya raya, Toshishun segera membeli rumah megah dan mulai menjalani kehidupan mewah yang tak kalah dari Kaisar Xuanzong."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 51240,
       "ja": "蘭陵の酒を買わせるやら、桂州の竜眼肉をとりよせるやら、日に四度色の変る牡丹を庭に植えさせるやら、白孔雀を何羽も放し飼いにするやら、玉を集めるやら、錦を縫わせるやら、香木の車を造らせるやら、象牙の椅子を誂えるやら、その贅沢を一々書いていては、いつになってもこの話がおしまいにならない位です。",
       "rubyHtml": "<ruby>蘭陵<rt>らんりょう</rt></ruby>の<ruby>酒<rt>さけ</rt></ruby>を<ruby>買<rt>か</rt></ruby>わせるやら、<ruby>桂州<rt>けいしゅう</rt></ruby>の<ruby>竜眼肉<rt>りゅうがんにく</rt></ruby>をとりよせるやら、<ruby>日<rt>ひ</rt></ruby>に<ruby>四度<rt>よたび</rt></ruby><ruby>色<rt>いろ</rt></ruby>の<ruby>変<rt>かわ</rt></ruby>る<ruby>牡丹<rt>ぼたん</rt></ruby>を<ruby>庭<rt>にわ</rt></ruby>に<ruby>植<rt>う</rt></ruby>えさせるやら、<ruby>白孔雀<rt>しろくじゃく</rt></ruby>を<ruby>何羽<rt>なんば</rt></ruby>も<ruby>放<rt>はな</rt></ruby>し<ruby>飼<rt>が</rt></ruby>いにするやら、<ruby>玉<rt>たま</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めるやら、<ruby>錦<rt>にしき</rt></ruby>を<ruby>縫<rt>ぬ</rt></ruby>わせるやら、<ruby>香木<rt>こうぼく</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>を<ruby>造<rt>つく</rt></ruby>らせるやら、<ruby>象牙<rt>ぞうげ</rt></ruby>の<ruby>椅子<rt>いす</rt></ruby>を<ruby>誂<rt>あつら</rt></ruby>えるやら、その<ruby>贅沢<rt>ぜいたく</rt></ruby>を<ruby>一々<rt>いちいち</rt></ruby><ruby>書<rt>か</rt></ruby>いていては、いつになってもこの<ruby>話<rt>はなし</rt></ruby>がおしまいにならない<ruby>位<rt>くらい</rt></ruby>です。",
-      "translation": "一会儿买兰陵美酒、采办桂州龙眼肉，一会儿在庭院栽种一日四变色的牡丹、散养白孔雀，搜集美玉、缝制锦缎、打造香木车与象牙椅——那番穷奢极欲若一一写来，这故事简直讲不到头。"
+      "translation": "一会儿买兰陵美酒、采办桂州龙眼肉，一会儿在庭院栽种一日四变色的牡丹、散养白孔雀，搜集美玉、缝制锦缎、打造香木车与象牙椅——那番穷奢极欲若一一写来，这故事简直讲不到头。",
+      "translations": {
+        "zh-Hans": "一会儿买兰陵美酒、采办桂州龙眼肉，一会儿在庭院栽种一日四变色的牡丹、散养白孔雀，搜集美玉、缝制锦缎、打造香木车与象牙椅——那番穷奢极欲若一一写来，这故事简直讲不到头。",
+        "zh-Hant": "一會兒買蘭陵美酒、採辦桂州龍眼肉，一會兒在庭院栽種一日四變色的牡丹、散養白孔雀，蒐集美玉、縫製錦緞、打造香木車與象牙椅——那番窮奢極欲若一一寫來，這故事簡直講不到頭。",
+        "en": "Buying fine Lanling wine, ordering dried longans from Guizhou, planting peonies in his garden that changed color four times a day, letting white peacocks roam freely, collecting jade, having brocades tailored, commissioning carriages of fragrant wood and chairs of ivory—if one wrote out every extravagance, this story would never end.",
+        "ja": "蘭陵のお酒を買ったり、桂州の甘い果物を取り寄せたり、一日に四回色が変わる牡丹を庭に植えたり、白いクジャクを何羽も飼ったり、宝石を集めたり、高級な布で服を作ったり、香りのよい木の車や象牙のいすを作らせたりして、そのぜいたくを全部書いていたら、このお話はいつまでも終わらないほどです。",
+        "ko": "난릉의 술을 사들이고, 계주의 용안육을 구해 오고, 하루에 네 번 색이 변하는 모란을 정원에 심고, 흰 공작을 여러 마리 풀어 기르고, 옥을 모으고, 비단을 짓고, 향목 수레를 만들고, 상아 의자를 맞추는 등 그 사치를 일일이 다 적자면 이 이야기는 끝이 나지 않을 정도입니다.",
+        "vi": "Nào là sai mua rượu ngon Lan Lăng, đặt mua long nhãn Quế Châu, trồng trong vườn thứ mẫu đơn một ngày đổi màu bốn lần, thả nuôi bao nhiêu chim công trắng, sưu tầm ngọc quý, may gấm vóc, đóng xe gỗ thơm, đặt làm ghế ngà voi—nếu kể ra hết từng món xa xỉ ấy thì câu chuyện này mãi chẳng bao giờ kết thúc nổi.",
+        "th": "ทั้งสั่งซื้อเหล้าชั้นดีจากหลันหลิง สั่งลำไยอบแห้งจากกุ้ยโจว ปลูกดอกโบตั๋นที่เปลี่ยนสีวันละสี่ครั้งในสวน ปล่อยเลี้ยงนกยูงขาวหลายตัว สะสมหยก ตัดเย็บผ้าไหมยกดอก สั่งทำรถม้าจากไม้หอม และสั่งทำเก้าอี้งาช้าง หากจะบรรยายความฟุ่มเฟือยทั้งหมดนั้นทีละอย่าง เรื่องนี้คงเล่าไม่รู้จบ",
+        "id": "Mulai dari membeli arak Lanling, memesan daging lengkeng dari Guizhou, menanam bunga peoni yang berganti warna empat kali sehari di taman, memelihara merak putih secara bebas, mengoleksi giok, menjahit kain brokat, membuat kereta dari kayu harum, hingga memesan kursi gading—jika kemewahannya ditulis satu per satu, cerita ini tak akan pernah selesai."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 60400,
       "ja": "するとこういう噂を聞いて、今までは路で行き合っても、挨拶さえしなかった友だちなどが、朝夕遊びにやって来ました。",
       "rubyHtml": "するとこういう<ruby>噂<rt>うわさ</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>今<rt>いま</rt></ruby>までは<ruby>路<rt>みち</rt></ruby>で<ruby>行<rt>ゆ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>っても、<ruby>挨拶<rt>あいさつ</rt></ruby>さえしなかった<ruby>友<rt>とも</rt></ruby>だちなどが、<ruby>朝夕<rt>あさゆう</rt></ruby><ruby>遊<rt>あそ</rt></ruby>びにやって<ruby>来<rt>き</rt></ruby>ました。",
-      "translation": "于是听到风声后，过去在路上碰面连招呼都不打的朋友们，也早晚不停地登门串门来了。"
+      "translation": "于是听到风声后，过去在路上碰面连招呼都不打的朋友们，也早晚不停地登门串门来了。",
+      "translations": {
+        "zh-Hans": "于是听到风声后，过去在路上碰面连招呼都不打的朋友们，也早晚不停地登门串门来了。",
+        "zh-Hant": "於是聽到風聲後，過去在路上碰面連招呼都不打的朋友們，也早晚不停地登門串門來了。",
+        "en": "Hearing these rumors, acquaintances who previously wouldn't even greet him when passing on the street began dropping by morning and night.",
+        "ja": "するとこのうわさを聞いて、今まで道で会ってもあいさつすらしなかった友達などが、朝から晩まで遊びに来るようになりました。",
+        "ko": "그러자 이런 소문을 듣고, 전에는 길에서 마주쳐도 인사조차 하지 않던 친구들이 아침저녁으로 놀러 오기 시작했습니다.",
+        "vi": "Nghe tin đồn ấy, ngay cả những người bạn trước đây gặp ngoài đường còn chẳng buồn chào hỏi cũng sáng tối liên tục kéo tới chơi nhà.",
+        "th": "พอได้ยินข่าวลือเช่นนั้น เพื่อนฝูงที่เมื่อก่อนเดินสวนกันบนถนนยังไม่แม้แต่จะทักทาย ก็พากันมาเยี่ยมเยียนทั้งเช้าทั้งเย็น",
+        "id": "Mendengar kabar tersebut, teman-teman yang dulunya bahkan tak mau menyapa saat berpapasan di jalan mulai berdatangan pagi dan petang."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 73460,
       "ja": "それも一日毎に数が増して、半年ばかり経つ内には、洛陽の都に名を知られた才子や美人が多い中で、杜子春の家へ来ないものは、一人もない位になってしまったのです。",
       "rubyHtml": "それも<ruby>一日毎<rt>いちにちごと</rt></ruby>に<ruby>数<rt>かず</rt></ruby>が<ruby>増<rt>ま</rt></ruby>して、<ruby>半年<rt>はんとし</rt></ruby>ばかり<ruby>経<rt>た</rt></ruby>つ<ruby>内<rt>うち</rt></ruby>には、<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby>に<ruby>名<rt>な</rt></ruby>を<ruby>知<rt>し</rt></ruby>られた<ruby>才子<rt>さいし</rt></ruby>や<ruby>美人<rt>びじん</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い<ruby>中<rt>なか</rt></ruby>で、<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>へ<ruby>来<rt>こ</rt></ruby>ないものは、<ruby>一人<rt>ひとり</rt></ruby>もない<ruby>位<rt>くらい</rt></ruby>になってしまったのです。",
-      "translation": "来客一天比一天多，不出半年，洛阳城里众多闻名的才子佳人几乎无一不登杜子春家门。"
+      "translation": "来客一天比一天多，不出半年，洛阳城里众多闻名的才子佳人几乎无一不登杜子春家门。",
+      "translations": {
+        "zh-Hans": "来客一天比一天多，不出半年，洛阳城里众多闻名的才子佳人几乎无一不登杜子春家门。",
+        "zh-Hant": "來客一天比一天多，不出半年，洛陽城裡眾多聞名的才子佳人幾乎無一不登杜子春家門。",
+        "en": "Their numbers grew day by day, until within half a year there was scarcely a single renowned wit or beauty in all of Luoyang who had not visited Toshishun's home.",
+        "ja": "その人数は毎日増えていき、半年ほどたつと、洛陽の都で有名な才能ある人や美人のなかで、杜子春の家に来ない人はほとんどいないほどになりました。",
+        "ko": "그 수도 날마다 늘어나 반년쯤 지나자, 낙양 도성에 이름난 재자와 미인이 많은 가운데 두자춘의 집에 오지 않은 사람이 하나도 없을 정도가 되었습니다.",
+        "vi": "Số khách đến càng ngày càng đông, chỉ trong vòng nửa năm, giữa bao nhiêu tài tử giai nhân nổi tiếng khắp kinh thành Lạc Dương, hầu như không một ai là chưa từng bước chân vào nhà Đỗ Tử Xuân.",
+        "th": "จำนวนแขกก็เพิ่มขึ้นทุกวัน ผ่านไปราวครึ่งปี ในบรรดาผู้มีปัญญาและสาวงามที่มีชื่อเสียงทั่วเมืองหลวงลั่วหยาง แทบจะไม่มีใครเลยที่ไม่เคยมาเยือนบ้านของโทชิชุน",
+        "id": "Jumlah mereka bertambah setiap hari, hingga dalam waktu setengah tahun, di antara sekian banyak cendekiawan dan wanita jelita ternama di ibu kota Luoyang, hampir tak ada seorang pun yang belum pernah bertandang ke rumah Toshishun."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 78280,
       "ja": "杜子春はこの御客たちを相手に、毎日酒盛りを開きました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>はこの<ruby>御客<rt>おきゃく</rt></ruby>たちを<ruby>相手<rt>あいて</rt></ruby>に、<ruby>毎日<rt>まいにち</rt></ruby><ruby>酒盛<rt>さかも</rt></ruby>りを<ruby>開<rt>ひら</rt></ruby>きました。",
-      "translation": "杜子春天天设宴款待这些宾客，大摆酒席。"
+      "translation": "杜子春天天设宴款待这些宾客，大摆酒席。",
+      "translations": {
+        "zh-Hans": "杜子春天天设宴款待这些宾客，大摆酒席。",
+        "zh-Hant": "杜子春天天設宴款待這些賓客，大擺酒席。",
+        "en": "Toshishun hosted lavish drinking banquets for these guests every single day.",
+        "ja": "杜子春はこのお客さんたちを招いて、毎日お酒を飲む大きなパーティーを開きました。",
+        "ko": "두자춘은 이 손님들을 상대로 날마다 술잔치를 벌였습니다.",
+        "vi": "Đỗ Tử Xuân ngày nào cũng mở tiệc rượu linh đình đãi đằng các vị khách ấy.",
+        "th": "โทชิชุนจัดงานเลี้ยงสุราต้อนรับแขกเหรื่อเหล่านี้ทุกวัน",
+        "id": "Toshishun setiap hari mengadakan pesta minuman untuk menjamu para tamu ini."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 82980,
       "ja": "その酒盛りの又盛なことは、中々口には尽されません。",
       "rubyHtml": "その<ruby>酒盛<rt>さかも</rt></ruby>りの<ruby>又<rt>また</rt></ruby><ruby>盛<rt>さかん</rt></ruby>なことは、<ruby>中々<rt>なかなか</rt></ruby><ruby>口<rt>くち</rt></ruby>には<ruby>尽<rt>つく</rt></ruby>されません。",
-      "translation": "那酒宴之盛大，实在难以用言语形容。"
+      "translation": "那酒宴之盛大，实在难以用言语形容。",
+      "translations": {
+        "zh-Hans": "那酒宴之盛大，实在难以用言语形容。",
+        "zh-Hant": "那酒宴之盛大，實在難以用言語形容。",
+        "en": "The grandeur of those banquets was truly beyond words.",
+        "ja": "そのパーティーの豪華さは、言葉ではとても表せないほどでした。",
+        "ko": "그 술잔치가 또 얼마나 성대했던지 도저히 말로 다 표현할 수 없을 정도였습니다.",
+        "vi": "Sự linh đình của những bữa tiệc rượu đó thật khó mà tả xiết bằng lời.",
+        "th": "ความยิ่งใหญ่อลังการของงานเลี้ยงเหล่านั้นเกินกว่าจะบรรยายออกมาเป็นคำพูดได้หมด",
+        "id": "Kemegahan pesta-pesta itu sungguh tak dapat dilukiskan dengan kata-kata."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 107360,
       "ja": "極かいつまんだだけをお話しても、杜子春が金の杯に西洋から来た葡萄酒を汲んで、天竺生れの魔法使が刀を呑んで見せる芸に見とれていると、そのまわりには二十人の女たちが、十人は翡翠の蓮の花を、十人は瑪瑙の牡丹の花を、いずれも髪に飾りながら、笛や琴を節面白く奏しているという景色なのです。",
       "rubyHtml": "<ruby>極<rt>ごく</rt></ruby>かいつまんだだけをお<ruby>話<rt>はなし</rt></ruby>しても、<ruby>杜子春<rt>とししゅん</rt></ruby>が<ruby>金<rt>きん</rt></ruby>の<ruby>杯<rt>さかずき</rt></ruby>に<ruby>西洋<rt>せいよう</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>葡萄酒<rt>ぶどうしゅ</rt></ruby>を<ruby>汲<rt>く</rt></ruby>んで、<ruby>天竺<rt>てんじく</rt></ruby><ruby>生<rt>うま</rt></ruby>れの<ruby>魔法使<rt>まほうつかい</rt></ruby>が<ruby>刀<rt>かたな</rt></ruby>を<ruby>呑<rt>の</rt></ruby>んで<ruby>見<rt>み</rt></ruby>せる<ruby>芸<rt>げい</rt></ruby>に<ruby>見<rt>み</rt></ruby>とれていると、そのまわりには<ruby>二十人<rt>にじゅうにん</rt></ruby>の<ruby>女<rt>おんな</rt></ruby>たちが、<ruby>十人<rt>じゅうにん</rt></ruby>は<ruby>翡翠<rt>ひすい</rt></ruby>の<ruby>蓮<rt>はす</rt></ruby>の<ruby>花<rt>はな</rt></ruby>を、<ruby>十人<rt>じゅうにん</rt></ruby>は<ruby>瑪瑙<rt>めのう</rt></ruby>の<ruby>牡丹<rt>ぼたん</rt></ruby>の<ruby>花<rt>はな</rt></ruby>を、いずれも<ruby>髪<rt>かみ</rt></ruby>に<ruby>飾<rt>かざ</rt></ruby>りながら、<ruby>笛<rt>ふえ</rt></ruby>や<ruby>琴<rt>こと</rt></ruby>を<ruby>節<rt>ふし</rt></ruby><ruby>面白<rt>おもしろ</rt></ruby>く<ruby>奏<rt>そう</rt></ruby>しているという<ruby>景色<rt>けしき</rt></ruby>なのです。",
-      "translation": "哪怕只挑个大概来说：杜子春端着盛满西洋葡萄酒的金杯，入迷地看着天竺幻术师表演吞剑绝技，身旁二十名歌女——十人鬓插翡翠莲花、十人簪戴玛瑙牡丹——正吹笛抚琴奏出动人乐曲，便是如此光景。"
+      "translation": "哪怕只挑个大概来说：杜子春端着盛满西洋葡萄酒的金杯，入迷地看着天竺幻术师表演吞剑绝技，身旁二十名歌女——十人鬓插翡翠莲花、十人簪戴玛瑙牡丹——正吹笛抚琴奏出动人乐曲，便是如此光景。",
+      "translations": {
+        "zh-Hans": "哪怕只挑个大概来说：杜子春端着盛满西洋葡萄酒的金杯，入迷地看着天竺幻术师表演吞剑绝技，身旁二十名歌女——十人鬓插翡翠莲花、十人簪戴玛瑙牡丹——正吹笛抚琴奏出动人乐曲，便是如此光景。",
+        "zh-Hant": "哪怕只挑個大概來說：杜子春端著盛滿西洋葡萄酒的金杯，入迷地看著天竺幻術師表演吞劍絕技，身旁二十名歌女——十人鬢插翡翠蓮花、十人簪戴瑪瑙牡丹——正吹笛撫琴奏出動人樂曲，便是如此光景。",
+        "en": "To give just the briefest glimpse: Toshishun sipped Western grape wine from a golden goblet, entranced by an Indian magician swallowing swords, while around him twenty women—ten with jade lotus flowers and ten with agate peonies in their hair—played lively melodies on flutes and zithers.",
+        "ja": "ほんの少しだけ紹介すると、杜子春が金のコップに西洋のワインを注いで、インドから来た手品師が刀を飲み込む芸に見とれている周りで、二十人の女性たちが翡翠のハスや瑪瑙の牡丹を髪に飾って、楽しく笛や琴を演奏している、というような場面でした。",
+        "ko": "아주 간략하게만 이야기하자면, 두자춘이 황금 잔에 서양에서 온 포도주를 따라 마시며 천축 출신 마술사가 칼을 삼키는 재주에 넋을 잃고 바라보는 동안, 그 주위에서는 스무 명의 여인들이 열 명은 비취 연꽃을, 열 명은 마노 모란꽃을 머리에 꽂고 피리와 거문고를 흥겹게 연주하는 그런 광경이었습니다.",
+        "vi": "Chỉ kể sơ qua một cảnh thôi: Đỗ Tử Xuân rót rượu nho phương Tây vào chén vàng, say sưa ngắm nhà ảo thuật người Thiên Trúc biểu diễn màn nuốt kiếm, xung quanh có hai mươi mỹ nữ—mười người cài hoa sen phỉ thúy, mười người cài hoa mẫu đơn mã não trên tóc—đang thổi sáo gảy đàn tấu lên những khúc nhạc du dương.",
+        "th": "หากจะเล่าเพียงคร่าวๆ ก็คือภาพที่โทชิชุนรินไวน์องุ่นจากตะวันตกลงในจอกทองคำ พลางชมนักมายากลจากชมพูทวีปแสดงกลกลืนดาบอย่างเคลิบเคลิ้ม โดยมีหญิงสาวถึงยี่สิบคนรายล้อม สิบคนประดับผมด้วยดอกบัวหยก อีกสิบคนประดับด้วยดอกโบตั๋นหินอาเกต กำลังเป่าขลุ่ยและดีดพิณบรรเลงเพลงอย่างไพเราะ",
+        "id": "Sekadar memberi gambaran singkat: Toshishun meneguk anggur Barat dari piala emas sambil terpukau menonton pesulap asal India mempertunjukkan atraksi menelan pedang, sementara di sekelilingnya dua puluh wanita—sepuluh berhias teratai giok dan sepuluh berhias peoni akik di rambut mereka—memainkan seruling dan kecapi dengan merdu."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 118300,
       "ja": "しかしいくら大金持でも、御金には際限がありますから、さすがに贅沢家の杜子春も、一年二年と経つ内には、だんだん貧乏になり出しました。",
       "rubyHtml": "しかしいくら<ruby>大金持<rt>おおがねもち</rt></ruby>でも、<ruby>御金<rt>おかね</rt></ruby>には<ruby>際限<rt>さいげん</rt></ruby>がありますから、さすがに<ruby>贅沢家<rt>ぜいたくか</rt></ruby>の<ruby>杜子春<rt>とししゅん</rt></ruby>も、<ruby>一年<rt>いちねん</rt></ruby><ruby>二年<rt>にねん</rt></ruby>と<ruby>経<rt>た</rt></ruby>つ<ruby>内<rt>うち</rt></ruby>には、だんだん<ruby>貧乏<rt>びんぼう</rt></ruby>になり<ruby>出<rt>だ</rt></ruby>しました。",
-      "translation": "然而再大的富豪，钱财也终有尽头，饶是挥金如土的杜子春，过了一两年后也渐渐穷困起来。"
+      "translation": "然而再大的富豪，钱财也终有尽头，饶是挥金如土的杜子春，过了一两年后也渐渐穷困起来。",
+      "translations": {
+        "zh-Hans": "然而再大的富豪，钱财也终有尽头，饶是挥金如土的杜子春，过了一两年后也渐渐穷困起来。",
+        "zh-Hant": "然而再大的富豪，錢財也終有盡頭，饒是揮金如土的杜子春，過了一兩年後也漸漸窮困起來。",
+        "en": "Yet no matter how wealthy one is, money has its limits; after a year or two, even the extravagant Toshishun gradually began to grow poor.",
+        "ja": "しかしいくら大金持ちでもお金には限りがありますから、ぜいたく好きの杜子春も一年、二年とたつうちに、少しずつ貧しくなっていきました。",
+        "ko": "하지만 아무리 큰 부자라도 돈에는 한계가 있는 법이라, 사치스러운 두자춘도 1년, 2년 지나면서 차츰 가난해지기 시작했습니다.",
+        "vi": "Thế nhưng dù có giàu có đến mấy thì tiền bạc cũng có giới hạn, nên ngay cả một tay chơi xa hoa như Đỗ Tử Xuân sau một hai năm cũng dần trở nên túng thiếu.",
+        "th": "ทว่าต่อให้ร่ำรวยเพียงใด เงินทองย่อมมีวันหมดสิ้น ดังนั้นแม้แต่โทชิชุนผู้ฟุ่มเฟือย เมื่อเวลาผ่านไปหนึ่งปีสองปีก็ค่อยๆ ยากจนลง",
+        "id": "Namun sebesar apa pun kekayaan seseorang, uang tetap ada batasnya; setelah satu atau dua tahun berlalu, bahkan Toshishun yang boros pun perlahan mulai jatuh miskin."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 127620,
       "ja": "そうすると人間は薄情なもので、昨日までは毎日来た友だちも、今日は門の前を通ってさえ、挨拶一つして行きません。",
       "rubyHtml": "そうすると<ruby>人間<rt>にんげん</rt></ruby>は<ruby>薄情<rt>はくじょう</rt></ruby>なもので、<ruby>昨日<rt>きのう</rt></ruby>までは<ruby>毎日<rt>まいにち</rt></ruby><ruby>来<rt>き</rt></ruby>た<ruby>友<rt>とも</rt></ruby>だちも、<ruby>今日<rt>きょう</rt></ruby>は<ruby>門<rt>もん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ってさえ、<ruby>挨拶<rt>あいさつ</rt></ruby><ruby>一<rt>ひと</rt></ruby>つして<ruby>行<rt>い</rt></ruby>きません。",
-      "translation": "世态就是这般炎凉：昨天还天天登门的朋友，今日从门前经过竟连一声招呼都不打。"
+      "translation": "世态就是这般炎凉：昨天还天天登门的朋友，今日从门前经过竟连一声招呼都不打。",
+      "translations": {
+        "zh-Hans": "世态就是这般炎凉：昨天还天天登门的朋友，今日从门前经过竟连一声招呼都不打。",
+        "zh-Hant": "世態就是這般炎涼：昨天還天天登門的朋友，今日從門前經過竟連一聲招呼都不打。",
+        "en": "And people can be so cold-hearted: friends who had visited every day until yesterday wouldn't even offer a single greeting when passing his gate today.",
+        "ja": "そうなると人は冷たいもので、昨日まで毎日来ていた友達も、今日は門の前を通ってもあいさつ一つしてくれません。",
+        "ko": "그러자 인심이란 참 박정한 것이어서, 어제까지만 해도 매일 찾아오던 친구들이 오늘은 대문 앞을 지나가면서도 인사 한마디 건네지 않았습니다.",
+        "vi": "Thói đời thật bạc bẽo: những người bạn hôm qua còn ngày nào cũng đến chơi, hôm nay đi ngang qua cổng cũng chẳng thèm cất lời chào hỏi.",
+        "th": "เมื่อเป็นเช่นนั้น น้ำใจคนช่างจืดจางนัก เพื่อนที่เมื่อวานยังมาหาทุกวัน แต่วันนี้แม้เดินผ่านหน้าประตูบ้านก็ไม่เอ่ยคำทักทายสักคำ",
+        "id": "Begitulah dinginnya sifat manusia: teman-teman yang sampai kemarin datang setiap hari, hari ini lewat di depan gerbang pun tak mau menyapa sepatah kata pun."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 139520,
       "ja": "ましてとうとう三年目の春、又杜子春が以前の通り、一文無しになって見ると、広い洛陽の都の中にも、彼に宿を貸そうという家は、一軒もなくなってしまいました。",
       "rubyHtml": "ましてとうとう<ruby>三年目<rt>さんねんめ</rt></ruby>の<ruby>春<rt>はる</rt></ruby>、<ruby>又<rt>また</rt></ruby><ruby>杜子春<rt>とししゅん</rt></ruby>が<ruby>以前<rt>いぜん</rt></ruby>の<ruby>通<rt>とお</rt></ruby>り、<ruby>一文無<rt>いちもんな</rt></ruby>しになって<ruby>見<rt>み</rt></ruby>ると、<ruby>広<rt>ひろ</rt></ruby>い<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にも、<ruby>彼<rt>かれ</rt></ruby>に<ruby>宿<rt>やど</rt></ruby>を<ruby>貸<rt>か</rt></ruby>そうという<ruby>家<rt>いえ</rt></ruby>は、<ruby>一軒<rt>いっけん</rt></ruby>もなくなってしまいました。",
-      "translation": "更何况到了第三年春天，当杜子春又像从前一样身无分文时，诺大的洛阳城里竟再无一户人家肯留他借宿。"
+      "translation": "更何况到了第三年春天，当杜子春又像从前一样身无分文时，诺大的洛阳城里竟再无一户人家肯留他借宿。",
+      "translations": {
+        "zh-Hans": "更何况到了第三年春天，当杜子春又像从前一样身无分文时，诺大的洛阳城里竟再无一户人家肯留他借宿。",
+        "zh-Hant": "更何況到了第三年春天，當杜子春又像從前一樣身無分文時，偌大的洛陽城裡竟再無一戶人家肯留他借宿。",
+        "en": "Worse still, when the third spring arrived and Toshishun was once again completely penniless, not a single household in all of vast Luoyang would offer him a place to stay.",
+        "ja": "ましてとうとう三年目の春に、杜子春がまた前と同じようにお金がまったくなくなると、広い洛陽の都の中に泊めてくれる家は一軒もなくなってしまいました。",
+        "ko": "하물며 마침내 3년째 봄에 두자춘이 다시 예전처럼 빈털터리가 되고 보니, 넓은 낙양 도성 안에서도 그에게 잠자리를 내어 주려는 집은 단 한 채도 남아 있지 않았습니다.",
+        "vi": "Huống chi đến mùa xuân năm thứ ba, khi Đỗ Tử Xuân lại trở về cảnh trắng tay như xưa, khắp kinh thành Lạc Dương rộng lớn chẳng còn một nhà nào chịu cho chàng tá túc.",
+        "th": "ยิ่งไปกว่านั้น เมื่อถึงฤดูใบไม้ผลิปีที่สาม โทชิชุนกลับมาหมดตัวไม่เหลือเงินสักแดงเดียวเหมือนเดิม ในเมืองลั่วหยางอันกว้างใหญ่ก็ไม่มีบ้านสักหลังที่ยอมให้เขาพักอาศัย",
+        "id": "Terlebih lagi ketika musim semi tahun ketiga tiba dan Toshishun kembali tak punya uang sepeser pun seperti dulu, di seluruh ibu kota Luoyang yang luas tak ada satu rumah pun yang mau memberinya tumpangan."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 145460,
       "ja": "いや、宿を貸すどころか、今では椀に一杯の水も、恵んでくれるものはないのです。",
       "rubyHtml": "いや、<ruby>宿<rt>やど</rt></ruby>を<ruby>貸<rt>か</rt></ruby>すどころか、<ruby>今<rt>いま</rt></ruby>では<ruby>椀<rt>わん</rt></ruby>に<ruby>一杯<rt>いっぱい</rt></ruby>の<ruby>水<rt>みず</rt></ruby>も、<ruby>恵<rt>めぐ</rt></ruby>んでくれるものはないのです。",
-      "translation": "不，别说留宿了，如今连赏一碗水喝的人都没有了。"
+      "translation": "不，别说留宿了，如今连赏一碗水喝的人都没有了。",
+      "translations": {
+        "zh-Hans": "不，别说留宿了，如今连赏一碗水喝的人都没有了。",
+        "zh-Hant": "不，別說留宿了，如今連賞一碗水喝的人都沒有了。",
+        "en": "No—far from offering lodging, now no one would even spare him a single bowl of water.",
+        "ja": "いいえ、泊めてくれるどころか、今ではお茶わん一杯の水を分けてくれる人すらいないのです。",
+        "ko": "아니, 잠자리는커녕 이제는 사발에 물 한 잔 베풀어 주는 사람조차 없었습니다.",
+        "vi": "Không, đừng nói là cho ở nhờ, giờ đây đến một bát nước lã cũng chẳng ai chịu bố thí cho chàng.",
+        "th": "ไม่สิ อย่าว่าแต่ให้ที่พักเลย แม้แต่น้ำสักชามเดียวก็ยังไม่มีใครยอมแบ่งปันให้เขาดื่ม",
+        "id": "Tidak, jangankan memberi penginapan, kini bahkan tak ada seorang pun yang mau memberinya semangkuk air."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 154820,
       "ja": "そこで彼は或日の夕方、もう一度あの洛陽の西の門の下へ行って、ぼんやり空を眺めながら、途方に暮れて立っていました。",
       "rubyHtml": "そこで<ruby>彼<rt>かれ</rt></ruby>は<ruby>或日<rt>あるひ</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>、もう<ruby>一度<rt>いちど</rt></ruby>あの<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>西<rt>にし</rt></ruby>の<ruby>門<rt>もん</rt></ruby>の<ruby>下<rt>した</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、ぼんやり<ruby>空<rt>そら</rt></ruby>を<ruby>眺<rt>なが</rt></ruby>めながら、<ruby>途方<rt>とほう</rt></ruby>に<ruby>暮<rt>く</rt></ruby>れて<ruby>立<rt>た</rt></ruby>っていました。",
-      "translation": "于是某天傍晚，他又一次走到洛阳西门之下，茫然仰望天空，走投无路地呆立在那里。"
+      "translation": "于是某天傍晚，他又一次走到洛阳西门之下，茫然仰望天空，走投无路地呆立在那里。",
+      "translations": {
+        "zh-Hans": "于是某天傍晚，他又一次走到洛阳西门之下，茫然仰望天空，走投无路地呆立在那里。",
+        "zh-Hant": "於是某天傍晚，他又一次走到洛陽西門之下，茫然仰望天空，走投無路地呆立在那裡。",
+        "en": "So one evening, he walked back beneath the West Gate of Luoyang once more and stood there at a total loss, gazing blankly at the sky.",
+        "ja": "そこで彼はある日の夕方、もう一度あの洛陽の西の門の下へ行って、ぼんやり空を見ながら、どうしていいか分からずに立っていました。",
+        "ko": "그래서 그는 어느 날 저녁 무렵, 다시 한번 그 낙양의 서쪽 성문 아래로 가서 멍하니 하늘을 바라보며 어찌할 바를 모르고 서 있었습니다.",
+        "vi": "Thế là một buổi chiều nọ, chàng lại một lần nữa đi tới dưới cổng Tây thành Lạc Dương, thẫn thờ ngước nhìn bầu trời, đứng ngây ra đó mà không biết phải đi đâu về đâu.",
+        "th": "ดังนั้นในเย็นวันหนึ่ง เขาจึงเดินกลับไปใต้ประตูทิศตะวันตกของเมืองลั่วหยางอีกครั้ง ยืนเหม่อมองท้องฟ้าอย่างอับจนหนทาง",
+        "id": "Maka pada suatu sore, ia kembali berjalan ke bawah Gerbang Barat Luoyang dan berdiri termenung tanpa daya sambil menatap langit dengan tatapan kosong."
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "大金持",
       "reading": "おおがねもち",
       "meaning": "大富豪",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "大富豪",
+        "zh-Hant": "大富豪",
+        "en": "very wealthy person, multimillionaire",
+        "ja": "とてもたくさんのお金を持っている人",
+        "ko": "큰 부자, 대부호",
+        "vi": "đại phú hào, người rất giàu có",
+        "th": "มหาเศรษฐี, คนรวยมาก",
+        "id": "orang yang sangat kaya, miliarder"
+      }
     },
     {
       "word": "贅沢",
       "reading": "ぜいたく",
       "meaning": "奢侈，奢华",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "奢侈，奢华",
+        "zh-Hant": "奢侈，奢華",
+        "en": "luxury, extravagance",
+        "ja": "必要以上にお金を使って立派にすること",
+        "ko": "사치, 호화",
+        "vi": "xa xỉ, xa hoa",
+        "th": "ความหรูหรา, ความฟุ่มเฟือย",
+        "id": "kemewahan, pemborosan"
+      }
     },
     {
       "word": "際限",
       "reading": "さいげん",
       "meaning": "止境，限度",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "止境，限度",
+        "zh-Hant": "止境，限度",
+        "en": "limit, bound, end",
+        "ja": "終わり、限界、限り",
+        "ko": "한계, 끝",
+        "vi": "giới hạn, điểm dừng",
+        "th": "ขอบเขต, ขีดจำกัด",
+        "id": "batas, ujung"
+      }
     },
     {
       "word": "薄情",
       "reading": "はくじょう",
       "meaning": "薄情，冷酷无情",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "薄情，冷酷无情",
+        "zh-Hant": "薄情，冷酷無情",
+        "en": "heartless, cold-hearted, unfeeling",
+        "ja": "思いやりがなくて冷たいこと",
+        "ko": "박정함, 냉정함",
+        "vi": "bạc tình, lạnh lùng vô tình",
+        "th": "แล้งน้ำใจ, ใจจืดใจดำ",
+        "id": "tidak berperasaan, dingin hati"
+      }
     },
     {
       "word": "途方に暮れる",
       "reading": "とほうにくれる",
       "meaning": "走投无路，束手无策",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "走投无路，束手无策",
+        "zh-Hant": "走投無路，束手無策",
+        "en": "to be at a total loss, to not know what to do",
+        "ja": "どうしていいか分からず困りはてる",
+        "ko": "어찌할 바를 모르다, 막막하다",
+        "vi": "bế tắc, không biết phải làm sao",
+        "th": "อับจนหนทาง, ไม่รู้จะทำอย่างไรดี",
+        "id": "kebingungan total, buntu akal"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《杜子春》第二章 · 一夜暴富与世态炎凉",
+    "zh-Hant": "N2 名著故事《杜子春》第二章 · 一夜暴富與世態炎涼",
+    "en": "N2 Classic Story: Toshishun (Part 2) – Overnight Riches and Fickle Friends",
+    "ja": "杜子春（二）一夜の大金持と世の無常",
+    "ko": "N2 명작 이야기 《두자춘》 제2장 · 하루아침의 큰 부자와 세상의 무정함",
+    "vi": "N2 Truyện kinh điển: Đỗ Tử Xuân (Phần 2) · Giàu lên sau một đêm và thói đời bạc bẽo",
+    "th": "N2 นิทานคลาสสิก: โทชิชุน (ตอนที่ 2) · เศรษฐีชั่วข้ามคืนกับความไม่เที่ยงของโลก",
+    "id": "N2 Cerita Klasik: Toshishun (Bab 2) · Kaya Mendadak dan Sifat Fana Dunia"
+  },
+  "summary_i18n": {
+    "zh-Hans": "杜子春按老人指点挖出成山黄金，一夜成为洛阳首富；然而三年挥霍殆尽后，昔日高朋满座瞬间人走茶凉。",
+    "zh-Hant": "杜子春按老人指點挖出成山黃金，一夜成為洛陽首富；然而三年揮霍殆盡後，昔日高朋滿座瞬間人走茶涼。",
+    "en": "Following the old man's advice, Toshishun digs up a mountain of gold and becomes the richest man in Luoyang overnight; yet after squandering his fortune in three years, his fair-weather friends vanish in an instant.",
+    "ja": "老人の言葉どおりに山のほどの黄金を掘り当てた杜子春は、一夜にして洛陽一の大金持ちになります。しかし三年で財産を使い果たすと、かつて集まっていた友人たちはあっという間に去ってしまいます。",
+    "ko": "노인의 말대로 산더미 같은 황금을 파낸 두자춘은 하루아침에 낙양 제일의 큰 부자가 됩니다. 그러나 3년 만에 재산을 탕진하자, 한때 문전성시를 이루던 친구들은 순식간에 등을 돌리고 떠납니다.",
+    "vi": "Làm theo lời chỉ dẫn của ông lão, Đỗ Tử Xuân đào được cả núi vàng và trở thành người giàu nhất Lạc Dương chỉ sau một đêm; thế nhưng sau ba năm ăn chơi phung phí đến cạn kiệt, đám bạn bè xưa kia tụ tập đông đúc bỗng chốc quay lưng lạnh nhạt.",
+    "th": "โทชิชุนขุดพบทองคำกองโตตามคำแนะนำของชายชราจนกลายเป็นมหาเศรษฐีอันดับหนึ่งแห่งเมืองลั่วหยางชั่วข้ามคืน ทว่าหลังจากใช้จ่ายอย่างสุรุ่ยสุร่ายจนหมดตัวในสามปี เหล่าเพื่อนฝูงที่เคยห้อมล้อมต่างก็หายหน้าไปในพริบตา",
+    "id": "Mengikuti petunjuk lelaki tua itu, Toshishun menggali segunung emas dan menjadi orang terkaya di Luoyang dalam semalam; namun setelah menghambur-hamburkannya selama tiga tahun hingga habis, teman-teman yang dulu berkerumun langsung menjauh."
+  }
 }

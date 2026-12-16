@@ -31,7 +31,17 @@
       "endMs": 2260,
       "ja": "田島は、泣きべその顔になる。",
       "rubyHtml": "<ruby>田島<rt>たじま</rt></ruby>は、<ruby>泣<rt>な</rt></ruby>きべその<ruby>顔<rt>かお</rt></ruby>になる。",
-      "translation": "田岛露出一副快哭出来的表情。"
+      "translation": "田岛露出一副快哭出来的表情。",
+      "translations": {
+        "zh-Hans": "田岛露出一副快哭出来的表情。",
+        "zh-Hant": "田島露出一副快哭出來的表情。",
+        "en": "Tajima makes a face as if he is about to burst into tears.",
+        "ja": "田島は今にも泣きそうな顔になります。",
+        "ko": "다지마는 금방이라도 울 것 같은 표정이 된다.",
+        "vi": "Tajima lộ vẻ mặt như sắp khóc đến nơi.",
+        "th": "ทาจิมะทำหน้าเหมือนกำลังจะร้องไห้ออกมา",
+        "id": "Tajima memasang wajah seperti hendak menangis."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 7200,
       "ja": "思えば、思うほど、自分ひとりの力では、到底、処理の仕様が無い。",
       "rubyHtml": "<ruby>思<rt>おも</rt></ruby>えば、<ruby>思<rt>おも</rt></ruby>うほど、<ruby>自分<rt>じぶん</rt></ruby>ひとりの<ruby>力<rt>ちから</rt></ruby>では、<ruby>到底<rt>とうてい</rt></ruby>、<ruby>処理<rt>しょり</rt></ruby>の<ruby>仕様<rt>しよう</rt></ruby>が<ruby>無<rt>な</rt></ruby>い。",
-      "translation": "越想越觉得，凭自己一个人的力量，根本无从收拾这个烂摊子。"
+      "translation": "越想越觉得，凭自己一个人的力量，根本无从收拾这个烂摊子。",
+      "translations": {
+        "zh-Hans": "越想越觉得，凭自己一个人的力量，根本无从收拾这个烂摊子。",
+        "zh-Hant": "越想越覺得，憑自己一個人的力量，根本無從收拾這個爛攤子。",
+        "en": "The more he thinks about it, the clearer it becomes that he has no way of handling this mess on his own.",
+        "ja": "考えれば考えるほど、自分ひとりの力では絶対に解決できないと思います。",
+        "ko": "생각하면 할수록 자기 혼자 힘으로는 도저히 수습할 방법이 없다.",
+        "vi": "Càng nghĩ, anh càng thấy với sức của một mình bản thân thì hoàn toàn không có cách nào thu xếp nổi.",
+        "th": "ยิ่งคิดก็ยิ่งรู้สึกว่าลำพังกำลังของตัวเองคนเดียว ไม่มีทางจัดการเรื่องนี้ได้เลย",
+        "id": "Semakin dipikirkan, ia semakin yakin bahwa dengan kekuatannya sendiri, sama sekali tidak ada cara untuk membereskannya."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 13360,
       "ja": "金ですむ事なら、わけないけれども、女たちが、それだけで引下るようにも思えない。",
       "rubyHtml": "<ruby>金<rt>かね</rt></ruby>ですむ<ruby>事<rt>こと</rt></ruby>なら、わけないけれども、<ruby>女<rt>おんな</rt></ruby>たちが、それだけで<ruby>引下<rt>ひきさが</rt></ruby>るようにも<ruby>思<rt>おも</rt></ruby>えない。",
-      "translation": "要是拿钱就能解决倒也容易，可女人们绝不像会就此罢休的样子。"
+      "translation": "要是拿钱就能解决倒也容易，可女人们绝不像会就此罢休的样子。",
+      "translations": {
+        "zh-Hans": "要是拿钱就能解决倒也容易，可女人们绝不像会就此罢休的样子。",
+        "zh-Hant": "要是拿錢就能解決倒也容易，可女人們絕不像會就此罷休的樣子。",
+        "en": "If money alone could settle it, that would be easy enough, yet the women do not seem likely to back down for that alone.",
+        "ja": "お金で解決できるなら簡単ですが、女性たちがそれだけであきらめるとは思えません。",
+        "ko": "돈으로 끝날 일이라면 식은 죽 먹기겠지만, 여자들이 그것만으로 물러설 것 같지 않다.",
+        "vi": "Nếu giải quyết được bằng tiền thì dễ thôi, nhưng các cô gái trông chẳng có vẻ gì là sẽ chịu rút lui chỉ vì thế.",
+        "th": "ถ้าจบลงได้ด้วยเงินก็คงง่ายอยู่หรอก แต่ดูท่าพวกผู้หญิงคงไม่ยอมถอยไปง่ายๆ แค่นั้นแน่",
+        "id": "Kalau bisa selesai dengan uang tentu mudah, tetapi para wanita itu tampaknya tidak akan mundur begitu saja."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 17800,
       "ja": "「いま考えると、まるで僕は狂っていたみたいなんですよ。",
       "rubyHtml": "「いま<ruby>考<rt>かんが</rt></ruby>えると、まるで<ruby>僕<rt>ぼく</rt></ruby>は<ruby>狂<rt>くる</rt></ruby>っていたみたいなんですよ。",
-      "translation": "“现在回想起来，我简直就像发了疯一样。"
+      "translation": "“现在回想起来，我简直就像发了疯一样。",
+      "translations": {
+        "zh-Hans": "“现在回想起来，我简直就像发了疯一样。",
+        "zh-Hant": "「現在回想起來，我簡直就像發了瘋一樣。",
+        "en": "\"Looking back now, it's as if I was completely out of my mind.",
+        "ja": "「今思い返すと、私はまるで気がおかしくなっていたようです。",
+        "ko": "“지금 생각해 보면, 저는 정말 미쳐 있었던 것 같아요.",
+        "vi": "“Bây giờ nghĩ lại, tôi cứ như thể đã phát điên lên vậy.",
+        "th": "“พอมานึกดูตอนนี้ ผมก็เหมือนคนเสียสติไปแล้วเลยครับ",
+        "id": "\"Kalau dipikir-pikir sekarang, rasanya saya seperti sudah gila."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 19840,
       "ja": "とんでもなく、手をひろげすぎて、……」",
       "rubyHtml": "とんでもなく、<ruby>手<rt>て</rt></ruby>をひろげすぎて、……」",
-      "translation": "摊子铺得实在太大了……”"
+      "translation": "摊子铺得实在太大了……”",
+      "translations": {
+        "zh-Hans": "摊子铺得实在太大了……”",
+        "zh-Hant": "攤子鋪得實在太大了……」",
+        "en": "I overextended myself absurdly far...\"",
+        "ja": "あまりにも関係を広げすぎてしまって……」",
+        "ko": "터무니없이 일을 너무 크게 벌여 놓아서……”",
+        "vi": "Dây dưa quá nhiều chuyện một cách quá quắt mất rồi...”",
+        "th": "ก่อเรื่องขยายวงกว้างเกินไปอย่างไม่น่าเชื่อเลย…”",
+        "id": "Saya keterlaluan sekali menebar jaring terlalu luas...\""
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 25920,
       "ja": "この初老の不良文士にすべて打ち明け、相談してみようかしらと、ふと思う。",
       "rubyHtml": "この<ruby>初老<rt>しょろう</rt></ruby>の<ruby>不良文士<rt>ふりょうぶんし</rt></ruby>にすべて<ruby>打<rt>う</rt></ruby>ち<ruby>明<rt>あ</rt></ruby>け、<ruby>相談<rt>そうだん</rt></ruby>してみようかしらと、ふと<ruby>思<rt>おも</rt></ruby>う。",
-      "translation": "他忽然冒出一个念头：干脆向眼前这位半百不良文人和盘托出、商量商量吧。"
+      "translation": "他忽然冒出一个念头：干脆向眼前这位半百不良文人和盘托出、商量商量吧。",
+      "translations": {
+        "zh-Hans": "他忽然冒出一个念头：干脆向眼前这位半百不良文人和盘托出、商量商量吧。",
+        "zh-Hant": "他忽然冒出一個念頭：乾脆向眼前這位半百不良文人和盤托出、商量商量吧。",
+        "en": "It suddenly occurs to him that perhaps he should confess everything and ask this middle-aged roguish writer for advice.",
+        "ja": "この年配の不良作家に全部正直に話して、相談してみようかと急に思います。",
+        "ko": "이 초로의 불량 문사에게 모든 것을 털어놓고 상의해 볼까 하는 생각이 문득 든다.",
+        "vi": "Anh bỗng nảy ra ý định hay là thú nhận tất cả và bàn bạc thử với vị nhà văn bất hảo đứng tuổi này.",
+        "th": "เขาพลันคิดขึ้นมาว่า ลองเปิดอกเล่าทุกอย่างแล้วปรึกษานักเขียนเจ้าสำราญวัยกลางคนผู้นี้ดูดีไหมนะ",
+        "id": "Tiba-tiba terpikir olehnya untuk mengakui semuanya dan berkonsultasi dengan penulis nakal paruh baya ini."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 36840,
       "ja": "「案外、殊勝な事を言いやがる。もっとも、多情な奴に限って奇妙にいやらしいくらい道徳におびえて、そこがまた、女に好かれる所以でもあるのだがね。",
       "rubyHtml": "「<ruby>案外<rt>あんがい</rt></ruby>、<ruby>殊勝<rt>しゅしょう</rt></ruby>な<ruby>事<rt>こと</rt></ruby>を<ruby>言<rt>い</rt></ruby>いやがる。もっとも、<ruby>多情<rt>たじょう</rt></ruby>な<ruby>奴<rt>やつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って<ruby>奇妙<rt>きみょう</rt></ruby>にいやらしいくらい<ruby>道徳<rt>どうとく</rt></ruby>におびえて、そこがまた、<ruby>女<rt>おんな</rt></ruby>に<ruby>好<rt>す</rt></ruby>かれる<ruby>所以<rt>ゆえん</rt></ruby>でもあるのだがね。",
-      "translation": "“倒说出些出人意料的规矩话来了。不过嘛，偏偏是多情的家伙最会莫名其妙、甚至让人腻烦地畏惧道德，而这恰恰也是招女人喜欢的缘由所在啊。"
+      "translation": "“倒说出些出人意料的规矩话来了。不过嘛，偏偏是多情的家伙最会莫名其妙、甚至让人腻烦地畏惧道德，而这恰恰也是招女人喜欢的缘由所在啊。",
+      "translations": {
+        "zh-Hans": "“倒说出些出人意料的规矩话来了。不过嘛，偏偏是多情的家伙最会莫名其妙、甚至让人腻烦地畏惧道德，而这恰恰也是招女人喜欢的缘由所在啊。",
+        "zh-Hant": "「倒說出些出人意料的規矩話來了。不過嘛，偏偏是多情的傢伙最會莫名其妙、甚至讓人膩煩地畏懼道德，而這恰恰也是招女人喜歡的緣由所在啊。",
+        "en": "\"Surprisingly virtuous words from you. Still, it's always the amorous types who are weirdly, almost nauseatingly terrified of morality—and that's precisely why women adore them.",
+        "ja": "「思ったよりまじめなことを言うね。でも、浮気な男ほど妙なくらい道徳をこわがるもので、実はそこが女性に好かれる理由でもあるんだよ。",
+        "ko": "“의외로 기특한 소리를 다 하는군. 하긴, 바람둥이일수록 기묘하고 역겨울 정도로 도덕에 벌벌 떨고, 또 바로 그 점이 여자들에게 인기 있는 이유이기도 하지.",
+        "vi": "“Cậu lại nói ra được lời tử tế đến bất ngờ đấy. Cơ mà, cứ mấy gã đa tình lại hay sợ đạo đức một cách kỳ quặc đến phát ngán, và chính điểm đó lại là lý do khiến phụ nữ mê mẩn.",
+        "th": "“พูดจาดีเกินคาดนะแก แต่ก็นั่นแหละ พวกเจ้าชู้นี่แหละที่มักจะกลัวศีลธรรมอย่างประหลาดจนน่าหมั่นไส้ และตรงนั้นเองที่เป็นเหตุผลให้ผู้หญิงชอบ",
+        "id": "\"Tumben sekali kau bicara dengan begitu insaf. Memang sih, justru pria mata keranjang yang anehnya takut setengah mati pada moral, dan justru itulah alasan mengapa mereka disukai wanita."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 44140,
       "ja": "男振りがよくて、金があって、若くて、おまけに道徳的で優しいと来たら、そりゃ、もてるよ。",
       "rubyHtml": "<ruby>男振<rt>おとこぶ</rt></ruby>りがよくて、<ruby>金<rt>かね</rt></ruby>があって、<ruby>若<rt>わか</rt></ruby>くて、おまけに<ruby>道徳的<rt>どうとくてき</rt></ruby>で<ruby>優<rt>やさ</rt></ruby>しいと<ruby>来<rt>き</rt></ruby>たら、そりゃ、もてるよ。",
-      "translation": "长得英俊、有钱、年轻，再加上重道德又温柔，那当然抢手得很。"
+      "translation": "长得英俊、有钱、年轻，再加上重道德又温柔，那当然抢手得很。",
+      "translations": {
+        "zh-Hans": "长得英俊、有钱、年轻，再加上重道德又温柔，那当然抢手得很。",
+        "zh-Hant": "長得英俊、有錢、年輕，再加上重道德又溫柔，那當然搶手得很。",
+        "en": "Handsome, rich, young, and on top of that moral and gentle—of course you're popular.",
+        "ja": "顔が良くて、お金があって、若くて、そのうえまじめで優しいとなれば、もちろんモテるよ。",
+        "ko": "잘생겼고, 돈도 많고, 젊은 데다 도덕적이고 다정하기까지 하니, 당연히 인기가 많지.",
+        "vi": "Đẹp trai, có tiền, trẻ trung, lại còn có đạo đức và dịu dàng nữa thì đương nhiên là đào hoa rồi.",
+        "th": "หน้าตาดี มีเงิน ยังหนุ่ม แถมยังมีศีลธรรมและอ่อนโยนอีก ก็แน่อยู่แล้วว่าจะเนื้อหอม",
+        "id": "Tampan, kaya, muda, ditambah bermoral dan lembut pula—ya jelas saja laris manis."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 45860,
       "ja": "当り前の話だ。",
       "rubyHtml": "<ruby>当<rt>あた</rt></ruby>り<ruby>前<rt>まえ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>だ。",
-      "translation": "这是再自然不过的事。"
+      "translation": "这是再自然不过的事。",
+      "translations": {
+        "zh-Hans": "这是再自然不过的事。",
+        "zh-Hant": "這是再自然不過的事。",
+        "en": "That's only to be expected.",
+        "ja": "当然のことだよ。",
+        "ko": "당연한 이야기지.",
+        "vi": "Đó là chuyện đương nhiên thôi.",
+        "th": "เป็นเรื่องธรรมดาอยู่แล้ว",
+        "id": "Itu hal yang wajar saja."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 49540,
       "ja": "お前のほうでやめるつもりでも、先方が承知しないぜ、これは。」",
       "rubyHtml": "お<ruby>前<rt>まえ</rt></ruby>のほうでやめるつもりでも、<ruby>先方<rt>せんぽう</rt></ruby>が<ruby>承知<rt>しょうち</rt></ruby>しないぜ、これは。」",
-      "translation": "就算你这边打算收手，对方可不会轻易答应哟。”"
+      "translation": "就算你这边打算收手，对方可不会轻易答应哟。”",
+      "translations": {
+        "zh-Hans": "就算你这边打算收手，对方可不会轻易答应哟。”",
+        "zh-Hant": "就算你這邊打算收手，對方可不會輕易答應喲。」",
+        "en": "Even if you intend to call it quits on your end, the other side won't agree to it, you know.\"",
+        "ja": "君のほうで終わりにしようとしても、相手が納得しないよ、これは。」",
+        "ko": "네 쪽에서 그만둘 생각이라도 상대방이 순순히 승낙하지 않을 걸세.”",
+        "vi": "Dù phía cậu có định dừng lại thì phía bên kia cũng chẳng chịu đồng ý đâu.”",
+        "th": "ต่อให้ฝั่งแกตั้งใจจะเลิกรา แต่อีกฝ่ายเขาคงไม่ยอมหรอกนะเรื่องนี้”",
+        "id": "Meskipun dari pihakmu berniat berhenti, pihak sana pasti tidak akan setuju, lho.\""
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 50820,
       "ja": "「そこなんです。」",
       "rubyHtml": "「そこなんです。」",
-      "translation": "“问题就在这儿啊。”"
+      "translation": "“问题就在这儿啊。”",
+      "translations": {
+        "zh-Hans": "“问题就在这儿啊。”",
+        "zh-Hant": "「問題就在這兒啊。」",
+        "en": "\"That's precisely the problem.\"",
+        "ja": "「まさに、そこが困っているところなんです。」",
+        "ko": "“바로 그 점이 문제예요.”",
+        "vi": "“Chính là chỗ đó đấy ạ.”",
+        "th": "“ปัญหาอยู่ตรงนั้นแหละครับ”",
+        "id": "\"Justru di situlah masalahnya.\""
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 53140,
       "ja": "ハンケチで顔を拭く。",
       "rubyHtml": "ハンケチで<ruby>顔<rt>かお</rt></ruby>を<ruby>拭<rt>ふ</rt></ruby>く。",
-      "translation": "他掏出手帕擦了擦脸。"
+      "translation": "他掏出手帕擦了擦脸。",
+      "translations": {
+        "zh-Hans": "他掏出手帕擦了擦脸。",
+        "zh-Hant": "他掏出手帕擦了擦臉。",
+        "en": "He wipes his face with a handkerchief.",
+        "ja": "ハンカチで顔を拭きます。",
+        "ko": "손수건으로 얼굴을 닦는다.",
+        "vi": "Anh lấy khăn tay lau mặt.",
+        "th": "เขาหยิบผ้าเช็ดหน้ามาเช็ดหน้า",
+        "id": "Ia menyeka wajahnya dengan saputangan."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 54780,
       "ja": "「泣いてるんじゃねえだろうな。」",
       "rubyHtml": "「<ruby>泣<rt>な</rt></ruby>いてるんじゃねえだろうな。」",
-      "translation": "“你小子该不会在哭吧？”"
+      "translation": "“你小子该不会在哭吧？”",
+      "translations": {
+        "zh-Hans": "“你小子该不会在哭吧？”",
+        "zh-Hant": "「你小子該不會在哭吧？」",
+        "en": "\"Don't tell me you're crying?\"",
+        "ja": "「まさか泣いているんじゃないだろうな。」",
+        "ko": "“설마 울고 있는 건 아니겠지?”",
+        "vi": "“Chẳng lẽ cậu đang khóc đấy à?”",
+        "th": "“คงไม่ได้กำลังร้องไห้อยู่หรอกนะ”",
+        "id": "\"Jangan-jangan kau menangis, ya?\""
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 58180,
       "ja": "「いいえ、雨で眼鏡の玉が曇って、……」",
       "rubyHtml": "「いいえ、<ruby>雨<rt>あめ</rt></ruby>で<ruby>眼鏡<rt>めがね</rt></ruby>の<ruby>玉<rt>たま</rt></ruby>が<ruby>曇<rt>くも</rt></ruby>って、……」",
-      "translation": "“没有，是被雨淋得镜片起雾了……”"
+      "translation": "“没有，是被雨淋得镜片起雾了……”",
+      "translations": {
+        "zh-Hans": "“没有，是被雨淋得镜片起雾了……”",
+        "zh-Hant": "「沒有，是被雨淋得鏡片起霧了……」",
+        "en": "\"No, the rain fogged up my glasses lenses...\"",
+        "ja": "「いいえ、雨でめがねのレンズが曇ってしまって……」",
+        "ko": "“아니에요, 비 때문에 안경알에 김이 서려서……”",
+        "vi": "“Không ạ, tại mưa làm mờ mắt kính thôi...”",
+        "th": "“เปล่าครับ ฝนทำให้เลนส์แว่นมันขึ้นฝ้าน่ะครับ…”",
+        "id": "\"Tidak, lensa kacamata saya berembun karena hujan...\""
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 62460,
       "ja": "「いや、その声は泣いてる声だ。とんだ色男さ。」",
       "rubyHtml": "「いや、その<ruby>声<rt>こえ</rt></ruby>は<ruby>泣<rt>な</rt></ruby>いてる<ruby>声<rt>こえ</rt></ruby>だ。とんだ<ruby>色男<rt>いろおとこ</rt></ruby>さ。」",
-      "translation": "“得了吧，听这嗓音分明就是在哭嘛。真是个窝囊的风流才子。”"
+      "translation": "“得了吧，听这嗓音分明就是在哭嘛。真是个窝囊的风流才子。”",
+      "translations": {
+        "zh-Hans": "“得了吧，听这嗓音分明就是在哭嘛。真是个窝囊的风流才子。”",
+        "zh-Hant": "「得了吧，聽這嗓音分明就是在哭嘛。真是個窩囊的風流才子。」",
+        "en": "\"Come off it, that's clearly a crying voice. What a pathetic ladies' man.\"",
+        "ja": "「いや、その声は間違いなく泣いている声だ。まったく情けないモテ男だね。」",
+        "ko": "“아니야, 그 목소리는 분명 울고 있는 목소리야. 참 한심한 바람둥이구먼.”",
+        "vi": "“Thôi đi, giọng đó rõ ràng là giọng đang khóc rồi. Đúng là một gã đào hoa thảm hại.”",
+        "th": "“ไม่จริง เสียงแบบนั้นมันเสียงคนร้องไห้ชัดๆ ช่างเป็นหนุ่มเจ้าเสน่ห์ที่ไม่ได้เรื่องเลยจริงๆ”",
+        "id": "\"Ah, suara itu jelas suara orang menangis. Benar-benar pria tampan yang payah.\""
+      }
     }
   ],
   "vocab": [
@@ -151,31 +301,101 @@
       "word": "到底",
       "reading": "とうてい",
       "meaning": "无论如何也（不），根本（不）",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "无论如何也（不），根本（不）",
+        "zh-Hant": "無論如何也（不），根本（不）",
+        "en": "(not) at all; by no means; utterly impossible",
+        "ja": "どうしても（～ない）。まったく（～できない）。",
+        "ko": "도저히 (~하지 않다), 전혀 (~할 수 없다)",
+        "vi": "hoàn toàn (không), dù thế nào cũng (không)",
+        "th": "ไม่มีทาง (ไม่...), โดยสิ้นเชิง",
+        "id": "sama sekali (tidak), bagaimanapun juga (tidak)"
+      }
     },
     {
       "word": "打ち明ける",
       "reading": "うちあける",
       "meaning": "坦白，倾诉",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "坦白，倾诉",
+        "zh-Hant": "坦白，傾訴",
+        "en": "to confess; to confide; to open one's heart",
+        "ja": "秘密や本心を正直に話すこと。",
+        "ko": "털어놓다, 고백하다",
+        "vi": "thú nhận, tâm sự, giãi bày",
+        "th": "เปิดอกเล่า, สารภาพ, เผยความในใจ",
+        "id": "mengakui, mencurahkan isi hati, berterus terang"
+      }
     },
     {
       "word": "殊勝",
       "reading": "しゅしょう",
       "meaning": "可嘉，老实规矩（常带反讽）",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "可嘉，老实规矩（常带反讽）",
+        "zh-Hant": "可嘉，老實規矩（常帶反諷）",
+        "en": "admirable; virtuous; meek (often used ironically)",
+        "ja": "感心な様子。まじめでおとなしいこと（皮肉にも使う）。",
+        "ko": "기특함, 얌전함 (종종 반어적으로 쓰임)",
+        "vi": "đáng khen, ngoan ngoãn tử tế (thường mang ý mỉa mai)",
+        "th": "น่าชื่นชม, สุภาพเรียบร้อย (มักใช้เชิงประชด)",
+        "id": "patut dipuji, insaf, patuh (sering bernada sindiran)"
+      }
     },
     {
       "word": "所以",
       "reading": "ゆえん",
       "meaning": "缘由，原因",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "缘由，原因",
+        "zh-Hant": "緣由，原因",
+        "en": "reason; cause; origin",
+        "ja": "理由。わけ。原因。",
+        "ko": "이유, 까닭, 연유",
+        "vi": "lý do, nguyên do, cớ sự",
+        "th": "เหตุผล, สาเหตุ, ที่มา",
+        "id": "alasan, sebab, asal mula"
+      }
     },
     {
       "word": "先方",
       "reading": "せんぽう",
       "meaning": "对方",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "对方",
+        "zh-Hant": "對方",
+        "en": "the other party; the other side",
+        "ja": "相手側。向こう側。",
+        "ko": "상대방, 상대편",
+        "vi": "đối phương, phía bên kia",
+        "th": "อีกฝ่าย, คู่กรณี",
+        "id": "pihak lawan, pihak lain"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《グッド・バイ》第二章 · 哭丧着脸的风流才子",
+    "zh-Hant": "N2 名著故事《グッド・バイ》第二章 · 哭喪著臉的風流才子",
+    "en": "N2 Classic Story: Goodbye (Ch. 2) — The Tearful Ladies' Man",
+    "ja": "グッド・バイ（二）泣きべその色男",
+    "ko": "N2 명작 이야기 『굿바이』 제2장 · 울상이 된 바람둥이 미남",
+    "vi": "N2 Truyện kinh điển \"Goodbye\" (Chương 2) · Chàng đào hoa mếu máo",
+    "th": "N2 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 2 · หนุ่มเจ้าเสน่ห์หน้ามุ่ยน้ำตาคลอ",
+    "id": "N2 Cerita Klasik \"Goodbye\" (Bab 2) · Pria Tampan yang Hampir Menangis"
+  },
+  "summary_i18n": {
+    "zh-Hans": "太宰治《グッド・バイ》节选：田岛越想越觉得靠自己根本收拾不了四处招惹的情债，萌生了向不良文士求助的念头，却被对方一针见血地戳穿窘境，忍不住红了眼眶。",
+    "zh-Hant": "太宰治《グッド・バイ》節選：田島越想越覺得靠自己根本收拾不了四處招惹的情債，萌生了向不良文士求助的念頭，卻被對方一針見血地戳穿窘境，忍不住紅了眼眶。",
+    "en": "Excerpt from Osamu Dazai's \"Goodbye\": The more Tajima thinks about it, the more helpless he feels about settling his romantic entanglements alone. He considers asking a roguish writer for help, only to have his predicament bluntly exposed, bringing tears to his eyes.",
+    "ja": "太宰治『グッド・バイ』の抜粋です。田島は自分の力だけでは女性たちとの関係を整理できないと思い悩み、不良文士に相談しようとしますが、痛いところを突かれて思わず涙ぐんでしまいます。",
+    "ko": "다자이 오사무 『굿바이』 발췌: 다지마는 생각할수록 혼자 힘으로는 여러 여성과의 관계를 도저히 수습할 수 없다고 느껴 불량 문사에게 도움을 청하려 하지만, 상대에게 정곡을 찔려 눈시울을 붉히고 맙니다.",
+    "vi": "Trích đoạn \"Goodbye\" của Dazai Osamu: Càng nghĩ, Tajima càng thấy một mình không thể giải quyết nổi các mối tình rắc rối. Anh định nhờ nhà văn bất hảo giúp đỡ, nhưng lại bị ông ta vạch trần tình cảnh éo le đến mức rơm rớm nước mắt.",
+    "th": "คัดตอนจาก \"กู๊ดบาย\" ของดะไซ โอซามุ: ยิ่งคิด ทาจิมะก็ยิ่งรู้สึกว่าลำพังตัวเองไม่อาจสะสางปัญหาความรักที่ก่อไว้ได้ จึงคิดจะขอความช่วยเหลือจากนักเขียนเจ้าสำราญ แต่กลับถูกอีกฝ่ายพูดแทงใจดำจนกลั้นน้ำตาแทบไม่อยู่",
+    "id": "Cuplikan \"Goodbye\" karya Osamu Dazai: Semakin dipikirkan, Tajima semakin merasa tak sanggup membereskan urusan asmaranya sendirian. Ia terpikir meminta bantuan seorang penulis nakal, tetapi keadaannya malah dibongkar telak hingga matanya berkaca-kaca."
+  }
 }

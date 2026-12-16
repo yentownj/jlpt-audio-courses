@@ -31,7 +31,17 @@
       "endMs": 3380,
       "ja": "あるとき、南の方の国から、香具師が入ってきました。",
       "rubyHtml": "あるとき、<ruby>南<rt>みなみ</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>の<ruby>国<rt>くに</rt></ruby>から、<ruby>香具師<rt>やし</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ってきました。",
-      "translation": "有一天，从南方国度来了一个江湖艺人。"
+      "translation": "有一天，从南方国度来了一个江湖艺人。",
+      "translations": {
+        "zh-Hans": "有一天，从南方国度来了一个江湖艺人。",
+        "zh-Hant": "有一天，從南方國度來了一個江湖藝人。",
+        "en": "One day, a traveling showman arrived from a country to the south.",
+        "ja": "ある日、南の国のほうから香具師がやってきました。",
+        "ko": "어느 날 남쪽 나라에서 약장수 한 사람이 찾아왔습니다.",
+        "vi": "Một ngày nọ, có một gã lái buôn gánh xiếc từ phương Nam tìm đến.",
+        "th": "วันหนึ่ง มีพ่อค้าเร่ละครสัตว์คนหนึ่งเดินทางมาจากดินแดนทางใต้",
+        "id": "Suatu hari, datanglah seorang pedagang keliling dari negeri di selatan."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 11920,
       "ja": "なにか北の国へいって、珍しいものを探して、それをば南の国へ持っていって、金をもうけようというのであります。",
       "rubyHtml": "なにか<ruby>北<rt>きた</rt></ruby>の<ruby>国<rt>くに</rt></ruby>へいって、<ruby>珍<rt>めずら</rt></ruby>しいものを<ruby>探<rt>さが</rt></ruby>して、それをば<ruby>南<rt>みなみ</rt></ruby>の<ruby>国<rt>くに</rt></ruby>へ<ruby>持<rt>も</rt></ruby>っていって、<ruby>金<rt>かね</rt></ruby>をもうけようというのであります。",
-      "translation": "他打算到北方寻找些稀罕物，再带回南方去大赚一笔。"
+      "translation": "他打算到北方寻找些稀罕物，再带回南方去大赚一笔。",
+      "translations": {
+        "zh-Hans": "他打算到北方寻找些稀罕物，再带回南方去大赚一笔。",
+        "zh-Hant": "他打算到北方尋找些稀罕物，再帶回南方去大賺一筆。",
+        "en": "His plan was to travel north, find something rare and unusual, and take it back south to make a fortune.",
+        "ja": "北の国へ行って珍しいものを探し、それを南の国へ持ち帰ってお金をもうけようとしていたのです。",
+        "ko": "북쪽 나라에 가서 진귀한 것을 찾아 남쪽 나라로 가져가 큰돈을 벌려는 속셈이었습니다.",
+        "vi": "Hắn định lên phương Bắc tìm thứ gì đó hiếm lạ, rồi mang về phương Nam để kiếm bộn tiền.",
+        "th": "เขาตั้งใจจะเดินทางมาทางเหนือเพื่อหาของแปลกหายาก แล้วนำกลับไปทางใต้เพื่อทำเงินก้อนโต",
+        "id": "Ia bermaksud pergi ke negeri utara untuk mencari sesuatu yang langka, lalu membawanya pulang ke selatan agar bisa meraup banyak uang."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 34020,
       "ja": "香具師は、どこから聞き込んできたものか、または、いつ娘の姿を見て、ほんとうの人間ではない、じつに世に珍しい人魚であることを見抜いたものか、ある日のこと、こっそりと年寄り夫婦のところへやってきて、娘にはわからないように、大金を出すから、その人魚を売ってはくれないかと申したのであります。",
       "rubyHtml": "<ruby>香具師<rt>やし</rt></ruby>は、どこから<ruby>聞<rt>き</rt></ruby>き<ruby>込<rt>こ</rt></ruby>んできたものか、または、いつ<ruby>娘<rt>むすめ</rt></ruby>の<ruby>姿<rt>すがた</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、ほんとうの<ruby>人間<rt>にんげん</rt></ruby>ではない、じつに<ruby>世<rt>よ</rt></ruby>に<ruby>珍<rt>めずら</rt></ruby>しい<ruby>人魚<rt>にんぎょ</rt></ruby>であることを<ruby>見抜<rt>みぬ</rt></ruby>いたものか、ある<ruby>日<rt>ひ</rt></ruby>のこと、こっそりと<ruby>年寄<rt>としよ</rt></ruby>り<ruby>夫婦<rt>ふうふ</rt></ruby>のところへやってきて、<ruby>娘<rt>むすめ</rt></ruby>にはわからないように、<ruby>大金<rt>たいきん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>すから、その<ruby>人魚<rt>にんぎょ</rt></ruby>を<ruby>売<rt>う</rt></ruby>ってはくれないかと<ruby>申<rt>もう</rt></ruby>したのであります。",
-      "translation": "不知这江湖艺人是从何处打听来的，还是在什么时候窥见了姑娘的模样、识破了她并非凡人而是世间罕见的人鱼；某一天，他悄悄来到老夫妇家中，避开姑娘的耳目，提出愿意出重金买下这条人鱼。"
+      "translation": "不知这江湖艺人是从何处打听来的，还是在什么时候窥见了姑娘的模样、识破了她并非凡人而是世间罕见的人鱼；某一天，他悄悄来到老夫妇家中，避开姑娘的耳目，提出愿意出重金买下这条人鱼。",
+      "translations": {
+        "zh-Hans": "不知这江湖艺人是从何处打听来的，还是在什么时候窥见了姑娘的模样、识破了她并非凡人而是世间罕见的人鱼；某一天，他悄悄来到老夫妇家中，避开姑娘的耳目，提出愿意出重金买下这条人鱼。",
+        "zh-Hant": "不知這江湖藝人是從何處打聽來的，還是在什麼時候窺見了姑娘的模樣、識破了她並非凡人而是世間罕見的人魚；某一天，他悄悄來到老夫婦家中，避開姑娘的耳目，提出願意出重金買下這條人魚。",
+        "en": "Nobody knew where he had heard about it, or when he had caught sight of the girl and seen through the secret that she was no ordinary human, but a truly rare mermaid; one day he crept over to the elderly couple's house and, taking care the girl would not notice, offered a huge sum of money to buy the mermaid.",
+        "ja": "香具師は、どこで聞いたのか、いつ娘を見て人間ではなく珍しい人魚だと気づいたのかわかりませんが、ある日こっそり老夫婦のところへ来て、娘に気づかれないように大金を出すから人魚を売ってほしいと言いました。",
+        "ko": "약장수는 어디서 소문을 들었는지, 혹은 언제 딸의 모습을 보고 보통 인간이 아니라 세상에도 드문 인어라는 것을 간파했는지, 어느 날 몰래 노부부를 찾아와 딸이 눈치채지 못하게 큰돈을 줄 테니 그 인어를 팔지 않겠느냐고 말했습니다.",
+        "vi": "Chẳng rõ gã lái buôn nghe ngóng được từ đâu, hay tình cờ nhìn thấy dáng vẻ cô gái lúc nào mà nhận ra cô không phải người thường mà là nàng tiên cá hiếm có trên đời; một hôm hắn lén tìm đến nhà đôi vợ chồng già, giấu không cho cô gái biết, ngỏ ý trả một khoản tiền lớn để mua lại nàng tiên cá ấy.",
+        "th": "ไม่รู้ว่าพ่อค้าเร่คนนั้นไปสืบข่าวมาจากไหน หรือแอบเห็นรูปร่างของหญิงสาวตอนไหนจนรู้ทันว่าเธอไม่ใช่คนธรรมดาแต่เป็นเงือกที่หายากยิ่งในโลก วันหนึ่งเขาแอบมาหาสองตายายอย่างลับๆ ไม่ให้หญิงสาวรู้ตัว แล้วเสนอเงินก้อนโตขอซื้อเงือกตนนั้น",
+        "id": "Entah dari mana pedagang itu mendengar kabar, atau kapan ia sempat melihat wujud gadis itu hingga mengetahui bahwa ia bukan manusia biasa melainkan putri duyung yang sangat langka; suatu hari ia diam-diam mendatangi pasangan tua itu agar tidak diketahui si gadis, lalu menawarkan uang besar untuk membeli putri duyung tersebut."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 42040,
       "ja": "年寄り夫婦は、最初のうちは、この娘は、神さまがお授けになったのだから、どうして売ることができよう。",
       "rubyHtml": "<ruby>年寄<rt>としよ</rt></ruby>り<ruby>夫婦<rt>ふうふ</rt></ruby>は、<ruby>最初<rt>さいしょ</rt></ruby>のうちは、この<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>神<rt>かみ</rt></ruby>さまがお<ruby>授<rt>さず</rt></ruby>けになったのだから、どうして<ruby>売<rt>う</rt></ruby>ることができよう。",
-      "translation": "起初，老夫妇觉得这姑娘是神明赐予的孩子，怎么能卖掉呢。"
+      "translation": "起初，老夫妇觉得这姑娘是神明赐予的孩子，怎么能卖掉呢。",
+      "translations": {
+        "zh-Hans": "起初，老夫妇觉得这姑娘是神明赐予的孩子，怎么能卖掉呢。",
+        "zh-Hant": "起初，老夫婦覺得這姑娘是神明賜予的孩子，怎麼能賣掉呢。",
+        "en": "At first, the elderly couple felt that since the girl was a gift from the gods, how could they possibly sell her?",
+        "ja": "老夫婦ははじめ、この娘は神さまから授かった大切な子どもだから、売るわけにはいかないと思いました。",
+        "ko": "노부부는 처음에는 이 딸이 신께서 내려 주신 아이인데 어떻게 팔 수 있겠느냐고 생각했습니다.",
+        "vi": "Ban đầu, đôi vợ chồng già nghĩ rằng cô gái này là do thần linh ban tặng, làm sao có thể đem bán được.",
+        "th": "ตอนแรกสองตายายคิดว่าเด็กสาวคนนี้เป็นลูกที่เทพเจ้าประทานมา จะขายได้อย่างไร",
+        "id": "Pada awalnya, pasangan tua itu merasa bahwa gadis ini adalah anugerah dari dewa, mana mungkin mereka tega menjualnya."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 46280,
       "ja": "そんなことをしたら、罰が当たるといって承知をしませんでした。",
       "rubyHtml": "そんなことをしたら、<ruby>罰<rt>ばち</rt></ruby>が<ruby>当<rt>あ</rt></ruby>たるといって<ruby>承知<rt>しょうち</rt></ruby>をしませんでした。",
-      "translation": "他们说要是做了这种事一定会遭天谴，便断然拒绝了。"
+      "translation": "他们说要是做了这种事一定会遭天谴，便断然拒绝了。",
+      "translations": {
+        "zh-Hans": "他们说要是做了这种事一定会遭天谴，便断然拒绝了。",
+        "zh-Hant": "他們說要是做了這種事一定會遭天譴，便斷然拒絕了。",
+        "en": "Saying that divine punishment would surely fall upon them if they did such a thing, they refused to agree.",
+        "ja": "そんなことをすれば神さまの罰が当たると言って、断りました。",
+        "ko": "그런 짓을 하면 천벌을 받을 거라며 승낙하지 않았습니다.",
+        "vi": "Họ nói nếu làm chuyện như vậy chắc chắn sẽ bị trời phạt, rồi kiên quyết từ chối.",
+        "th": "พวกเขาบอกว่าถ้าทำแบบนั้นจะต้องถูกลงทัณฑ์อย่างแน่นอน จึงไม่ยอมตกลง",
+        "id": "Mereka mengatakan jika melakukan hal itu pasti akan kena kutukan, lalu menolaknya dengan tegas."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 51360,
       "ja": "香具師は一度、二度断られてもこりずに、またやってきました。",
       "rubyHtml": "<ruby>香具師<rt>やし</rt></ruby>は<ruby>一度<rt>いちど</rt></ruby>、<ruby>二度<rt>にど</rt></ruby><ruby>断<rt>ことわ</rt></ruby>られてもこりずに、またやってきました。",
-      "translation": "江湖艺人被拒绝了一次、两次，却仍不死心，又找上门来。"
+      "translation": "江湖艺人被拒绝了一次、两次，却仍不死心，又找上门来。",
+      "translations": {
+        "zh-Hans": "江湖艺人被拒绝了一次、两次，却仍不死心，又找上门来。",
+        "zh-Hant": "江湖藝人被拒絕了一次、兩次，卻仍不死心，又找上門來。",
+        "en": "Even after being turned down once and twice, the showman refused to give up and came back again.",
+        "ja": "香具師は一度や二度断られてもあきらめず、またやってきました。",
+        "ko": "약장수는 한 번, 두 번 거절당하고도 포기하지 않고 또 찾아왔습니다.",
+        "vi": "Bị từ chối một lần rồi hai lần, gã lái buôn vẫn không chịu bỏ cuộc mà lại tìm đến.",
+        "th": "แม้จะถูกปฏิเสธไปครั้งแล้วครั้งเล่า พ่อค้าเร่ก็ไม่ยอมแพ้และกลับมาอีก",
+        "id": "Meski ditolak sekali dua kali, pedagang keliling itu tidak jera dan datang lagi."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 57320,
       "ja": "そして、年より夫婦に向かって、「昔から、人魚は、不吉なものとしてある。",
       "rubyHtml": "そして、<ruby>年<rt>とし</rt></ruby>より<ruby>夫婦<rt>ふうふ</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって、「<ruby>昔<rt>むかし</rt></ruby>から、<ruby>人魚<rt>にんぎょ</rt></ruby>は、<ruby>不吉<rt>ふきつ</rt></ruby>なものとしてある。",
-      "translation": "他对老夫妇说道：“自古以来，人鱼就被视为不祥之物。"
+      "translation": "他对老夫妇说道：“自古以来，人鱼就被视为不祥之物。",
+      "translations": {
+        "zh-Hans": "他对老夫妇说道：“自古以来，人鱼就被视为不祥之物。",
+        "zh-Hant": "他對老夫婦說道：「自古以來，人魚就被視為不祥之物。",
+        "en": "Then he said to the elderly couple, 'From ancient times, mermaids have been considered ill-omened creatures.",
+        "ja": "そして老夫婦に向かって、「昔から、人魚はよくないことを呼ぶものだと考えられている。",
+        "ko": "그리고 노부부를 향해 \"예로부터 인어는 불길한 존재로 여겨져 왔습니다.",
+        "vi": "Rồi hắn nói với đôi vợ chồng già: 'Từ xưa đến nay, tiên cá vốn bị coi là điềm gở.",
+        "th": "แล้วเขาก็พูดกับสองตายายว่า 'ตั้งแต่โบราณมา เงือกถือเป็นสิ่งอัปมงคล",
+        "id": "Lalu ia berkata kepada pasangan tua itu, 'Sejak zaman dahulu, putri duyung dianggap sebagai makhluk pembawa sial."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 64220,
       "ja": "いまのうちに、手もとから離さないと、きっと悪いことがある。」と、まことしやかに申したのであります。",
       "rubyHtml": "いまのうちに、<ruby>手<rt>て</rt></ruby>もとから<ruby>離<rt>はな</rt></ruby>さないと、きっと<ruby>悪<rt>わる</rt></ruby>いことがある。」と、まことしやかに<ruby>申<rt>もう</rt></ruby>したのであります。",
-      "translation": "趁现在不把她从身边送走，日后定会招来灾祸。”他煞有介事地劝说道。"
+      "translation": "趁现在不把她从身边送走，日后定会招来灾祸。”他煞有介事地劝说道。",
+      "translations": {
+        "zh-Hans": "趁现在不把她从身边送走，日后定会招来灾祸。”他煞有介事地劝说道。",
+        "zh-Hant": "趁現在不把她從身邊送走，日後定會招來災禍。」他煞有介事地勸說道。",
+        "en": "If you don't send her away while you still can, something terrible is bound to happen,' he told them with a convincing air.",
+        "ja": "今のうちに手放さないと、きっと悪いことが起きるよ」と、本当らしく話しました。",
+        "ko": "지금 당장 곁에서 떼어 놓지 않으면 분명 나쁜 일이 생길 겁니다.\" 하고 그럴듯하게 말했습니다.",
+        "vi": "Nếu không sớm đưa nó đi khỏi nhà ngay bây giờ, chắc chắn sẽ gặp tai họa đấy,' hắn nói với vẻ nghiêm trọng như thật.",
+        "th": "หากไม่รีบปล่อยไปจากตัวเสียตั้งแต่ตอนนี้ ต่อไปจะต้องเกิดเรื่องร้ายขึ้นแน่ๆ' เขาเกลี้ยกล่อมอย่างน่าเชื่อถือ",
+        "id": "Jika tidak segera disingkirkan sekarang juga, pasti akan terjadi malapetaka,' bujuknya dengan meyakinkan."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 68540,
       "ja": "年より夫婦は、ついに香具師のいうことを信じてしまいました。",
       "rubyHtml": "<ruby>年<rt>とし</rt></ruby>より<ruby>夫婦<rt>ふうふ</rt></ruby>は、ついに<ruby>香具師<rt>やし</rt></ruby>のいうことを<ruby>信<rt>しん</rt></ruby>じてしまいました。",
-      "translation": "老夫妇最终竟信了江湖艺人的鬼话。"
+      "translation": "老夫妇最终竟信了江湖艺人的鬼话。",
+      "translations": {
+        "zh-Hans": "老夫妇最终竟信了江湖艺人的鬼话。",
+        "zh-Hant": "老夫婦最終竟信了江湖藝人的鬼話。",
+        "en": "In the end, the elderly couple actually believed what the showman said.",
+        "ja": "老夫婦は、とうとう香具師の言葉を信じてしまいました。",
+        "ko": "노부부는 마침내 약장수의 말을 믿고 말았습니다.",
+        "vi": "Cuối cùng, đôi vợ chồng già đã tin vào lời dụ dỗ của gã lái buôn.",
+        "th": "ในที่สุดสองตายายก็หลงเชื่อคำพูดของพ่อค้าเร่จนได้",
+        "id": "Akhirnya, pasangan tua itu benar-benar mempercayai perkataan si pedagang keliling."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 76980,
       "ja": "それに大金になりますので、つい金に心を奪われて、娘を香具師に売ることに約束をきめてしまったのであります。",
       "rubyHtml": "それに<ruby>大金<rt>たいきん</rt></ruby>になりますので、つい<ruby>金<rt>かね</rt></ruby>に<ruby>心<rt>こころ</rt></ruby>を<ruby>奪<rt>うば</rt></ruby>われて、<ruby>娘<rt>むすめ</rt></ruby>を<ruby>香具師<rt>やし</rt></ruby>に<ruby>売<rt>う</rt></ruby>ることに<ruby>約束<rt>やくそく</rt></ruby>をきめてしまったのであります。",
-      "translation": "再加上能得到一大笔钱，他们一时被金钱迷住了心窍，终于答应把姑娘卖给江湖艺人。"
+      "translation": "再加上能得到一大笔钱，他们一时被金钱迷住了心窍，终于答应把姑娘卖给江湖艺人。",
+      "translations": {
+        "zh-Hans": "再加上能得到一大笔钱，他们一时被金钱迷住了心窍，终于答应把姑娘卖给江湖艺人。",
+        "zh-Hant": "再加上能得到一大筆錢，他們一時被金錢迷住了心竅，終於答應把姑娘賣給江湖藝人。",
+        "en": "Besides, it meant receiving a large sum of money, so blinded by greed, they finally agreed and promised to sell the girl to the showman.",
+        "ja": "それに大きなお金がもらえるので、ついお金に心を奪われてしまい、娘を香具師に売る約束をしてしまったのです。",
+        "ko": "게다가 큰돈을 손에 넣을 수 있으니 그만 돈에 눈이 멀어, 딸을 약장수에게 팔기로 약속해 버리고 말았습니다.",
+        "vi": "Hơn nữa lại sắp có một khoản tiền lớn, họ nhất thời bị đồng tiền làm mờ mắt nên cuối cùng đã hứa bán cô gái cho gã lái buôn.",
+        "th": "อีกทั้งยังจะได้เงินก้อนโต พวกเขาจึงเผลอหลงใหลไปกับเงินทอง และตกลงสัญญาว่าจะขายหญิงสาวให้กับพ่อค้าเร่ในที่สุด",
+        "id": "Ditambah lagi imbalannya adalah uang yang sangat banyak, mereka pun tergiur oleh harta dan akhirnya berjanji menjual gadis itu kepada sang pedagang keliling."
+      }
     }
   ],
   "vocab": [
@@ -111,31 +211,101 @@
       "word": "見抜く",
       "reading": "みぬく",
       "meaning": "看穿，识破",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "看穿，识破",
+        "zh-Hant": "看穿，識破",
+        "en": "to see through, to detect",
+        "ja": "隠れている正体や本音に気づく",
+        "ko": "간파하다, 꿰뚫어 보다",
+        "vi": "nhìn thấu, phát hiện ra",
+        "th": "มองทะลุปรุโปร่ง, รู้ทัน",
+        "id": "mengetahui yang tersembunyi, membongkar"
+      }
     },
     {
       "word": "承知",
       "reading": "しょうち",
       "meaning": "同意，答应；知晓",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "同意，答应；知晓",
+        "zh-Hant": "同意，答應；知曉",
+        "en": "consent, agreement; acknowledgment",
+        "ja": "頼みや話を引き受けること、わかって認めること",
+        "ko": "승낙, 동의; 양해",
+        "vi": "đồng ý, chấp thuận; biết rõ",
+        "th": "ยินยอม, ตกลง; รับทราบ",
+        "id": "persetujuan, kesediaan; memaklumi"
+      }
     },
     {
       "word": "不吉",
       "reading": "ふきつ",
       "meaning": "不吉利，不祥",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "不吉利，不祥",
+        "zh-Hant": "不吉利，不祥",
+        "en": "ominous, unlucky, ill-omened",
+        "ja": "縁起が悪く、よくないことが起きそうな様子",
+        "ko": "불길함, 상서롭지 못함",
+        "vi": "điềm gở, không may mắn",
+        "th": "อัปมงคล, เป็นลางร้าย",
+        "id": "pembawa sial, pertanda buruk"
+      }
     },
     {
       "word": "まことしやか",
       "reading": "まことしやか",
       "meaning": "煞有介事，貌似真实",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "煞有介事，貌似真实",
+        "zh-Hant": "煞有介事，貌似真實",
+        "en": "plausible, as if it were true",
+        "ja": "うそや根拠のないことを本当らしく話す様子",
+        "ko": "그럴듯함, 진짜인 것처럼 꾸미는 모양",
+        "vi": "nghe như thật, ra vẻ nghiêm trọng",
+        "th": "ดูน่าเชื่อถือราวกับเป็นเรื่องจริง",
+        "id": "tampak meyakinkan seolah benar"
+      }
     },
     {
       "word": "奪う",
       "reading": "うばう",
       "meaning": "夺走，迷住",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "夺走，迷住",
+        "zh-Hant": "奪走，迷住",
+        "en": "to take away, to captivate",
+        "ja": "無理に取る、または心を強く引きつける",
+        "ko": "빼앗다, (마음을) 사로잡다",
+        "vi": "cướp lấy, làm mê muội",
+        "th": "แย่งชิง, ครอบงำจิตใจ",
+        "id": "merampas, memikat hati"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《红蜡烛与人鱼》第四章 · 南方来的江湖艺人",
+    "zh-Hant": "N3 名著故事《紅蠟燭與人魚》第四章 · 南方來的江湖藝人",
+    "en": "N3 Classic Story: The Red Candles and the Mermaid (Part 4) · The Showman from the South",
+    "ja": "赤いろうそくと人魚（四）南の国から来た香具師",
+    "ko": "N3 명작 동화 《붉은 양초와 인어》 제4장 · 남쪽 나라에서 온 약장수",
+    "vi": "N3 Truyện kinh điển: Cây nến đỏ và nàng tiên cá (Phần 4) · Gã lái buôn gánh xiếc từ phương Nam",
+    "th": "N3 นิทานคลาสสิก 'เทียนแดงกับเงือก' บทที่ 4 · พ่อค้าเร่ละครสัตว์จากแดนใต้",
+    "id": "N3 Cerita Klasik: Lilin Merah dan Putri Duyung (Bagian 4) · Pedagang Keliling dari Negeri Selatan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "小川未明经典童话《红蜡烛与人鱼》节选：南方来的江湖艺人识破了姑娘的人鱼身份，起初老夫妇不愿出卖神明赐予的孩子，却终究在“人鱼不吉”的蛊惑与重金诱惑下动摇了。",
+    "zh-Hant": "小川未明經典童話《紅蠟燭與人魚》節選：南方來的江湖藝人識破了姑娘的人魚身份，起初老夫婦不願出賣神明賜予的孩子，卻終究在「人魚不吉」的蠱惑與重金誘惑下動搖了。",
+    "en": "An excerpt from Mimei Ogawa's classic tale 'The Red Candles and the Mermaid': a traveling showman from the south discovers the girl is a mermaid. Though the elderly couple initially refuses to sell the child gifted by the gods, they eventually waver under his talk of bad omens and the lure of great wealth.",
+    "ja": "小川未明の名作童話『赤いろうそくと人魚』の一節です。南の国から来た香具師が娘の正体を見抜き、はじめは神さまからの授かりものを売るまいと断っていた老夫婦も、人魚は不吉だという話と大金に心を動かされてしまいます。",
+    "ko": "오가와 미메이의 명작 동화 《붉은 양초와 인어》 발췌편입니다. 남쪽 나라에서 온 약장수가 딸의 인어 정체를 알아채고, 처음에는 신이 내려 주신 아이를 팔 수 없다며 거절하던 노부부도 인어는 불길하다는 감언이설과 큰돈의 유혹에 흔들리고 맙니다.",
+    "vi": "Trích đoạn truyện cổ tích kinh điển 'Cây nến đỏ và nàng tiên cá' của Mimei Ogawa: một gã bán rong gánh xiếc từ phương Nam phát hiện ra thân phận tiên cá của cô gái. Ban đầu đôi vợ chồng già kiên quyết không bán đứa con do thần linh ban tặng, nhưng cuối cùng lại lung lay trước lời dọa dẫm 'tiên cá mang điềm gở' và món tiền lớn.",
+    "th": "ตอนหนึ่งจากนิทานคลาสสิก 'เทียนแดงกับเงือก' ของมิเมอิ โอกาวะ: พ่อค้าเร่จากแดนใต้ล่วงรู้ความจริงว่าหญิงสาวเป็นเงือก ตอนแรกสองตายายไม่ยอมขายลูกที่เทพเจ้าประทานให้ แต่สุดท้ายก็หวั่นไหวเพราะคำยุยงว่าเงือกเป็นลางร้ายและเงินก้อนโต",
+    "id": "Cuplikan dongeng klasik 'Lilin Merah dan Putri Duyung' karya Mimei Ogawa: seorang pedagang keliling dari selatan mengetahui jati diri gadis itu sebagai putri duyung. Awalnya pasangan tua itu menolak menjual anak pemberian dewa, namun akhirnya goyah oleh hasutan bahwa duyung membawa sial dan godaan uang besar."
+  }
 }

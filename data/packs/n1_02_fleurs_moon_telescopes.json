@@ -31,7 +31,17 @@
       "endMs": 8610,
       "ja": "月面は岩石と塵でできています。月の外層は地殻と呼ばれています。",
       "rubyHtml": "<ruby>月面<rt>げつめん</rt></ruby>は<ruby>岩石<rt>がんせき</rt></ruby>と<ruby>塵<rt>ちり</rt></ruby>でできています。<ruby>月<rt>つき</rt></ruby>の<ruby>外層<rt>がいそう</rt></ruby>は<ruby>地殻<rt>ちかく</rt></ruby>と<ruby>呼<rt>よ</rt></ruby>ばれています。",
-      "translation": "月球表面由岩石和尘埃构成，月球的外层被称为月壳。"
+      "translation": "月球表面由岩石和尘埃构成，月球的外层被称为月壳。",
+      "translations": {
+        "zh-Hans": "月球表面由岩石和尘埃构成，月球的外层被称为月壳。",
+        "zh-Hant": "月球表面由岩石和塵埃構成，月球的外層被稱為月殼。",
+        "en": "The lunar surface is made of rock and dust. The outer layer of the Moon is called the crust.",
+        "ja": "月の表面は石や細かいちりでできていて、一番外側の部分は「地殻」と呼ばれます。",
+        "ko": "달의 표면은 암석과 먼지로 이루어져 있습니다. 달의 바깥층은 지각이라고 불립니다.",
+        "vi": "Bề mặt Mặt Trăng được cấu tạo từ đá và bụi. Lớp ngoài cùng của Mặt Trăng được gọi là lớp vỏ.",
+        "th": "พื้นผิวของดวงจันทร์ประกอบขึ้นจากหินและฝุ่น ชั้นนอกสุดของดวงจันทร์เรียกว่าเปลือกดวงจันทร์",
+        "id": "Permukaan Bulan terbuat dari batuan dan debu. Lapisan terluar Bulan disebut kerak."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 18300,
       "ja": "地殻の厚さは、手前側が約70km、奥側が約100kmです。",
       "rubyHtml": "<ruby>地殻<rt>ちかく</rt></ruby>の<ruby>厚<rt>あつ</rt></ruby>さは、<ruby>手前側<rt>てまえがわ</rt></ruby>が<ruby>約<rt>やく</rt></ruby>70km、<ruby>奥側<rt>おくがわ</rt></ruby>が<ruby>約<rt>やく</rt></ruby>100kmです。",
-      "translation": "地壳厚度在近侧约为70公里，远侧约为100公里。"
+      "translation": "地壳厚度在近侧约为70公里，远侧约为100公里。",
+      "translations": {
+        "zh-Hans": "地壳厚度在近侧约为70公里，远侧约为100公里。",
+        "zh-Hant": "地殼厚度在近側約為70公里，遠側約為100公里。",
+        "en": "The thickness of the crust is about 70 kilometers on the near side and about 100 kilometers on the far side.",
+        "ja": "地殻の厚さは、地球から見える側が約70キロ、裏側が約100キロあります。",
+        "ko": "지각의 두께는 지구에서 가까운 쪽이 약 70km, 먼 쪽이 약 100km입니다.",
+        "vi": "Độ dày của lớp vỏ vào khoảng 70 km ở mặt gần và khoảng 100 km ở mặt xa.",
+        "th": "ความหนาของเปลือกดวงจันทร์อยู่ที่ประมาณ 70 กิโลเมตรทางด้านใกล้ และประมาณ 100 กิโลเมตรทางด้านไกล",
+        "id": "Ketebalan keraknya sekitar 70 km di sisi dekat dan sekitar 100 km di sisi jauh."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 26370,
       "ja": "海の下は薄く、高地の下は厚くなっています。",
       "rubyHtml": "<ruby>海<rt>うみ</rt></ruby>の<ruby>下<rt>した</rt></ruby>は<ruby>薄<rt>うす</rt></ruby>く、<ruby>高地<rt>こうち</rt></ruby>の<ruby>下<rt>した</rt></ruby>は<ruby>厚<rt>あつ</rt></ruby>くなっています。",
-      "translation": "海底下方较薄，而高地下方较厚。"
+      "translation": "海底下方较薄，而高地下方较厚。",
+      "translations": {
+        "zh-Hans": "海底下方较薄，而高地下方较厚。",
+        "zh-Hant": "月海下方較薄，而高地下方較厚。",
+        "en": "It is thinner beneath the lunar maria and thicker beneath the highlands.",
+        "ja": "「海」と呼ばれる低い場所の下は薄く、高い土地の下は厚くなっています。",
+        "ko": "바다 아래쪽은 얇고, 고지대 아래쪽은 두껍습니다.",
+        "vi": "Bên dưới các vùng biển Mặt Trăng thì mỏng hơn, còn bên dưới vùng cao nguyên thì dày hơn.",
+        "th": "บริเวณใต้ทะเลดวงจันทร์จะบาง ส่วนใต้บริเวณที่ราบสูงจะหนากว่า",
+        "id": "Di bawah laut Bulan keraknya lebih tipis, sedangkan di bawah dataran tinggi lebih tebal."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 37530,
       "ja": "地殻が薄いため、近い方には海が多くなることがあります。溶岩が浮上しやすくなっていました。",
       "rubyHtml": "<ruby>地殻<rt>ちかく</rt></ruby>が<ruby>薄<rt>うす</rt></ruby>いため、<ruby>近<rt>ちか</rt></ruby>い<ruby>方<rt>ほう</rt></ruby>には<ruby>海<rt>うみ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなることがあります。<ruby>溶岩<rt>ようがん</rt></ruby>が<ruby>浮上<rt>ふじょう</rt></ruby>しやすくなっていました。",
-      "translation": "由于地壳较薄，近侧有时会形成更多的月海，熔岩也更容易上涌。"
+      "translation": "由于地壳较薄，近侧有时会形成更多的月海，熔岩也更容易上涌。",
+      "translations": {
+        "zh-Hans": "由于地壳较薄，近侧有时会形成更多的月海，熔岩也更容易上涌。",
+        "zh-Hant": "由於地殼較薄，近側有時會形成更多的月海，熔岩也更容易上湧。",
+        "en": "Because the crust is thinner, the near side tends to have more maria, as lava could rise to the surface more easily.",
+        "ja": "地殻が薄いため、地球に近い側には「海」が多くできやすく、溶岩も表面へ上がりやすかったのです。",
+        "ko": "지각이 얇기 때문에 가까운 쪽에는 바다가 더 많이 생길 수 있습니다. 용암이 쉽게 솟아오를 수 있었기 때문입니다.",
+        "vi": "Do lớp vỏ mỏng hơn nên mặt gần có nhiều vùng biển Mặt Trăng hơn, bởi dung nham dễ trào lên bề mặt hơn.",
+        "th": "เนื่องจากเปลือกบางกว่า ด้านใกล้จึงมักมีทะเลดวงจันทร์มากกว่า เพราะลาวาสามารถพุ่งขึ้นมาได้ง่ายกว่า",
+        "id": "Karena keraknya tipis, sisi dekat cenderung memiliki lebih banyak laut Bulan; lava pun lebih mudah naik ke permukaan."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 56220,
       "ja": "衛星はロケットで宇宙に送られました。科学者が宇宙で望遠鏡を使う理由は、地球の大気によって人間の視界に入る光や景色の一部が歪むからです。",
       "rubyHtml": "<ruby>衛星<rt>えいせい</rt></ruby>はロケットで<ruby>宇宙<rt>うちゅう</rt></ruby>に<ruby>送<rt>おく</rt></ruby>られました。<ruby>科学者<rt>かがくしゃ</rt></ruby>が<ruby>宇宙<rt>うちゅう</rt></ruby>で<ruby>望遠鏡<rt>ぼうえんきょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>大気<rt>たいき</rt></ruby>によって<ruby>人間<rt>にんげん</rt></ruby>の<ruby>視界<rt>しかい</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る<ruby>光<rt>ひかり</rt></ruby>や<ruby>景色<rt>けしき</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>が<ruby>歪<rt>ゆが</rt></ruby>むからです。",
-      "translation": "卫星由火箭送入太空。科学家之所以要在太空架设望远镜，是因为地球大气层会扭曲进入人眼的部分光线与影像。"
+      "translation": "卫星由火箭送入太空。科学家之所以要在太空架设望远镜，是因为地球大气层会扭曲进入人眼的部分光线与影像。",
+      "translations": {
+        "zh-Hans": "卫星由火箭送入太空。科学家之所以要在太空架设望远镜，是因为地球大气层会扭曲进入人眼的部分光线与影像。",
+        "zh-Hant": "衛星由火箭送入太空。科學家之所以要在太空架設望遠鏡，是因為地球大氣層會扭曲進入人眼的部分光線與影像。",
+        "en": "Satellites are launched into space by rockets. The reason scientists use telescopes in space is that Earth's atmosphere distorts some of the light and views that reach our eyes.",
+        "ja": "人工衛星はロケットで宇宙へ運ばれました。科学者が宇宙で望遠鏡を使うのは、地球の空気の層が光や見え方をゆがめてしまうからです。",
+        "ko": "위성은 로켓으로 우주에 보내졌습니다. 과학자들이 우주에서 망원경을 사용하는 이유는 지구 대기 때문에 사람의 시야에 들어오는 빛과 모습의 일부가 왜곡되기 때문입니다.",
+        "vi": "Vệ tinh được tên lửa đưa lên vũ trụ. Lý do các nhà khoa học sử dụng kính viễn vọng trong không gian là vì bầu khí quyển Trái Đất làm biến dạng một phần ánh sáng và hình ảnh đi vào tầm nhìn con người.",
+        "th": "ดาวเทียมถูกส่งขึ้นสู่อวกาศด้วยจรวด เหตุผลที่นักวิทยาศาสตร์ใช้กล้องโทรทรรศน์ในอวกาศก็เพราะชั้นบรรยากาศของโลกทำให้แสงและภาพบางส่วนที่เข้าสู่สายตาบิดเบือนไป",
+        "id": "Satelit dikirim ke luar angkasa dengan roket. Alasan para ilmuwan menggunakan teleskop di luar angkasa adalah karena atmosfer Bumi mendistorsi sebagian cahaya dan pemandangan yang masuk ke penglihatan manusia."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 69440,
       "ja": "最新式の研究用望遠鏡の多くは、良好な大気条件下で観測できるように遠隔地の巨大な施設に設置されています。",
       "rubyHtml": "<ruby>最新式<rt>さいしんしき</rt></ruby>の<ruby>研究用<rt>けんきゅうよう</rt></ruby><ruby>望遠鏡<rt>ぼうえんきょう</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くは、<ruby>良好<rt>りょうこう</rt></ruby>な<ruby>大気条件<rt>たいきじょうけん</rt></ruby><ruby>下<rt>か</rt></ruby>で<ruby>観測<rt>かんそく</rt></ruby>できるように<ruby>遠隔地<rt>えんかくち</rt></ruby>の<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>施設<rt>しせつ</rt></ruby>に<ruby>設置<rt>せっち</rt></ruby>されています。",
-      "translation": "许多最先进的科研望远镜都建造在远离城市的大型天文台内，以期在更清澈的大气条件下进行观测。"
+      "translation": "许多最先进的科研望远镜都建造在远离城市的大型天文台内，以期在更清澈的大气条件下进行观测。",
+      "translations": {
+        "zh-Hans": "许多最先进的科研望远镜都建造在远离城市的大型天文台内，以期在更清澈的大气条件下进行观测。",
+        "zh-Hant": "許多最先進的科研望遠鏡都建造在遠離城市的大型天文台內，以期在更清澈的大氣條件下進行觀測。",
+        "en": "Many state-of-the-art research telescopes are installed in massive facilities in remote locations so they can observe under favorable atmospheric conditions.",
+        "ja": "最新の研究用望遠鏡の多くは、空気の状態がよい環境で観測するために、町から遠く離れた大きな施設に置かれています。",
+        "ko": "최신 연구용 망원경의 상당수는 양호한 대기 조건에서 관측할 수 있도록 외딴 지역의 거대한 시설에 설치되어 있습니다.",
+        "vi": "Nhiều kính viễn vọng nghiên cứu tối tân nhất được lắp đặt tại các cơ sở khổng lồ ở vùng hẻo lánh để có thể quan sát trong điều kiện khí quyển thuận lợi.",
+        "th": "กล้องโทรทรรศน์เพื่อการวิจัยที่ทันสมัยจำนวนมากถูกติดตั้งไว้ในหอดูดาวขนาดใหญ่ในพื้นที่ห่างไกล เพื่อให้สามารถสังเกตการณ์ได้ภายใต้สภาพบรรยากาศที่ดี",
+        "id": "Banyak teleskop penelitian tercanggih dipasang di fasilitas raksasa di daerah terpencil agar dapat melakukan pengamatan dalam kondisi atmosfer yang baik."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "地殻",
       "reading": "ちかく",
       "meaning": "地壳",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "地壳",
+        "zh-Hant": "地殼",
+        "en": "crust (of a planet or moon)",
+        "ja": "地球や月などの一番外側にある岩石の層。",
+        "ko": "지각",
+        "vi": "lớp vỏ (hành tinh, Mặt Trăng)",
+        "th": "เปลือกโลก, เปลือกดาวเคราะห์",
+        "id": "kerak (bumi atau bulan)"
+      }
     },
     {
       "word": "溶岩",
       "reading": "ようがん",
       "meaning": "岩浆、熔岩",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "岩浆、熔岩",
+        "zh-Hant": "岩漿、熔岩",
+        "en": "lava; molten rock",
+        "ja": "高い熱で溶けて流れ出た岩石。",
+        "ko": "용암",
+        "vi": "dung nham",
+        "th": "ลาวา",
+        "id": "lava, lahar cair"
+      }
     },
     {
       "word": "望遠鏡",
       "reading": "ぼうえんきょう",
       "meaning": "望远镜",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "望远镜",
+        "zh-Hant": "望遠鏡",
+        "en": "telescope",
+        "ja": "遠くの星や景色を大きく見るための道具。",
+        "ko": "망원경",
+        "vi": "kính viễn vọng",
+        "th": "กล้องโทรทรรศน์, กล้องส่องทางไกล",
+        "id": "teleskop, teropong"
+      }
     },
     {
       "word": "歪む",
       "reading": "ゆがむ",
       "meaning": "扭曲、变形",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "扭曲、变形",
+        "zh-Hant": "扭曲、變形",
+        "en": "to warp; to distort; to bend out of shape",
+        "ja": "形や見え方がまっすぐでなくなり、曲がったり崩れたりすること。",
+        "ko": "왜곡되다, 일그러지다",
+        "vi": "bị biến dạng, méo mó, sai lệch",
+        "th": "บิดเบือน, บิดเบี้ยว",
+        "id": "terdistorsi, melengkung, berubah bentuk"
+      }
     },
     {
       "word": "観測",
       "reading": "かんそく",
       "meaning": "观测",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "观测",
+        "zh-Hant": "觀測",
+        "en": "observation (scientific/astronomical)",
+        "ja": "星や自然の変化を機械などで詳しく調べて記録すること。",
+        "ko": "관측",
+        "vi": "quan sát, quan trắc",
+        "th": "การสังเกตการณ์, การตรวจวัด",
+        "id": "pengamatan, observasi"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 科学：月球地壳构造与太空望远镜",
+    "zh-Hant": "N1 科學：月球地殼構造與太空望遠鏡",
+    "en": "N1 Science: Lunar Crust Structure & the Role of Space Telescopes",
+    "ja": "月の地殻構造と宇宙望遠鏡の役割",
+    "ko": "N1 과학: 달의 지각 구조와 우주 망원경의 역할",
+    "vi": "N1 Khoa học: Cấu trúc vỏ Mặt Trăng và kính viễn vọng không gian",
+    "th": "N1 วิทยาศาสตร์: โครงสร้างเปลือกดวงจันทร์และบทบาทของกล้องโทรทรรศน์อวกาศ",
+    "id": "N1 Sains: Struktur Kerak Bulan & Peran Teleskop Luar Angkasa"
+  },
+  "summary_i18n": {
+    "zh-Hans": "6 句同源天文学科普：揭示月球正背面地壳厚度之谜与月海形成原因，以及科学家将望远镜送入太空规避大气干扰的原理。",
+    "zh-Hant": "6 句同源天文學科普：揭示月球正背面地殼厚度之謎與月海形成原因，以及科學家將望遠鏡送入太空規避大氣干擾的原理。",
+    "en": "Six astronomy science sentences exploring the difference in thickness between the Moon's near-side and far-side crust, why lunar maria formed, and why scientists place telescopes in space or remote observatories to avoid atmospheric distortion.",
+    "ja": "月の表側と裏側の地殻の厚さの違いや「海」ができる理由、そして地球の大気による光のゆがみを避けて宇宙望遠鏡を使う仕組みを解説する天文学の短文です。",
+    "ko": "달의 앞면과 뒷면 지각 두께의 차이와 달의 바다가 형성된 원인, 그리고 지구 대기의 방해를 피해 우주에 망원경을 띄우는 원리를 설명하는 천문학 지문 6문장입니다.",
+    "vi": "6 câu khoa học thiên văn giải thích sự khác biệt độ dày lớp vỏ giữa mặt gần và mặt xa của Mặt Trăng, nguyên nhân hình thành các biển Mặt Trăng, cùng lý do các nhà khoa học đưa kính viễn vọng lên vũ trụ để tránh nhiễu khí quyển.",
+    "th": "6 ประโยคความรู้ดาราศาสตร์ที่อธิบายความหนาที่ต่างกันของเปลือกดวงจันทร์ด้านใกล้และด้านไกล สาเหตุการเกิดทะเลบนดวงจันทร์ และเหตุผลที่นักวิทยาศาสตร์ส่งกล้องโทรทรรศน์ขึ้นสู่อวกาศเพื่อเลี่ยงการบิดเบือนจากชั้นบรรยากาศ",
+    "id": "6 kalimat sains astronomi yang menjelaskan perbedaan ketebalan kerak sisi dekat dan sisi jauh Bulan, penyebab terbentuknya laut Bulan, serta alasan ilmuwan menempatkan teleskop di luar angkasa untuk menghindari distorsi atmosfer."
+  }
 }

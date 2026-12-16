@@ -31,7 +31,17 @@
       "endMs": 663,
       "ja": "なんだこれ？",
       "rubyHtml": "なんだこれ？",
-      "translation": "这是什么呀？"
+      "translation": "这是什么呀？",
+      "translations": {
+        "zh-Hans": "这是什么呀？",
+        "zh-Hant": "這是什麼呀？",
+        "en": "What is this?",
+        "ja": "これは何ですか？",
+        "ko": "이게 뭐야?",
+        "vi": "Cái gì thế này?",
+        "th": "นี่อะไรน่ะ?",
+        "id": "Apa ini?"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 1837,
       "ja": "先生です。",
       "rubyHtml": "<ruby>先生<rt>せんせい</rt></ruby>です。",
-      "translation": "是老师。"
+      "translation": "是老师。",
+      "translations": {
+        "zh-Hans": "是老师。",
+        "zh-Hant": "是老師。",
+        "en": "I'm a teacher. / That's the teacher.",
+        "ja": "教師です。",
+        "ko": "선생님입니다.",
+        "vi": "Là giáo viên.",
+        "th": "เป็นคุณครูครับ/ค่ะ",
+        "id": "Saya guru. / Itu guru."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 2993,
       "ja": "行くのか。",
       "rubyHtml": "<ruby>行<rt>い</rt></ruby>くのか。",
-      "translation": "原来要去啊。"
+      "translation": "原来要去啊。",
+      "translations": {
+        "zh-Hans": "原来要去啊。",
+        "zh-Hant": "原來要去啊。",
+        "en": "Oh, so you're going.",
+        "ja": "行くのですね。",
+        "ko": "가는구나.",
+        "vi": "Hóa ra là đi à.",
+        "th": "อ้อ จะไปสินะ",
+        "id": "Oh, jadi kamu mau pergi ya."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 4085,
       "ja": "行くか？",
       "rubyHtml": "<ruby>行<rt>い</rt></ruby>くか？",
-      "translation": "要走吗？"
+      "translation": "要走吗？",
+      "translations": {
+        "zh-Hans": "要走吗？",
+        "zh-Hant": "要走嗎？",
+        "en": "Shall we go? / Are you going?",
+        "ja": "行きますか？",
+        "ko": "갈까?",
+        "vi": "Đi chứ?",
+        "th": "ไปไหม?",
+        "id": "Mau pergi?"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 5330,
       "ja": "怖かった。",
       "rubyHtml": "<ruby>怖<rt>こわ</rt></ruby>かった。",
-      "translation": "好吓人啊。"
+      "translation": "好吓人啊。",
+      "translations": {
+        "zh-Hans": "好吓人啊。",
+        "zh-Hant": "好嚇人啊。",
+        "en": "That was scary.",
+        "ja": "とても恐ろしかったです。",
+        "ko": "무서웠어.",
+        "vi": "Sợ quá đi mất.",
+        "th": "น่ากลัวจังเลย",
+        "id": "Menakutkan sekali tadi."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 6570,
       "ja": "お互いに。",
       "rubyHtml": "お<ruby>互<rt>たが</rt></ruby>いに。",
-      "translation": "彼此彼此。"
+      "translation": "彼此彼此。",
+      "translations": {
+        "zh-Hans": "彼此彼此。",
+        "zh-Hant": "彼此彼此。",
+        "en": "Same to you. / Likewise.",
+        "ja": "どちらも同じですね。",
+        "ko": "서로 마찬가지야.",
+        "vi": "Cả hai đều như nhau thôi.",
+        "th": "เหมือนกันนั่นแหละ / ต่างฝ่ายต่างก็เหมือนกัน",
+        "id": "Sama-sama. / Kita berdua sama saja."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 7766,
       "ja": "正しく。",
       "rubyHtml": "<ruby>正<rt>ただ</rt></ruby>しく。",
-      "translation": "正确地。"
+      "translation": "正确地。",
+      "translations": {
+        "zh-Hans": "正确地。",
+        "zh-Hant": "正確地。",
+        "en": "Correctly.",
+        "ja": "間違いなくきちんと。",
+        "ko": "올바르게.",
+        "vi": "Một cách chính xác.",
+        "th": "อย่างถูกต้อง",
+        "id": "Dengan benar."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 9174,
       "ja": "翻訳された!",
       "rubyHtml": "<ruby>翻訳<rt>ほんやく</rt></ruby>された!",
-      "translation": "被翻译了！"
+      "translation": "被翻译了！",
+      "translations": {
+        "zh-Hans": "被翻译了！",
+        "zh-Hant": "被翻譯了！",
+        "en": "It's been translated!",
+        "ja": "別の言語に訳されました！",
+        "ko": "번역되었다!",
+        "vi": "Được dịch rồi!",
+        "th": "ถูกแปลแล้ว!",
+        "id": "Sudah diterjemahkan!"
+      }
     }
   ],
   "vocab": [
@@ -95,25 +175,85 @@
       "word": "怖い",
       "reading": "こわい",
       "meaning": "害怕的，可怕的",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "害怕的，可怕的",
+        "zh-Hant": "害怕的，可怕的",
+        "en": "scary, frightening, afraid",
+        "ja": "恐ろしいと感じる様子",
+        "ko": "무섭다",
+        "vi": "sợ hãi, đáng sợ",
+        "th": "น่ากลัว, กลัว",
+        "id": "takut, menakutkan"
+      }
     },
     {
       "word": "お互い",
       "reading": "おたがい",
       "meaning": "互相，彼此",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "互相，彼此",
+        "zh-Hant": "互相，彼此",
+        "en": "each other, mutually",
+        "ja": "双方、どちらも",
+        "ko": "서로, 피차",
+        "vi": "lẫn nhau, đôi bên",
+        "th": "ซึ่งกันและกัน, ต่างฝ่ายต่าง",
+        "id": "saling, satu sama lain"
+      }
     },
     {
       "word": "正しい",
       "reading": "ただしい",
       "meaning": "正确的",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "正确的",
+        "zh-Hant": "正確的",
+        "en": "correct, right, proper",
+        "ja": "間違いがない、ルールに合っている",
+        "ko": "올바르다, 정확하다",
+        "vi": "đúng đắn, chính xác",
+        "th": "ถูกต้อง",
+        "id": "benar, tepat"
+      }
     },
     {
       "word": "翻訳",
       "reading": "ほんやく",
       "meaning": "翻译",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "翻译",
+        "zh-Hant": "翻譯",
+        "en": "translation",
+        "ja": "ある言語の文章を別の言語に直すこと",
+        "ko": "번역",
+        "vi": "dịch thuật, biên dịch",
+        "th": "การแปล",
+        "id": "terjemahan, penerjemahan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N5 热身：简短反问与情绪回应（8 句）",
+    "zh-Hant": "N5 熱身：簡短反問與情緒回應（8 句）",
+    "en": "N5 Warm-Up: Short Questions and Emotional Reactions (8 Sentences)",
+    "ja": "短い返事と気持ちの表現",
+    "ko": "N5 워밍업: 짧은 되묻기와 감정 표현 (8문장)",
+    "vi": "N5 Khởi động: Câu hỏi ngắn và phản hồi cảm xúc (8 câu)",
+    "th": "N5 อุ่นเครื่อง: คำถามสั้นและการตอบสนองทางอารมณ์ (8 ประโยค)",
+    "id": "N5 Pemanasan: Pertanyaan Singkat dan Respons Emosional (8 Kalimat)"
+  },
+  "summary_i18n": {
+    "zh-Hans": "独立短句语调对比：听辨「行くの？／行くのか。／行くか？」等真实尾音差别，建立母语语感。",
+    "zh-Hant": "獨立短句語調對比：聽辨「行くの？／行くのか。／行くか？」等真實尾音差別，建立母語語感。",
+    "en": "Intonation contrast with standalone short sentences: hear the subtle sentence-ending differences like \"Iku no? / Iku no ka. / Iku ka?\" to build natural native-like intuition.",
+    "ja": "短い文のイントネーションを聞き比べる練習です。「行くの？／行くのか。／行くか？」など語尾の微妙な違いを聞き分けて、自然な日本語の感覚を身につけます。",
+    "ko": "독립된 짧은 문장의 억양 비교 연습입니다. 「行くの？／行くのか。／行くか？」 같은 실제 어미의 미묘한 차이를 듣고 구별하며 원어민 같은 어감을 길러 봅니다.",
+    "vi": "Luyện so sánh ngữ điệu qua các câu ngắn độc lập: nghe phân biệt sắc thái đuôi câu thực tế như \"行くの？／行くのか。／行くか？\" để hình thành cảm giác ngôn ngữ như người bản xứ.",
+    "th": "ฝึกเปรียบเทียบโทนเสียงจากประโยคสั้น ๆ แยกแยะความแตกต่างของคำลงท้ายจริงอย่าง \"行くの？／行くのか。／行くか？\" เพื่อสร้างความคุ้นเคยทางภาษาแบบเจ้าของภาษา",
+    "id": "Perbandingan intonasi kalimat pendek mandiri: latih kepekaan membedakan nuansa akhiran seperti \"行くの？／行くのか。／行くか？\" untuk membangun intuisi bahasa layaknya penutur asli."
+  }
 }

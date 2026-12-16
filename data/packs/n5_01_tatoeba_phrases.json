@@ -31,7 +31,17 @@
       "endMs": 1055,
       "ja": "彼女は先生です。",
       "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>です。",
-      "translation": "她是一位老师。"
+      "translation": "她是一位老师。",
+      "translations": {
+        "zh-Hans": "她是一位老师。",
+        "zh-Hant": "她是一位老師。",
+        "en": "She is a teacher.",
+        "ja": "あの女性の仕事は学校の先生です。",
+        "ko": "그녀는 선생님입니다.",
+        "vi": "Cô ấy là giáo viên.",
+        "th": "เธอเป็นคุณครูครับ/ค่ะ",
+        "id": "Dia adalah seorang guru."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 2089,
       "ja": "行くの？",
       "rubyHtml": "<ruby>行<rt>い</rt></ruby>くの？",
-      "translation": "你要去吗？"
+      "translation": "你要去吗？",
+      "translations": {
+        "zh-Hans": "你要去吗？",
+        "zh-Hant": "你要去嗎？",
+        "en": "Are you going?",
+        "ja": "あなたはそこへ行きますか？",
+        "ko": "갈 거야?",
+        "vi": "Cậu có đi không?",
+        "th": "จะไปไหม?",
+        "id": "Kamu mau pergi?"
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 3509,
       "ja": "何を食べた？",
       "rubyHtml": "<ruby>何<rt>なに</rt></ruby>を<ruby>食<rt>た</rt></ruby>べた？",
-      "translation": "你吃了什么？"
+      "translation": "你吃了什么？",
+      "translations": {
+        "zh-Hans": "你吃了什么？",
+        "zh-Hant": "你吃了什麼？",
+        "en": "What did you eat?",
+        "ja": "どんな食べ物を食べましたか？",
+        "ko": "뭐 먹었어?",
+        "vi": "Cậu đã ăn gì thế?",
+        "th": "กินอะไรมา?",
+        "id": "Kamu makan apa?"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 4606,
       "ja": "電話して。",
       "rubyHtml": "<ruby>電話<rt>でんわ</rt></ruby>して。",
-      "translation": "给我打个电话。"
+      "translation": "给我打个电话。",
+      "translations": {
+        "zh-Hans": "给我打个电话。",
+        "zh-Hant": "給我打個電話。",
+        "en": "Call me.",
+        "ja": "わたしに電話をかけてください。",
+        "ko": "전화해 줘.",
+        "vi": "Gọi điện cho mình nhé.",
+        "th": "โทรหาหน่อยนะ",
+        "id": "Telepon aku ya."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 5888,
       "ja": "お疲れ様。",
       "rubyHtml": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>。",
-      "translation": "辛苦了。"
+      "translation": "辛苦了。",
+      "translations": {
+        "zh-Hans": "辛苦了。",
+        "zh-Hant": "辛苦了。",
+        "en": "Good work today. / Thanks for your hard work.",
+        "ja": "お仕事や作業、たいへんでしたね。ありがとう。",
+        "ko": "수고했어요.",
+        "vi": "Bạn đã vất vả rồi.",
+        "th": "เหนื่อยหน่อยนะ / ขอบคุณสำหรับความทุ่มเท",
+        "id": "Terima kasih atas kerja kerasnya."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 7089,
       "ja": "十分です。",
       "rubyHtml": "<ruby>十分<rt>じゅうぶん</rt></ruby>です。",
-      "translation": "已经足够了。"
+      "translation": "已经足够了。",
+      "translations": {
+        "zh-Hans": "已经足够了。",
+        "zh-Hant": "已經足夠了。",
+        "en": "That's enough.",
+        "ja": "これだけでたりています。もう大丈夫です。",
+        "ko": "충분합니다.",
+        "vi": "Thế là đủ rồi.",
+        "th": "พอแล้วครับ/ค่ะ",
+        "id": "Sudah cukup."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 8066,
       "ja": "それじゃ。",
       "rubyHtml": "それじゃ。",
-      "translation": "那就这样吧（再见）。"
+      "translation": "那就这样吧（再见）。",
+      "translations": {
+        "zh-Hans": "那就这样吧（再见）。",
+        "zh-Hant": "那就這樣吧（再見）。",
+        "en": "Well then, see you.",
+        "ja": "じゃあ、またね。",
+        "ko": "그럼 이만. (잘 가.)",
+        "vi": "Vậy thôi nhé (tạm biệt).",
+        "th": "งั้นแค่นี้นะ (แล้วเจอกัน)",
+        "id": "Kalau begitu, sampai jumpa."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 9630,
       "ja": "お金はどこ？",
       "rubyHtml": "お<ruby>金<rt>かね</rt></ruby>はどこ？",
-      "translation": "钱在哪里？"
+      "translation": "钱在哪里？",
+      "translations": {
+        "zh-Hans": "钱在哪里？",
+        "zh-Hant": "錢在哪裡？",
+        "en": "Where is the money?",
+        "ja": "お金はどこに置いてありますか？",
+        "ko": "돈 어디 있어?",
+        "vi": "Tiền ở đâu rồi?",
+        "th": "เงินอยู่ที่ไหน?",
+        "id": "Uangnya di mana?"
+      }
     }
   ],
   "vocab": [
@@ -95,25 +175,85 @@
       "word": "彼女",
       "reading": "かのじょ",
       "meaning": "她；女朋友",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "她；女朋友",
+        "zh-Hant": "她；女朋友",
+        "en": "she, her; girlfriend",
+        "ja": "ある女性のこと、または恋人の女性",
+        "ko": "그녀; 여자 친구",
+        "vi": "cô ấy; bạn gái",
+        "th": "เธอ, หล่อน; แฟนสาว",
+        "id": "dia (perempuan); pacar perempuan"
+      }
     },
     {
       "word": "先生",
       "reading": "せんせい",
       "meaning": "老师",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "老师",
+        "zh-Hant": "老師",
+        "en": "teacher, instructor",
+        "ja": "勉強や技術などを教える人",
+        "ko": "선생님",
+        "vi": "giáo viên, thầy/cô giáo",
+        "th": "คุณครู, อาจารย์",
+        "id": "guru, pengajar"
+      }
     },
     {
       "word": "お疲れ様",
       "reading": "おつかれさま",
       "meaning": "辛苦了",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "辛苦了",
+        "zh-Hant": "辛苦了",
+        "en": "thank you for your hard work, good job",
+        "ja": "仕事や活動が終わった人をねぎらうあいさつ",
+        "ko": "수고하셨습니다, 수고했어요",
+        "vi": "vất vả rồi (lời chào hỏi sau khi làm việc)",
+        "th": "เหนื่อยหน่อยนะ (คำทักทายแสดงความขอบคุณหลังทำงาน)",
+        "id": "terima kasih atas kerja kerasnya (sapaan selesai kerja)"
+      }
     },
     {
       "word": "十分",
       "reading": "じゅうぶん",
       "meaning": "足够，充分",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "足够，充分",
+        "zh-Hant": "足夠，充分",
+        "en": "enough, sufficient",
+        "ja": "たりていて、もうこれ以上いらない様子",
+        "ko": "충분함, 넉넉함",
+        "vi": "đủ, đầy đủ",
+        "th": "เพียงพอ, เต็มที่",
+        "id": "cukup, memadai"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N5 热身：母语者高频极短句（8 句）",
+    "zh-Hant": "N5 熱身：母語者高頻極短句（8 句）",
+    "en": "N5 Warm-Up: 8 Essential Native Short Phrases",
+    "ja": "N5 ウォームアップ：ネイティブの基本フレーズ8選",
+    "ko": "N5 워밍업: 원어민 필수 초단문 표현 8선",
+    "vi": "N5 Khởi động: 8 câu ngắn thông dụng của người bản xứ",
+    "th": "N5 วอร์มอัพ: 8 วลีสั้นพื้นฐานที่ใช้บ่อยของเจ้าของภาษา",
+    "id": "N5 Pemanasan: 8 Frasa Pendek Dasar Penutur Asli"
+  },
+  "summary_i18n": {
+    "zh-Hans": "独立极短句热身训练：母语者真实发音的 8 句日常高频短句，专注掌握疑问升调与自然停顿。",
+    "zh-Hant": "獨立極短句熱身訓練：母語者真實發音的 8 句日常高頻短句，專注掌握疑問升調與自然停頓。",
+    "en": "Standalone short-phrase warm-up: 8 high-frequency everyday phrases spoken by native speakers, focusing on rising question intonation and natural pauses.",
+    "ja": "短いフレーズで始めるウォームアップ練習です。ネイティブの自然な発音による日常の定番フレーズ8つを通して、疑問のイントネーションや自然な間を身につけます。",
+    "ko": "짧은 문장으로 시작하는 워밍업 훈련입니다. 원어민의 자연스러운 발음으로 녹음된 일상 필수 표현 8개를 통해 의문문 억양과 자연스러운 끊어 말하기를 익혀 보세요.",
+    "vi": "Bài tập khởi động với các câu cực ngắn độc lập: 8 câu giao tiếp hằng ngày thông dụng do người bản xứ phát âm, tập trung nắm vững ngữ điệu lên giọng câu hỏi và nhịp ngắt tự nhiên.",
+    "th": "แบบฝึกวอร์มอัพด้วยประโยคสั้นๆ แยกเดี่ยว: 8 ประโยคที่ใช้บ่อยในชีวิตประจำวันจากเสียงเจ้าของภาษา เน้นฝึกโทนเสียงสูงในประโยคคำถามและการเว้นจังหวะอย่างเป็นธรรมชาติ",
+    "id": "Latihan pemanasan dengan frasa super pendek: 8 ungkapan harian frekuensi tinggi dengan pelafalan asli penutur jati, berfokus pada intonasi naik untuk kalimat tanya dan jeda alami."
+  }
 }

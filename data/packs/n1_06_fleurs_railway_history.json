@@ -31,7 +31,17 @@
       "endMs": 16500,
       "ja": "枕木は、線路を所定の位置に固定するためにかなり早い段階で導入されました。やがて、上部に鉄製の先端部を設けると効率がよいことが徐々にわかってきました。",
       "rubyHtml": "<ruby>枕木<rt>まくらぎ</rt></ruby>は、<ruby>線路<rt>せんろ</rt></ruby>を<ruby>所定<rt>しょてい</rt></ruby>の<ruby>位置<rt>いち</rt></ruby>に<ruby>固定<rt>こてい</rt></ruby>するためにかなり<ruby>早<rt>はや</rt></ruby>い<ruby>段階<rt>だんかい</rt></ruby>で<ruby>導入<rt>どうにゅう</rt></ruby>されました。やがて、<ruby>上部<rt>じょうぶ</rt></ruby>に<ruby>鉄製<rt>てっせい</rt></ruby>の<ruby>先端部<rt>せんたんぶ</rt></ruby>を<ruby>設<rt>もう</rt></ruby>けると<ruby>効率<rt>こうりつ</rt></ruby>がよいことが<ruby>徐々<rt>じょじょ</rt></ruby>にわかってきました。",
-      "translation": "为了将轨道牢牢固定在原位，枕木很早就被引入使用。随后人们逐渐发现，在轨道顶部加装铁条能大幅提高运输效率。"
+      "translation": "为了将轨道牢牢固定在原位，枕木很早就被引入使用。随后人们逐渐发现，在轨道顶部加装铁条能大幅提高运输效率。",
+      "translations": {
+        "zh-Hans": "为了将轨道牢牢固定在原位，枕木很早就被引入使用。随后人们逐渐发现，在轨道顶部加装铁条能大幅提高运输效率。",
+        "zh-Hant": "為了將軌道牢牢固定在原位，枕木很早就被引入使用。隨後人們逐漸發現，在軌道頂部加裝鐵條能大幅提高運輸效率。",
+        "en": "Sleepers were introduced quite early on to hold tracks in their proper position. Gradually, people discovered that placing an iron strip along the top made the tracks more efficient.",
+        "ja": "線路が決まった位置からずれないように固定するため、枕木はかなり早い時期から使われました。やがて、レールの上に鉄の部品をつけると効率が良くなることが少しずつわかってきました。",
+        "ko": "침목은 선로를 정해진 위치에 고정하기 위해 상당히 이른 시기에 도입되었습니다. 이윽고 상단에 철제 부품을 덧대면 효율이 높아진다는 사실이 점차 알려졌습니다.",
+        "vi": "Tà vẹt đã được đưa vào sử dụng từ rất sớm để cố định đường ray vào đúng vị trí. Dần dần, người ta nhận ra rằng gắn thêm phần mặt bằng sắt ở phía trên sẽ mang lại hiệu quả cao hơn.",
+        "th": "หมอนรองรางถูกนำมาใช้ตั้งแต่ยุคแรก ๆ เพื่อยึดรางให้อยู่ในตำแหน่งที่กำหนด ต่อมาผู้คนก็ค่อย ๆ ค้นพบว่าการเสริมแผ่นเหล็กไว้ด้านบนจะช่วยเพิ่มประสิทธิภาพได้ดีขึ้น",
+        "id": "Bantalan rel sudah diperkenalkan sejak tahap awal untuk menjaga jalur tetap pada posisinya. Lambat laun, orang menyadari bahwa memasang lapisan besi di bagian atasnya jauh lebih efisien."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 27240,
       "ja": "これが一般的になりましたが、鉄は馬車の木製車輪の摩耗が進む原因になりました。",
       "rubyHtml": "これが<ruby>一般的<rt>いっぱんてき</rt></ruby>になりましたが、<ruby>鉄<rt>てつ</rt></ruby>は<ruby>馬車<rt>ばしゃ</rt></ruby>の<ruby>木製<rt>もくせい</rt></ruby><ruby>車輪<rt>しゃりん</rt></ruby>の<ruby>摩耗<rt>まもう</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む<ruby>原因<rt>げんいん</rt></ruby>になりました。",
-      "translation": "这种做法后来变得普遍，但铁质部件却加剧了马车木制车轮的磨损。"
+      "translation": "这种做法后来变得普遍，但铁质部件却加剧了马车木制车轮的磨损。",
+      "translations": {
+        "zh-Hans": "这种做法后来变得普遍，但铁质部件却加剧了马车木制车轮的磨损。",
+        "zh-Hant": "這種做法後來變得普遍，但鐵質部件卻加劇了馬車木製車輪的磨損。",
+        "en": "This became widespread, but the iron caused faster wear on the wooden wheels of horse-drawn carriages.",
+        "ja": "この方法は広く使われるようになりましたが、鉄のせいで馬車の木の車輪がすり減りやすくなってしまいました。",
+        "ko": "이 방식이 일반화되었지만, 철은 마차의 나무 바퀴가 빨리 닳는 원인이 되었습니다.",
+        "vi": "Cách làm này dần trở nên phổ biến, nhưng sắt lại khiến bánh xe bằng gỗ của xe ngựa bị mài mòn nhanh hơn.",
+        "th": "วิธีนี้กลายเป็นที่นิยมแพร่หลาย แต่เหล็กกลับเป็นสาเหตุให้ล้อไม้ของรถม้าสึกหรอเร็วขึ้น",
+        "id": "Cara ini menjadi umum digunakan, tetapi besi justru mempercepat keausan roda kayu pada kereta kuda."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 41620,
       "ja": "最終的に、木製の車輪は鉄製の車輪に取って代わられました。1767年、総鉄製レールが初めて導入されました。",
       "rubyHtml": "<ruby>最終的<rt>さいしゅうてき</rt></ruby>に、<ruby>木製<rt>もくせい</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>は<ruby>鉄製<rt>てっせい</rt></ruby>の<ruby>車輪<rt>しゃりん</rt></ruby>に<ruby>取<rt>と</rt></ruby>って<ruby>代<rt>か</rt></ruby>わられました。1767<ruby>年<rt>ねん</rt></ruby>、<ruby>総鉄製<rt>そうてっせい</rt></ruby>レールが<ruby>初<rt>はじ</rt></ruby>めて<ruby>導入<rt>どうにゅう</rt></ruby>されました。",
-      "translation": "最终，木制车轮被铁制车轮取而代之。1767 年，全铁制铁轨首次投入使用。"
+      "translation": "最终，木制车轮被铁制车轮取而代之。1767 年，全铁制铁轨首次投入使用。",
+      "translations": {
+        "zh-Hans": "最终，木制车轮被铁制车轮取而代之。1767 年，全铁制铁轨首次投入使用。",
+        "zh-Hant": "最終，木製車輪被鐵製車輪取而代之。1767 年，全鐵製鐵軌首次投入使用。",
+        "en": "Eventually, wooden wheels were replaced by iron ones. In 1767, all-iron rails were introduced for the first time.",
+        "ja": "最終的には、木の車輪のかわりに鉄の車輪が使われるようになりました。そして1767年に、すべて鉄で作られたレールが初めて導入されました。",
+        "ko": "결국 나무 바퀴는 철제 바퀴로 대체되었습니다. 1767년에는 전체가 철로 만들어진 레일이 처음으로 도입되었습니다.",
+        "vi": "Cuối cùng, bánh xe gỗ đã được thay thế bằng bánh xe sắt. Năm 1767, đường ray làm hoàn toàn bằng sắt lần đầu tiên được đưa vào sử dụng.",
+        "th": "ในที่สุด ล้อไม้ก็ถูกแทนที่ด้วยล้อเหล็ก และในปี 1767 รางที่ทำจากเหล็กทั้งหมดก็ถูกนำมาใช้งานเป็นครั้งแรก",
+        "id": "Pada akhirnya, roda kayu digantikan oleh roda besi. Pada tahun 1767, rel yang seluruhnya terbuat dari besi pertama kali diperkenalkan."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 49990,
       "ja": "列車、車、その他の多くの交通手段がそこから生まれました。",
       "rubyHtml": "<ruby>列車<rt>れっしゃ</rt></ruby>、<ruby>車<rt>くるま</rt></ruby>、その<ruby>他<rt>た</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>交通手段<rt>こうつうしゅだん</rt></ruby>がそこから<ruby>生<rt>う</rt></ruby>まれました。",
-      "translation": "火车、汽车以及其他许多交通工具都由此诞生。"
+      "translation": "火车、汽车以及其他许多交通工具都由此诞生。",
+      "translations": {
+        "zh-Hans": "火车、汽车以及其他许多交通工具都由此诞生。",
+        "zh-Hant": "火車、汽車以及其他許多交通工具都由此誕生。",
+        "en": "Trains, cars, and many other means of transportation grew out of this.",
+        "ja": "そこから列車や自動車をはじめ、数多くの乗り物が生まれました。",
+        "ko": "열차, 자동차, 그 밖의 수많은 교통수단이 바로 거기에서 탄생했습니다.",
+        "vi": "Tàu hỏa, ô tô và rất nhiều phương tiện giao thông khác đã ra đời từ đó.",
+        "th": "รถไฟ รถยนต์ และยานพาหนะอื่น ๆ อีกมากมายล้วนถือกำเนิดขึ้นจากจุดนั้น",
+        "id": "Kereta api, mobil, dan berbagai sarana transportasi lainnya lahir dari perkembangan tersebut."
+      }
     }
   ],
   "vocab": [
@@ -63,25 +103,85 @@
       "word": "枕木",
       "reading": "まくらぎ",
       "meaning": "枕木",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "枕木",
+        "zh-Hant": "枕木",
+        "en": "railway sleeper, railroad tie",
+        "ja": "線路のレールを支えて固定するために下に敷く角材",
+        "ko": "침목",
+        "vi": "tà vẹt (đường ray)",
+        "th": "หมอนรองรางรถไฟ",
+        "id": "bantalan rel"
+      }
     },
     {
       "word": "摩耗",
       "reading": "まもう",
       "meaning": "磨损",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "磨损",
+        "zh-Hant": "磨損",
+        "en": "wear and tear, abrasion",
+        "ja": "こすれて少しずつすり減ること",
+        "ko": "마모",
+        "vi": "sự mài mòn, hao mòn",
+        "th": "การสึกหรอ",
+        "id": "keausan, aus"
+      }
     },
     {
       "word": "取って代わる",
       "reading": "とってかわる",
       "meaning": "取而代之",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "取而代之",
+        "zh-Hant": "取而代之",
+        "en": "to replace, to take the place of",
+        "ja": "それまでのものの代わりになって新しい地位を占める",
+        "ko": "대신하다, 대체하다",
+        "vi": "thay thế, chiếm chỗ của",
+        "th": "เข้ามาแทนที่",
+        "id": "menggantikan"
+      }
     },
     {
       "word": "導入",
       "reading": "どうにゅう",
       "meaning": "引入、采用",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "引入、采用",
+        "zh-Hant": "引入、採用",
+        "en": "introduction, adoption",
+        "ja": "新しい制度や技術などを取り入れること",
+        "ko": "도입",
+        "vi": "đưa vào sử dụng, áp dụng",
+        "th": "การนำมาใช้, การติดตั้งใช้งาน",
+        "id": "penerapan, pengenalan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 历史：从木轮到铁轨的铁路演化史",
+    "zh-Hant": "N1 歷史：從木輪到鐵軌的鐵路演化史",
+    "en": "N1 History: From Sleepers to Iron Rails — The Birth of Railway Transport",
+    "ja": "枕木から鉄製レールへ・鉄道交通の誕生",
+    "ko": "N1 역사: 침목에서 철제 레일까지 · 철도 교통의 탄생",
+    "vi": "N1 Lịch sử: Từ tà vẹt gỗ đến đường ray sắt · Sự ra đời của giao thông đường sắt",
+    "th": "N1 ประวัติศาสตร์: จากหมอนรองรางสู่รางเหล็ก · กำเนิดการคมนาคมทางรถไฟ",
+    "id": "N1 Sejarah: Dari Bantalan Kayu ke Rel Besi · Lahirnya Transportasi Kereta Api"
+  },
+  "summary_i18n": {
+    "zh-Hans": "4 句同源交通工业史：从早期铺设枕木固定轨道、铁条加剧木轮磨损，到 1767 年全铁车轮与铁轨问世并催生现代列车。",
+    "zh-Hant": "4 句同源交通工業史：從早期鋪設枕木固定軌道、鐵條加劇木輪磨損，到 1767 年全鐵車輪與鐵軌問世並催生現代列車。",
+    "en": "Four connected passages on transport history: from early railway sleepers and iron-topped tracks that wore down wooden wheels, to the introduction of all-iron wheels and rails in 1767 that sparked modern transport.",
+    "ja": "交通と産業の歴史に関する4つの文章です。線路を固定する枕木の導入や鉄による木製車輪の摩耗を経て、1767年に総鉄製レールが誕生し、現代の列車などへと発展した歩みをたどります。",
+    "ko": "교통 산업사를 다룬 4개의 연관 지문입니다. 선로를 고정하기 위한 침목 도입과 철제 부품으로 인한 나무 바퀴의 마모를 거쳐, 1767년 전면 철제 레일이 등장하고 현대 교통수단으로 이어진 과정을 살펴봅니다.",
+    "vi": "4 câu về lịch sử công nghiệp giao thông: từ việc sớm đặt tà vẹt cố định đường ray, thanh sắt làm bánh xe gỗ nhanh mòn, đến năm 1767 khi bánh xe và đường ray hoàn toàn bằng sắt ra đời, khai sinh tàu hỏa hiện đại.",
+    "th": "4 ประโยคต่อเนื่องด้านประวัติศาสตร์คมนาคมและอุตสาหกรรม: ตั้งแต่การนำหมอนรองรางมายึดแนวราง แถบเหล็กที่ทำให้ล้อไม้สึกหรอเร็วขึ้น จนถึงการถือกำเนิดของล้อและรางเหล็กทั้งชุดในปี 1767 ซึ่งนำไปสู่ระบบรถไฟสมัยใหม่",
+    "id": "Empat kalimat sejarah industri transportasi: dari penggunaan awal bantalan kayu untuk menahan jalur, lapisan besi yang mempercepat keausan roda kayu, hingga lahirnya roda dan rel besi penuh pada tahun 1767 yang melahirkan kereta modern."
+  }
 }

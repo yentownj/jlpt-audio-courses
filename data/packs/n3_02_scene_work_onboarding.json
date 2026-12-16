@@ -31,7 +31,17 @@
       "endMs": 7353,
       "ja": "新しい職場で初めての日は少し緊張したけど、周りの人たちがとても優しくて、すぐになじめたんだ！",
       "rubyHtml": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>職場<rt>しょくば</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めての<ruby>日<rt>ひ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>緊張<rt>きんちょう</rt></ruby>したけど、<ruby>周<rt>まわ</rt></ruby>りの<ruby>人<rt>ひと</rt></ruby>たちがとても<ruby>優<rt>やさ</rt></ruby>しくて、すぐになじめたんだ！",
-      "translation": "在新职场的第一天有点紧张，但周围的人都很友善，我很快就融入进去了！"
+      "translation": "在新职场的第一天有点紧张，但周围的人都很友善，我很快就融入进去了！",
+      "translations": {
+        "zh-Hans": "在新职场的第一天有点紧张，但周围的人都很友善，我很快就融入进去了！",
+        "zh-Hant": "在新職場的第一天有點緊張，但周圍的人都很友善，我很快就融入進去了！",
+        "en": "I was a little nervous on my first day at the new workplace, but everyone around me was so kind that I fit right in!",
+        "ja": "新しい職場の初日は少し緊張しましたが、周りの人がとても親切だったので、すぐに慣れることができました。",
+        "ko": "새 직장에서 첫날은 좀 긴장했지만, 주변 사람들이 다 너무 친절해서 금방 적응했어!",
+        "vi": "Ngày đầu tiên ở chỗ làm mới mình hơi hồi hộp một chút, nhưng mọi người xung quanh đều rất thân thiện nên mình hòa nhập rất nhanh!",
+        "th": "วันแรกในที่ทำงานใหม่แอบตื่นเต้นนิดหน่อย แต่คนรอบข้างใจดีมากเลยปรับตัวเข้ากับทุกคนได้เร็วมาก!",
+        "id": "Hari pertama di tempat kerja baru agak gugup sih, tapi orang-orang di sekitar sangat baik jadi aku cepat berbaur!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 12899,
       "ja": "あの新しい同僚は本当にフレンドリーで、一緒に仕事するのが楽しいんだ！",
       "rubyHtml": "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にフレンドリーで、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>仕事<rt>しごと</rt></ruby>するのが<ruby>楽<rt>たの</rt></ruby>しいんだ！",
-      "translation": "那位新同事真的特别友好，一起工作很开心！"
+      "translation": "那位新同事真的特别友好，一起工作很开心！",
+      "translations": {
+        "zh-Hans": "那位新同事真的特别友好，一起工作很开心！",
+        "zh-Hant": "那位新同事真的特別友好，一起工作很開心！",
+        "en": "That new colleague is really friendly, and working together is so much fun!",
+        "ja": "あの新しい同僚はとても話しやすくて、一緒に仕事をするのが楽しいです。",
+        "ko": "그 새 동료는 정말 다정해서 같이 일하는 게 즐거워!",
+        "vi": "Người đồng nghiệp mới đó thật sự rất thân thiện, làm việc cùng nhau vui lắm!",
+        "th": "เพื่อนร่วมงานใหม่คนนั้นเป็นกันเองมากจริงๆ ทำงานด้วยกันแล้วสนุกมากเลย!",
+        "id": "Rekan kerja baru itu ramah sekali, bekerja bersamanya jadi menyenangkan!"
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 21194,
       "ja": "私が今日会った新しい同僚は、とても誠実な人でした。こんなに素晴らしい人と出会えたことに感謝します。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>が<ruby>今日<rt>きょう</rt></ruby><ruby>会<rt>あ</rt></ruby>った<ruby>新<rt>あたら</rt></ruby>しい<ruby>同僚<rt>どうりょう</rt></ruby>は、とても<ruby>誠実<rt>せいじつ</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>でした。こんなに<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>人<rt>ひと</rt></ruby>と<ruby>出会<rt>であ</rt></ruby>えたことに<ruby>感謝<rt>かんしゃ</rt></ruby>します。",
-      "translation": "我今天见到的新同事是一位非常真诚的人。很感激能遇到这么优秀的人。"
+      "translation": "我今天见到的新同事是一位非常真诚的人。很感激能遇到这么优秀的人。",
+      "translations": {
+        "zh-Hans": "我今天见到的新同事是一位非常真诚的人。很感激能遇到这么优秀的人。",
+        "zh-Hant": "我今天見到的新同事是一位非常真誠的人。很感激能遇到這麼優秀的人。",
+        "en": "The new colleague I met today was a very sincere person. I'm grateful to have met someone so wonderful.",
+        "ja": "今日会った新しい同僚は、とてもまじめで誠実な人でした。こんなに素敵な人と出会えて感謝しています。",
+        "ko": "오늘 만난 새 동료는 아주 성실하고 진실한 사람이었습니다. 이렇게 훌륭한 분을 만나게 되어 감사합니다.",
+        "vi": "Người đồng nghiệp mới tôi gặp hôm nay là một người vô cùng chân thành. Tôi rất biết ơn vì đã gặp được một người tuyệt vời như vậy.",
+        "th": "เพื่อนร่วมงานใหม่ที่ฉันพบวันนี้เป็นคนที่จริงใจมาก รู้สึกขอบคุณจริงๆ ที่ได้พบกับคนยอดเยี่ยมแบบนี้",
+        "id": "Rekan kerja baru yang kutemui hari ini adalah orang yang sangat tulus. Aku bersyukur bisa bertemu dengan orang sehebat itu."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 26240,
       "ja": "今日のプレゼンテーションはとても素晴らしかった！ナイスな仕事だったね。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のプレゼンテーションはとても<ruby>素晴<rt>すば</rt></ruby>らしかった！ナイスな<ruby>仕事<rt>しごと</rt></ruby>だったね。",
-      "translation": "今天的演示汇报非常精彩！干得漂亮。"
+      "translation": "今天的演示汇报非常精彩！干得漂亮。",
+      "translations": {
+        "zh-Hans": "今天的演示汇报非常精彩！干得漂亮。",
+        "zh-Hant": "今天的簡報匯報非常精彩！幹得漂亮。",
+        "en": "Today's presentation was fantastic! Great job.",
+        "ja": "今日の発表はとても素晴らしかったです。いい仕事でしたね。",
+        "ko": "오늘 프레젠테이션 정말 훌륭했어! 아주 멋지게 해냈네.",
+        "vi": "Bài thuyết trình hôm nay tuyệt vời lắm! Làm tốt lắm đấy.",
+        "th": "การนำเสนองานวันนี้ยอดเยี่ยมมากเลย! ทำได้ดีมากนะ",
+        "id": "Presentasi hari ini keren sekali! Kerja bagus."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 31698,
       "ja": "彼のプレゼンテーションが評価されて、昇進したんですか？すごい！",
       "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>のプレゼンテーションが<ruby>評価<rt>ひょうか</rt></ruby>されて、<ruby>昇進<rt>しょうしん</rt></ruby>したんですか？すごい！",
-      "translation": "他的演示汇报受到好评，因此升职了吗？太厉害了！"
+      "translation": "他的演示汇报受到好评，因此升职了吗？太厉害了！",
+      "translations": {
+        "zh-Hans": "他的演示汇报受到好评，因此升职了吗？太厉害了！",
+        "zh-Hant": "他的簡報匯報受到好評，因此升職了嗎？太厲害了！",
+        "en": "His presentation was well-received and he got promoted because of it? That's awesome!",
+        "ja": "彼の発表が高く評価されて、役職が上がったんですか？すごいですね。",
+        "ko": "그의 프레젠테이션이 좋은 평가를 받아서 승진했나요? 대단하네요!",
+        "vi": "Bài thuyết trình của anh ấy được đánh giá cao và nhờ đó được thăng chức rồi sao? Giỏi quá!",
+        "th": "การนำเสนองานของเขาได้รับคำชื่นชมจนได้เลื่อนตำแหน่งเลยเหรอคะ? สุดยอดมาก!",
+        "id": "Presentasinya dinilai bagus sampai ia dapat promosi jabatan? Hebat sekali!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 41760,
       "ja": "今日はプロジェクトを完成させたんだ！本当に大変だったけど、クライアントからのフィードバックを聞いて、この仕事にやりがいを感じているよ！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>はプロジェクトを<ruby>完成<rt>かんせい</rt></ruby>させたんだ！<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>大変<rt>たいへん</rt></ruby>だったけど、クライアントからのフィードバックを<ruby>聞<rt>き</rt></ruby>いて、この<ruby>仕事<rt>しごと</rt></ruby>にやりがいを<ruby>感<rt>かん</rt></ruby>じているよ！",
-      "translation": "今天终于把项目做完了！虽然过程很辛苦，但听到客户的反馈后，我觉得这份工作特别有成就感！"
+      "translation": "今天终于把项目做完了！虽然过程很辛苦，但听到客户的反馈后，我觉得这份工作特别有成就感！",
+      "translations": {
+        "zh-Hans": "今天终于把项目做完了！虽然过程很辛苦，但听到客户的反馈后，我觉得这份工作特别有成就感！",
+        "zh-Hant": "今天終於把專案做完了！雖然過程很辛苦，但聽到客戶的回饋後，我覺得這份工作特別有成就感！",
+        "en": "I finished the project today! It was really tough, but hearing the client's feedback makes me feel how rewarding this job is!",
+        "ja": "今日、プロジェクトをやり終えました。とても大変でしたが、お客さんの感想を聞いて、この仕事にはやりがいがあると感じています。",
+        "ko": "오늘 드디어 프로젝트를 완성했어! 정말 힘들었지만, 클라이언트 피드백을 듣고 나니 이 일에 큰 보람을 느껴!",
+        "vi": "Hôm nay mình đã hoàn thành xong dự án rồi! Tuy quá trình rất vất vả, nhưng nghe phản hồi từ khách hàng xong, mình thấy công việc này thật sự rất đáng giá!",
+        "th": "วันนี้ทำโปรเจกต์เสร็จสมบูรณ์แล้วล่ะ! ถึงจะเหนื่อยมาก แต่พอได้ฟังฟีดแบ็กจากลูกค้าแล้วก็รู้สึกว่างานนี้คุ้มค่าและน่าภาคภูมิใจมากเลย!",
+        "id": "Hari ini proyeknya akhirnya selesai! Memang berat sekali, tapi setelah mendengar masukan dari klien, aku merasa pekerjaan ini sangat bermakna!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "なじむ",
       "reading": "なじむ",
       "meaning": "融入、适应",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "融入、适应",
+        "zh-Hant": "融入、適應",
+        "en": "to fit in, to get used to",
+        "ja": "新しい環境や人に慣れて自然にとけこむ",
+        "ko": "적응하다, 친숙해지다",
+        "vi": "hòa nhập, làm quen",
+        "th": "ปรับตัวเข้ากันได้, คุ้นเคย",
+        "id": "berbaur, beradaptasi"
+      }
     },
     {
       "word": "同僚",
       "reading": "どうりょう",
       "meaning": "同事",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "同事",
+        "zh-Hant": "同事",
+        "en": "colleague, coworker",
+        "ja": "同じ職場で一緒に働く人",
+        "ko": "동료",
+        "vi": "đồng nghiệp",
+        "th": "เพื่อนร่วมงาน",
+        "id": "rekan kerja"
+      }
     },
     {
       "word": "誠実",
       "reading": "せいじつ",
       "meaning": "诚实、真诚",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "诚实、真诚",
+        "zh-Hant": "誠實、真誠",
+        "en": "sincere, honest, earnest",
+        "ja": "うそがなくまじめで、相手を大切にする様子",
+        "ko": "성실함, 진실함",
+        "vi": "chân thành, trung thực",
+        "th": "จริงใจ, ซื่อสัตย์",
+        "id": "tulus, jujur"
+      }
     },
     {
       "word": "昇進",
       "reading": "しょうしん",
       "meaning": "升职、晋升",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "升职、晋升",
+        "zh-Hant": "升職、晉升",
+        "en": "promotion (at work)",
+        "ja": "会社などでの地位や役職が上がること",
+        "ko": "승진",
+        "vi": "thăng chức",
+        "th": "การเลื่อนตำแหน่ง",
+        "id": "promosi jabatan, naik pangkat"
+      }
     },
     {
       "word": "やりがい",
       "reading": "やりがい",
       "meaning": "干劲、成就感",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "干劲、成就感",
+        "zh-Hant": "幹勁、成就感",
+        "en": "sense of fulfillment, worth doing",
+        "ja": "仕事や行動をして感じる価値や充実感",
+        "ko": "보람, 성취감",
+        "vi": "động lực, cảm giác thành tựu",
+        "th": "ความคุ้มค่า, ความภาคภูมิใจในการทำงาน",
+        "id": "rasa puas, nilai berharga dari pekerjaan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 场景：新入职与职场高光时刻",
+    "zh-Hant": "N3 場景：新入職與職場高光時刻",
+    "en": "N3 Scene: Starting a New Job & Career Highlights",
+    "ja": "新しい職場となじんだ仲間・昇進の喜び",
+    "ko": "N3 상황: 새 직장 적응과 커리어 하이라이트",
+    "vi": "N3 Tình huống: Gia nhập môi trường mới và khoảnh khắc tỏa sáng nơi công sở",
+    "th": "N3 สถานการณ์: เริ่มงานใหม่และช่วงเวลาแห่งความสำเร็จในที่ทำงาน",
+    "id": "N3 Situasi: Masuk Kerja Baru dan Momen Gemilang di Kantor"
+  },
+  "summary_i18n": {
+    "zh-Hans": "入职第一天虽紧张但很快融入友善团队，遇到诚实同事，到 PPT 演讲获赞、成功升职、项目收官收获成就感。",
+    "zh-Hant": "入職第一天雖緊張但很快融入友善團隊，遇到誠實同事，到 PPT 演講獲讚、成功升職、專案收官收穫成就感。",
+    "en": "From feeling nervous on day one yet quickly fitting into a welcoming team and meeting sincere colleagues, to earning praise for a presentation, getting promoted, and feeling rewarded upon completing a tough project.",
+    "ja": "新しい職場での初日の緊張から、優しい同僚との出会い、プレゼン成功や昇進、プロジェクト完了の達成感まで、前向きな職場表現を学びます。",
+    "ko": "입사 첫날의 긴장감에서 따뜻한 팀에 빠르게 적응하고 성실한 동료를 만나, 프레젠테이션 호평과 승진, 프로젝트 완수의 보람까지 긍정적인 직장 회화를 익힙니다.",
+    "vi": "Từ sự hồi hộp ngày đầu đi làm nhưng nhanh chóng hòa nhập vào tập thể thân thiện, gặp gỡ đồng nghiệp chân thành, đến bài thuyết trình được khen ngợi, thăng chức và cảm giác thành tựu khi hoàn thành dự án.",
+    "th": "ตั้งแต่ความตื่นเต้นในวันแรกที่เข้าทำงานจนปรับตัวเข้ากับทีมที่เป็นมิตรได้อย่างรวดเร็ว พบเพื่อนร่วมงานที่จริงใจ ไปจนถึงคำชมจากการนำเสนองาน การเลื่อนตำแหน่ง และความภาคภูมิใจเมื่อปิดโปรเจกต์สำเร็จ",
+    "id": "Dari rasa gugup di hari pertama kerja lalu cepat beradaptasi dengan tim yang ramah dan rekan yang tulus, hingga presentasi yang dipuji, promosi jabatan, dan rasa puas saat menyelesaikan proyek."
+  }
 }

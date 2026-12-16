@@ -31,7 +31,17 @@
       "endMs": 2090,
       "ja": "地震だ！早く逃げろ！",
       "rubyHtml": "<ruby>地震<rt>じしん</rt></ruby>だ！<ruby>早<rt>はや</rt></ruby>く<ruby>逃<rt>に</rt></ruby>げろ！",
-      "translation": "地震了！快跑！"
+      "translation": "地震了！快跑！",
+      "translations": {
+        "zh-Hans": "地震了！快跑！",
+        "zh-Hant": "地震了！快跑！",
+        "en": "It's an earthquake! Run quickly!",
+        "ja": "地震だ！早く安全な場所へ逃げろ！",
+        "ko": "지진이다! 빨리 피해!",
+        "vi": "Động đất rồi! Mau chạy đi!",
+        "th": "แผ่นดินไหว! รีบหนีเร็ว!",
+        "id": "Gempa! Cepat lari!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 9165,
       "ja": "あの建物は地震の後から不安定のままになっていた、今いるのはとても危険だ。",
       "rubyHtml": "あの<ruby>建物<rt>たてもの</rt></ruby>は<ruby>地震<rt>じしん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>から<ruby>不安定<rt>ふあんてい</rt></ruby>のままになっていた、<ruby>今<rt>いま</rt></ruby>いるのはとても<ruby>危険<rt>きけん</rt></ruby>だ。",
-      "translation": "那栋建筑自地震之后一直处于不稳固的状态，现在待在里面非常危险。"
+      "translation": "那栋建筑自地震之后一直处于不稳固的状态，现在待在里面非常危险。",
+      "translations": {
+        "zh-Hans": "那栋建筑自地震之后一直处于不稳固的状态，现在待在里面非常危险。",
+        "zh-Hant": "那棟建築自地震之後一直處於不穩固的狀態，現在待在裡面非常危險。",
+        "en": "That building has remained unstable ever since the earthquake; staying there right now is extremely dangerous.",
+        "ja": "あの建物は地震のあとからグラグラして危ないままなので、今そこにいるのはとても危険です。",
+        "ko": "저 건물은 지진 이후로 계속 불안정한 상태여서 지금 안에 있는 건 매우 위험해.",
+        "vi": "Tòa nhà kia vẫn luôn trong tình trạng mất ổn định kể từ sau trận động đất, ở trong đó lúc này rất nguy hiểm.",
+        "th": "อาคารหลังนั้นยังคงไม่มั่นคงมาตั้งแต่หลังแผ่นดินไหว การอยู่ที่นั่นตอนนี้จึงอันตรายมาก",
+        "id": "Gedung itu tetap tidak stabil sejak gempa bumi terjadi; berada di sana sekarang sangat berbahaya."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 15466,
       "ja": "この雨が続けば、もしかしたら大洪水になるかもしれない。すぐに避難しなければ。",
       "rubyHtml": "この<ruby>雨<rt>あめ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>けば、もしかしたら<ruby>大洪水<rt>だいこうずい</rt></ruby>になるかもしれない。すぐに<ruby>避難<rt>ひなん</rt></ruby>しなければ。",
-      "translation": "如果这场雨一直下下去，说不定会引发大洪水。必须立刻去避难。"
+      "translation": "如果这场雨一直下下去，说不定会引发大洪水。必须立刻去避难。",
+      "translations": {
+        "zh-Hans": "如果这场雨一直下下去，说不定会引发大洪水。必须立刻去避难。",
+        "zh-Hant": "如果這場雨一直下下去，說不定會引發大洪水。必須立刻去避難。",
+        "en": "If this rain keeps falling, it might cause a major flood. We must evacuate immediately.",
+        "ja": "このまま雨が降り続いたら、大きな洪水になるかもしれません。すぐに避難しないといけません。",
+        "ko": "이 비가 계속 내리면 어쩌면 큰 홍수가 날지도 몰라. 당장 대피해야 해.",
+        "vi": "Nếu cơn mưa này cứ tiếp tục kéo dài, có thể sẽ xảy ra lũ lớn mất. Phải đi sơ tán ngay lập tức thôi.",
+        "th": "ถ้าฝนยังตกต่อเนื่องแบบนี้ บางทีอาจจะเกิดน้ำท่วมใหญ่ก็ได้ ต้องรีบอพยพเดี๋ยวนี้เลย",
+        "id": "Jika hujan ini terus berlanjut, mungkin akan terjadi banjir besar. Kita harus segera mengungsi."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 22435,
       "ja": "あの恐るべき巨大な竜巻が私たちの方に向かって来ています！早く避難しましょう！",
       "rubyHtml": "あの<ruby>恐<rt>おそ</rt></ruby>るべき<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>竜巻<rt>たつまき</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>たちの<ruby>方<rt>ほう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>来<rt>き</rt></ruby>ています！<ruby>早<rt>はや</rt></ruby>く<ruby>避難<rt>ひなん</rt></ruby>しましょう！",
-      "translation": "那股可怕的巨大龙卷风正朝我们这边袭来！大家快点避难！"
+      "translation": "那股可怕的巨大龙卷风正朝我们这边袭来！大家快点避难！",
+      "translations": {
+        "zh-Hans": "那股可怕的巨大龙卷风正朝我们这边袭来！大家快点避难！",
+        "zh-Hant": "那股可怕的巨大龍捲風正朝我們這邊襲來！大家快點避難！",
+        "en": "That terrifying, massive tornado is heading straight toward us! Let's take shelter right away!",
+        "ja": "あの怖くて大きな竜巻がこちらへ向かって来ています！早く安全な場所へ避難しましょう！",
+        "ko": "저 무섭고 거대한 토네이도가 우리 쪽으로 다가오고 있어요! 어서 대피합시다!",
+        "vi": "Cơn lốc xoáy khổng lồ đáng sợ kia đang lao thẳng về phía chúng ta! Mọi người mau đi tránh trú thôi!",
+        "th": "พายุทอร์นาโดลูกยักษ์ที่น่ากลัวนั่นกำลังมุ่งหน้ามาทางเราแล้ว! รีบอพยพกันเถอะครับ!",
+        "id": "Tornado raksasa yang mengerikan itu sedang bergerak menuju ke arah kita! Ayo cepat mengungsi!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 28033,
       "ja": "今日の嵐はとても恐ろしいですね。家に帰って避難しなくては！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>嵐<rt>あらし</rt></ruby>はとても<ruby>恐<rt>おそ</rt></ruby>ろしいですね。<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>って<ruby>避難<rt>ひなん</rt></ruby>しなくては！",
-      "translation": "今天的暴风雨真吓人啊。必须赶紧回家躲避！"
+      "translation": "今天的暴风雨真吓人啊。必须赶紧回家躲避！",
+      "translations": {
+        "zh-Hans": "今天的暴风雨真吓人啊。必须赶紧回家躲避！",
+        "zh-Hant": "今天的暴風雨真嚇人啊。必須趕緊回家躲避！",
+        "en": "Today's storm is really frightening. I have to get home and take shelter!",
+        "ja": "今日の嵐は本当に怖いですね。急いで家に帰って避難しないと！",
+        "ko": "오늘 폭풍우가 정말 무섭네요. 얼른 집에 돌아가서 피해야겠어요!",
+        "vi": "Cơn bão hôm nay thật đáng sợ quá. Phải mau về nhà trú ẩn mới được!",
+        "th": "พายุวันนี้น่ากลัวมากเลยนะครับ ต้องรีบกลับบ้านไปหลบภัยแล้ว!",
+        "id": "Badai hari ini benar-benar mengerikan ya. Aku harus segera pulang ke rumah untuk berlindung!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 30733,
       "ja": "火事だ！すぐに避難しましょう！",
       "rubyHtml": "<ruby>火事<rt>かじ</rt></ruby>だ！すぐに<ruby>避難<rt>ひなん</rt></ruby>しましょう！",
-      "translation": "着火了！请立刻疏散避难！"
+      "translation": "着火了！请立刻疏散避难！",
+      "translations": {
+        "zh-Hans": "着火了！请立刻疏散避难！",
+        "zh-Hant": "著火了！請立刻疏散避難！",
+        "en": "Fire! Please evacuate immediately!",
+        "ja": "火事です！すぐに外へ避難しましょう！",
+        "ko": "불이야! 당장 대피합시다!",
+        "vi": "Cháy rồi! Hãy sơ tán ngay lập tức!",
+        "th": "ไฟไหม้! รีบอพยพเดี๋ยวนี้เลยครับ!",
+        "id": "Kebakaran! Ayo segera evakuasi!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "避難",
       "reading": "ひなん",
       "meaning": "避难、疏散",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "避难、疏散",
+        "zh-Hant": "避難、疏散",
+        "en": "evacuation, taking refuge",
+        "ja": "危険を避けて安全な場所へ逃げること",
+        "ko": "피난, 대피",
+        "vi": "lánh nạn, sơ tán",
+        "th": "การอพยพ, การหลบภัย",
+        "id": "evakuasi, mengungsi"
+      }
     },
     {
       "word": "不安定",
       "reading": "ふあんてい",
       "meaning": "不稳定",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "不稳定",
+        "zh-Hant": "不穩定",
+        "en": "unstable, unsteady",
+        "ja": "状態が落ち着かず崩れやすいこと",
+        "ko": "불안정하다",
+        "vi": "không ổn định, bấp bênh",
+        "th": "ไม่มั่นคง, ไม่เสถียร",
+        "id": "tidak stabil"
+      }
     },
     {
       "word": "大洪水",
       "reading": "だいこうずい",
       "meaning": "大洪水",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "大洪水",
+        "zh-Hant": "大洪水",
+        "en": "major flood, deluge",
+        "ja": "川の水があふれるなどして起きる非常に大きな水害",
+        "ko": "대홍수, 큰 홍수",
+        "vi": "đại hồng thủy, lũ lớn",
+        "th": "น้ำท่วมใหญ่, อุทกภัยรุนแรง",
+        "id": "banjir besar"
+      }
     },
     {
       "word": "竜巻",
       "reading": "たつまき",
       "meaning": "龙卷风",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "龙卷风",
+        "zh-Hant": "龍捲風",
+        "en": "tornado, twister",
+        "ja": "雲から地面に向かって渦を巻く非常に強い風",
+        "ko": "토네이도, 회오리바람",
+        "vi": "lốc xoáy, vòi rồng",
+        "th": "พายุทอร์นาโด, พายุงวงช้าง",
+        "id": "tornado, angin puting beliung"
+      }
     },
     {
       "word": "嵐",
       "reading": "あらし",
       "meaning": "暴风雨",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "暴风雨",
+        "zh-Hant": "暴風雨",
+        "en": "storm, tempest",
+        "ja": "激しい風と雨が一緒に吹く荒れた天気",
+        "ko": "폭풍, 폭풍우",
+        "vi": "bão, cơn giông bão",
+        "th": "พายุ, พายุฝนฟ้าคะนอง",
+        "id": "badai"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 场景：日本防灾避险与极端天气",
+    "zh-Hant": "N2 場景：日本防災避險與極端天氣",
+    "en": "N2 Scene: Emergency Evacuation Phrases for Earthquakes, Heavy Rain & Fires",
+    "ja": "地震・豪雨・火災の緊急避難フレーズ",
+    "ko": "N2 상황: 지진·호우·화재 시 긴급 대피 표현",
+    "vi": "N2 Tình huống: Câu nói sơ tán khẩn cấp khi động đất, mưa lớn và hỏa hoạn",
+    "th": "N2 สถานการณ์: วลีอพยพฉุกเฉินเมื่อเกิดแผ่นดินไหว ฝนตกหนัก และไฟไหม้",
+    "id": "N2 Situasi: Ungkapan Evakuasi Darurat Gempa Bumi, Hujan Deras & Kebakaran"
+  },
+  "summary_i18n": {
+    "zh-Hans": "旅日与在日生活必备防灾应急句：地震疏散、震后危楼警示、暴雨洪水避难、龙卷风、暴风雨与火灾逃生。",
+    "zh-Hant": "旅日與在日生活必備防災應急句：地震疏散、震後危樓警示、暴雨洪水避難、龍捲風、暴風雨與火災逃生。",
+    "en": "Essential disaster-preparedness expressions for living or traveling in Japan: earthquake evacuation, unstable post-quake buildings, flood warnings, tornadoes, severe storms, and fire escapes.",
+    "ja": "日本での生活や旅行で知っておきたい防災フレーズ集です。地震からの避難、危険な建物の注意、豪雨による洪水、竜巻、嵐、火災時の呼びかけを学びます。",
+    "ko": "일본 여행과 현지 생활에 꼭 필요한 방재 응급 표현: 지진 대피, 지진 후 위험 건물 경고, 폭우 홍수 대피, 토네이도, 폭풍우, 화재 탈출 표현을 익힙니다.",
+    "vi": "Những câu phòng chống thiên tai thiết yếu khi sống hoặc du lịch tại Nhật: sơ tán khi động đất, cảnh báo tòa nhà nguy hiểm sau động đất, lánh nạn lũ lụt, lốc xoáy, bão lớn và thoát hiểm hỏa hoạn.",
+    "th": "ประโยคเอาตัวรอดจากภัยพิบัติที่จำเป็นสำหรับการท่องเที่ยวและใช้ชีวิตในญี่ปุ่น ทั้งการอพยพจากแผ่นดินไหว เตือนอาคารไม่ปลอดภัยหลังแผ่นดินไหว น้ำท่วมฉับพลัน พายุทอร์นาโด พายุรุนแรง และการหนีไฟไหม้",
+    "id": "Kalimat darurat kebencanaan yang wajib dikuasai saat tinggal atau berwisata di Jepang: evakuasi gempa, peringatan gedung rawan pascagempa, banjir akibat hujan deras, tornado, badai, dan penyelamatan saat kebakaran."
+  }
 }

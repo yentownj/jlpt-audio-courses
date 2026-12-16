@@ -31,7 +31,17 @@
       "endMs": 9271,
       "ja": "私たちの会社は新しい製品のおかげで知名度が急上昇しているんだ！顧客からの反応もすごく良くて、本当に嬉しいよ！",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちの<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>製品<rt>せいひん</rt></ruby>のおかげで<ruby>知名度<rt>ちめいど</rt></ruby>が<ruby>急上昇<rt>きゅうじょうしょう</rt></ruby>しているんだ！<ruby>顧客<rt>こきゃく</rt></ruby>からの<ruby>反応<rt>はんのう</rt></ruby>もすごく<ruby>良<rt>よ</rt></ruby>くて、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>嬉<rt>うれ</rt></ruby>しいよ！",
-      "translation": "托新产品的福，我们公司的知名度正在急速上升！客户反响也特别好，真开心！"
+      "translation": "托新产品的福，我们公司的知名度正在急速上升！客户反响也特别好，真开心！",
+      "translations": {
+        "zh-Hans": "托新产品的福，我们公司的知名度正在急速上升！客户反响也特别好，真开心！",
+        "zh-Hant": "託新產品的福，我們公司的知名度正在急速上升！客戶反響也特別好，真開心！",
+        "en": "Thanks to our new product, our company's brand recognition is skyrocketing! Customer feedback has been wonderful too—I'm so happy!",
+        "ja": "新しい商品のおかげで、私たちの会社は急に有名になっています。お客さんの評判もとてもよくて本当に嬉しいです。",
+        "ko": "우리 회사는 신제품 덕분에 인지도가 급상승하고 있어! 고객 반응도 무척 좋아서 정말 기뻐!",
+        "vi": "Nhờ sản phẩm mới mà độ nhận diện của công ty chúng tôi đang tăng vọt! Phản hồi từ khách hàng cũng rất tốt, vui thật đấy!",
+        "th": "ต้องขอบคุณสินค้าใหม่ที่ทำให้ชื่อเสียงของบริษัทเราพุ่งสูงขึ้นอย่างรวดเร็ว! เสียงตอบรับจากลูกค้าก็ดีมาก ดีใจจริงๆ เลย!",
+        "id": "Berkat produk baru kami, popularitas perusahaan kami meningkat pesat! Respons dari pelanggan juga sangat baik, saya benar-benar senang!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 14396,
       "ja": "私たちのチームは今月の売り上げを前月比で２０％向上させたんだ！",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げを<ruby>前月比<rt>ぜんげつひ</rt></ruby>で２０％<ruby>向上<rt>こうじょう</rt></ruby>させたんだ！",
-      "translation": "我们团队把本月的销售额环比提升了 20%！"
+      "translation": "我们团队把本月的销售额环比提升了 20%！",
+      "translations": {
+        "zh-Hans": "我们团队把本月的销售额环比提升了 20%！",
+        "zh-Hant": "我們團隊把本月的銷售額較上月提升了 20%！",
+        "en": "Our team increased this month's sales by 20% compared to last month!",
+        "ja": "私たちのチームは、今月の売り上げを先月より20％増やしました。",
+        "ko": "우리 팀은 이번 달 매출을 전월 대비 20% 끌어올렸어!",
+        "vi": "Nhóm của chúng tôi đã giúp doanh số tháng này tăng 20% so với tháng trước!",
+        "th": "ทีมของเราทำยอดขายเดือนนี้เพิ่มขึ้นจากเดือนก่อนถึง 20% เลยนะ!",
+        "id": "Tim kami berhasil meningkatkan penjualan bulan ini sebesar 20% dibanding bulan lalu!"
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 22796,
       "ja": "私たちのビジネスが成長して、収益が倍増したんだ！これで新しいプロジェクトを始めることができるよ！",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのビジネスが<ruby>成長<rt>せいちょう</rt></ruby>して、<ruby>収益<rt>しゅうえき</rt></ruby>が<ruby>倍増<rt>ばいぞう</rt></ruby>したんだ！これで<ruby>新<rt>あたら</rt></ruby>しいプロジェクトを<ruby>始<rt>はじ</rt></ruby>めることができるよ！",
-      "translation": "我们的业务不断成长，营收翻了一倍！这下可以启动新项目了！"
+      "translation": "我们的业务不断成长，营收翻了一倍！这下可以启动新项目了！",
+      "translations": {
+        "zh-Hans": "我们的业务不断成长，营收翻了一倍！这下可以启动新项目了！",
+        "zh-Hant": "我們的業務不斷成長，營收翻了一倍！這下可以啟動新專案了！",
+        "en": "Our business has grown and our revenue has doubled! Now we can launch a new project!",
+        "ja": "仕事がうまく成長して、収入が2倍になりました。これで新しい計画を始めることができます。",
+        "ko": "우리 비즈니스가 성장해서 수익이 두 배로 늘었어! 이제 새로운 프로젝트를 시작할 수 있게 됐어!",
+        "vi": "Hoạt động kinh doanh của chúng tôi đã tăng trưởng và doanh thu tăng gấp đôi! Thế là có thể bắt đầu dự án mới rồi!",
+        "th": "ธุรกิจของเราเติบโตขึ้นจนรายได้เพิ่มเป็นสองเท่าแล้ว! แบบนี้เราก็สามารถเริ่มโปรเจกต์ใหม่ได้แล้วนะ!",
+        "id": "Bisnis kami berkembang dan pendapatan meningkat dua kali lipat! Dengan ini kami bisa memulai proyek baru!"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 29266,
       "ja": "彼女のリーダーシップがあってこのプロジェクトが成功したんだ！私たちのチームは素晴らしい！",
       "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>のリーダーシップがあってこのプロジェクトが<ruby>成功<rt>せいこう</rt></ruby>したんだ！<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>素晴<rt>すば</rt></ruby>らしい！",
-      "translation": "多亏了她的领导力，这个项目才取得了成功！我们的团队真棒！"
+      "translation": "多亏了她的领导力，这个项目才取得了成功！我们的团队真棒！",
+      "translations": {
+        "zh-Hans": "多亏了她的领导力，这个项目才取得了成功！我们的团队真棒！",
+        "zh-Hant": "多虧了她的領導力，這個專案才取得了成功！我們的團隊真棒！",
+        "en": "This project succeeded thanks to her leadership! Our team is amazing!",
+        "ja": "彼女がみんなをうまく引っ張ってくれたおかげで、この仕事が成功しました。私たちのチームは最高です。",
+        "ko": "그녀의 리더십 덕분에 이 프로젝트가 성공했어! 우리 팀 정말 최고야!",
+        "vi": "Nhờ khả năng lãnh đạo của cô ấy mà dự án này đã thành công! Nhóm của chúng ta thật tuyệt vời!",
+        "th": "เพราะภาวะผู้นำของเธอ โปรเจกต์นี้ถึงได้ประสบความสำเร็จ! ทีมของเรายอดเยี่ยมมาก!",
+        "id": "Berkat kepemimpinannya, proyek ini berhasil! Tim kita memang luar biasa!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 38142,
       "ja": "お客様からとても感謝の言葉をもらったよ！私たちのサービスがお客様にとって役に立っていると知って、とっても嬉しい！",
       "rubyHtml": "お<ruby>客様<rt>きゃくさま</rt></ruby>からとても<ruby>感謝<rt>かんしゃ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>をもらったよ！<ruby>私<rt>わたし</rt></ruby>たちのサービスがお<ruby>客様<rt>きゃくさま</rt></ruby>にとって<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>っていると<ruby>知<rt>し</rt></ruby>って、とっても<ruby>嬉<rt>うれ</rt></ruby>しい！",
-      "translation": "收到了客户非常诚挚的感谢！得知我们的服务帮到了客户，真是太开心了！"
+      "translation": "收到了客户非常诚挚的感谢！得知我们的服务帮到了客户，真是太开心了！",
+      "translations": {
+        "zh-Hans": "收到了客户非常诚挚的感谢！得知我们的服务帮到了客户，真是太开心了！",
+        "zh-Hant": "收到了客戶非常誠摯的感謝！得知我們的服務幫到了客戶，真是太開心了！",
+        "en": "We received heartfelt words of thanks from our customers! Knowing our service is helpful to them makes me so happy!",
+        "ja": "お客さんから心のこもった「ありがとう」をもらいました。私たちのサービスが役に立っていると分かって、とても嬉しいです。",
+        "ko": "고객님께 진심 어린 감사 인사를 받았어! 우리의 서비스가 고객에게 도움이 된다는 걸 알게 돼서 너무 기뻐!",
+        "vi": "Chúng tôi đã nhận được lời cảm ơn rất chân thành từ khách hàng! Biết rằng dịch vụ của mình có ích cho khách hàng thật vui biết bao!",
+        "th": "ได้รับคำขอบคุณอย่างจริงใจจากลูกค้าด้วยล่ะ! พอรู้ว่าบริการของเราเป็นประโยชน์กับลูกค้า ก็ดีใจมากเลย!",
+        "id": "Kami menerima ucapan terima kasih yang sangat tulus dari pelanggan! Mengetahui layanan kami bermanfaat bagi pelanggan membuatku sangat senang!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 45970,
       "ja": "ついに私たちの会社が世界進出することになったんだ！私たちは世界中の人々にサービスを提供できるんだ！",
       "rubyHtml": "ついに<ruby>私<rt>わたし</rt></ruby>たちの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>世界進出<rt>せかいしんしゅつ</rt></ruby>することになったんだ！<ruby>私<rt>わたし</rt></ruby>たちは<ruby>世界中<rt>せかいじゅう</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>にサービスを<ruby>提供<rt>ていきょう</rt></ruby>できるんだ！",
-      "translation": "我们公司终于要进军海外市场了！我们可以为全世界的人提供服务啦！"
+      "translation": "我们公司终于要进军海外市场了！我们可以为全世界的人提供服务啦！",
+      "translations": {
+        "zh-Hans": "我们公司终于要进军海外市场了！我们可以为全世界的人提供服务啦！",
+        "zh-Hant": "我們公司終於要進軍海外市場了！我們可以為全世界的人提供服務啦！",
+        "en": "Our company is finally expanding globally! We'll be able to provide our services to people all around the world!",
+        "ja": "ついに私たちの会社が海外でも仕事をするようになりました。世界中の人たちにサービスを届けられます。",
+        "ko": "드디어 우리 회사가 세계 시장에 진출하게 됐어! 이제 전 세계 사람들에게 서비스를 제공할 수 있어!",
+        "vi": "Cuối cùng công ty chúng tôi cũng sắp vươn ra thị trường thế giới! Chúng ta có thể cung cấp dịch vụ cho mọi người trên toàn cầu rồi!",
+        "th": "ในที่สุดบริษัทของเราก็จะได้ขยายสู่ตลาดโลกแล้ว! เราจะสามารถให้บริการแก่ผู้คนทั่วโลกได้เลยนะ!",
+        "id": "Akhirnya perusahaan kami akan merambah pasar global! Kami bisa memberikan layanan kepada orang-orang di seluruh dunia!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "知名度",
       "reading": "ちめいど",
       "meaning": "知名度",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "知名度",
+        "zh-Hant": "知名度",
+        "en": "brand recognition; how well-known something is",
+        "ja": "世の中の人にどれくらい知られているかという度合い。",
+        "ko": "인지도",
+        "vi": "độ nổi tiếng, mức độ nhận diện",
+        "th": "ชื่อเสียง, ระดับการเป็นที่รู้จัก",
+        "id": "tingkat pengenalan, popularitas"
+      }
     },
     {
       "word": "前月比",
       "reading": "ぜんげつひ",
       "meaning": "环比上月",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "环比上月",
+        "zh-Hant": "較上月相比",
+        "en": "month-over-month; compared to the previous month",
+        "ja": "前の月と比べること。",
+        "ko": "전월 대비",
+        "vi": "so với tháng trước",
+        "th": "เทียบกับเดือนก่อน",
+        "id": "dibandingkan dengan bulan sebelumnya"
+      }
     },
     {
       "word": "倍増",
       "reading": "ばいぞう",
       "meaning": "翻倍增长",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "翻倍增长",
+        "zh-Hant": "翻倍成長",
+        "en": "doubling; increasing twofold",
+        "ja": "数や量が2倍に増えること。",
+        "ko": "배증, 두 배로 증가함",
+        "vi": "tăng gấp đôi",
+        "th": "เพิ่มขึ้นเป็นสองเท่า",
+        "id": "meningkat dua kali lipat"
+      }
     },
     {
       "word": "顧客",
       "reading": "こきゃく",
       "meaning": "客户、顾客",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "客户、顾客",
+        "zh-Hant": "客戶、顧客",
+        "en": "customer; client",
+        "ja": "商品を買ったりサービスを使ったりするお客さん。",
+        "ko": "고객",
+        "vi": "khách hàng",
+        "th": "ลูกค้า",
+        "id": "pelanggan, klien"
+      }
     },
     {
       "word": "世界進出",
       "reading": "せかいしんしゅつ",
       "meaning": "进军国际市场",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "进军国际市场",
+        "zh-Hant": "進軍國際市場",
+        "en": "global expansion; entering international markets",
+        "ja": "海外の国々へ事業や活動を広げること。",
+        "ko": "세계 진출, 해외 시장 진출",
+        "vi": "tiến ra thị trường thế giới",
+        "th": "การขยายสู่ตลาดโลก",
+        "id": "ekspansi ke pasar global"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 场景：团队业绩与公司成长",
+    "zh-Hant": "N3 場景：團隊業績與公司成長",
+    "en": "N3 Scenario: Hit Products, Team Performance & Company Growth",
+    "ja": "新製品のヒットとチームの躍進",
+    "ko": "N3 상황: 신제품 흥행과 팀의 도약",
+    "vi": "N3 Tình huống: Thành tích nhóm và sự phát triển của công ty",
+    "th": "N3 สถานการณ์: ผลงานทีมและการเติบโตของบริษัท",
+    "id": "N3 Situasi: Kesuksesan Produk Baru & Pertumbuhan Perusahaan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "新产品走红、月销售额环比大涨 20%、营收翻倍启动新项目、凭借出色领导力获客户致谢并迈向全球市场。",
+    "zh-Hant": "新產品走紅、月銷售額較上月大漲 20%、營收翻倍啟動新專案、憑藉出色領導力獲客戶致謝並邁向全球市場。",
+    "en": "Celebrate workplace milestones: a hit new product boosting brand recognition, a 20% month-over-month sales jump, doubled revenue enabling new projects, strong leadership earning customer praise, and global expansion.",
+    "ja": "新製品のヒットによる知名度アップ、前月比20％の売上向上、収益倍増による新プロジェクト始動、リーダーシップへの感謝や世界進出など、ビジネスの成長を喜ぶ表現を学びます。",
+    "ko": "신제품의 흥행, 전월 대비 월 매출 20% 상승, 수익 두 배 증가에 따른 신규 프로젝트 착수, 뛰어난 리더십으로 얻은 고객의 감사와 글로벌 시장 진출을 다룹니다.",
+    "vi": "Các cột mốc tăng trưởng trong công việc: sản phẩm mới gây tiếng vang, doanh số tháng tăng 20% so với tháng trước, doanh thu tăng gấp đôi để khởi động dự án mới, lãnh đạo xuất sắc nhận lời cảm ơn từ khách hàng và tiến ra thị trường toàn cầu.",
+    "th": "เรื่องราวความสำเร็จในที่ทำงาน ตั้งแต่สินค้าใหม่ยอดฮิต ยอดขายรายเดือนพุ่งขึ้น 20% จากเดือนก่อน รายได้เพิ่มเป็นสองเท่าจนเริ่มโปรเจกต์ใหม่ได้ ภาวะผู้นำที่ได้รับคำขอบคุณจากลูกค้า ไปจนถึงการขยายสู่ตลาดโลก",
+    "id": "Berbagai pencapaian bisnis: produk baru yang melejit, penjualan bulanan naik 20% dari bulan lalu, pendapatan berlipat ganda untuk memulai proyek baru, kepemimpinan hebat yang mendapat apresiasi pelanggan, hingga ekspansi global."
+  }
 }

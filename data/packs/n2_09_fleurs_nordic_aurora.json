@@ -31,7 +31,17 @@
       "endMs": 12730,
       "ja": "フィンランドは、ボート遊びにはもってこいの国です。「千の湖の国」であるフィンランドには、湖や沿岸の群島にも何千もの島があります。",
       "rubyHtml": "フィンランドは、ボート<ruby>遊<rt>あそ</rt></ruby>びにはもってこいの<ruby>国<rt>くに</rt></ruby>です。「<ruby>千<rt>せん</rt></ruby>の<ruby>湖<rt>みずうみ</rt></ruby>の<ruby>国<rt>くに</rt></ruby>」であるフィンランドには、<ruby>湖<rt>みずうみ</rt></ruby>や<ruby>沿岸<rt>えんがん</rt></ruby>の<ruby>群島<rt>ぐんとう</rt></ruby>にも<ruby>何千<rt>なんぜん</rt></ruby>もの<ruby>島<rt>しま</rt></ruby>があります。",
-      "translation": "芬兰是划船游览的绝佳国度。素有“千湖之国”美誉的芬兰，在湖泊与沿海群岛间星罗棋布着数以千计的岛屿。"
+      "translation": "芬兰是划船游览的绝佳国度。素有“千湖之国”美誉的芬兰，在湖泊与沿海群岛间星罗棋布着数以千计的岛屿。",
+      "translations": {
+        "zh-Hans": "芬兰是划船游览的绝佳国度。素有“千湖之国”美誉的芬兰，在湖泊与沿海群岛间星罗棋布着数以千计的岛屿。",
+        "zh-Hant": "芬蘭是划船遊覽的絕佳國度。素有「千湖之國」美譽的芬蘭，在湖泊與沿海群島間星羅棋布著數以千計的島嶼。",
+        "en": "Finland is the ideal country for boating. Known as the \"Land of a Thousand Lakes,\" Finland also boasts thousands of islands across its lakes and coastal archipelagos.",
+        "ja": "フィンランドはボート遊びにぴったりの国です。「千の湖の国」と呼ばれるこの国には、湖の中や海岸沿いのエリアに何千もの島があります。",
+        "ko": "핀란드는 보트 놀이를 즐기기에 더없이 좋은 나라입니다. '천 개의 호수의 나라'인 핀란드에는 호수와 연안 군도에도 수천 개의 섬이 있습니다.",
+        "vi": "Phần Lan là đất nước lý tưởng cho hoạt động chèo thuyền. Được mệnh danh là \"xứ sở nghìn hồ\", Phần Lan còn có hàng nghìn hòn đảo nằm rải rác trên các hồ và quần đảo ven biển.",
+        "th": "ฟินแลนด์เป็นประเทศที่เหมาะอย่างยิ่งสำหรับการล่องเรือ ในฐานะ \"ดินแดนแห่งทะเลสาบนับพัน\" ฟินแลนด์ยังมีเกาะอีกหลายพันเกาะกระจายอยู่ตามทะเลสาบและหมู่เกาะชายฝั่ง",
+        "id": "Finlandia adalah negara yang sangat cocok untuk wisata perahu. Sebagai \"Negeri Seribu Danau\", Finlandia juga memiliki ribuan pulau di danau-danau maupun kepulauan pesisirnya."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 20140,
       "ja": "群島や湖では、必ずしもヨットは必要ありません。",
       "rubyHtml": "<ruby>群島<rt>ぐんとう</rt></ruby>や<ruby>湖<rt>みずうみ</rt></ruby>では、<ruby>必<rt>かなら</rt></ruby>ずしもヨットは<ruby>必要<rt>ひつよう</rt></ruby>ありません。",
-      "translation": "在群岛或湖泊地区，并不一定需要游艇。"
+      "translation": "在群岛或湖泊地区，并不一定需要游艇。",
+      "translations": {
+        "zh-Hans": "在群岛或湖泊地区，并不一定需要游艇。",
+        "zh-Hant": "在群島或湖泊地區，並不一定需要遊艇。",
+        "en": "You don't necessarily need a yacht to explore the archipelagos and lakes.",
+        "ja": "島が集まる海や湖では、必ずヨットに乗らなければならないわけではありません。",
+        "ko": "군도나 호수에서는 반드시 요트가 필요한 것은 아닙니다.",
+        "vi": "Ở các vùng quần đảo hay hồ nước, không nhất thiết lúc nào cũng phải có du thuyền.",
+        "th": "ตามหมู่เกาะหรือทะเลสาบนั้น ไม่จำเป็นต้องใช้เรือยอชต์เสมอไป",
+        "id": "Di kawasan kepulauan maupun danau, kapal pesiar tidak selalu diperlukan."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 29150,
       "ja": "冬に北極や南極を訪れると、太陽が地平線から昇らない「極夜」を体験することができます。",
       "rubyHtml": "<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>北極<rt>ほっきょく</rt></ruby>や<ruby>南極<rt>なんきょく</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れると、<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>地平線<rt>ちへいせん</rt></ruby>から<ruby>昇<rt>のぼ</rt></ruby>らない「<ruby>極夜<rt>きょくや</rt></ruby>」を<ruby>体験<rt>たいけん</rt></ruby>することができます。",
-      "translation": "冬天到访北极或南极，就能体验到太阳不会从地平线升起的“极夜”现象。"
+      "translation": "冬天到访北极或南极，就能体验到太阳不会从地平线升起的“极夜”现象。",
+      "translations": {
+        "zh-Hans": "冬天到访北极或南极，就能体验到太阳不会从地平线升起的“极夜”现象。",
+        "zh-Hant": "冬天到訪北極或南極，就能體驗到太陽不會從地平線升起的「極夜」現象。",
+        "en": "If you visit the Arctic or Antarctic in winter, you can experience the \"polar night,\" when the sun never rises above the horizon.",
+        "ja": "冬に北極や南極へ行くと、太陽が地平線から出てこない「極夜」という現象を体験できます。",
+        "ko": "겨울에 북극이나 남극을 방문하면 태양이 지평선 위로 뜨지 않는 '극야'를 체험할 수 있습니다.",
+        "vi": "Nếu đến Bắc Cực hoặc Nam Cực vào mùa đông, bạn có thể trải nghiệm hiện tượng \"đêm địa cực\" khi mặt trời không hề mọc lên khỏi đường chân trời.",
+        "th": "หากไปเยือนขั้วโลกเหนือหรือขั้วโลกใต้ในฤดูหนาว คุณจะได้สัมผัสปรากฏการณ์ \"คืนขั้วโลก\" ที่ดวงอาทิตย์ไม่โผล่พ้นขอบฟ้า",
+        "id": "Jika mengunjungi Kutub Utara atau Kutub Selatan pada musim dingin, Anda dapat merasakan \"malam kutub\", yaitu fenomena ketika matahari tidak terbit di atas cakrawala."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 38860,
       "ja": "この現象によってほぼ24時間空が暗くなるので、オーロラを見るには良い機会となります。",
       "rubyHtml": "この<ruby>現象<rt>げんしょう</rt></ruby>によってほぼ24<ruby>時間<rt>じかん</rt></ruby><ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなるので、オーロラを<ruby>見<rt>み</rt></ruby>るには<ruby>良<rt>よ</rt></ruby>い<ruby>機会<rt>きかい</rt></ruby>となります。",
-      "translation": "受此现象影响，天空几乎全天24小时处于黑暗之中，因此是观赏极光的好机会。"
+      "translation": "受此现象影响，天空几乎全天24小时处于黑暗之中，因此是观赏极光的好机会。",
+      "translations": {
+        "zh-Hans": "受此现象影响，天空几乎全天24小时处于黑暗之中，因此是观赏极光的好机会。",
+        "zh-Hant": "受此現象影響，天空幾乎全天24小時處於黑暗之中，因此是觀賞極光的好機會。",
+        "en": "Because this phenomenon keeps the sky dark nearly 24 hours a day, it creates a great opportunity to see the aurora.",
+        "ja": "この現象のおかげで一日中ほとんど空が暗いままなので、オーロラを見る絶好のチャンスになります。",
+        "ko": "이 현상으로 인해 하늘이 거의 24시간 내내 어두워지므로 오로라를 감상할 좋은 기회가 됩니다.",
+        "vi": "Nhờ hiện tượng này, bầu trời gần như chìm trong bóng tối suốt 24 giờ, tạo nên cơ hội tuyệt vời để ngắm cực quang.",
+        "th": "ปรากฏการณ์นี้ทำให้ท้องฟ้ามืดเกือบตลอด 24 ชั่วโมง จึงเป็นโอกาสอันดีในการชมแสงเหนือ",
+        "id": "Akibat fenomena ini, langit gelap hampir 24 jam penuh, sehingga menjadi kesempatan bagus untuk melihat aurora."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 54300,
       "ja": "冬に北バルト海を横断する場合は、船室の位置を確認してください。氷の中を突き進む際に最も影響を受ける船室では恐ろしいほどの騒音が鳴り響きます。",
       "rubyHtml": "<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>北<rt>きた</rt></ruby>バルト<ruby>海<rt>かい</rt></ruby>を<ruby>横断<rt>おうだん</rt></ruby>する<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>船室<rt>せんしつ</rt></ruby>の<ruby>位置<rt>いち</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。<ruby>氷<rt>こおり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>突<rt>つ</rt></ruby>き<ruby>進<rt>すす</rt></ruby>む<ruby>際<rt>さい</rt></ruby>に<ruby>最<rt>もっと</rt></ruby>も<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける<ruby>船室<rt>せんしつ</rt></ruby>では<ruby>恐<rt>おそ</rt></ruby>ろしいほどの<ruby>騒音<rt>そうおん</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>り<ruby>響<rt>ひび</rt></ruby>きます。",
-      "translation": "冬季乘船横渡北波罗的海时，请务必确认船舱位置。在破冰前行时，受冲击最明显的船舱会响起极其刺耳的轰鸣声。"
+      "translation": "冬季乘船横渡北波罗的海时，请务必确认船舱位置。在破冰前行时，受冲击最明显的船舱会响起极其刺耳的轰鸣声。",
+      "translations": {
+        "zh-Hans": "冬季乘船横渡北波罗的海时，请务必确认船舱位置。在破冰前行时，受冲击最明显的船舱会响起极其刺耳的轰鸣声。",
+        "zh-Hant": "冬季乘船橫渡北波羅的海時，請務必確認船艙位置。在破冰前行時，受衝擊最明顯的船艙會響起極其刺耳的轟鳴聲。",
+        "en": "If you cross the northern Baltic Sea in winter, be sure to check your cabin's location. As the ship pushes through the ice, the cabins most exposed to the impact reverberate with an astonishingly loud roar.",
+        "ja": "冬に船で北バルト海を渡るときは、自分の部屋の場所をよく確認してください。氷を割りながら進む際、衝撃を受けやすい船室ではものすごく大きな騒音が響きます。",
+        "ko": "겨울에 북발트해를 횡단할 때는 선실 위치를 꼭 확인하세요. 얼음을 뚫고 나아갈 때 가장 큰 영향을 받는 선실에는 끔찍할 정도의 소음이 울려 퍼집니다.",
+        "vi": "Khi đi tàu vượt phía bắc biển Baltic vào mùa đông, hãy nhớ kiểm tra vị trí khoang tàu của bạn. Lúc tàu phá băng tiến lên, những khoang chịu tác động mạnh nhất sẽ vang lên tiếng ồn lớn đến kinh khủng.",
+        "th": "หากเดินทางข้ามทะเลบอลติกตอนเหนือในฤดูหนาว โปรดตรวจสอบตำแหน่งห้องโดยสารให้ดี ขณะเรือแล่นฝ่าน้ำแข็ง ห้องโดยสารที่ได้รับแรงกระแทกมากที่สุดจะมีเสียงดังกึกก้องจนน่าตกใจ",
+        "id": "Jika Anda menyeberangi Laut Baltik utara pada musim dingin, pastikan untuk memeriksa posisi kabin. Saat kapal menerobos es, kabin yang paling terdampak akan bergema dengan suara bising yang luar biasa keras."
+      }
     }
   ],
   "vocab": [
@@ -71,25 +121,85 @@
       "word": "群島",
       "reading": "ぐんとう",
       "meaning": "群岛",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "群岛",
+        "zh-Hant": "群島",
+        "en": "archipelago, group of islands",
+        "ja": "たくさんの島がまとまって並んでいる場所",
+        "ko": "군도",
+        "vi": "quần đảo",
+        "th": "หมู่เกาะ",
+        "id": "kepulauan"
+      }
     },
     {
       "word": "極夜",
       "reading": "きょくや",
       "meaning": "极夜",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "极夜",
+        "zh-Hant": "極夜",
+        "en": "polar night",
+        "ja": "北極や南極の近くで、一日中太陽が昇らない現象",
+        "ko": "극야",
+        "vi": "đêm địa cực",
+        "th": "คืนขั้วโลก",
+        "id": "malam kutub"
+      }
     },
     {
       "word": "横断",
       "reading": "おうだん",
       "meaning": "横渡、横穿",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "横渡、横穿",
+        "zh-Hant": "橫渡、橫穿",
+        "en": "crossing, traversing",
+        "ja": "海や道などを端から端へ横切って渡ること",
+        "ko": "횡단",
+        "vi": "băng qua, vượt ngang",
+        "th": "การข้าม, การตัดผ่าน",
+        "id": "penyeberangan, melintasi"
+      }
     },
     {
       "word": "騒音",
       "reading": "そうおん",
       "meaning": "噪音",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "噪音",
+        "zh-Hant": "噪音",
+        "en": "noise, loud clamor",
+        "ja": "不快に感じるうるさい音",
+        "ko": "소음",
+        "vi": "tiếng ồn",
+        "th": "เสียงรบกวน",
+        "id": "kebisingan, suara bising"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 游记：北欧千湖泛舟与极地极光",
+    "zh-Hant": "N2 遊記：北歐千湖泛舟與極地極光",
+    "en": "N2 Travelogue: Finland's Lake District and Polar Night Auroras",
+    "ja": "フィンランドの湖水地方と極夜のオーロラ",
+    "ko": "N2 여행기: 핀란드 호수 지방 뱃놀이와 극야의 오로라",
+    "vi": "N2 Du ký: Chèo thuyền vùng hồ Phần Lan và cực quang đêm địa cực",
+    "th": "N2 บันทึกการเดินทาง: ล่องเรือดินแดนทะเลสาบฟินแลนด์และแสงเหนือในคืนขั้วโลก",
+    "id": "N2 Catatan Perjalanan: Berperahu di Danau Finlandia dan Aurora Malam Kutub"
+  },
+  "summary_i18n": {
+    "zh-Hans": "5 句同源北欧极地游记：千湖之国芬兰泛舟、冬季极夜 24 小时暗空赏极光，以及冬季破冰渡海船舱避噪贴士。",
+    "zh-Hant": "5 句同源北歐極地遊記：千湖之國芬蘭泛舟、冬季極夜 24 小時暗空賞極光，以及冬季破冰渡海船艙避噪貼士。",
+    "en": "Five connected Nordic travel passages covering boating in Finland, the \"Land of a Thousand Lakes,\" aurora viewing during the 24-hour darkness of the polar night, and cabin tips when crossing the icy northern Baltic Sea in winter.",
+    "ja": "北欧・極地旅行に関する5つの文章です。「千の湖の国」フィンランドでのボート遊び、冬に太陽が昇らない極夜のオーロラ鑑賞、そして冬の北バルト海横断で船室選びに気をつけるポイントを学びます。",
+    "ko": "북유럽과 극지 여행을 다룬 5개의 연관 지문입니다. '천 개의 호수의 나라' 핀란드에서의 뱃놀이, 겨울 극야의 24시간 어두운 하늘에서 즐기는 오로라 감상, 그리고 겨울 북발트해 횡단 시 선실 소음 주의 요령을 소개합니다.",
+    "vi": "5 câu du ký Bắc Âu và vùng cực: chèo thuyền ở Phần Lan \"xứ sở nghìn hồ\", ngắm cực quang trong bầu trời tối gần 24 giờ của đêm địa cực mùa đông, và mẹo chọn khoang tàu tránh tiếng ồn khi vượt biển Baltic phá băng.",
+    "th": "5 ประโยคต่อเนื่องว่าด้วยการท่องเที่ยวยุโรปเหนือและขั้วโลก: พายเรือในฟินแลนด์ดินแดนแห่งทะเลสาบนับพัน ชมแสงเหนือใต้ท้องฟ้ามืดเกือบ 24 ชั่วโมงในช่วงคืนขั้วโลก และเคล็ดลับเลือกห้องโดยสารเรือเพื่อเลี่ยงเสียงดังยามแล่นฝ่าน้ำแข็งในฤดูหนาว",
+    "id": "Lima kalimat perjalanan Nordik dan kutub: berperahu di Finlandia \"Negeri Seribu Danau\", menyaksikan aurora di langit gelap hampir 24 jam saat malam kutub, serta kiat memilih kabin kapal saat melintasi Laut Baltik utara yang membeku di musim dingin."
+  }
 }

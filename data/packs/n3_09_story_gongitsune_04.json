@@ -31,7 +31,17 @@
       "endMs": 980,
       "ja": "月のいい晩でした。",
       "rubyHtml": "<ruby>月<rt>つき</rt></ruby>のいい<ruby>晩<rt>ばん</rt></ruby>でした。",
-      "translation": "那是一个月色明朗的夜晚。"
+      "translation": "那是一个月色明朗的夜晚。",
+      "translations": {
+        "zh-Hans": "那是一个月色明朗的夜晚。",
+        "zh-Hant": "那是一個月色明朗的夜晚。",
+        "en": "It was a bright, moonlit evening.",
+        "ja": "月がとてもきれいな夜でした。",
+        "ko": "달빛이 아주 좋은 밤이었습니다.",
+        "vi": "Đó là một đêm trăng rất sáng đẹp.",
+        "th": "เป็นค่ำคืนที่พระจันทร์งดงามและสว่างไสว",
+        "id": "Malam itu bulan bersinar sangat terang."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 4240,
       "ja": "ごんは、ぶらぶらあそびに出かけました。",
       "rubyHtml": "ごんは、ぶらぶらあそびに<ruby>出<rt>で</rt></ruby>かけました。",
-      "translation": "权悠闲地出门玩耍。"
+      "translation": "权悠闲地出门玩耍。",
+      "translations": {
+        "zh-Hans": "权悠闲地出门玩耍。",
+        "zh-Hant": "權悠閒地出門玩耍。",
+        "en": "Gon went out for a leisurely stroll to play.",
+        "ja": "ごんは、のんびり歩きながら遊びに出かけました。",
+        "ko": "곤은 어슬렁거리며 놀러 나갔습니다.",
+        "vi": "Gon thong thả ra ngoài đi dạo chơi.",
+        "th": "กอนออกไปเดินเตร็ดเตร่เล่นอย่างสบายอารมณ์",
+        "id": "Gon keluar berjalan-jalan santai untuk bermain."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 10980,
       "ja": "中山さまのお城の下を通ってすこしいくと、細い道の向うから、だれか来るようです。",
       "rubyHtml": "<ruby>中山<rt>なかやま</rt></ruby>さまのお<ruby>城<rt>しろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ってすこしいくと、<ruby>細<rt>ほそ</rt></ruby>い<ruby>道<rt>みち</rt></ruby>の<ruby>向<rt>むこ</rt></ruby>うから、だれか<ruby>来<rt>く</rt></ruby>るようです。",
-      "translation": "穿过中山老爷城堡下面走了没多远，窄路那头似乎有人正走过来。"
+      "translation": "穿过中山老爷城堡下面走了没多远，窄路那头似乎有人正走过来。",
+      "translations": {
+        "zh-Hans": "穿过中山老爷城堡下面走了没多远，窄路那头似乎有人正走过来。",
+        "zh-Hant": "穿過中山老爺城堡下面走了沒多遠，窄路那頭似乎有人正走過來。",
+        "en": "Passing beneath Lord Nakayama's castle and walking a little further, it seemed someone was coming from the other end of the narrow path.",
+        "ja": "中山さまのお城の下を通って少し歩くと、細い道の向こうから、だれかが歩いてくるようでした。",
+        "ko": "나카야마 님의 성 아래를 지나 조금 걸어가자, 좁은 길 저편에서 누군가 걸어오는 것 같았습니다.",
+        "vi": "Đi qua bên dưới tòa thành của ngài Nakayama một đoạn, từ phía bên kia con đường nhỏ dường như có ai đó đang đi tới.",
+        "th": "พอเดินผ่านใต้ปราสาทของท่านนากายามะไปได้ไม่ไกล ก็ดูเหมือนจะมีใครบางคนเดินมาจากอีกฝั่งของทางเดินแคบๆ",
+        "id": "Setelah melewati bagian bawah kastel Tuan Nakayama dan berjalan sebentar, tampak seseorang datang dari ujung jalan sempit itu."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 12980,
       "ja": "話声が聞えます。",
       "rubyHtml": "<ruby>話声<rt>はなしごえ</rt></ruby>が<ruby>聞<rt>きこ</rt></ruby>えます。",
-      "translation": "隐约传来说话声。"
+      "translation": "隐约传来说话声。",
+      "translations": {
+        "zh-Hans": "隐约传来说话声。",
+        "zh-Hant": "隱約傳來說話聲。",
+        "en": "Voices talking could be heard.",
+        "ja": "人が話している声が聞こえてきました。",
+        "ko": "사람들이 이야기하는 소리가 들려옵니다.",
+        "vi": "Nghe thấy tiếng người nói chuyện vọng lại.",
+        "th": "ได้ยินเสียงคนกำลังพูดคุยกัน",
+        "id": "Terdengar suara orang-orang sedang bercakap-cakap."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 16480,
       "ja": "チンチロリン、チンチロリンと松虫が鳴いています。",
       "rubyHtml": "チンチロリン、チンチロリンと<ruby>松虫<rt>まつむし</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>いています。",
-      "translation": "金钟儿正“叮铃铃、叮铃铃”地鸣叫着。"
+      "translation": "金钟儿正“叮铃铃、叮铃铃”地鸣叫着。",
+      "translations": {
+        "zh-Hans": "金钟儿正“叮铃铃、叮铃铃”地鸣叫着。",
+        "zh-Hant": "金鐘兒正「叮鈴鈴、叮鈴鈴」地鳴叫著。",
+        "en": "Pine crickets were chirping, 'chin-chiro-rin, chin-chiro-rin.'",
+        "ja": "チンチロリン、チンチロリンと、まつむしが鳴いています。",
+        "ko": "찌르르, 찌르르 하고 방울벌레가 울고 있습니다.",
+        "vi": "Tiếng dế thông kêu 'tinh tơ rinh, tinh tơ rinh' vang lên.",
+        "th": "จิ้งหรีดมัตสึมุชิส่งเสียงร้อง 'จินจิโรริน จินจิโรริน'",
+        "id": "Jangkrik pinus berderik merdu, 'cin-ciro-rin, cin-ciro-rin'."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 20640,
       "ja": "ごんは、道の片がわにかくれて、じっとしていました。",
       "rubyHtml": "ごんは、<ruby>道<rt>みち</rt></ruby>の<ruby>片<rt>かた</rt></ruby>がわにかくれて、じっとしていました。",
-      "translation": "权躲在路旁，一动不动地屏息等着。"
+      "translation": "权躲在路旁，一动不动地屏息等着。",
+      "translations": {
+        "zh-Hans": "权躲在路旁，一动不动地屏息等着。",
+        "zh-Hant": "權躲在路旁，一動不動地屏息等著。",
+        "en": "Gon hid on one side of the path and stayed completely still.",
+        "ja": "ごんは道の端に隠れて、動かないで待っていました。",
+        "ko": "곤은 길 한쪽에 숨어서 가만히 있었습니다.",
+        "vi": "Gon nấp vào một bên vệ đường, đứng im không nhúc nhích.",
+        "th": "กอนแอบซ่อนตัวอยู่ข้างทางแล้วนิ่งเงียบไม่ขยับเขยื้อน",
+        "id": "Gon bersembunyi di pinggir jalan dan diam tak bergerak."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 23820,
       "ja": "話声はだんだん近くなりました。",
       "rubyHtml": "<ruby>話声<rt>はなしごえ</rt></ruby>はだんだん<ruby>近<rt>ちか</rt></ruby>くなりました。",
-      "translation": "说话声渐渐近了。"
+      "translation": "说话声渐渐近了。",
+      "translations": {
+        "zh-Hans": "说话声渐渐近了。",
+        "zh-Hant": "說話聲漸漸近了。",
+        "en": "The voices drew closer and closer.",
+        "ja": "話している声は少しずつ近づいてきました。",
+        "ko": "이야기 소리는 점점 가까워졌습니다.",
+        "vi": "Tiếng nói chuyện mỗi lúc một gần hơn.",
+        "th": "เสียงพูดคุยค่อยๆ ดังใกล้เข้ามาเรื่อยๆ",
+        "id": "Suara percakapan itu semakin lama semakin dekat."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 27520,
       "ja": "それは、兵十と加助というお百姓でした。",
       "rubyHtml": "それは、<ruby>兵十<rt>ひょうじゅう</rt></ruby>と<ruby>加助<rt>かすけ</rt></ruby>というお<ruby>百姓<rt>ひゃくしょう</rt></ruby>でした。",
-      "translation": "走来的是兵十和名叫加助的农夫。"
+      "translation": "走来的是兵十和名叫加助的农夫。",
+      "translations": {
+        "zh-Hans": "走来的是兵十和名叫加助的农夫。",
+        "zh-Hant": "走來的是兵十和名叫加助的農夫。",
+        "en": "They were Hyoju and a farmer named Kasuke.",
+        "ja": "歩いてきたのは、兵十と加助という農家の人たちでした。",
+        "ko": "그들은 효주와 가스케라는 농부들이었습니다.",
+        "vi": "Đó là Hyoju và một người nông dân tên là Kasuke.",
+        "th": "คนที่เดินมาคือเฮียวจูกับชาวนาที่ชื่อคาสุเกะ",
+        "id": "Ternyata mereka adalah Hyoju dan seorang petani bernama Kasuke."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 31220,
       "ja": "「そうそう、なあ加助」と、兵十がいいました。",
       "rubyHtml": "「そうそう、なあ<ruby>加助<rt>かすけ</rt></ruby>」と、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がいいました。",
-      "translation": "“对了，我说加助啊。”兵十开口说。"
+      "translation": "“对了，我说加助啊。”兵十开口说。",
+      "translations": {
+        "zh-Hans": "“对了，我说加助啊。”兵十开口说。",
+        "zh-Hant": "「對了，我說加助啊。」兵十開口說。",
+        "en": "'Oh right, hey Kasuke,' said Hyoju.",
+        "ja": "「そうそう、ねえ加助」と兵十が言いました。",
+        "ko": "\"참, 있지 가스케.\" 하고 효주가 말했습니다.",
+        "vi": "'À phải rồi, này Kasuke,' Hyoju cất tiếng.",
+        "th": "'จริงสิ นี่คาสุเกะ' เฮียวจูเอ่ยขึ้น",
+        "id": "'Oh iya, hei Kasuke,' kata Hyoju."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 35500,
       "ja": "「ああん？」「おれあ、このごろ、とてもふしぎなことがあるんだ」",
       "rubyHtml": "「ああん？」「おれあ、このごろ、とてもふしぎなことがあるんだ」",
-      "translation": "“嗯？”“我最近遇到一件特别奇怪的事。”"
+      "translation": "“嗯？”“我最近遇到一件特别奇怪的事。”",
+      "translations": {
+        "zh-Hans": "“嗯？”“我最近遇到一件特别奇怪的事。”",
+        "zh-Hant": "「嗯？」「我最近遇到一件特別奇怪的事。」",
+        "en": "'Huh?' 'Something really strange has been happening to me lately.'",
+        "ja": "「なに？」「ぼく、最近とても不思議なことがあるんだ」",
+        "ko": "\"응?\" \"나 요즘 정말 이상한 일이 있어.\"",
+        "vi": "'Hử?' 'Dạo này tớ gặp một chuyện lạ lắm.'",
+        "th": "'หือ?' 'ช่วงนี้ข้ามีเรื่องประหลาดมากเกิดขึ้นน่ะ'",
+        "id": "'Hah?' 'Belakangan ini ada hal yang sangat aneh terjadi padaku.'"
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 44180,
       "ja": "「何が？」「おっ母が死んでからは、だれだか知らんが、おれに栗やまつたけなんかを、まいにちまいにちくれるんだよ」",
       "rubyHtml": "「<ruby>何<rt>なに</rt></ruby>が？」「おっ<ruby>母<rt>かあ</rt></ruby>が<ruby>死<rt>し</rt></ruby>んでからは、だれだか<ruby>知<rt>し</rt></ruby>らんが、おれに<ruby>栗<rt>くり</rt></ruby>やまつたけなんかを、まいにちまいにちくれるんだよ」",
-      "translation": "“什么事？”“自从俺娘去世后，不知道是谁，天天给我送栗子和松茸什么的。”"
+      "translation": "“什么事？”“自从俺娘去世后，不知道是谁，天天给我送栗子和松茸什么的。”",
+      "translations": {
+        "zh-Hans": "“什么事？”“自从俺娘去世后，不知道是谁，天天给我送栗子和松茸什么的。”",
+        "zh-Hant": "「什麼事？」「自從俺娘去世後，不知道是誰，天天給我送栗子和松茸什麼的。」",
+        "en": "'What is it?' 'Ever since my mother passed away, I don't know who, but someone has been giving me chestnuts and matsutake mushrooms every single day.'",
+        "ja": "「何があったの？」「お母さんが亡くなってから、だれかわからないけれど、毎日ぼくに栗やまつたけをくれるんだよ」",
+        "ko": "\"뭔데?\" \"어머니가 돌아가신 뒤로 누군지는 모르겠지만, 내게 밤이랑 송이버섯 같은 걸 매일같이 가져다주거든.\"",
+        "vi": "'Chuyện gì thế?' 'Từ ngày mẹ tớ mất, chẳng biết là ai mà ngày nào cũng cho tớ hạt dẻ với nấm tùng nhung đấy.'",
+        "th": "'เรื่องอะไรล่ะ?' 'ตั้งแต่แม่ตายไป ก็ไม่รู้ว่าใครเอาเกาลัดกับเห็ดมัตสึทาเกะมาให้ข้าทุกวันเลย'",
+        "id": "'Apa itu?' 'Sejak ibuku meninggal, entah siapa, setiap hari ada yang memberiku kastanye dan jamur matsutake.'"
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 45480,
       "ja": "「ふうん、だれが？」",
       "rubyHtml": "「ふうん、だれが？」",
-      "translation": "“哦？是谁送的？”"
+      "translation": "“哦？是谁送的？”",
+      "translations": {
+        "zh-Hans": "“哦？是谁送的？”",
+        "zh-Hant": "「哦？是誰送的？」",
+        "en": "'Hmm, who is it?'",
+        "ja": "「へえ、だれがくれるの？」",
+        "ko": "\"흐음, 누가?\"",
+        "vi": "'Ủa, ai cho vậy?'",
+        "th": "'หืม ใครกันล่ะ?'",
+        "id": "'Hmm, siapa yang memberikannya?'"
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 49680,
       "ja": "「それがわからんのだよ。おれの知らんうちに、おいていくんだ」",
       "rubyHtml": "「それがわからんのだよ。おれの<ruby>知<rt>し</rt></ruby>らんうちに、おいていくんだ」",
-      "translation": "“就是弄不明白啊，趁我不知道的时候悄悄放那儿就走了。”"
+      "translation": "“就是弄不明白啊，趁我不知道的时候悄悄放那儿就走了。”",
+      "translations": {
+        "zh-Hans": "“就是弄不明白啊，趁我不知道的时候悄悄放那儿就走了。”",
+        "zh-Hant": "「就是弄不明白啊，趁我不知道的時候悄悄放那兒就走了。」",
+        "en": "'That's what I can't figure out. They leave them there without me ever noticing.'",
+        "ja": "「それがわからないんだよ。ぼくが気づかないあいだに、置いていくんだ」",
+        "ko": "\"그걸 모르겠단 말이야. 내가 모르는 사이에 두고 가거든.\"",
+        "vi": "'Thế mới chẳng hiểu nổi chứ. Họ cứ đặt ở đó lúc tớ không để ý rồi đi mất.'",
+        "th": "'นั่นแหละที่ข้าไม่รู้ เขามาวางทิ้งไว้ตอนที่ข้าไม่ทันเห็นน่ะ'",
+        "id": "'Itu dia yang tidak kutahu. Mereka meletakkannya saat aku tidak tahu.'"
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 52300,
       "ja": "ごんは、ふたりのあとをつけていきました。",
       "rubyHtml": "ごんは、ふたりのあとをつけていきました。",
-      "translation": "权悄悄地跟在两人后面走了过去。"
+      "translation": "权悄悄地跟在两人后面走了过去。",
+      "translations": {
+        "zh-Hans": "权悄悄地跟在两人后面走了过去。",
+        "zh-Hant": "權悄悄地跟在兩人後面走了過去。",
+        "en": "Gon quietly followed along behind the two of them.",
+        "ja": "ごんは、二人の後ろをそっとついていきました。",
+        "ko": "곤은 두 사람의 뒤를 몰래 따라갔습니다.",
+        "vi": "Gon lặng lẽ đi theo sau hai người họ.",
+        "th": "กอนแอบเดินตามหลังคนทั้งสองไปอย่างเงียบๆ",
+        "id": "Gon diam-diam mengikuti di belakang mereka berdua."
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "ぶらぶら",
       "reading": "ぶらぶら",
       "meaning": "悠闲溜达，漫步",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "悠闲溜达，漫步",
+        "zh-Hant": "悠閒溜達，漫步",
+        "en": "strolling leisurely, wandering aimlessly",
+        "ja": "目的を決めずにゆっくり歩く様子",
+        "ko": "어슬렁어슬렁, 한가롭게 거니는 모양",
+        "vi": "thong thả dạo chơi, đi lang thang",
+        "th": "เดินเตร็ดเตร่, เดินเล่นเรื่อยเปื่อย",
+        "id": "berjalan-jalan santai, keluyuran"
+      }
     },
     {
       "word": "じっと",
       "reading": "じっと",
       "meaning": "一动不动地",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "一动不动地",
+        "zh-Hant": "一動不動地",
+        "en": "still, motionlessly",
+        "ja": "動かないでそのまま静かにいる様子",
+        "ko": "가만히, 꼼짝 않고",
+        "vi": "im lìm, không nhúc nhích",
+        "th": "นิ่งๆ, ไม่ขยับเขยื้อน",
+        "id": "diam tak bergerak, tenang"
+      }
     },
     {
       "word": "だんだん",
       "reading": "だんだん",
       "meaning": "渐渐地",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "渐渐地",
+        "zh-Hant": "漸漸地",
+        "en": "gradually, little by little",
+        "ja": "少しずつ変化していく様子",
+        "ko": "점점, 차츰",
+        "vi": "dần dần, từng chút một",
+        "th": "ค่อยๆ, ทีละน้อย",
+        "id": "lambat laun, sedikit demi sedikit"
+      }
     },
     {
       "word": "不思議",
       "reading": "ふしぎ",
       "meaning": "不可思议，奇妙",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "不可思议，奇妙",
+        "zh-Hant": "不可思議，奇妙",
+        "en": "mysterious, strange, wonderful",
+        "ja": "理由がよくわからず珍しいこと",
+        "ko": "신기함, 불가사의함",
+        "vi": "kỳ lạ, bí ẩn, khó hiểu",
+        "th": "น่าอัศจรรย์, ประหลาด",
+        "id": "aneh, misterius, ajaib"
+      }
     },
     {
       "word": "あとをつける",
       "reading": "あとをつける",
       "meaning": "尾随，悄悄跟在后面",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "尾随，悄悄跟在后面",
+        "zh-Hant": "尾隨，悄悄跟在後面",
+        "en": "to follow, to tail someone",
+        "ja": "気づかれないように人の後ろについていく",
+        "ko": "뒤를 밟다, 몰래 따라가다",
+        "vi": "bám theo, lén đi theo sau",
+        "th": "สะกดรอยตาม, แอบเดินตามหลัง",
+        "id": "membuntuti, mengikuti diam-diam"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《权狐》第四章 · 月夜的奇妙对话",
+    "zh-Hant": "N3 名著故事《權狐》第四章 · 月夜的奇妙對話",
+    "en": "N3 Classic Story: Gon, the Little Fox (Part 4) · A Strange Conversation on a Moonlit Night",
+    "ja": "ごん狐（四）月のいい晩の不思議な話",
+    "ko": "N3 명작 동화 《곤 여우》 제4장 · 달 밝은 밤의 신비한 이야기",
+    "vi": "N3 Truyện kinh điển: Cáo Gon (Phần 4) · Câu chuyện kỳ lạ đêm trăng sáng",
+    "th": "N3 นิทานคลาสสิก 'จิ้งจอกน้อยกอน' บทที่ 4 · บทสนทนาประหลาดในคืนจันทร์กระจ่าง",
+    "id": "N3 Cerita Klasik: Rubah Kecil Gon (Bagian 4) · Percakapan Aneh di Malam Terang Bulan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "月色皎洁的夜晚，权在虫鸣小径旁偶遇兵十与加助，偷听到兵十说起每天神秘出现的栗子与松茸。",
+    "zh-Hant": "月色皎潔的夜晚，權在蟲鳴小徑旁偶遇兵十與加助，偷聽到兵十說起每天神秘出現的栗子與松茸。",
+    "en": "On a bright moonlit night, Gon encounters Hyoju and Kasuke along a narrow path filled with insect chirps and overhears Hyoju talking about the chestnuts and matsutake mushrooms mysteriously left for him every day.",
+    "ja": "月のきれいな夜、ごんは虫の声が聞こえる細い道で兵十と加助に出会い、毎日だれかが栗やまつたけを置いていくという兵十の不思議な話を盗み聞きします。",
+    "ko": "달빛이 환한 밤, 곤은 풀벌레 소리가 울리는 오솔길에서 효주와 가스케를 마주치고, 매일 누군가 몰래 밤과 송이버섯을 두고 간다는 효주의 신기한 이야기를 엿듣습니다.",
+    "vi": "Vào một đêm trăng sáng vằng vặc, Gon tình cờ gặp Hyoju và Kasuke bên con đường nhỏ rộn tiếng côn trùng, và nghe lỏm được Hyoju kể về hạt dẻ cùng nấm tùng nhung bí ẩn xuất hiện mỗi ngày.",
+    "th": "ในคืนที่พระจันทร์สว่างไสว กอนบังเอิญพบเฮียวจูและคาสุเกะบนทางเดินแคบที่เต็มไปด้วยเสียงแมลงร้อง และแอบได้ยินเฮียวจูเล่าเรื่องเกาลัดกับเห็ดมัตสึทาเกะที่ปรากฏขึ้นอย่างลึกลับทุกวัน",
+    "id": "Di malam bulan purnama yang terang, Gon berpapasan dengan Hyoju dan Kasuke di jalan setapak penuh suara serangga, lalu mencuri dengar cerita Hyoju tentang kastanye dan jamur matsutake yang muncul misterius setiap hari."
+  }
 }

@@ -31,7 +31,17 @@
       "endMs": 7258,
       "ja": "昨日のマラソン大会で体力不足でゴールできなかった。みんなに失望された気がする。",
       "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で<ruby>体力不足<rt>たいりょくぶそく</rt></ruby>でゴールできなかった。みんなに<ruby>失望<rt>しつぼう</rt></ruby>された<ruby>気<rt>き</rt></ruby>がする。",
-      "translation": "昨天的马拉松比赛因为体力不支没能跑到终点。感觉让大家失望了。"
+      "translation": "昨天的马拉松比赛因为体力不支没能跑到终点。感觉让大家失望了。",
+      "translations": {
+        "zh-Hans": "昨天的马拉松比赛因为体力不支没能跑到终点。感觉让大家失望了。",
+        "zh-Hant": "昨天的馬拉松比賽因為體力不支沒能跑到終點。感覺讓大家失望了。",
+        "en": "In yesterday's marathon, I ran out of stamina and couldn't reach the finish line. I feel like I let everyone down.",
+        "ja": "昨日のマラソン大会では体力が足りなくてゴールできませんでした。みんなをがっかりさせてしまった気がします。",
+        "ko": "어제 마라톤 대회에서 체력이 부족해서 결승선까지 가지 못했어. 모두에게 실망을 안겨 준 것 같아.",
+        "vi": "Ở giải chạy marathon hôm qua, mình bị hụt hơi nên không thể về tới đích. Mình cảm thấy đã làm mọi người thất vọng rồi.",
+        "th": "ในการแข่งมาราธอนเมื่อวาน ฉันแรงหมดเลยวิ่งไปไม่ถึงเส้นชัย รู้สึกเหมือนทำให้ทุกคนผิดหวังเลย",
+        "id": "Di lomba maraton kemarin, aku kehabisan tenaga sehingga tidak bisa mencapai garis finis. Rasanya aku telah mengecewakan semua orang."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 16565,
       "ja": "今日の試合は逆転負けで、本当に悔しい。頑張ったのに、最後まで勝てなかったのはつらい。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は<ruby>逆転<rt>ぎゃくてん</rt></ruby><ruby>負<rt>ま</rt></ruby>けで、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悔<rt>くや</rt></ruby>しい。<ruby>頑張<rt>がんば</rt></ruby>ったのに、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>勝<rt>か</rt></ruby>てなかったのはつらい。",
-      "translation": "今天的比赛被逆转输掉了，真的好不甘心。明明那么努力，却没能赢到最后，太难受了。"
+      "translation": "今天的比赛被逆转输掉了，真的好不甘心。明明那么努力，却没能赢到最后，太难受了。",
+      "translations": {
+        "zh-Hans": "今天的比赛被逆转输掉了，真的好不甘心。明明那么努力，却没能赢到最后，太难受了。",
+        "zh-Hant": "今天的比賽被逆轉輸掉了，真的好不甘心。明明那麼努力，卻沒能贏到最後，太難受了。",
+        "en": "We lost today's match in a comeback defeat, and it's so frustrating. It really hurts that we worked so hard yet couldn't win in the end.",
+        "ja": "今日の試合は最後に逆転されて負けてしまい、とてもくやしいです。一生懸命がんばったのに最後まで勝てなくてつらいです。",
+        "ko": "오늘 경기에서 역전패를 당해서 정말 분해. 열심히 했는데 끝까지 이기지 못해서 괴로워.",
+        "vi": "Trận đấu hôm nay bị lội ngược dòng thua cuộc, thật sự rất cay cú. Đã cố gắng hết sức mà vẫn không thể thắng đến phút cuối, đau lòng quá.",
+        "th": "การแข่งวันนี้แพ้แบบโดนพลิกแซง เจ็บใจจริงๆ ทั้งที่พยายามขนาดนั้นแต่กลับชนะไม่ได้จนจบ มันทรมานใจมาก",
+        "id": "Pertandingan hari ini kalah karena disalip di akhir, benar-benar bikin kesal. Rasanya menyakitkan sekali, padahal sudah berjuang keras tapi tidak bisa menang sampai akhir."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 25524,
       "ja": "今日の試合は本当に惨敗だった。全然勝てる気がしなかったけど、やっぱり負けるとこんなに悔しいんだな。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>惨敗<rt>ざんぱい</rt></ruby>だった。<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>勝<rt>か</rt></ruby>てる<ruby>気<rt>き</rt></ruby>がしなかったけど、やっぱり<ruby>負<rt>ま</rt></ruby>けるとこんなに<ruby>悔<rt>くや</rt></ruby>しいんだな。",
-      "translation": "今天的比赛真是惨败。虽然本来就觉得赢不了，但真输了还是好不甘心啊。"
+      "translation": "今天的比赛真是惨败。虽然本来就觉得赢不了，但真输了还是好不甘心啊。",
+      "translations": {
+        "zh-Hans": "今天的比赛真是惨败。虽然本来就觉得赢不了，但真输了还是好不甘心啊。",
+        "zh-Hant": "今天的比賽真是慘敗。雖然本來就覺得贏不了，但真輸了還是好不甘心啊。",
+        "en": "Today's match was a total blowout loss. I didn't think we stood a chance of winning at all, yet actually losing still stings this much.",
+        "ja": "今日の試合はひどい負け方でした。まったく勝てるとは思っていなかったけれど、やはり負けるとこんなにくやしいものなんですね。",
+        "ko": "오늘 경기는 정말 참패였어. 전혀 이길 수 있을 것 같지 않았지만, 역시 지고 나니 이렇게나 분하구나.",
+        "vi": "Trận đấu hôm nay đúng là thua thảm hại. Dù vốn đã thấy chẳng có cửa thắng rồi, nhưng lúc thua thật vẫn thấy ức chế thế này đây.",
+        "th": "การแข่งวันนี้แพ้ยับเยินจริงๆ ถึงจะรู้สึกตั้งแต่แรกว่าคงไม่มีทางชนะได้ แต่พอแพ้จริงๆ แล้วมันก็ยังเจ็บใจมากขนาดนี้เลยนะ",
+        "id": "Pertandingan hari ini benar-benar kekalahan telak. Meski sejak awal rasanya mustahil menang, tetap saja rasanya sangat menyesakkan saat benar-benar kalah."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 36432,
       "ja": "私たちのチームは今日大敗した。私は自分が足を引っ張ってしまったことをとても悔しく思う。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームは<ruby>今日<rt>きょう</rt></ruby><ruby>大敗<rt>たいはい</rt></ruby>した。<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>が<ruby>足<rt>あし</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>っ<ruby>張<rt>ぱ</rt></ruby>ってしまったことをとても<ruby>悔<rt>くや</rt></ruby>しく<ruby>思<rt>おも</rt></ruby>う。",
-      "translation": "我们队今天惨败了。我对自己拖了大家的后腿感到非常懊悔。"
+      "translation": "我们队今天惨败了。我对自己拖了大家的后腿感到非常懊悔。",
+      "translations": {
+        "zh-Hans": "我们队今天惨败了。我对自己拖了大家的后腿感到非常懊悔。",
+        "zh-Hant": "我們隊今天慘敗了。我對自己拖了大家的後腿感到非常懊悔。",
+        "en": "Our team suffered a heavy defeat today. I deeply regret that I held everyone back.",
+        "ja": "私たちのチームは今日大きく負けました。自分がみんなのじゃまをしてしまったことをとてもくやしく思います。",
+        "ko": "우리 팀은 오늘 대패했어. 내가 팀의 발목을 잡았다는 사실이 너무나 분하고 후회돼.",
+        "vi": "Đội của chúng tôi hôm nay đã thua đậm. Tôi cảm thấy vô cùng ân hận vì bản thân đã kéo chân cả đội.",
+        "th": "ทีมของเราแพ้อย่างยับเยินในวันนี้ ฉันรู้สึกเจ็บใจและเสียใจมากที่ตัวเองเป็นตัวถ่วงของทีม",
+        "id": "Tim kami mengalami kekalahan besar hari ini. Aku sangat menyesal karena telah menjadi beban bagi tim."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 43592,
       "ja": "今回の試合で負けたので落胆している。もっと練習しないといけないと感じています。",
       "rubyHtml": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>で<ruby>負<rt>ま</rt></ruby>けたので<ruby>落胆<rt>らくたん</rt></ruby>している。もっと<ruby>練習<rt>れんしゅう</rt></ruby>しないといけないと<ruby>感<rt>かん</rt></ruby>じています。",
-      "translation": "这次比赛输了，心里很失落。觉得必须再多加练习才行。"
+      "translation": "这次比赛输了，心里很失落。觉得必须再多加练习才行。",
+      "translations": {
+        "zh-Hans": "这次比赛输了，心里很失落。觉得必须再多加练习才行。",
+        "zh-Hant": "這次比賽輸了，心裡很失落。覺得必須再多加練習才行。",
+        "en": "I'm feeling discouraged because we lost this match. I realize I need to practice even harder.",
+        "ja": "今度の試合に負けてしまって、とてもがっかりしています。もっと練習しなければならないと感じています。",
+        "ko": "이번 경기에서 져서 낙담하고 있어. 더 많이 연습해야겠다고 느끼고 있습니다.",
+        "vi": "Thua trận lần này khiến tôi rất nản lòng. Tôi cảm thấy mình cần phải tập luyện nhiều hơn nữa.",
+        "th": "ฉันรู้สึกท้อใจมากที่แพ้การแข่งขันครั้งนี้ รู้สึกเลยว่าต้องฝึกซ้อมให้มากกว่านี้",
+        "id": "Aku merasa patah semangat karena kalah dalam pertandingan kali ini. Aku merasa harus berlatih lebih giat lagi."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 58098,
       "ja": "この部活動が廃部になると聞いた時、胸が締め付けられる思いがした。もう二度とこの場所で、友達と一緒に汗をかいたり、笑ったりすることができないんだ。",
       "rubyHtml": "この<ruby>部活動<rt>ぶかつどう</rt></ruby>が<ruby>廃部<rt>はいぶ</rt></ruby>になると<ruby>聞<rt>き</rt></ruby>いた<ruby>時<rt>とき</rt></ruby>、<ruby>胸<rt>むね</rt></ruby>が<ruby>締<rt>し</rt></ruby>め<ruby>付<rt>つ</rt></ruby>けられる<ruby>思<rt>おも</rt></ruby>いがした。もう<ruby>二度<rt>にど</rt></ruby>とこの<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>汗<rt>あせ</rt></ruby>をかいたり、<ruby>笑<rt>わら</rt></ruby>ったりすることができないんだ。",
-      "translation": "听说这个社团要解散时，心里像被揪紧一样难受。再也不能在这里和朋友们一起挥洒汗水、开怀大笑了。"
+      "translation": "听说这个社团要解散时，心里像被揪紧一样难受。再也不能在这里和朋友们一起挥洒汗水、开怀大笑了。",
+      "translations": {
+        "zh-Hans": "听说这个社团要解散时，心里像被揪紧一样难受。再也不能在这里和朋友们一起挥洒汗水、开怀大笑了。",
+        "zh-Hant": "聽說這個社團要解散時，心裡像被揪緊一樣難受。再也不能在這裡和朋友們一起揮灑汗水、開懷大笑了。",
+        "en": "When I heard this club was being disbanded, my chest tightened with sorrow. I won't ever be able to sweat and laugh together with my friends in this place again.",
+        "ja": "この部活動がなくなると聞いたとき、胸がぎゅっと苦しくなりました。もう二度とこの場所で友達と汗を流したり笑ったりできないんだと思うと寂しいです。",
+        "ko": "이 동아리가 폐부된다는 소식을 들었을 때 가슴이 찢어지는 듯한 기분이 들었어. 이제 두 번 다시 이곳에서 친구들과 함께 땀 흘리고 웃을 수 없게 되었어.",
+        "vi": "Khi nghe tin câu lạc bộ này sắp bị giải thể, lòng tôi thắt lại đau nhói. Sẽ không bao giờ có thể cùng bạn bè đổ mồ hôi và cười đùa ở nơi này được nữa rồi.",
+        "th": "ตอนที่ได้ยินว่าชมรมนี้จะถูกยุบ ฉันรู้สึกเจ็บแปลบเหมือนถูกบีบหัวใจ ต่อไปนี้คงไม่ได้มาเสียเหงื่อและหัวเราะร่วมกับเพื่อนๆ ในสถานที่แห่งนี้อีกต่อไปแล้ว",
+        "id": "Saat mendengar klub ini akan dibubarkan, dadaku terasa sesak sekali. Aku tidak akan pernah lagi bisa berkeringat dan tertawa bersama teman-teman di tempat ini."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "体力不足",
       "reading": "たいりょくぶそく",
       "meaning": "体力不足",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "体力不足",
+        "zh-Hant": "體力不足",
+        "en": "lack of stamina, insufficient physical strength",
+        "ja": "体を動かす力が足りないこと",
+        "ko": "체력 부족",
+        "vi": "thiếu thể lực, không đủ sức bền",
+        "th": "พละกำลังไม่เพียงพอ, แรงไม่พอ",
+        "id": "kurang stamina, kekurangan tenaga"
+      }
     },
     {
       "word": "悔しい",
       "reading": "くやしい",
       "meaning": "不甘心、懊悔",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "不甘心、懊悔",
+        "zh-Hant": "不甘心、懊悔",
+        "en": "frustrated, vexing, regrettable",
+        "ja": "負けて残念でたまらない気持ち",
+        "ko": "분하다, 억울하다",
+        "vi": "cay cú, tiếc nuối, ân hận",
+        "th": "เจ็บใจ, เสียดาย",
+        "id": "kesal, menyesal, geregetan"
+      }
     },
     {
       "word": "足を引っ張る",
       "reading": "あしをひっぱる",
       "meaning": "拖后腿",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "拖后腿",
+        "zh-Hant": "拖後腿",
+        "en": "to hold back, to be a drag on someone",
+        "ja": "人のじゃまをしてうまくいかなくする",
+        "ko": "발목을 잡다, 방해가 되다",
+        "vi": "kéo chân, ngáng trở cả đội",
+        "th": "เป็นตัวถ่วง, ขัดแข้งขัดขา",
+        "id": "menjadi beban, menghambat kemajuan"
+      }
     },
     {
       "word": "落胆",
       "reading": "らくたん",
       "meaning": "沮丧、失望",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "沮丧、失望",
+        "zh-Hant": "沮喪、失望",
+        "en": "discouragement, disappointment, dejection",
+        "ja": "望みを失ってがっかりすること",
+        "ko": "낙담, 실망",
+        "vi": "chán nản, thất vọng",
+        "th": "ความท้อแท้, ความผิดหวัง",
+        "id": "patah semangat, kecewa"
+      }
     },
     {
       "word": "部活動",
       "reading": "ぶかつどう",
       "meaning": "社团活动",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "社团活动",
+        "zh-Hant": "社團活動",
+        "en": "school club activities",
+        "ja": "学校のスポーツや文化のクラブ活動",
+        "ko": "동아리 활동, 부활동",
+        "vi": "hoạt động câu lạc bộ ở trường",
+        "th": "กิจกรรมชมรม",
+        "id": "kegiatan klub sekolah, ekstrakurikuler"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N4 场景：比赛失利与社团青春（低谷篇）",
+    "zh-Hant": "N4 場景：比賽失利與社團青春（低谷篇）",
+    "en": "N4 Scene: Painful Defeats & Club Memories",
+    "ja": "悔しい敗戦と部活動の思い出",
+    "ko": "N4 상황: 아쉬운 패배와 동아리 활동의 추억",
+    "vi": "N4 Tình huống: Thất bại đầy tiếc nuối và kỷ niệm câu lạc bộ",
+    "th": "N4 สถานการณ์: ความพ่ายแพ้อันเจ็บใจและความทรงจำของชมรม",
+    "id": "N4 Situasi: Kekalahan yang Menyesakkan dan Kenangan Klub Sekolah"
+  },
+  "summary_i18n": {
+    "zh-Hans": "马拉松中途放弃、被逆转失利、惨败不甘、自责拖后腿到决心加练，以及面对社团废部的青春不舍。",
+    "zh-Hant": "馬拉松中途放棄、被逆轉失利、慘敗不甘、自責拖後腿到決心加練，以及面對社團廢部的青春不捨。",
+    "en": "From dropping out of a marathon, suffering a comeback loss, and blaming oneself for holding the team back, to vowing to practice harder and grieving the disbanding of a beloved school club.",
+    "ja": "マラソンの途中棄権、逆転負け、大敗の悔しさ、チームへの申し訳なさから練習への決意、そして部活動の廃部を惜しむ気持ちまでを学ぶ6文です。",
+    "ko": "마라톤 완주 실패, 역전패와 대패의 아쉬움, 팀에 민폐를 끼쳤다는 자책에서 더 연습하겠다는 다짐, 그리고 동아리 폐부에 대한 애틋한 마음까지 담은 6문장입니다.",
+    "vi": "Từ việc bỏ cuộc giữa chừng cuộc thi marathon, thua ngược đầy cay đắng, tự trách mình kéo lùi cả đội cho đến quyết tâm tập luyện chăm chỉ hơn và nỗi buồn khi câu lạc bộ bị giải thể.",
+    "th": "เรื่องราวตั้งแต่การวิ่งมาราธอนไม่ถึงเส้นชัย การแพ้แบบถูกพลิกแซง ความเจ็บใจที่พ่ายแพ้ยับเยิน โทษตัวเองว่าเป็นตัวถ่วง ไปจนถึงความมุ่งมั่นฝึกซ้อมให้หนักขึ้น และความอาลัยเมื่อชมรมต้องถูกยุบ",
+    "id": "Mulai dari gagal mencapai garis finis maraton, kalah tipis karena terkejar, merasa menyesal telah menghambat tim hingga bertekad berlatih lebih keras, serta kesedihan saat klub sekolah dibubarkan."
+  }
 }

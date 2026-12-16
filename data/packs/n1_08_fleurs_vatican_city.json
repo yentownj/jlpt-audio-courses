@@ -31,7 +31,17 @@
       "endMs": 10180,
       "ja": "バチカン市国の人口は約800人です。世界最小の独立国であり、最も人口が少ない国でもあります。",
       "rubyHtml": "バチカン<ruby>市国<rt>しこく</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>800<ruby>人<rt>にん</rt></ruby>です。<ruby>世界最小<rt>せかいさいしょう</rt></ruby>の<ruby>独立国<rt>どくりつこく</rt></ruby>であり、<ruby>最<rt>もっと</rt></ruby>も<ruby>人口<rt>じんこう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない<ruby>国<rt>くに</rt></ruby>でもあります。",
-      "translation": "梵蒂冈城国的人口约为 800 人，它既是世界上面积最小的独立国家，也是人口最少的国家。"
+      "translation": "梵蒂冈城国的人口约为 800 人，它既是世界上面积最小的独立国家，也是人口最少的国家。",
+      "translations": {
+        "zh-Hans": "梵蒂冈城国的人口约为 800 人，它既是世界上面积最小的独立国家，也是人口最少的国家。",
+        "zh-Hant": "梵蒂岡城國的人口約為 800 人，它既是世界上面積最小的獨立國家，也是人口最少的國家。",
+        "en": "Vatican City has a population of about 800. It is both the smallest independent country in the world and the least populous.",
+        "ja": "バチカン市国に住んでいる人はおよそ800人です。世界でいちばん面積が小さい独立国で、人口もいちばん少ない国です。",
+        "ko": "바티칸 시국의 인구는 약 800명입니다. 세계에서 가장 작은 독립국이자 인구가 가장 적은 나라이기도 합니다.",
+        "vi": "Dân số của Thành quốc Vatican vào khoảng 800 người. Đây vừa là quốc gia độc lập nhỏ nhất thế giới, vừa là quốc gia ít dân nhất.",
+        "th": "นครรัฐวาติกันมีประชากรประมาณ 800 คน เป็นทั้งประเทศเอกราชที่มีขนาดเล็กที่สุดในโลกและมีประชากรน้อยที่สุดด้วย",
+        "id": "Populasi Kota Vatikan sekitar 800 orang. Negara ini merupakan negara merdeka terkecil sekaligus yang paling sedikit penduduknya di dunia."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 23240,
       "ja": "バチカン市国で働く人々のほとんどが日常的に使用する言語はイタリア語であり、宗教的な儀式ではラテン語がよく使用されています。",
       "rubyHtml": "バチカン<ruby>市国<rt>しこく</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く<ruby>人々<rt>ひとびと</rt></ruby>のほとんどが<ruby>日常的<rt>にちじょうてき</rt></ruby>に<ruby>使用<rt>しよう</rt></ruby>する<ruby>言語<rt>げんご</rt></ruby>はイタリア<ruby>語<rt>ご</rt></ruby>であり、<ruby>宗教的<rt>しゅうきょうてき</rt></ruby>な<ruby>儀式<rt>ぎしき</rt></ruby>ではラテン<ruby>語<rt>ご</rt></ruby>がよく<ruby>使用<rt>しよう</rt></ruby>されています。",
-      "translation": "在梵蒂冈城国工作的人日常大多使用意大利语，而在正式宗教仪式中则常使用拉丁语。"
+      "translation": "在梵蒂冈城国工作的人日常大多使用意大利语，而在正式宗教仪式中则常使用拉丁语。",
+      "translations": {
+        "zh-Hans": "在梵蒂冈城国工作的人日常大多使用意大利语，而在正式宗教仪式中则常使用拉丁语。",
+        "zh-Hant": "在梵蒂岡城國工作的人日常大多使用義大利語，而在正式宗教儀式中則常使用拉丁語。",
+        "en": "Most people who work in Vatican City use Italian in their daily lives, while Latin is commonly used in religious ceremonies.",
+        "ja": "バチカン市国で働く人のほとんどは普段イタリア語を使っており、宗教の儀式ではラテン語がよく使われます。",
+        "ko": "바티칸 시국에서 일하는 사람들의 대부분은 일상적으로 이탈리아어를 사용하며, 종교 의식에서는 라틴어가 자주 쓰입니다.",
+        "vi": "Hầu hết những người làm việc tại Thành quốc Vatican đều dùng tiếng Ý trong giao tiếp hằng ngày, còn trong các nghi lễ tôn giáo thì tiếng Latinh thường được sử dụng.",
+        "th": "คนส่วนใหญ่ที่ทำงานในนครรัฐวาติกันใช้ภาษาอิตาลีในชีวิตประจำวัน ส่วนในพิธีกรรมทางศาสนามักใช้ภาษาละติน",
+        "id": "Sebagian besar orang yang bekerja di Kota Vatikan menggunakan bahasa Italia sehari-hari, sedangkan bahasa Latin sering digunakan dalam upacara keagamaan."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 34090,
       "ja": "参列者の数が多すぎて、全員がサンピエトロ広場での葬儀に参加することは不可能でした。",
       "rubyHtml": "<ruby>参列者<rt>さんれつしゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>多<rt>おお</rt></ruby>すぎて、<ruby>全員<rt>ぜんいん</rt></ruby>がサンピエトロ<ruby>広場<rt>ひろば</rt></ruby>での<ruby>葬儀<rt>そうぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>することは<ruby>不可能<rt>ふかのう</rt></ruby>でした。",
-      "translation": "由于吊唁人数过于庞大，不可能让所有人都在圣彼得广场参加葬礼。"
+      "translation": "由于吊唁人数过于庞大，不可能让所有人都在圣彼得广场参加葬礼。",
+      "translations": {
+        "zh-Hans": "由于吊唁人数过于庞大，不可能让所有人都在圣彼得广场参加葬礼。",
+        "zh-Hant": "由於弔唁人數過於龐大，不可能讓所有人都在聖彼得廣場參加葬禮。",
+        "en": "There were so many mourners that it was impossible for everyone to attend the funeral in St. Peter's Square.",
+        "ja": "参加する人があまりにも多かったため、全員がサンピエトロ広場に入って葬儀に出席することはできませんでした。",
+        "ko": "참석자 수가 너무 많아서 모든 사람이 성 베드로 광장에서 열린 장례식에 참여하는 것은 불가능했습니다.",
+        "vi": "Số lượng người đến viếng quá đông nên không thể nào để tất cả mọi người cùng tham dự tang lễ tại Quảng trường Thánh Peter.",
+        "th": "จำนวนผู้เข้าร่วมพิธีมีมากเกินไป จนเป็นไปไม่ได้ที่ทุกคนจะเข้าร่วมพิธีศพในจัตุรัสเซนต์ปีเตอร์ได้ทั้งหมด",
+        "id": "Jumlah pelayat terlalu banyak sehingga mustahil bagi semua orang untuk menghadiri pemakaman di Lapangan Santo Petrus."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 44190,
       "ja": "ローマの各所には、人々に式典を見てもらおうと、大型テレビ画面がいくつも設置されていました。",
       "rubyHtml": "ローマの<ruby>各所<rt>かくしょ</rt></ruby>には、<ruby>人々<rt>ひとびと</rt></ruby>に<ruby>式典<rt>しきてん</rt></ruby>を<ruby>見<rt>み</rt></ruby>てもらおうと、<ruby>大型<rt>おおがた</rt></ruby>テレビ<ruby>画面<rt>がめん</rt></ruby>がいくつも<ruby>設置<rt>せっち</rt></ruby>されていました。",
-      "translation": "为了让民众观看仪式，罗马各处设置了多块大型电视屏幕。"
+      "translation": "为了让民众观看仪式，罗马各处设置了多块大型电视屏幕。",
+      "translations": {
+        "zh-Hans": "为了让民众观看仪式，罗马各处设置了多块大型电视屏幕。",
+        "zh-Hant": "為了讓民眾觀看儀式，羅馬各處設置了多塊大型電視螢幕。",
+        "en": "Large television screens were set up at various locations across Rome so that people could watch the ceremony.",
+        "ja": "人々が式典を見られるように、ローマのあちこちに大きなテレビ画面がいくつも用意されていました。",
+        "ko": "사람들이 의식을 볼 수 있도록 로마 곳곳에 대형 텔레비전 화면이 여러 대 설치되어 있었습니다.",
+        "vi": "Khắp các địa điểm ở Rome đã lắp đặt nhiều màn hình truyền hình cỡ lớn để người dân có thể theo dõi buổi lễ.",
+        "th": "ตามจุดต่างๆ ทั่วกรุงโรมมีการติดตั้งจอโทรทัศน์ขนาดใหญ่ไว้หลายจุดเพื่อให้ผู้คนได้รับชมพิธีการ",
+        "id": "Di berbagai penjuru Roma dipasang banyak layar televisi besar agar masyarakat dapat menyaksikan upacara tersebut."
+      }
     }
   ],
   "vocab": [
@@ -63,25 +103,85 @@
       "word": "独立国",
       "reading": "どくりつこく",
       "meaning": "独立国家",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "独立国家",
+        "zh-Hant": "獨立國家",
+        "en": "independent state, sovereign country",
+        "ja": "ほかの国に支配されず自分で政治を行う国",
+        "ko": "독립국",
+        "vi": "quốc gia độc lập",
+        "th": "ประเทศเอกราช, รัฐเอกราช",
+        "id": "negara merdeka"
+      }
     },
     {
       "word": "儀式",
       "reading": "ぎしき",
       "meaning": "仪式、典礼",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "仪式、典礼",
+        "zh-Hant": "儀式、典禮",
+        "en": "ceremony, ritual, rite",
+        "ja": "宗教や公の場で決められた手順に沿って行う行事",
+        "ko": "의식, 전례",
+        "vi": "nghi lễ, nghi thức",
+        "th": "พิธีกรรม, พิธีการ",
+        "id": "upacara, ritual"
+      }
     },
     {
       "word": "参列者",
       "reading": "さんれつしゃ",
       "meaning": "出席者、参加者",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "出席者、参加者",
+        "zh-Hant": "出席者、參加者",
+        "en": "attendee, participant, mourner",
+        "ja": "式典や葬儀などに出席する人",
+        "ko": "참석자, 참례자",
+        "vi": "người tham dự, người đến viếng",
+        "th": "ผู้เข้าร่วมพิธี",
+        "id": "peserta upacara, hadirin"
+      }
     },
     {
       "word": "設置",
       "reading": "せっち",
       "meaning": "设置、安装",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "设置、安装",
+        "zh-Hant": "設置、安裝",
+        "en": "installation, setting up, placement",
+        "ja": "機械や設備などをその場所に備え付けること",
+        "ko": "설치",
+        "vi": "lắp đặt, bố trí",
+        "th": "การติดตั้ง",
+        "id": "pemasangan, penempatan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 人文：世界最小国梵蒂冈与宗教盛典",
+    "zh-Hant": "N1 人文：世界最小國梵蒂岡與宗教盛典",
+    "en": "N1 Culture: Vatican City, the World's Smallest Independent State, Its Languages and Ceremonies",
+    "ja": "N1 文化：世界最小の独立国バチカン市国と言語・儀式",
+    "ko": "N1 인문: 세계 최소 독립국 바티칸 시국과 언어·의식",
+    "vi": "N1 Văn hóa: Thành quốc Vatican — quốc gia độc lập nhỏ nhất thế giới, ngôn ngữ và nghi lễ",
+    "th": "N1 วัฒนธรรม: นครรัฐวาติกัน รัฐเอกราชที่เล็กที่สุดในโลก ภาษาและพิธีกรรม",
+    "id": "N1 Budaya: Kota Vatikan, Negara Merdeka Terkecil di Dunia, Bahasa dan Upacaranya"
+  },
+  "summary_i18n": {
+    "zh-Hans": "4 句同源欧洲人文短篇：走进人口约 800 人的世界最小独立国梵蒂冈，了解其日常意语与仪式拉丁语及圣彼得广场盛典。",
+    "zh-Hant": "4 句同源歐洲人文短篇：走進人口約 800 人的世界最小獨立國梵蒂岡，了解其日常義大利語與儀式拉丁語及聖彼得廣場盛典。",
+    "en": "Four European culture sentences introducing Vatican City, the world's smallest independent state with a population of around 800, its everyday Italian and liturgical Latin, and major ceremonies at St. Peter's Square.",
+    "ja": "人口約800人の世界最小の独立国バチカン市国を紹介する4文の文化レポート。日常のイタリア語や儀式でのラテン語、サンピエトロ広場での大規模な式典について学びます。",
+    "ko": "인구 약 800명의 세계 최소 독립국 바티칸 시국을 소개하는 4문장의 유럽 인문 단편으로, 일상어인 이탈리아어와 의식용 라틴어, 성 베드로 광장의 대규모 의식을 다룹니다.",
+    "vi": "4 câu văn hóa châu Âu giới thiệu Thành quốc Vatican — quốc gia độc lập nhỏ nhất thế giới với dân số khoảng 800 người, tiếng Ý trong đời sống thường nhật, tiếng Latinh trong nghi lễ và đại lễ tại Quảng trường Thánh Peter.",
+    "th": "บทความสั้นด้านวัฒนธรรมยุโรป 4 ประโยค พาไปรู้จักนครรัฐวาติกัน ประเทศเอกราชที่เล็กที่สุดในโลกซึ่งมีประชากรราว 800 คน การใช้ภาษาอิตาลีในชีวิตประจำวันและภาษาละตินในพิธีกรรม ตลอดจนพิธีใหญ่ ณ จัตุรัสเซนต์ปีเตอร์",
+    "id": "Empat kalimat budaya Eropa yang memperkenalkan Kota Vatikan, negara merdeka terkecil di dunia berpenduduk sekitar 800 jiwa, penggunaan bahasa Italia sehari-hari dan bahasa Latin dalam upacara, serta prosesi besar di Lapangan Santo Petrus."
+  }
 }

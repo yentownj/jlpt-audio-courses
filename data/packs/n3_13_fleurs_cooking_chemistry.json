@@ -31,7 +31,17 @@
       "endMs": 10270,
       "ja": "乾いた粉を2つ合わせてくるくるとこね回し、清潔な濡れた手でぎゅっと握ります。",
       "rubyHtml": "<ruby>乾<rt>かわ</rt></ruby>いた<ruby>粉<rt>こな</rt></ruby>を2つ<ruby>合<rt>あ</rt></ruby>わせてくるくるとこね<ruby>回<rt>まわ</rt></ruby>し、<ruby>清潔<rt>せいけつ</rt></ruby>な<ruby>濡<rt>ぬ</rt></ruby>れた<ruby>手<rt>て</rt></ruby>でぎゅっと<ruby>握<rt>にぎ</rt></ruby>ります。",
-      "translation": "把两种干粉混在一起来回揉匀，再用干净湿润的手紧紧攥实。"
+      "translation": "把两种干粉混在一起来回揉匀，再用干净湿润的手紧紧攥实。",
+      "translations": {
+        "zh-Hans": "把两种干粉混在一起来回揉匀，再用干净湿润的手紧紧攥实。",
+        "zh-Hant": "把兩種乾粉混在一起來回揉勻，再用乾淨濕潤的手緊緊攥實。",
+        "en": "Combine the two dry powders, knead them together with a swirling motion, and squeeze them firmly with clean, damp hands.",
+        "ja": "乾いた2種類の粉を混ぜてぐるぐるこね、きれいなぬれた手でぎゅっと強く握ります。",
+        "ko": "마른 가루 두 가지를 섞어 빙글빙글 치댄 뒤, 깨끗하고 물기 있는 손으로 꾹 쥐어 줍니다.",
+        "vi": "Trộn hai loại bột khô lại với nhau rồi nhào đều theo vòng tròn, sau đó dùng tay sạch hơi ướt nắm thật chặt.",
+        "th": "ผสมผงแห้งทั้งสองชนิดเข้าด้วยกันแล้วนวดวนให้เข้ากัน จากนั้นใช้มือที่สะอาดและเปียกหมาดๆ กำให้แน่น",
+        "id": "Campurkan dua bubuk kering lalu uleni dengan gerakan memutar, kemudian kepalkan erat-erat dengan tangan bersih yang basah."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 22720,
       "ja": "手についた水分が外側の層と反応し、妙な感触になり、一種の殻のようなものを形成します。",
       "rubyHtml": "<ruby>手<rt>て</rt></ruby>についた<ruby>水分<rt>すいぶん</rt></ruby>が<ruby>外側<rt>そとがわ</rt></ruby>の<ruby>層<rt>そう</rt></ruby>と<ruby>反応<rt>はんのう</rt></ruby>し、<ruby>妙<rt>みょう</rt></ruby>な<ruby>感触<rt>かんしょく</rt></ruby>になり、<ruby>一種<rt>いっしゅ</rt></ruby>の<ruby>殻<rt>から</rt></ruby>のようなものを<ruby>形成<rt>けいせい</rt></ruby>します。",
-      "translation": "手上的水分与外层发生反应，带来奇妙的触感，并形成一种类似外壳的物质。"
+      "translation": "手上的水分与外层发生反应，带来奇妙的触感，并形成一种类似外壳的物质。",
+      "translations": {
+        "zh-Hans": "手上的水分与外层发生反应，带来奇妙的触感，并形成一种类似外壳的物质。",
+        "zh-Hant": "手上的水分與外層發生反應，帶來奇妙的觸感，並形成一種類似外殼的物質。",
+        "en": "The moisture on your hands reacts with the outer layer, creating a strange texture and forming a kind of shell.",
+        "ja": "手についた水が外側の表面と反応して不思議な手ざわりになり、から（殻）のような膜ができます。",
+        "ko": "손에 묻은 수분이 바깥층과 반응해 묘한 촉감이 나며, 일종의 껍질 같은 것이 형성됩니다.",
+        "vi": "Hơi ẩm trên tay sẽ phản ứng với lớp bên ngoài, tạo ra cảm giác khá lạ và hình thành một lớp giống như vỏ bọc.",
+        "th": "ความชื้นที่ติดมือจะทำปฏิกิริยากับชั้นนอก ทำให้เกิดสัมผัสที่แปลกตาและก่อตัวขึ้นคล้ายเปลือกหุ้ม",
+        "id": "Kelembapan di tangan bereaksi dengan lapisan luar, menghasilkan tekstur yang unik dan membentuk semacam cangkang."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 34860,
       "ja": "生地の温度が上がりすぎないように気を付けてください（縮みの原因になったり、極端な場合は焦げ付きの原因になります）。",
       "rubyHtml": "<ruby>生地<rt>きじ</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりすぎないように<ruby>気<rt>き</rt></ruby>を<ruby>付<rt>つ</rt></ruby>けてください（<ruby>縮<rt>ちぢ</rt></ruby>みの<ruby>原因<rt>げんいん</rt></ruby>になったり、<ruby>極端<rt>きょくたん</rt></ruby>な<ruby>場合<rt>ばあい</rt></ruby>は<ruby>焦<rt>こ</rt></ruby>げ<ruby>付<rt>つ</rt></ruby>きの<ruby>原因<rt>げんいん</rt></ruby>になります）。",
-      "translation": "请注意不要让布料温度过高，否则可能导致缩水，极端情况下甚至会烫焦。"
+      "translation": "请注意不要让布料温度过高，否则可能导致缩水，极端情况下甚至会烫焦。",
+      "translations": {
+        "zh-Hans": "请注意不要让布料温度过高，否则可能导致缩水，极端情况下甚至会烫焦。",
+        "zh-Hant": "請注意不要讓布料溫度過高，否則可能導致縮水，極端情況下甚至會燙焦。",
+        "en": "Be careful not to let the fabric get too hot (it can cause shrinkage or, in extreme cases, scorching).",
+        "ja": "布の温度が高くなりすぎないように気をつけてください。縮んだり、ひどいときには焦げたりする原因になります。",
+        "ko": "원단의 온도가 너무 높아지지 않도록 주의하세요. 줄어들거나 심한 경우에는 눌어붙어 탈 수 있습니다.",
+        "vi": "Hãy chú ý đừng để nhiệt độ của vải tăng quá cao (có thể gây co rút hoặc trong trường hợp nghiêm trọng sẽ bị cháy xém).",
+        "th": "โปรดระวังอย่าให้อุณหภูมิของเนื้อผ้าสูงเกินไป เพราะอาจทำให้ผ้าหดตัว หรือในกรณีรุนแรงอาจทำให้ไหม้เกรียมได้",
+        "id": "Berhati-hatilah agar suhu kain tidak terlalu tinggi (dapat menyebabkan penyusutan atau dalam kasus ekstrem dapat membuatnya hangus)."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 44970,
       "ja": "カレーは水分量に応じて「ドライ」か「ウェット」のどちらかに分類されます。",
       "rubyHtml": "カレーは<ruby>水分量<rt>すいぶんりょう</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて「ドライ」か「ウェット」のどちらかに<ruby>分類<rt>ぶんるい</rt></ruby>されます。",
-      "translation": "咖喱会根据水分含量被归类为“干式”或“湿式”两种之一。"
+      "translation": "咖喱会根据水分含量被归类为“干式”或“湿式”两种之一。",
+      "translations": {
+        "zh-Hans": "咖喱会根据水分含量被归类为“干式”或“湿式”两种之一。",
+        "zh-Hant": "咖哩會根據水分含量被歸類為「乾式」或「濕式」兩種之一。",
+        "en": "Depending on the amount of liquid, curries are classified as either \"dry\" or \"wet.\"",
+        "ja": "カレーは水分の量によって、「ドライ」か「ウェット」のどちらかに分けられます。",
+        "ko": "카레는 수분량에 따라 '드라이' 또는 '웨트' 중 하나로 분류됩니다.",
+        "vi": "Tùy theo lượng nước mà cà ri được phân loại thành \"khô\" (dry) hoặc \"ướt\" (wet).",
+        "th": "แกงกะหรี่จะถูกจำแนกเป็นแบบ \"แห้ง\" (ดราย) หรือแบบ \"น้ำ\" (เว็ต) ตามปริมาณน้ำที่มี",
+        "id": "Berdasarkan kadar airnya, kari diklasifikasikan menjadi \"kering\" (dry) atau \"basah\" (wet)."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 52950,
       "ja": "カレーは、ハーブやスパイスをベースに、肉や野菜を煮込む料理です。",
       "rubyHtml": "カレーは、ハーブやスパイスをベースに、<ruby>肉<rt>にく</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>を<ruby>煮込<rt>にこ</rt></ruby>む<ruby>料理<rt>りょうり</rt></ruby>です。",
-      "translation": "咖喱是以香草和香料为基底，加入肉类和蔬菜炖煮而成的料理。"
+      "translation": "咖喱是以香草和香料为基底，加入肉类和蔬菜炖煮而成的料理。",
+      "translations": {
+        "zh-Hans": "咖喱是以香草和香料为基底，加入肉类和蔬菜炖煮而成的料理。",
+        "zh-Hant": "咖哩是以香草和香料為基底，加入肉類和蔬菜燉煮而成的料理。",
+        "en": "Curry is a dish made by simmering meat and vegetables in a base of herbs and spices.",
+        "ja": "カレーは、ハーブやスパイスを使って肉や野菜をじっくり煮る料理です。",
+        "ko": "카레는 허브와 향신료를 기본으로 고기와 채소를 푹 끓여 만드는 요리입니다.",
+        "vi": "Cà ri là món ăn hầm thịt và rau củ trên nền các loại thảo mộc và gia vị.",
+        "th": "แกงกะหรี่เป็นอาหารที่นำเนื้อสัตว์และผักมาเคี่ยวโดยมีสมุนไพรและเครื่องเทศเป็นหลัก",
+        "id": "Kari adalah hidangan yang dimasak dengan merebus perlahan daging dan sayuran menggunakan bahan dasar herba dan rempah-rempah."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 65160,
       "ja": "キャベツの汁は化学物質に反応し、酸性かアルカリ性（塩基性）かによって色が変わります。",
       "rubyHtml": "キャベツの<ruby>汁<rt>しる</rt></ruby>は<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>に<ruby>反応<rt>はんのう</rt></ruby>し、<ruby>酸性<rt>さんせい</rt></ruby>かアルカリ<ruby>性<rt>せい</rt></ruby>（<ruby>塩基性<rt>えんきせい</rt></ruby>）かによって<ruby>色<rt>いろ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
-      "translation": "卷心菜汁会与化学物质发生反应，并根据其呈酸性还是碱性而改变颜色。"
+      "translation": "卷心菜汁会与化学物质发生反应，并根据其呈酸性还是碱性而改变颜色。",
+      "translations": {
+        "zh-Hans": "卷心菜汁会与化学物质发生反应，并根据其呈酸性还是碱性而改变颜色。",
+        "zh-Hant": "捲心菜汁會與化學物質發生反應，並根據其呈酸性還是鹼性而改變顏色。",
+        "en": "Cabbage juice reacts with chemicals and changes color depending on whether they are acidic or alkaline (basic).",
+        "ja": "キャベツの汁は化学物質に反応して、酸性かアルカリ性かによって色が変わります。",
+        "ko": "양배추 즙은 화학 물질과 반응하여 산성인지 알칼리성(염기성)인지에 따라 색이 변합니다.",
+        "vi": "Nước ép bắp cải phản ứng với các chất hóa học và đổi màu tùy thuộc vào việc chất đó có tính axit hay tính kiềm (bazơ).",
+        "th": "น้ำกะหล่ำปลีจะทำปฏิกิริยากับสารเคมีและเปลี่ยนสีตามความเป็นกรดหรือความเป็นด่าง (เบส)",
+        "id": "Sari kubis bereaksi dengan zat kimia dan berubah warna tergantung pada sifatnya, apakah asam atau basa (alkali)."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 75240,
       "ja": "これを化学物質のpHといいます。紫キャベツの絞り汁で試験紙を作ることができます。",
       "rubyHtml": "これを<ruby>化学物質<rt>かがくぶっしつ</rt></ruby>のpHといいます。<ruby>紫<rt>むらさき</rt></ruby>キャベツの<ruby>絞<rt>しぼ</rt></ruby>り<ruby>汁<rt>じる</rt></ruby>で<ruby>試験紙<rt>しけんし</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ることができます。",
-      "translation": "这被称为化学物质的pH值。可以用紫甘蓝榨出的汁液来制作试纸。"
+      "translation": "这被称为化学物质的pH值。可以用紫甘蓝榨出的汁液来制作试纸。",
+      "translations": {
+        "zh-Hans": "这被称为化学物质的pH值。可以用紫甘蓝榨出的汁液来制作试纸。",
+        "zh-Hant": "這被稱為化學物質的pH值。可以用紫甘藍榨出的汁液來製作試紙。",
+        "en": "This is known as a chemical's pH. You can make test strips using the juice squeezed from red cabbage.",
+        "ja": "これを化学物質のpHと言います。紫キャベツをしぼった汁でテスト用の紙を作ることができます。",
+        "ko": "이를 화학 물질의 pH라고 합니다. 적양배추에서 짜낸 즙으로 시험지를 만들 수 있습니다.",
+        "vi": "Điều này được gọi là độ pH của chất hóa học. Bạn có thể làm giấy thử từ nước ép bắp cải tím.",
+        "th": "สิ่งนี้เรียกว่าค่า pH ของสารเคมี เราสามารถนำน้ำที่คั้นจากกะหล่ำปลีม่วงมาทำเป็นกระดาษทดสอบได้",
+        "id": "Ini disebut pH zat kimia. Kita dapat membuat kertas uji menggunakan sari perasan kubis ungu."
+      }
     }
   ],
   "vocab": [
@@ -87,31 +157,101 @@
       "word": "生地",
       "reading": "きじ",
       "meaning": "面团；布料",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "面团；布料",
+        "zh-Hant": "麵糰；布料",
+        "en": "dough, batter; fabric, cloth",
+        "ja": "パンや菓子の材料をこねたもの。または洋服を作る布",
+        "ko": "반죽; 원단, 천",
+        "vi": "bột nhào; vải vóc",
+        "th": "แป้งนวด; เนื้อผ้า",
+        "id": "adonan; kain, bahan tekstil"
+      }
     },
     {
       "word": "焦げ付き",
       "reading": "こげつき",
       "meaning": "烧焦、粘锅",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "烧焦、粘锅",
+        "zh-Hant": "燒焦、黏鍋",
+        "en": "scorching, burning, sticking to a pan",
+        "ja": "熱で黒く焦げてくっつくこと",
+        "ko": "눌어붙음, 타서 들러붙음",
+        "vi": "cháy khét, dính cháy vào nồi",
+        "th": "การไหม้เกรียม, การไหม้ติดกระทะ",
+        "id": "hangus, gosong, lengket terbakar"
+      }
     },
     {
       "word": "煮込む",
       "reading": "にこむ",
       "meaning": "慢炖、熬煮",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "慢炖、熬煮",
+        "zh-Hant": "慢燉、熬煮",
+        "en": "to simmer, to stew slowly",
+        "ja": "材料に味がよくしみこむまで、時間をかけて煮ること",
+        "ko": "푹 끓이다, 졸이다",
+        "vi": "hầm nhừ, ninh kỹ",
+        "th": "เคี่ยว, ตุ๋นให้เข้าเนื้อ",
+        "id": "merebus perlahan, menyemur, memasak hingga meresap"
+      }
     },
     {
       "word": "反応",
       "reading": "はんのう",
       "meaning": "反应",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "反应",
+        "zh-Hant": "反應",
+        "en": "reaction, response",
+        "ja": "刺激や別の物質に対して変化が起こること",
+        "ko": "반응",
+        "vi": "phản ứng",
+        "th": "ปฏิกิริยา, การตอบสนอง",
+        "id": "reaksi, tanggapan"
+      }
     },
     {
       "word": "絞り汁",
       "reading": "しぼりじる",
       "meaning": "榨出的汁液",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "榨出的汁液",
+        "zh-Hant": "榨出的汁液",
+        "en": "squeezed juice, extract",
+        "ja": "野菜や果物などをしぼって出した液",
+        "ko": "짜낸 즙",
+        "vi": "nước ép, nước cốt vắt ra",
+        "th": "น้ำคั้น",
+        "id": "air perasan, sari perasan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 科普：厨房烘焙、咖喱分类与化学 pH 实验",
+    "zh-Hant": "N3 科普：廚房烘焙、咖哩分類與化學 pH 實驗",
+    "en": "N3 Science & Cooking: Dough & Fabric Care, Curry Types, and Red Cabbage pH",
+    "ja": "N3 豆知識：生地づくり・カレーと紫キャベツの科学",
+    "ko": "N3 생활 과학: 반죽과 원단 관리, 카레 분류 및 적양배추 pH 실험",
+    "vi": "N3 Khoa học đời sống: Làm bột, phân loại cà ri và thí nghiệm pH bắp cải tím",
+    "th": "N3 ความรู้คู่ครัว: การนวดแป้ง ประเภทของแกงกะหรี่ และการทดลองค่า pH กะหล่ำปลีม่วง",
+    "id": "N3 Sains Dapur: Mengolah Adonan, Jenis Kari, dan Eksperimen pH Kubis Ungu"
+  },
+  "summary_i18n": {
+    "zh-Hans": "7 句生活美食与厨房科学：揉面团控温防焦技巧、干湿咖喱分类，以及用紫甘蓝汁测试溶液酸碱度的趣味实验。",
+    "zh-Hant": "7 句生活美食與廚房科學：揉麵糰控溫防焦技巧、乾濕咖哩分類，以及用紫甘藍汁測試溶液酸鹼度的趣味實驗。",
+    "en": "7 everyday food and kitchen-science sentences covering kneading dry powders, heat control to prevent shrinking or scorching, dry vs. wet curries, and testing pH with red cabbage juice.",
+    "ja": "粉のこね方や生地の温度管理のコツ、ドライとウェットのカレー分類、さらに紫キャベツの汁で酸性・アルカリ性を調べる実験まで、暮らしと料理にまつわる科学の7文です。",
+    "ko": "가루 반죽법과 온도 조절 요령, 드라이·웨트 카레의 분류, 적양배추 즙으로 산성과 알칼리성을 판별하는 재미있는 실험까지 요리 속 과학을 담은 7개 문장입니다.",
+    "vi": "7 câu về ẩm thực và khoa học nhà bếp: kỹ thuật nhào bột và kiểm soát nhiệt độ tránh cháy, phân loại cà ri khô và ướt, cùng thí nghiệm thú vị đo độ pH bằng nước ép bắp cải tím.",
+    "th": "7 ประโยคความรู้เรื่องอาหารและวิทยาศาสตร์ในครัว: เทคนิคการนวดแป้งและควบคุมอุณหภูมิไม่ให้ไหม้ การจำแนกแกงกะหรี่แบบแห้งและแบบน้ำ รวมถึงการทดลองวัดค่ากรด-ด่างด้วยน้ำกะหล่ำปลีม่วง",
+    "id": "7 kalimat kuliner dan sains dapur: teknik menguleni tepung dan menjaga suhu agar tidak gosong, klasifikasi kari kering dan basah, serta eksperimen seru menguji pH dengan sari kubis ungu."
+  }
 }

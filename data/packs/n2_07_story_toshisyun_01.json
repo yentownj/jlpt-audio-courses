@@ -31,7 +31,17 @@
       "endMs": 1400,
       "ja": "或春の日暮です。",
       "rubyHtml": "<ruby>或<rt>ある</rt></ruby><ruby>春<rt>はる</rt></ruby>の<ruby>日暮<rt>ひぐれ</rt></ruby>です。",
-      "translation": "那是一个春天的傍晚。"
+      "translation": "那是一个春天的傍晚。",
+      "translations": {
+        "zh-Hans": "那是一个春天的傍晚。",
+        "zh-Hant": "那是一個春天的傍晚。",
+        "en": "It was a spring evening.",
+        "ja": "ある春の夕方のことです。",
+        "ko": "어느 봄날 해 질 녘이었습니다.",
+        "vi": "Đó là một buổi chiều mùa xuân.",
+        "th": "เป็นยามเย็นวันหนึ่งในฤดูใบไม้ผลิ",
+        "id": "Itu adalah suatu sore di musim semi."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 7900,
       "ja": "唐の都洛陽の西の門の下に、ぼんやり空を仰いでいる、一人の若者がありました。",
       "rubyHtml": "<ruby>唐<rt>とう</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby><ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>西<rt>にし</rt></ruby>の<ruby>門<rt>もん</rt></ruby>の<ruby>下<rt>した</rt></ruby>に、ぼんやり<ruby>空<rt>そら</rt></ruby>を<ruby>仰<rt>あお</rt></ruby>いでいる、<ruby>一人<rt>ひとり</rt></ruby>の<ruby>若者<rt>わかもの</rt></ruby>がありました。",
-      "translation": "唐朝都城洛阳的西门之下，有一名年轻人正茫然地仰望着天空。"
+      "translation": "唐朝都城洛阳的西门之下，有一名年轻人正茫然地仰望着天空。",
+      "translations": {
+        "zh-Hans": "唐朝都城洛阳的西门之下，有一名年轻人正茫然地仰望着天空。",
+        "zh-Hant": "唐朝都城洛陽的西門之下，有一名年輕人正茫然地仰望著天空。",
+        "en": "Beneath the west gate of Luoyang, the capital of Tang China, a young man stood gazing vacantly up at the sky.",
+        "ja": "唐の都である洛陽の西の門の下で、一人の若者がぼんやりと空を見上げていました。",
+        "ko": "당나라의 수도 낙양의 서문 아래에 멍하니 하늘을 올려다보고 있는 한 젊은이가 있었습니다.",
+        "vi": "Dưới cổng Tây kinh thành Lạc Dương thời nhà Đường, có một chàng thanh niên đang thẫn thờ ngước nhìn bầu trời.",
+        "th": "ใต้ประตูทิศตะวันตกแห่งนครลั่วหยาง เมืองหลวงของราชวงศ์ถัง มีชายหนุ่มคนหนึ่งกำลังเหม่อมองท้องฟ้าอยู่",
+        "id": "Di bawah gerbang barat Luoyang, ibu kota Dinasti Tang, ada seorang pemuda yang sedang menatap langit dengan tatapan kosong."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 19380,
       "ja": "若者は名を杜子春といって、元は金持の息子でしたが、今は財産を費い尽して、その日の暮しにも困る位、憐な身分になっているのです。",
       "rubyHtml": "<ruby>若者<rt>わかもの</rt></ruby>は<ruby>名<rt>な</rt></ruby>を<ruby>杜子春<rt>とししゅん</rt></ruby>といって、<ruby>元<rt>もと</rt></ruby>は<ruby>金持<rt>かねもち</rt></ruby>の<ruby>息子<rt>むすこ</rt></ruby>でしたが、<ruby>今<rt>いま</rt></ruby>は<ruby>財産<rt>ざいさん</rt></ruby>を<ruby>費<rt>つか</rt></ruby>い<ruby>尽<rt>つ</rt></ruby>して、その<ruby>日<rt>ひ</rt></ruby>の<ruby>暮<rt>くら</rt></ruby>しにも<ruby>困<rt>こま</rt></ruby>る<ruby>位<rt>くらい</rt></ruby>、<ruby>憐<rt>あわれ</rt></ruby>な<ruby>身分<rt>みぶん</rt></ruby>になっているのです。",
-      "translation": "年轻人名叫杜子春，原本是富家子弟，如今却挥霍光了家产，落魄到连眼前的生计都难以维持。"
+      "translation": "年轻人名叫杜子春，原本是富家子弟，如今却挥霍光了家产，落魄到连眼前的生计都难以维持。",
+      "translations": {
+        "zh-Hans": "年轻人名叫杜子春，原本是富家子弟，如今却挥霍光了家产，落魄到连眼前的生计都难以维持。",
+        "zh-Hant": "年輕人名叫杜子春，原本是富家子弟，如今卻揮霍光了家產，落魄到連眼前的生計都難以維持。",
+        "en": "The young man was named Toshishun. Though he had once been the son of a wealthy family, he had squandered all his fortune and fallen into such pitiful straits that he struggled even to get through the day.",
+        "ja": "若者の名前は杜子春といい、昔はお金持ちの息子でしたが、今では財産を全部使ってしまい、毎日の生活にも困るほどかわいそうな状態になっていました。",
+        "ko": "젊은이의 이름은 두자춘으로, 원래는 부잣집 아들이었으나 지금은 재산을 모두 탕진해 당장 하루 먹고살기도 막막할 만큼 가련한 신세가 되어 있었습니다.",
+        "vi": "Chàng thanh niên tên là Đỗ Tử Xuân, vốn là con nhà giàu có, nhưng nay đã tiêu xài sạch gia sản, sa sút thảm hại đến mức không đủ sống qua ngày.",
+        "th": "ชายหนุ่มผู้นี้ชื่อว่าโทชิชุน เดิมทีเป็นลูกชายเศรษฐี แต่บัดนี้ได้ผลาญสมบัติจนหมดเกลี้ยง ตกอับน่าเวทนาถึงขั้นขัดสนแม้กระทั่งการประทังชีวิตในแต่ละวัน",
+        "id": "Pemuda itu bernama Toshishun. Dahulu ia adalah putra keluarga kaya, tetapi kini ia telah menghabiskan seluruh hartanya hingga jatuh miskin dan kesulitan menyambung hidup sehari-hari."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 30860,
       "ja": "何しろその頃洛陽といえば、天下に並ぶもののない、繁昌を極めた都ですから、往来にはまだしっきりなく、人や車が通っていました。",
       "rubyHtml": "<ruby>何<rt>なに</rt></ruby>しろその<ruby>頃<rt>ころ</rt></ruby><ruby>洛陽<rt>らくよう</rt></ruby>といえば、<ruby>天下<rt>てんか</rt></ruby>に<ruby>並<rt>なら</rt></ruby>ぶもののない、<ruby>繁昌<rt>はんじょう</rt></ruby>を<ruby>極<rt>きわ</rt></ruby>めた<ruby>都<rt>みやこ</rt></ruby>ですから、<ruby>往来<rt>おうらい</rt></ruby>にはまだしっきりなく、<ruby>人<rt>ひと</rt></ruby>や<ruby>車<rt>くるま</rt></ruby>が<ruby>通<rt>とお</rt></ruby>っていました。",
-      "translation": "毕竟当时的洛阳是天下无双、繁华至极的都城，大街上依然车水马龙、行人络绎不绝。"
+      "translation": "毕竟当时的洛阳是天下无双、繁华至极的都城，大街上依然车水马龙、行人络绎不绝。",
+      "translations": {
+        "zh-Hans": "毕竟当时的洛阳是天下无双、繁华至极的都城，大街上依然车水马龙、行人络绎不绝。",
+        "zh-Hant": "畢竟當時的洛陽是天下無雙、繁華至極的都城，大街上依然車水馬龍、行人絡繹不絕。",
+        "en": "After all, Luoyang at that time was a capital of unrivaled prosperity, so people and carriages were still streaming endlessly along the street.",
+        "ja": "当時の洛陽は、ほかに比べるものがないほど栄えた都だったので、道にはまだ途切れなく人や車が行き来していました。",
+        "ko": "워낙 그 무렵 낙양은 천하에 견줄 데 없이 번성한 수도였기에, 거리에는 여전히 사람과 수레가 끊임없이 오가고 있었습니다.",
+        "vi": "Dù sao lúc bấy giờ Lạc Dương cũng là kinh đô phồn hoa bậc nhất thiên hạ, nên trên đường phố người xe vẫn còn qua lại tấp nập không ngớt.",
+        "th": "เพราะลั่วหยางในยุคนั้นเป็นเมืองหลวงที่เจริญรุ่งเรืองที่สุดไร้เทียมทาน บนท้องถนนจึงยังคงมีผู้คนและรถม้าสัญจรไปมาอย่างไม่ขาดสาย",
+        "id": "Lagipula, pada masa itu Luoyang adalah ibu kota yang paling makmur tiada tandingan di dunia, sehingga orang dan kereta masih terus berlalu-lalang tanpa henti di jalanan."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 47780,
       "ja": "門一ぱいに当っている、油のような夕日の光の中に、老人のかぶった紗の帽子や、土耳古の女の金の耳環や、白馬に飾った色糸の手綱が、絶えず流れて行く容子は、まるで画のような美しさです。",
       "rubyHtml": "<ruby>門<rt>もん</rt></ruby><ruby>一<rt>いっ</rt></ruby>ぱいに<ruby>当<rt>あた</rt></ruby>っている、<ruby>油<rt>あぶら</rt></ruby>のような<ruby>夕日<rt>ゆうひ</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、<ruby>老人<rt>ろうじん</rt></ruby>のかぶった<ruby>紗<rt>しゃ</rt></ruby>の<ruby>帽子<rt>ぼうし</rt></ruby>や、<ruby>土耳古<rt>トルコ</rt></ruby>の<ruby>女<rt>おんな</rt></ruby>の<ruby>金<rt>きん</rt></ruby>の<ruby>耳環<rt>みみわ</rt></ruby>や、<ruby>白馬<rt>しろうま</rt></ruby>に<ruby>飾<rt>かざ</rt></ruby>った<ruby>色糸<rt>いろいと</rt></ruby>の<ruby>手綱<rt>たづな</rt></ruby>が、<ruby>絶<rt>た</rt></ruby>えず<ruby>流<rt>なが</rt></ruby>れて<ruby>行<rt>ゆ</rt></ruby>く<ruby>容子<rt>ようす</rt></ruby>は、まるで<ruby>画<rt>え</rt></ruby>のような<ruby>美<rt>うつく</rt></ruby>しさです。",
-      "translation": "在洒满城门、如油彩般浓艳的夕阳余晖里，老者的纱帽、西域女子的金耳环、白马饰着彩线的缰绳不断流动而过，美得宛若画卷。"
+      "translation": "在洒满城门、如油彩般浓艳的夕阳余晖里，老者的纱帽、西域女子的金耳环、白马饰着彩线的缰绳不断流动而过，美得宛若画卷。",
+      "translations": {
+        "zh-Hans": "在洒满城门、如油彩般浓艳的夕阳余晖里，老者的纱帽、西域女子的金耳环、白马饰着彩线的缰绳不断流动而过，美得宛若画卷。",
+        "zh-Hant": "在灑滿城門、如油彩般濃豔的夕陽餘暉裡，老者的紗帽、西域女子的金耳環、白馬飾著彩線的韁繩不斷流動而過，美得宛若畫卷。",
+        "en": "In the rich, oil-like glow of the setting sun flooding the gate, old men's gauze hats, Turkish women's gold earrings, and white horses' colorful silk reins flowed continuously past—a sight as beautiful as a painting.",
+        "ja": "門いっぱいに差し込む油のように濃い夕日の中で、老人の薄い布の帽子や、トルコの女性の金のイヤリング、白馬を飾る色とりどりの手綱が絶えず流れていく様子は、まるで絵のように美しいものでした。",
+        "ko": "성문을 가득 비추는 기름처럼 짙은 저녁놀 속에서 노인이 쓴 비단 모자와 서역 여인의 금귀걸이, 백마를 장식한 색실 고삐가 끊임없이 흘러가는 모습은 마치 한 폭의 그림처럼 아름다웠습니다.",
+        "vi": "Trong ánh hoàng hôn đậm đặc như sơn dầu phủ kín cổng thành, chiếc mũ lụa của các cụ già, đôi khuyên tai vàng của phụ nữ Tây Vực và dây cương thêu chỉ màu trên những con ngựa trắng nối tiếp nhau lướt qua, đẹp tựa một bức tranh.",
+        "th": "ท่ามกลางแสงอาทิตย์อัสดงเข้มข้นดุจสีน้ำมันที่สาดส่องทั่วประตูเมือง หมวกผ้าโปร่งของคนชรา ต่างหูทองของหญิงชาวเติร์ก และสายบังเหียนไหมหลากสีที่ประดับบนม้าขาวต่างเคลื่อนผ่านไปอย่างไม่ขาดสาย งดงามราวกับภาพวาด",
+        "id": "Di bawah cahaya senja yang pekat bak cat minyak menyinari seluruh gerbang, topi kasa para orang tua, anting emas wanita Turki, dan tali kekang benang warna-warni pada kuda putih terus mengalir lewat—pemandangan yang indah bagaikan lukisan."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 54740,
       "ja": "しかし杜子春は相変らず、門の壁に身を凭せて、ぼんやり空ばかり眺めていました。",
       "rubyHtml": "しかし<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>相変<rt>あいかわ</rt></ruby>らず、<ruby>門<rt>もん</rt></ruby>の<ruby>壁<rt>かべ</rt></ruby>に<ruby>身<rt>み</rt></ruby>を<ruby>凭<rt>もた</rt></ruby>せて、ぼんやり<ruby>空<rt>そら</rt></ruby>ばかり<ruby>眺<rt>なが</rt></ruby>めていました。",
-      "translation": "然而杜子春依然靠在城门墙边，只是失神地望着天空。"
+      "translation": "然而杜子春依然靠在城门墙边，只是失神地望着天空。",
+      "translations": {
+        "zh-Hans": "然而杜子春依然靠在城门墙边，只是失神地望着天空。",
+        "zh-Hant": "然而杜子春依然靠在城門牆邊，只是失神地望著天空。",
+        "en": "Yet Toshishun remained leaning against the wall of the gate, staring blankly at the sky.",
+        "ja": "しかし、杜子春は変わらず門の壁にもたれて、ぼんやりと空ばかり見ていました。",
+        "ko": "하지만 두자춘은 여전히 성문 벽에 몸을 기댄 채 멍하니 하늘만 바라보고 있었습니다.",
+        "vi": "Thế nhưng Đỗ Tử Xuân vẫn cứ tựa mình vào tường cổng thành, chỉ thẫn thờ nhìn lên bầu trời.",
+        "th": "ทว่าโทชิชุนยังคงพิงกำแพงประตูเมือง เหม่อมองแต่ท้องฟ้าอยู่อย่างนั้นเช่นเดิม",
+        "id": "Namun Toshishun tetap saja bersandar di dinding gerbang, hanya menatap langit dengan tatapan hampa."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 64380,
       "ja": "空には、もう細い月が、うらうらと靡いた霞の中に、まるで爪の痕かと思う程、かすかに白く浮んでいるのです。",
       "rubyHtml": "<ruby>空<rt>そら</rt></ruby>には、もう<ruby>細<rt>ほそ</rt></ruby>い<ruby>月<rt>つき</rt></ruby>が、うらうらと<ruby>靡<rt>なび</rt></ruby>いた<ruby>霞<rt>かすみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、まるで<ruby>爪<rt>つめ</rt></ruby>の<ruby>痕<rt>あと</rt></ruby>かと<ruby>思<rt>おも</rt></ruby>う<ruby>程<rt>ほど</rt></ruby>、かすかに<ruby>白<rt>しろ</rt></ruby>く<ruby>浮<rt>うか</rt></ruby>んでいるのです。",
-      "translation": "天际间，一弯纤细的新月已在轻烟般飘散的晚霞里泛出淡白，宛如一道指甲掐痕。"
+      "translation": "天际间，一弯纤细的新月已在轻烟般飘散的晚霞里泛出淡白，宛如一道指甲掐痕。",
+      "translations": {
+        "zh-Hans": "天际间，一弯纤细的新月已在轻烟般飘散的晚霞里泛出淡白，宛如一道指甲掐痕。",
+        "zh-Hant": "天際間，一彎纖細的新月已在輕煙般飄散的晚霞裡泛出淡白，宛如一道指甲掐痕。",
+        "en": "In the sky, a slender crescent moon already floated faintly white in the drifting mist, looking almost like the mark of a fingernail.",
+        "ja": "空には、薄く広がったかすみの中に、細い月が爪の跡のようにうっすらと白く浮かんでいました。",
+        "ko": "하늘에는 벌써 가느다란 초승달이 아스라이 퍼진 저녁 안개 속에 마치 손톱자국처럼 희미하게 하얀 빛을 띠며 떠 있었습니다.",
+        "vi": "Trên nền trời, một vầng trăng non mảnh khảnh đã hiện lên trắng mờ trong làn sương chiều bảng lảng, trông cứ như một vết móng tay.",
+        "th": "บนท้องฟ้านั้น พระจันทร์เสี้ยวบาง ๆ ลอยเด่นเป็นสีขาวจาง ๆ อยู่ในหมอกยามเย็นที่ล่องลอยเอื่อย ๆ ดูราวกับรอยเล็บขีดไว้",
+        "id": "Di langit, bulan sabit tipis sudah tampak samar-samar putih di tengah kabut senja yang melayang lembut, nyaris menyerupai bekas goresan kuku."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 77800,
       "ja": "「日は暮れるし、腹は減るし、その上もうどこへ行っても、泊めてくれる所はなさそうだし――こんな思いをして生きている位なら、一そ川へでも身を投げて、死んでしまった方がましかも知れない」",
       "rubyHtml": "「<ruby>日<rt>ひ</rt></ruby>は<ruby>暮<rt>く</rt></ruby>れるし、<ruby>腹<rt>はら</rt></ruby>は<ruby>減<rt>へ</rt></ruby>るし、その<ruby>上<rt>うえ</rt></ruby>もうどこへ<ruby>行<rt>い</rt></ruby>っても、<ruby>泊<rt>と</rt></ruby>めてくれる<ruby>所<rt>ところ</rt></ruby>はなさそうだし――こんな<ruby>思<rt>おも</rt></ruby>いをして<ruby>生<rt>い</rt></ruby>きている<ruby>位<rt>くらい</rt></ruby>なら、<ruby>一<rt>いっ</rt></ruby>そ<ruby>川<rt>かわ</rt></ruby>へでも<ruby>身<rt>み</rt></ruby>を<ruby>投<rt>な</rt></ruby>げて、<ruby>死<rt>し</rt></ruby>んでしまった<ruby>方<rt>ほう</rt></ruby>がましかも<ruby>知<rt>し</rt></ruby>れない」",
-      "translation": "“天快黑了，肚子又饿，而且不管走到哪儿也没人肯收留过夜——与其受这份苦苟活，说不定干脆投河一死了之还痛快些。”"
+      "translation": "“天快黑了，肚子又饿，而且不管走到哪儿也没人肯收留过夜——与其受这份苦苟活，说不定干脆投河一死了之还痛快些。”",
+      "translations": {
+        "zh-Hans": "“天快黑了，肚子又饿，而且不管走到哪儿也没人肯收留过夜——与其受这份苦苟活，说不定干脆投河一死了之还痛快些。”",
+        "zh-Hant": "「天快黑了，肚子又餓，而且不管走到哪兒也沒人肯收留過夜——與其受這份苦苟活，說不定乾脆投河一死了之還痛快些。」",
+        "en": "\"The sun is going down, I'm starving, and there doesn't seem to be anywhere left that will let me stay the night—if I have to live suffering like this, maybe I'd be better off just throwing myself into the river and ending it all.\"",
+        "ja": "「もう暗くなるし、お腹もすいたし、どこへ行っても泊めてくれる場所はなさそうだ。こんなつらい思いをして生きるくらいなら、いっそ川に飛び込んで死んだほうがいいかもしれない。」",
+        "ko": "\"날은 저물고 배는 고픈데다 어디로 가도 재워 줄 곳조차 없을 테니… 이런 고생을 하며 사느니 차라리 강물에 몸을 던져 죽어 버리는 편이 나을지도 몰라.\"",
+        "vi": "\"Trời sắp tối, bụng thì đói, lại chẳng còn nơi nào chịu cho tá túc qua đêm—nếu phải sống khổ sở thế này, chi bằng nhảy sông chết quách cho xong có khi còn hơn.\"",
+        "th": "\"ตะวันก็ใกล้ตกดิน ท้องก็หิว แถมไปที่ไหนก็คงไม่มีใครให้พักค้างคืน หากต้องทนทุกข์มีชีวิตอยู่แบบนี้ สู้กระโดดน้ำตายไปเสียยังจะดีเสียกว่า\"",
+        "id": "\"Hari sudah mulai gelap, perut lapar, ditambah lagi ke mana pun pergi sepertinya tidak ada tempat yang mau menampungku bermalam—daripada hidup menderita seperti ini, barangkali lebih baik menceburkan diri ke sungai dan mati saja.\""
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 83860,
       "ja": "杜子春はひとりさっきから、こんな取りとめもないことを思いめぐらしていたのです。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>はひとりさっきから、こんな<ruby>取<rt>と</rt></ruby>りとめもないことを<ruby>思<rt>おも</rt></ruby>いめぐらしていたのです。",
-      "translation": "杜子春从刚才起便一个人胡思乱想着这些漫无边际的念头。"
+      "translation": "杜子春从刚才起便一个人胡思乱想着这些漫无边际的念头。",
+      "translations": {
+        "zh-Hans": "杜子春从刚才起便一个人胡思乱想着这些漫无边际的念头。",
+        "zh-Hant": "杜子春從剛才起便一個人胡思亂想著這些漫無邊際的念頭。",
+        "en": "For some time now, Toshishun had been alone, turning over such aimless, gloomy thoughts in his mind.",
+        "ja": "杜子春はさっきから一人で、このようなまとまりのないことを考え続けていました。",
+        "ko": "두자춘은 아까부터 혼자서 이렇게 두서없는 생각에 잠겨 있었습니다.",
+        "vi": "Từ nãy đến giờ, Đỗ Tử Xuân cứ một mình miên man theo những suy nghĩ vẩn vơ như thế.",
+        "th": "โทชิชุนเอาแต่คิดฟุ้งซ่านเรื่อยเปื่อยเช่นนี้อยู่คนเดียวมาสักพักแล้ว",
+        "id": "Sejak tadi Toshishun sendirian memikirkan hal-hal yang tak menentu seperti itu."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 90960,
       "ja": "するとどこからやって来たか、突然彼の前へ足を止めた、片目眇の老人があります。",
       "rubyHtml": "するとどこからやって<ruby>来<rt>き</rt></ruby>たか、<ruby>突然<rt>とつぜん</rt></ruby><ruby>彼<rt>かれ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>足<rt>あし</rt></ruby>を<ruby>止<rt>と</rt></ruby>めた、<ruby>片目<rt>かため</rt></ruby><ruby>眇<rt>すがめ</rt></ruby>の<ruby>老人<rt>ろうじん</rt></ruby>があります。",
-      "translation": "就在此时，不知从哪儿走来一位斜眼老人，突然停在了他面前。"
+      "translation": "就在此时，不知从哪儿走来一位斜眼老人，突然停在了他面前。",
+      "translations": {
+        "zh-Hans": "就在此时，不知从哪儿走来一位斜眼老人，突然停在了他面前。",
+        "zh-Hant": "就在此時，不知從哪兒走來一位斜眼老人，突然停在了他面前。",
+        "en": "Just then, appearing from nowhere, an old man with a squinting eye suddenly stopped right in front of him.",
+        "ja": "すると、どこから来たのか、片目が不自由な老人が突然彼の前に立ち止まりました。",
+        "ko": "바로 그때, 어디서 왔는지 한쪽 눈이 사팔뜨기인 노인이 불쑥 그의 앞에 걸음을 멈추었습니다.",
+        "vi": "Đúng lúc ấy, chẳng biết từ đâu xuất hiện một ông lão chột mắt, đột ngột dừng bước ngay trước mặt chàng.",
+        "th": "ทันใดนั้นเอง ก็มีชายชราตาเหล่คนหนึ่งเดินมาจากไหนไม่รู้ มาหยุดยืนอยู่ตรงหน้าเขาอย่างกะทันหัน",
+        "id": "Saat itulah, entah datang dari mana, seorang kakek bermata juling tiba-tiba berhenti tepat di hadapannya."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 102100,
       "ja": "それが夕日の光を浴びて、大きな影を門へ落すと、じっと杜子春の顔を見ながら、「お前は何を考えているのだ」と、横柄に声をかけました。",
       "rubyHtml": "それが<ruby>夕日<rt>ゆうひ</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>を<ruby>浴<rt>あ</rt></ruby>びて、<ruby>大<rt>おお</rt></ruby>きな<ruby>影<rt>かげ</rt></ruby>を<ruby>門<rt>もん</rt></ruby>へ<ruby>落<rt>おと</rt></ruby>すと、じっと<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>ながら、「お<ruby>前<rt>まえ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えているのだ」と、<ruby>横柄<rt>おうへい</rt></ruby>に<ruby>声<rt>こえ</rt></ruby>をかけました。",
-      "translation": "老人沐浴在夕阳下，将长长的影子投在城门上，目不转睛地盯着杜子春的脸，傲慢地问道：“你在想什么呢？”"
+      "translation": "老人沐浴在夕阳下，将长长的影子投在城门上，目不转睛地盯着杜子春的脸，傲慢地问道：“你在想什么呢？”",
+      "translations": {
+        "zh-Hans": "老人沐浴在夕阳下，将长长的影子投在城门上，目不转睛地盯着杜子春的脸，傲慢地问道：“你在想什么呢？”",
+        "zh-Hant": "老人沐浴在夕陽下，將長長的影子投在城門上，目不轉睛地盯著杜子春的臉，傲慢地問道：「你在想什麼呢？」",
+        "en": "Bathed in the evening sun and casting a huge shadow onto the gate, the old man stared intently at Toshishun's face and asked haughtily, \"What are you thinking about?\"",
+        "ja": "老人は夕日を浴びて門に大きな影を落としながら、杜子春の顔をじっと見て、「お前は何を考えているんだ」と偉そうに尋ねました。",
+        "ko": "노인은 저녁 햇살을 받아 성문에 커다란 그림자를 드리우더니, 두자춘의 얼굴을 뚫어져라 쳐다보며 \"너는 무엇을 생각하고 있느냐\" 하고 거만하게 말을 걸었습니다.",
+        "vi": "Tắm mình trong ánh chiều tà và đổ một cái bóng lớn lên cổng thành, ông lão nhìn chằm chằm vào mặt Đỗ Tử Xuân rồi cất giọng ngạo mạn hỏi: \"Ngươi đang nghĩ gì vậy?\"",
+        "th": "ชายชราอาบแสงอาทิตย์ยามเย็นจนเกิดเงาร่างใหญ่ทอดลงบนประตูเมือง เขาจ้องมองใบหน้าของโทชิชุนเขม็งแล้วเอ่ยถามอย่างหยิ่งผยองว่า \"เจ้ากำลังคิดอะไรอยู่\"",
+        "id": "Bermandikan cahaya senja sambil memantulkan bayangan besar ke gerbang, kakek itu menatap wajah Toshishun lekat-lekat lalu bertanya dengan angkuh, \"Apa yang sedang kau pikirkan?\""
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 108480,
       "ja": "「私ですか。私は今夜寝る所もないので、どうしたものかと考えているのです」",
       "rubyHtml": "「<ruby>私<rt>わたし</rt></ruby>ですか。<ruby>私<rt>わたし</rt></ruby>は<ruby>今夜<rt>こんや</rt></ruby><ruby>寝<rt>ね</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>もないので、どうしたものかと<ruby>考<rt>かんが</rt></ruby>えているのです」",
-      "translation": "“问我吗？我今晚连睡觉的地方都没有，正在发愁该怎么办才好。”"
+      "translation": "“问我吗？我今晚连睡觉的地方都没有，正在发愁该怎么办才好。”",
+      "translations": {
+        "zh-Hans": "“问我吗？我今晚连睡觉的地方都没有，正在发愁该怎么办才好。”",
+        "zh-Hant": "「問我嗎？我今晚連睡覺的地方都沒有，正在發愁該怎麼辦才好。」",
+        "en": "\"Me? I have nowhere to sleep tonight, so I was wondering what on earth I should do.\"",
+        "ja": "「私ですか。今夜寝る場所がないので、どうすればいいか考えているところです。」",
+        "ko": "\"저 말씀이십니까? 저는 오늘 밤 잘 곳조차 없어서 어쩌면 좋을지 생각하고 있었습니다.\"",
+        "vi": "\"Ông hỏi tôi ạ? Tối nay tôi chẳng có chỗ ngủ nên đang nghĩ xem phải làm thế nào đây.\"",
+        "th": "\"ถามข้าหรือขอรับ คืนนี้ข้าไม่มีที่ซุกหัวนอน จึงกำลังคิดอยู่ว่าจะทำอย่างไรดีขอรับ\"",
+        "id": "\"Saya? Malam ini saya tidak punya tempat tidur, jadi saya sedang bingung memikirkan harus berbuat apa.\""
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 115660,
       "ja": "老人の尋ね方が急でしたから、杜子春はさすがに眼を伏せて、思わず正直な答をしました。",
       "rubyHtml": "<ruby>老人<rt>ろうじん</rt></ruby>の<ruby>尋<rt>たず</rt></ruby>ね<ruby>方<rt>かた</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>でしたから、<ruby>杜子春<rt>とししゅん</rt></ruby>はさすがに<ruby>眼<rt>め</rt></ruby>を<ruby>伏<rt>ふ</rt></ruby>せて、<ruby>思<rt>おも</rt></ruby>わず<ruby>正直<rt>しょうじき</rt></ruby>な<ruby>答<rt>こたえ</rt></ruby>をしました。",
-      "translation": "老人的发问太过突然，杜子春不禁垂下眼帘，脱口说出了实话。"
+      "translation": "老人的发问太过突然，杜子春不禁垂下眼帘，脱口说出了实话。",
+      "translations": {
+        "zh-Hans": "老人的发问太过突然，杜子春不禁垂下眼帘，脱口说出了实话。",
+        "zh-Hant": "老人的發問太過突然，杜子春不禁垂下眼簾，脫口說出了實話。",
+        "en": "The old man's question was so sudden that Toshishun lowered his gaze and blurted out an honest answer.",
+        "ja": "老人の質問がとても急だったので、杜子春は下を向いて、思わず正直に答えてしまいました。",
+        "ko": "노인의 질문이 너무나 갑작스러웠기에 두자춘은 그만 눈을 내리깔고 무심결에 솔직하게 대답하고 말았습니다.",
+        "vi": "Câu hỏi của ông lão quá đột ngột khiến Đỗ Tử Xuân bất giác cụp mắt xuống và buột miệng trả lời thật lòng.",
+        "th": "เพราะคำถามของชายชรานั้นกะทันหันเกินไป โทชิชุนจึงหลุบตาลงและเผลอตอบตามความจริงออกไป",
+        "id": "Pertanyaan kakek itu begitu mendadak hingga Toshishun menundukkan pandangannya dan tanpa sadar menjawab dengan jujur."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 118680,
       "ja": "「そうか。それは可哀そうだな」",
       "rubyHtml": "「そうか。それは<ruby>可哀<rt>かわい</rt></ruby>そうだな」",
-      "translation": "“哦，那可真是可怜啊。”"
+      "translation": "“哦，那可真是可怜啊。”",
+      "translations": {
+        "zh-Hans": "“哦，那可真是可怜啊。”",
+        "zh-Hant": "「哦，那可真是可憐啊。」",
+        "en": "\"I see. That really is pitiful.\"",
+        "ja": "「そうか。それはかわいそうだな。」",
+        "ko": "\"그래? 참으로 가엾구나.\"",
+        "vi": "\"Ra vậy. Thật đáng thương quá nhỉ.\"",
+        "th": "\"งั้นรึ ช่างน่าสงสารจริง ๆ\"",
+        "id": "\"Begitu ya. Sungguh kasihan sekali.\""
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "仰ぐ",
       "reading": "あおぐ",
       "meaning": "仰望，抬头看",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "仰望，抬头看",
+        "zh-Hant": "仰望，抬頭看",
+        "en": "to look up at, to gaze up at",
+        "ja": "上を見上げる",
+        "ko": "우러러보다, 올려다보다",
+        "vi": "ngước nhìn, trông lên",
+        "th": "แหงนมอง, เงยหน้ามอง",
+        "id": "menengadah, memandang ke atas"
+      }
     },
     {
       "word": "繁昌",
       "reading": "はんじょう",
       "meaning": "繁荣，兴盛",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "繁荣，兴盛",
+        "zh-Hant": "繁榮，興盛",
+        "en": "prosperity, thriving",
+        "ja": "栄えてにぎやかなこと",
+        "ko": "번창, 번영",
+        "vi": "phồn thịnh, hưng thịnh",
+        "th": "ความเจริญรุ่งเรือง, ความเฟื่องฟู",
+        "id": "kemakmuran, kejayaan"
+      }
     },
     {
       "word": "相変らず",
       "reading": "あいかわらず",
       "meaning": "依然如故，照旧",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "依然如故，照旧",
+        "zh-Hant": "依然如故，照舊",
+        "en": "as ever, as usual, still",
+        "ja": "以前と同じように変わらないこと",
+        "ko": "여전히, 변함없이",
+        "vi": "vẫn như cũ, vẫn không đổi",
+        "th": "เหมือนเดิม, ยังคงเป็นเช่นเคย",
+        "id": "masih seperti biasa, tetap sama"
+      }
     },
     {
       "word": "横柄",
       "reading": "おうへい",
       "meaning": "傲慢，蛮横",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "傲慢，蛮横",
+        "zh-Hant": "傲慢，蠻橫",
+        "en": "arrogant, haughty, overbearing",
+        "ja": "偉そうで相手を見下すような態度",
+        "ko": "거만함, 오만함",
+        "vi": "ngạo mạn, hách dịch",
+        "th": "หยิ่งยโส, โอหัง",
+        "id": "angkuh, sombong"
+      }
     },
     {
       "word": "尋ねる",
       "reading": "たずねる",
       "meaning": "询问，打听",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "询问，打听",
+        "zh-Hant": "詢問，打聽",
+        "en": "to ask, to inquire",
+        "ja": "わからないことを聞く、質問する",
+        "ko": "묻다, 질문하다",
+        "vi": "hỏi, hỏi thăm",
+        "th": "ถาม, สอบถาม",
+        "id": "bertanya, menanyakan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《杜子春》第一章 · 洛阳西门遇奇人",
+    "zh-Hant": "N2 名著故事《杜子春》第一章・洛陽西門遇奇人",
+    "en": "N2 Classic Story: Toshishun (Ch. 1) — The West Gate of Luoyang and the Mysterious Old Man",
+    "ja": "杜子春（一）洛陽の西の門と不思議な老人",
+    "ko": "N2 명작 이야기 《두자춘》 제1장 · 낙양 서문에서 만난 기이한 노인",
+    "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" Chương 1 · Cửa Tây Lạc Dương và ông lão kỳ lạ",
+    "th": "N2 เรื่องสั้นคลาสสิก \"โทชิชุน\" บทที่ 1 · ประตูทิศตะวันตกแห่งลั่วหยางกับชายชราลึกลับ",
+    "id": "N2 Cerita Klasik \"Toshishun\" Bab 1 · Gerbang Barat Luoyang dan Kakek Misterius"
+  },
+  "summary_i18n": {
+    "zh-Hans": "芥川龙之介名篇《杜子春》开篇：暮春傍晚，散尽家财的青年杜子春倚在盛唐洛阳西门下仰望新月，偶遇一位神秘独眼老人。",
+    "zh-Hant": "芥川龍之介名篇《杜子春》開篇：暮春傍晚，散盡家財的青年杜子春倚在盛唐洛陽西門下仰望新月，偶遇一位神秘獨眼老人。",
+    "en": "Opening of Ryunosuke Akutagawa's classic \"Toshishun\": On a spring evening in the Tang capital of Luoyang, the penniless young Toshishun leans against the west gate gazing at the crescent moon when he encounters a mysterious squinting old man.",
+    "ja": "芥川龍之介の名作「杜子春」の冒頭です。ある春の夕方、財産を使い果たした青年・杜子春が唐の都・洛陽の西の門の下で空を見上げていると、不思議な老人に声をかけられます。",
+    "ko": "아쿠타가와 류노스케의 명작 《두자춘》의 서막입니다. 어느 봄날 저녁, 재산을 모두 탕진한 청년 두자춘이 당나라 수도 낙양의 서문 아래서 초승달을 바라보다가 신비로운 노인을 만나게 됩니다.",
+    "vi": "Phần mở đầu tác phẩm kinh điển \"Đỗ Tử Xuân\" của Akutagawa Ryunosuke: Vào một buổi chiều xuân nơi kinh thành Lạc Dương thời Đường, chàng thanh niên Đỗ Tử Xuân đã tiêu tán hết gia sản đứng tựa cổng Tây ngắm trăng non, tình cờ gặp một ông lão một mắt kỳ bí.",
+    "th": "บทเปิดเรื่อง \"โทชิชุน\" ผลงานชิ้นเอกของริวโนะสุเกะ อะคุตางาวะ ยามเย็นวันหนึ่งในฤดูใบไม้ผลิ ณ นครลั่วหยางสมัยราชวงศ์ถัง โทชิชุนชายหนุ่มผู้ผลาญทรัพย์สินจนหมดตัว ยืนพิงประตูเมืองทิศตะวันตกเหม่อมองจันทร์เสี้ยว และได้พบกับชายชราตาเหล่ผู้ลึกลับ",
+    "id": "Pembukaan karya klasik Ryunosuke Akutagawa \"Toshishun\": Pada suatu sore musim semi di ibu kota Dinasti Tang, Luoyang, pemuda bangkrut Toshishun bersandar di bawah gerbang barat menatap bulan sabit, lalu bertemu seorang kakek bermata juling yang misterius."
+  }
 }

@@ -31,7 +31,17 @@
       "endMs": 9820,
       "ja": "十日ほどたって、ごんが、弥助というお百姓の家の裏を通りかかりますと、そこの、いちじくの木のかげで、弥助の家内が、おはぐろをつけていました。",
       "rubyHtml": "<ruby>十日<rt>とおか</rt></ruby>ほどたって、ごんが、<ruby>弥助<rt>やすけ</rt></ruby>というお<ruby>百姓<rt>ひゃくしょう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>を<ruby>通<rt>とお</rt></ruby>りかかりますと、そこの、いちじくの<ruby>木<rt>き</rt></ruby>のかげで、<ruby>弥助<rt>やすけ</rt></ruby>の<ruby>家内<rt>かない</rt></ruby>が、おはぐろをつけていました。",
-      "translation": "过了十来天，权路过名叫弥助的农夫家后院时，看见弥助的妻子正在无花果树荫下染黑齿。"
+      "translation": "过了十来天，权路过名叫弥助的农夫家后院时，看见弥助的妻子正在无花果树荫下染黑齿。",
+      "translations": {
+        "zh-Hans": "过了十来天，权路过名叫弥助的农夫家后院时，看见弥助的妻子正在无花果树荫下染黑齿。",
+        "zh-Hant": "過了十來天，權路過名叫彌助的農夫家後院時，看見彌助的妻子正在無花果樹蔭下染黑齒。",
+        "en": "About ten days later, as Gon was passing behind the house of a farmer named Yasuke, Yasuke's wife was blackening her teeth in the shade of a fig tree.",
+        "ja": "十日くらいあとに、ごんが弥助という農家の家の後ろを通ったとき、いちじくの木のかげで弥助の奥さんが歯を黒く染めていました。",
+        "ko": "열흘쯤 지나 곤이 야스케라는 농부의 집 뒤편을 지나가다가, 무화과나무 그늘에서 야스케의 아내가 치아를 검게 물들이고 있는 것을 보았습니다.",
+        "vi": "Khoảng mười ngày sau, khi Gon đi ngang qua sau nhà một bác nông dân tên Yasuke, vợ của Yasuke đang nhuộm răng đen dưới bóng cây sung.",
+        "th": "ผ่านไปราวสิบวัน ตอนที่กงเดินผ่านหลังบ้านของชาวนาชื่อยาสึเกะ ภรรยาของยาสึเกะกำลังย้อมฟันดำอยู่ใต้ร่มต้นมะเดื่อ",
+        "id": "Sekitar sepuluh hari kemudian, ketika Gon lewat di belakang rumah seorang petani bernama Yasuke, istri Yasuke sedang menghitamkan giginya di bawah naungan pohon ara."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 15400,
       "ja": "鍛冶屋の新兵衛の家のうらを通ると、新兵衛の家内が髪をすいていました。",
       "rubyHtml": "<ruby>鍛冶屋<rt>かじや</rt></ruby>の<ruby>新兵衛<rt>しんべえ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>のうらを<ruby>通<rt>とお</rt></ruby>ると、<ruby>新兵衛<rt>しんべえ</rt></ruby>の<ruby>家内<rt>かない</rt></ruby>が<ruby>髪<rt>かみ</rt></ruby>をすいていました。",
-      "translation": "从铁匠新兵卫家后面走过时，新兵卫的妻子正在梳头。"
+      "translation": "从铁匠新兵卫家后面走过时，新兵卫的妻子正在梳头。",
+      "translations": {
+        "zh-Hans": "从铁匠新兵卫家后面走过时，新兵卫的妻子正在梳头。",
+        "zh-Hant": "從鐵匠新兵衛家後面走過時，新兵衛的妻子正在梳頭。",
+        "en": "When he walked behind the house of Shinbei the blacksmith, Shinbei's wife was combing her hair.",
+        "ja": "鉄を打つ仕事をしている新兵衛の家の後ろを通ると、新兵衛の奥さんがくしで髪をとかしていました。",
+        "ko": "대장장이 신베에의 집 뒤편을 지나가니, 신베에의 아내가 머리를 빗고 있었습니다.",
+        "vi": "Khi đi qua sau nhà bác thợ rèn Shinbei, vợ của Shinbei đang chải tóc.",
+        "th": "พอเดินผ่านหลังบ้านของช่างตีเหล็กชื่อชินเบ ภรรยาของชินเบก็กำลังหวีผมอยู่",
+        "id": "Ketika ia lewat di belakang rumah pandai besi bernama Shinbei, istri Shinbei sedang menyisir rambutnya."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 20780,
       "ja": "ごんは、「ふふん、村に何かあるんだな」と、思いました。",
       "rubyHtml": "ごんは、「ふふん、<ruby>村<rt>むら</rt></ruby>に<ruby>何<rt>なに</rt></ruby>かあるんだな」と、<ruby>思<rt>おも</rt></ruby>いました。",
-      "translation": "权心想：“哼嗯，村里准是有什么事了。”"
+      "translation": "权心想：“哼嗯，村里准是有什么事了。”",
+      "translations": {
+        "zh-Hans": "权心想：“哼嗯，村里准是有什么事了。”",
+        "zh-Hant": "權心想：「哼嗯，村裡準是有什麼事了。」",
+        "en": "Gon thought to himself, 'Hmm, something must be going on in the village.'",
+        "ja": "ごんは「なるほど、村で何か特別なことがあるんだな」と思いました。",
+        "ko": "곤은 '흐음, 마을에 무슨 일이 있나 보군.' 하고 생각했습니다.",
+        "vi": "Gon nghĩ bụng: 'Hừm, trong làng hẳn là có chuyện gì đó rồi.'",
+        "th": "กงจึงคิดในใจว่า 'อืม ในหมู่บ้านต้องมีเรื่องอะไรเกิดขึ้นแน่ๆ'",
+        "id": "Gon berpikir dalam hati, 'Hmm, pasti ada sesuatu yang terjadi di desa.'"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 23600,
       "ja": "「何だろう、秋祭かな。",
       "rubyHtml": "「<ruby>何<rt>なん</rt></ruby>だろう、<ruby>秋祭<rt>あきまつり</rt></ruby>かな。",
-      "translation": "“会是什么呢？是秋祭吗？"
+      "translation": "“会是什么呢？是秋祭吗？",
+      "translations": {
+        "zh-Hans": "“会是什么呢？是秋祭吗？",
+        "zh-Hant": "「會是什麼呢？是秋祭嗎？",
+        "en": "'What could it be? Could it be the autumn festival?",
+        "ja": "「何があるんだろう。秋のお祭りかな。",
+        "ko": "'무슨 일일까, 가을 축제인가?",
+        "vi": "'Chuyện gì nhỉ? Là lễ hội mùa thu chăng?",
+        "th": "'จะเป็นอะไรกันนะ งานเทศกาลฤดูใบไม้ร่วงหรือเปล่า",
+        "id": "'Kira-kira ada apa ya? Apa festival musim gugur?"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 27400,
       "ja": "祭なら、太鼓や笛の音がしそうなものだ。",
       "rubyHtml": "<ruby>祭<rt>まつり</rt></ruby>なら、<ruby>太鼓<rt>たいこ</rt></ruby>や<ruby>笛<rt>ふえ</rt></ruby>の<ruby>音<rt>おと</rt></ruby>がしそうなものだ。",
-      "translation": "要是祭典，照理该听见鼓声和笛声才对呀。"
+      "translation": "要是祭典，照理该听见鼓声和笛声才对呀。",
+      "translations": {
+        "zh-Hans": "要是祭典，照理该听见鼓声和笛声才对呀。",
+        "zh-Hant": "要是祭典，照理該聽見鼓聲和笛聲才對呀。",
+        "en": "If it were a festival, I ought to hear the sound of drums and flutes.",
+        "ja": "もしお祭りなら、太鼓や笛の音が聞こえてきそうなのに。",
+        "ko": "축제라면 북소리나 피리 소리가 들릴 법한데.",
+        "vi": "Nếu là lễ hội thì đáng lẽ phải nghe thấy tiếng trống tiếng sáo chứ.",
+        "th": "ถ้าเป็นงานเทศกาล ก็น่าจะได้ยินเสียงกลองกับเสียงขลุ่ยสิ",
+        "id": "Kalau festival, seharusnya terdengar suara genderang dan seruling."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 30800,
       "ja": "それに第一、お宮にのぼりが立つはずだが」",
       "rubyHtml": "それに<ruby>第一<rt>だいいち</rt></ruby>、お<ruby>宮<rt>みや</rt></ruby>にのぼりが<ruby>立<rt>た</rt></ruby>つはずだが」",
-      "translation": "而且首先，神社前应该会竖起旗帜才对。”"
+      "translation": "而且首先，神社前应该会竖起旗帜才对。”",
+      "translations": {
+        "zh-Hans": "而且首先，神社前应该会竖起旗帜才对。”",
+        "zh-Hant": "而且首先，神社前應該會豎起旗幟才對。」",
+        "en": "And first of all, banners would surely be put up at the shrine.'",
+        "ja": "それに何より、神社に長い旗が立っているはずなんだけどな」",
+        "ko": "게다가 무엇보다 신사에 깃발이 세워져 있어야 할 텐데.'",
+        "vi": "Hơn nữa, trước hết ở ngôi đền phải dựng cờ lên mới đúng chứ.'",
+        "th": "อีกอย่าง อย่างแรกเลยที่ศาลเจ้าก็น่าจะปักธงทิวขึ้นแล้วแท้ๆ'",
+        "id": "Lagipula, pertama-tama seharusnya sudah terpasang panji-panji di kuil.'"
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 38480,
       "ja": "こんなことを考えながらやって来ますと、いつの間にか、表に赤い井戸のある、兵十の家の前へ来ました。",
       "rubyHtml": "こんなことを<ruby>考<rt>かんが</rt></ruby>えながらやって<ruby>来<rt>き</rt></ruby>ますと、いつの<ruby>間<rt>ま</rt></ruby>にか、<ruby>表<rt>おもて</rt></ruby>に<ruby>赤<rt>あか</rt></ruby>い<ruby>井戸<rt>いど</rt></ruby>のある、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ました。",
-      "translation": "一边想着这些事一边往前走，不知不觉来到了门前有口红井的兵十家门口。"
+      "translation": "一边想着这些事一边往前走，不知不觉来到了门前有口红井的兵十家门口。",
+      "translations": {
+        "zh-Hans": "一边想着这些事一边往前走，不知不觉来到了门前有口红井的兵十家门口。",
+        "zh-Hant": "一邊想著這些事一邊往前走，不知不覺來到了門前有口紅井的兵十家門口。",
+        "en": "Walking along while thinking about these things, before he knew it he arrived in front of Hyoju's house, which had a red well out front.",
+        "ja": "こんなことを考えながら歩いていくと、気づかないうちに、前に赤い井戸がある兵十の家の前に着きました。",
+        "ko": "이런 생각을 하며 걷다 보니 어느새 집 앞에 빨간 우물이 있는 효주의 집 앞에 이르렀습니다.",
+        "vi": "Vừa đi vừa nghĩ ngợi những điều ấy, chẳng mấy chốc Gon đã đến trước nhà Hyoju, nơi có chiếc giếng màu đỏ ở phía trước.",
+        "th": "พอเดินคิดเรื่องเหล่านี้ไปเรื่อยๆ รู้ตัวอีกทีก็มาถึงหน้าบ้านของเฮียวจูซึ่งมีบ่อน้ำสีแดงอยู่ด้านหน้า",
+        "id": "Sambil berjalan memikirkan hal itu, tanpa sadar ia tiba di depan rumah Hyoju yang memiliki sumur merah di halamannya."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 43840,
       "ja": "その小さな、こわれかけた家の中には、大勢の人があつまっていました。",
       "rubyHtml": "その<ruby>小<rt>ちい</rt></ruby>さな、こわれかけた<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>があつまっていました。",
-      "translation": "那座又小又破旧的屋子里，聚集了许多人。"
+      "translation": "那座又小又破旧的屋子里，聚集了许多人。",
+      "translations": {
+        "zh-Hans": "那座又小又破旧的屋子里，聚集了许多人。",
+        "zh-Hant": "那座又小又破舊的屋子裡，聚集了許多人。",
+        "en": "Inside that small, rundown house, a large crowd of people had gathered.",
+        "ja": "その小さくて古びた家の中に、たくさんの人が集まっていました。",
+        "ko": "그 작고 낡은 집 안에는 많은 사람들이 모여 있었습니다.",
+        "vi": "Bên trong ngôi nhà nhỏ cũ nát ấy có rất đông người tụ tập.",
+        "th": "ภายในบ้านหลังเล็กที่เก่าทรุดโทรมนั้นมีผู้คนมารวมตัวกันมากมาย",
+        "id": "Di dalam rumah kecil yang hampir roboh itu, berkumpul banyak sekali orang."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 51820,
       "ja": "よそいきの着物を着て、腰に手拭をさげたりした女たちが、表のかまどで火をたいています。",
       "rubyHtml": "よそいきの<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>て、<ruby>腰<rt>こし</rt></ruby>に<ruby>手拭<rt>てぬぐい</rt></ruby>をさげたりした<ruby>女<rt>おんな</rt></ruby>たちが、<ruby>表<rt>おもて</rt></ruby>のかまどで<ruby>火<rt>ひ</rt></ruby>をたいています。",
-      "translation": "穿着出门正装、腰间挂着毛巾的女人们，正在院外的灶台边生火。"
+      "translation": "穿着出门正装、腰间挂着毛巾的女人们，正在院外的灶台边生火。",
+      "translations": {
+        "zh-Hans": "穿着出门正装、腰间挂着毛巾的女人们，正在院外的灶台边生火。",
+        "zh-Hant": "穿著出門正裝、腰間掛著毛巾的女人們，正在院外的灶台邊生火。",
+        "en": "Women dressed in their good clothes with hand towels tucked at their waists were tending a fire at the outdoor stove.",
+        "ja": "きれいな外出用の着物を着て、腰にタオルをさげた女の人たちが、外のかまどで火を燃やしています。",
+        "ko": "외출용 옷을 차려입고 허리에 수건을 찬 여자들이 마당의 아궁이에서 불을 지피고 있습니다.",
+        "vi": "Những người phụ nữ mặc bộ kimono đi lễ, thắt khăn tay ngang hông đang nhóm lửa ở chiếc bếp ngoài sân.",
+        "th": "เหล่าผู้หญิงที่สวมชุดกิโมโนสำหรับออกงานและเหน็บผ้าเช็ดมือไว้ที่เอวกำลังก่อไฟอยู่ที่เตานอกบ้าน",
+        "id": "Para wanita yang mengenakan kimono bagus dengan handuk kecil terselip di pinggang sedang menyalakan api di tungku luar rumah."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 56260,
       "ja": "大きな鍋の中では、何かぐずぐず煮えていました。",
       "rubyHtml": "<ruby>大<rt>おお</rt></ruby>きな<ruby>鍋<rt>なべ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>何<rt>なに</rt></ruby>かぐずぐず<ruby>煮<rt>に</rt></ruby>えていました。",
-      "translation": "大锅里有什么东西正咕嘟咕嘟地炖着。"
+      "translation": "大锅里有什么东西正咕嘟咕嘟地炖着。",
+      "translations": {
+        "zh-Hans": "大锅里有什么东西正咕嘟咕嘟地炖着。",
+        "zh-Hant": "大鍋裡有什麼東西正咕嘟咕嘟地燉著。",
+        "en": "Inside a huge pot, something was simmering slowly.",
+        "ja": "大きな鍋の中で、何かがことこと煮えていました。",
+        "ko": "커다란 솥 안에서는 무언가가 보글보글 끓고 있었습니다.",
+        "vi": "Trong chiếc nồi lớn, có thứ gì đó đang sôi lục bục.",
+        "th": "ในหม้อใบใหญ่มีอะไรบางอย่างกำลังต้มเดือดปุดๆ อยู่",
+        "id": "Di dalam panci besar, sesuatu sedang mendidih perlahan."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 60000,
       "ja": "「ああ、葬式だ」と、ごんは思いました。",
       "rubyHtml": "「ああ、<ruby>葬式<rt>そうしき</rt></ruby>だ」と、ごんは<ruby>思<rt>おも</rt></ruby>いました。",
-      "translation": "“啊，是办丧事呀。”权心想。"
+      "translation": "“啊，是办丧事呀。”权心想。",
+      "translations": {
+        "zh-Hans": "“啊，是办丧事呀。”权心想。",
+        "zh-Hant": "「啊，是辦喪事呀。」權心想。",
+        "en": "'Ah, it's a funeral,' Gon thought.",
+        "ja": "「ああ、お葬式なんだ」とごんは思いました。",
+        "ko": "'아, 장례식이구나.' 하고 곤은 생각했습니다.",
+        "vi": "'À, là đám tang rồi,' Gon thầm nghĩ.",
+        "th": "'อ๋อ งานศพนี่เอง' กงคิดในใจ",
+        "id": "'Ah, ini upacara pemakaman,' pikir Gon."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 63220,
       "ja": "「兵十の家のだれが死んだんだろう」",
       "rubyHtml": "「<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>のだれが<ruby>死<rt>し</rt></ruby>んだんだろう」",
-      "translation": "“兵十家里是谁去世了呢？”"
+      "translation": "“兵十家里是谁去世了呢？”",
+      "translations": {
+        "zh-Hans": "“兵十家里是谁去世了呢？”",
+        "zh-Hant": "「兵十家裡是誰去世了呢？」",
+        "en": "'I wonder who in Hyoju's family died.'",
+        "ja": "「兵十の家族のだれが亡くなったんだろう」",
+        "ko": "'효주네 집에서 누가 돌아가신 걸까?'",
+        "vi": "'Không biết ai trong nhà Hyoju đã qua đời nhỉ?'",
+        "th": "'ใครในบ้านของเฮียวจูกันนะที่เสียชีวิต'",
+        "id": "'Siapa ya di keluarga Hyoju yang meninggal?'"
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 69500,
       "ja": "お午がすぎると、ごんは、村の墓地へ行って、六地蔵さんのかげにかくれていました。",
       "rubyHtml": "お<ruby>午<rt>ひる</rt></ruby>がすぎると、ごんは、<ruby>村<rt>むら</rt></ruby>の<ruby>墓地<rt>ぼち</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>六地蔵<rt>ろくじぞう</rt></ruby>さんのかげにかくれていました。",
-      "translation": "午后，权来到村里的墓地，躲在了六地藏菩萨像后面。"
+      "translation": "午后，权来到村里的墓地，躲在了六地藏菩萨像后面。",
+      "translations": {
+        "zh-Hans": "午后，权来到村里的墓地，躲在了六地藏菩萨像后面。",
+        "zh-Hant": "午後，權來到村裡的墓地，躲在了六地藏菩薩像後面。",
+        "en": "After noon, Gon went to the village graveyard and hid behind the Six Jizo statues.",
+        "ja": "お昼すぎになると、ごんは村のお墓へ行って、六地蔵の後ろに隠れていました。",
+        "ko": "정오가 지나자 곤은 마을 묘지로 가서 육지장보살 뒤에 숨어 있었습니다.",
+        "vi": "Quá trưa, Gon đi đến nghĩa trang của làng và nấp sau dãy tượng Lục Địa Tạng.",
+        "th": "พอเลยเที่ยง กงก็ไปที่สุสานของหมู่บ้านแล้วแอบซ่อนตัวอยู่หลังรูปปั้นจิโซทั้งหก",
+        "id": "Setelah tengah hari, Gon pergi ke pemakaman desa dan bersembunyi di balik patung Enam Jizo."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 75000,
       "ja": "いいお天気で、遠く向うには、お城の屋根瓦が光っています。",
       "rubyHtml": "いいお<ruby>天気<rt>てんき</rt></ruby>で、<ruby>遠<rt>とお</rt></ruby>く<ruby>向<rt>むこ</rt></ruby>うには、お<ruby>城<rt>しろ</rt></ruby>の<ruby>屋根瓦<rt>やねがわら</rt></ruby>が<ruby>光<rt>ひか</rt></ruby>っています。",
-      "translation": "天气晴朗，远远望去，城堡的屋瓦正闪闪发亮。"
+      "translation": "天气晴朗，远远望去，城堡的屋瓦正闪闪发亮。",
+      "translations": {
+        "zh-Hans": "天气晴朗，远远望去，城堡的屋瓦正闪闪发亮。",
+        "zh-Hant": "天氣晴朗，遠遠望去，城堡的屋瓦正閃閃發亮。",
+        "en": "It was a fine, sunny day, and far off in the distance the roof tiles of the castle were gleaming.",
+        "ja": "よく晴れた日で、遠くのほうにはお城の屋根がきらきら光っています。",
+        "ko": "화창한 날씨여서 저 멀리 성의 기와지붕이 반짝이고 있습니다.",
+        "vi": "Trời nắng đẹp, xa xa mái ngói của tòa thành đang lấp lánh ánh nắng.",
+        "th": "อากาศแจ่มใส มองออกไปไกลๆ เห็นกระเบื้องหลังคาปราสาทส่องประกายระยิบระยับ",
+        "id": "Cuacanya cerah, dan jauh di sana genteng atap kastel tampak berkilauan."
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 80440,
       "ja": "墓地には、ひがん花が、赤い布のようにさきつづいていました。",
       "rubyHtml": "<ruby>墓地<rt>ぼち</rt></ruby>には、ひがん<ruby>花<rt>ばな</rt></ruby>が、<ruby>赤<rt>あか</rt></ruby>い<ruby>布<rt>きれ</rt></ruby>のようにさきつづいていました。",
-      "translation": "墓地里，彼岸花像红色的布匹般连片盛开。"
+      "translation": "墓地里，彼岸花像红色的布匹般连片盛开。",
+      "translations": {
+        "zh-Hans": "墓地里，彼岸花像红色的布匹般连片盛开。",
+        "zh-Hant": "墓地裡，彼岸花像紅色的布匹般連片盛開。",
+        "en": "In the graveyard, red spider lilies bloomed in a continuous stretch like red cloth.",
+        "ja": "お墓には、赤いひがん花が赤い布のようにずっと続けて咲いていました。",
+        "ko": "묘지에는 피안화가 붉은 천처럼 길게 이어져 피어 있었습니다.",
+        "vi": "Trong nghĩa trang, hoa bỉ ngạn nở nối tiếp nhau như một tấm vải đỏ rực.",
+        "th": "ในสุสานมีดอกฮิกังบานะบานสะพรั่งต่อเนื่องกันราวกับผืนผ้าสีแดง",
+        "id": "Di pemakaman, bunga bakung laba-laba merah bermekaran memanjang bagaikan hamparan kain merah."
+      }
     },
     {
       "index": 15,
@@ -151,7 +301,17 @@
       "endMs": 85920,
       "ja": "と、村の方から、カーン、カーン、と、鐘が鳴って来ました。",
       "rubyHtml": "と、<ruby>村<rt>むら</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>から、カーン、カーン、と、<ruby>鐘<rt>かね</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>って<ruby>来<rt>き</rt></ruby>ました。",
-      "translation": "就在这时，村子方向传来了“咣——咣——”的钟声。"
+      "translation": "就在这时，村子方向传来了“咣——咣——”的钟声。",
+      "translations": {
+        "zh-Hans": "就在这时，村子方向传来了“咣——咣——”的钟声。",
+        "zh-Hant": "就在這時，村子方向傳來了「噹——噹——」的鐘聲。",
+        "en": "Just then, the sound of a bell—clang, clang—came ringing from the direction of the village.",
+        "ja": "そのとき、村のほうから「カーン、カーン」と鐘の音が聞こえてきました。",
+        "ko": "그때 마을 쪽에서 '댕, 댕' 하고 종소리가 울려 퍼졌습니다.",
+        "vi": "Đúng lúc đó, từ phía ngôi làng vọng lại tiếng chuông 'coong, coong'.",
+        "th": "ทันใดนั้น เสียงระฆังก็ดัง 'กังวาน กังวาน' แว่วมาจากทางหมู่บ้าน",
+        "id": "Tepat saat itu, dari arah desa terdengar bunyi lonceng 'teng, teng'."
+      }
     },
     {
       "index": 16,
@@ -159,7 +319,17 @@
       "endMs": 88140,
       "ja": "葬式の出る合図です。",
       "rubyHtml": "<ruby>葬式<rt>そうしき</rt></ruby>の<ruby>出<rt>で</rt></ruby>る<ruby>合図<rt>あいず</rt></ruby>です。",
-      "translation": "那是出殡的信号。"
+      "translation": "那是出殡的信号。",
+      "translations": {
+        "zh-Hans": "那是出殡的信号。",
+        "zh-Hant": "那是出殯的信號。",
+        "en": "It was the signal that the funeral procession was setting out.",
+        "ja": "お葬式が出発する合図です。",
+        "ko": "장례 행렬이 출발한다는 신호입니다.",
+        "vi": "Đó là tín hiệu báo đám tang bắt đầu khởi hành.",
+        "th": "นั่นเป็นสัญญาณว่าขบวนศพกำลังจะเคลื่อนออกมาแล้ว",
+        "id": "Itu adalah tanda bahwa iring-iringan pemakaman mulai berangkat."
+      }
     },
     {
       "index": 17,
@@ -167,7 +337,17 @@
       "endMs": 95080,
       "ja": "やがて、白い着物を着た葬列のものたちがやって来るのがちらちら見えはじめました。",
       "rubyHtml": "やがて、<ruby>白<rt>しろ</rt></ruby>い<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>た<ruby>葬列<rt>そうれつ</rt></ruby>のものたちがやって<ruby>来<rt>く</rt></ruby>るのがちらちら<ruby>見<rt>み</rt></ruby>えはじめました。",
-      "translation": "不久，身穿白色丧服的送葬队伍隐约出现在视野中。"
+      "translation": "不久，身穿白色丧服的送葬队伍隐约出现在视野中。",
+      "translations": {
+        "zh-Hans": "不久，身穿白色丧服的送葬队伍隐约出现在视野中。",
+        "zh-Hant": "不久，身穿白色喪服的送葬隊伍隱約出現在視野中。",
+        "en": "Before long, the mourners in white kimonos walking in the funeral procession began to come into view here and there.",
+        "ja": "まもなく、白い着物を着たお葬式の列が歩いてくるのが、少しずつ見えはじめました。",
+        "ko": "이윽고 하얀 상복을 입은 장례 행렬이 걸어오는 모습이 언뜻언뜻 보이기 시작했습니다.",
+        "vi": "Chẳng bao lâu sau, đoàn người đưa tang mặc bộ kimono trắng thấp thoáng hiện ra từ xa.",
+        "th": "ไม่นานนัก ขบวนผู้ร่วมงานศพในชุดกิโมโนสีขาวก็เริ่มปรากฏให้เห็นรำไร",
+        "id": "Tak lama kemudian, rombongan pengiring jenazah yang mengenakan kimono putih mulai tampak samar-samar mendekat."
+      }
     }
   ],
   "vocab": [
@@ -175,31 +355,101 @@
       "word": "通りかかる",
       "reading": "とおりかかる",
       "meaning": "路过，正巧经过",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "路过，正巧经过",
+        "zh-Hant": "路過，正巧經過",
+        "en": "to happen to pass by",
+        "ja": "ちょうどそばを通りすぎる",
+        "ko": "지나가다, 우연히 지나치다",
+        "vi": "đi ngang qua, tình cờ đi qua",
+        "th": "เดินผ่าน, บังเอิญผ่านมา",
+        "id": "lewat, kebetulan melintas"
+      }
     },
     {
       "word": "家内",
       "reading": "かない",
       "meaning": "妻子，内人",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "妻子，内人",
+        "zh-Hant": "妻子，內人",
+        "en": "wife (one's own or in older usage, someone's wife)",
+        "ja": "妻、奥さん",
+        "ko": "아내, 집사람",
+        "vi": "vợ, nội trợ",
+        "th": "ภรรยา",
+        "id": "istri"
+      }
     },
     {
       "word": "大勢",
       "reading": "おおぜい",
       "meaning": "许多人，大批人",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "许多人，大批人",
+        "zh-Hant": "許多人，大批人",
+        "en": "a large crowd, many people",
+        "ja": "たくさんの人",
+        "ko": "많은 사람, 여럿",
+        "vi": "đông người, nhiều người",
+        "th": "คนจำนวนมาก, ผู้คนมากมาย",
+        "id": "banyak orang, kerumunan"
+      }
     },
     {
       "word": "合図",
       "reading": "あいず",
       "meaning": "信号，暗号",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "信号，暗号",
+        "zh-Hant": "信號，暗號",
+        "en": "signal, sign, cue",
+        "ja": "知らせるための音や動き、サイン",
+        "ko": "신호, 사인",
+        "vi": "tín hiệu, dấu hiệu",
+        "th": "สัญญาณ",
+        "id": "sinyal, isyarat, tanda"
+      }
     },
     {
       "word": "やがて",
       "reading": "やがて",
       "meaning": "不久，很快",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "不久，很快",
+        "zh-Hant": "不久，很快",
+        "en": "before long, soon, eventually",
+        "ja": "もうすぐ、まもなく",
+        "ko": "이윽고, 머지않아",
+        "vi": "chẳng bao lâu, sắp sửa",
+        "th": "ไม่นานนัก, ในไม่ช้า",
+        "id": "tak lama kemudian, segera"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《权狐》第二章 · 村里的葬礼",
+    "zh-Hant": "N3 名著故事《權狐》第二章 · 村裡的葬禮",
+    "en": "N3 Classic Story: Gon the Little Fox (Part 2) – The Village Funeral",
+    "ja": "ごん狐（二）村の葬列とひがん花",
+    "ko": "N3 명작 이야기 《곤 여우》 제2장 · 마을의 장례 행렬",
+    "vi": "N3 Truyện kinh điển: Cáo Gon (Phần 2) · Đám tang trong làng",
+    "th": "N3 นิทานคลาสสิก: จิ้งจอกกง (ตอนที่ 2) · ขบวนศพในหมู่บ้าน",
+    "id": "N3 Cerita Klasik: Rubah Gon (Bab 2) · Pemakaman di Desa"
+  },
+  "summary_i18n": {
+    "zh-Hans": "新美南吉经典童话《权狐》节选：调皮的小狐狸权发现村里异常忙碌，藏在六地藏背后远远望见兵十家传来的钟声与葬列。",
+    "zh-Hant": "新美南吉經典童話《權狐》節選：調皮的小狐狸權發現村裡異常忙碌，藏在六地藏背後遠遠望見兵十家傳來的鐘聲與葬列。",
+    "en": "An excerpt from Nankichi Niimi's classic tale 'Gon the Little Fox': mischievous little fox Gon notices unusual commotion in the village, hides behind the Six Jizo statues, and watches the funeral procession coming from Hyoju's house as the bell tolls.",
+    "ja": "新美南吉の名作童話『ごん狐』の抜粋です。いたずら好きの子ぎつねのごんが村の普段と違う様子に気づき、六地蔵の後ろに隠れて兵十の家から来る葬列と鐘の音を遠くから見守ります。",
+    "ko": "니이미 난키치의 명작 동화 《곤 여우》 발췌: 장난꾸러기 아기 여우 곤이 마을이 평소와 달리 분주한 것을 알아채고, 육지장보살 뒤에 숨어 효주의 집에서 울려 퍼지는 종소리와 장례 행렬을 멀리서 바라봅니다.",
+    "vi": "Trích đoạn truyện cổ tích kinh điển 'Cáo Gon' của Nankichi Niimi: chú cáo nhỏ tinh nghịch Gon phát hiện trong làng bận rộn khác thường, liền nấp sau tượng Lục Địa Tạng nhìn từ xa đoàn đưa tang và nghe tiếng chuông vang lên từ nhà Hyoju.",
+    "th": "ตอนหนึ่งจากนิทานคลาสสิก 'จิ้งจอกกง' ของ นันคิจิ นิอิมิ: กง จิ้งจอกน้อยจอมซนสังเกตเห็นความวุ่นวายผิดปกติในหมู่บ้าน จึงแอบซ่อนหลังรูปปั้นจิโซทั้งหก มองดูขบวนศพและฟังเสียงระฆังที่ดังมาจากบ้านของเฮียวจูอยู่ไกลๆ",
+    "id": "Cuplikan dongeng klasik karya Nankichi Niimi 'Rubah Gon': rubah kecil yang nakal, Gon, menyadari kesibukan tak biasa di desa, lalu bersembunyi di balik patung Enam Jizo sambil menyaksikan iring-iringan pemakaman dan bunyi lonceng dari rumah Hyoju."
+  }
 }

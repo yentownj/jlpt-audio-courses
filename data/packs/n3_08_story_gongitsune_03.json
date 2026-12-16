@@ -31,7 +31,17 @@
       "endMs": 2880,
       "ja": "兵十が、赤い井戸のところで、麦をといでいました。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>が、<ruby>赤<rt>あか</rt></ruby>い<ruby>井戸<rt>いど</rt></ruby>のところで、<ruby>麦<rt>むぎ</rt></ruby>をといでいました。",
-      "translation": "兵十正在红井边淘洗麦子。"
+      "translation": "兵十正在红井边淘洗麦子。",
+      "translations": {
+        "zh-Hans": "兵十正在红井边淘洗麦子。",
+        "zh-Hant": "兵十正在紅井邊淘洗麥子。",
+        "en": "Hyoju was washing barley by the red well.",
+        "ja": "兵十は赤い井戸のそばで、麦を水で洗っていました。",
+        "ko": "효주는 빨간 우물가에서 보리를 씻고 있었습니다.",
+        "vi": "Hyoju đang vo lúa mạch bên chiếc giếng đỏ.",
+        "th": "เฮียวจูกำลังซาวข้าวบาร์เลย์อยู่ข้างบ่อน้ำสีแดง",
+        "id": "Hyoju sedang mencuci jelai di dekat sumur merah."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 11240,
       "ja": "兵十は今まで、おっ母と二人きりで、貧しいくらしをしていたもので、おっ母が死んでしまっては、もう一人ぼっちでした。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>は<ruby>今<rt>いま</rt></ruby>まで、おっ<ruby>母<rt>かあ</rt></ruby>と<ruby>二人<rt>ふたり</rt></ruby>きりで、<ruby>貧<rt>まず</rt></ruby>しいくらしをしていたもので、おっ<ruby>母<rt>かあ</rt></ruby>が<ruby>死<rt>し</rt></ruby>んでしまっては、もう<ruby>一人<rt>ひとり</rt></ruby>ぼっちでした。",
-      "translation": "兵十一直和母亲相依为命、过着清贫的日子，如今母亲一去世，他就只剩下孤身一人了。"
+      "translation": "兵十一直和母亲相依为命、过着清贫的日子，如今母亲一去世，他就只剩下孤身一人了。",
+      "translations": {
+        "zh-Hans": "兵十一直和母亲相依为命、过着清贫的日子，如今母亲一去世，他就只剩下孤身一人了。",
+        "zh-Hant": "兵十一直和母親相依為命、過著清貧的日子，如今母親一去世，他就只剩下孤身一人了。",
+        "en": "Hyoju had always lived a poor life together with just his mother, and now that she had passed away, he was completely alone.",
+        "ja": "兵十はずっとお母さんと二人だけで貧しく暮らしていたので、お母さんが亡くなって、もう一人ぼっちになってしまいました。",
+        "ko": "효주는 지금까지 어머니와 단둘이 가난하게 살아왔는데, 어머니가 돌아가시고 나니 이제 혼자가 되어 버렸습니다.",
+        "vi": "Trước giờ Hyoju chỉ sống nghèo khó cùng mẹ, nay mẹ qua đời rồi thì anh chỉ còn lại trơ trọi một mình.",
+        "th": "ที่ผ่านมาเฮียวจูใช้ชีวิตอย่างยากจนอยู่กับแม่เพียงสองคน พอแม่เสียชีวิตไป เขาก็เหลือตัวคนเดียวแล้ว",
+        "id": "Selama ini Hyoju hidup miskin hanya berdua bersama ibunya, sehingga setelah ibunya meninggal, ia kini benar-benar sebatang kara."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 14380,
       "ja": "「おれと同じ一人ぼっちの兵十か」",
       "rubyHtml": "「おれと<ruby>同<rt>おな</rt></ruby>じ<ruby>一人<rt>ひとり</rt></ruby>ぼっちの<ruby>兵十<rt>ひょうじゅう</rt></ruby>か」",
-      "translation": "“兵十也变得跟我一样孤零零一个人了吗。”"
+      "translation": "“兵十也变得跟我一样孤零零一个人了吗。”",
+      "translations": {
+        "zh-Hans": "“兵十也变得跟我一样孤零零一个人了吗。”",
+        "zh-Hant": "「兵十也變得跟我一樣孤零零一個人了嗎。」",
+        "en": "\"So Hyoju is all alone now, just like me.\"",
+        "ja": "「兵十も、ぼくのように一人ぼっちなのか。」",
+        "ko": "“나랑 똑같이 혼자가 된 효주구나.”",
+        "vi": "\"Hóa ra Hyoju cũng cô độc một mình giống như mình sao.\"",
+        "th": "\"เฮียวจูก็อยู่ตัวคนเดียวเหมือนกับเราเลยสินะ\"",
+        "id": "\"Ternyata Hyoju juga sendirian sama sepertiku ya.\""
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 18060,
       "ja": "こちらの物置の後から見ていたごんは、そう思いました。",
       "rubyHtml": "こちらの<ruby>物置<rt>ものおき</rt></ruby>の<ruby>後<rt>うしろ</rt></ruby>から<ruby>見<rt>み</rt></ruby>ていたごんは、そう<ruby>思<rt>おも</rt></ruby>いました。",
-      "translation": "躲在杂物间后面观望的权这样想着。"
+      "translation": "躲在杂物间后面观望的权这样想着。",
+      "translations": {
+        "zh-Hans": "躲在杂物间后面观望的权这样想着。",
+        "zh-Hant": "躲在雜物間後面觀望的權這樣想著。",
+        "en": "Watching from behind the storage shed, Gon thought this to himself.",
+        "ja": "物置のうしろから見ていたごんは、そう思いました。",
+        "ko": "창고 뒤에서 바라보고 있던 곤은 그렇게 생각했습니다.",
+        "vi": "Nấp sau nhà kho nhìn sang, Gon đã nghĩ như vậy.",
+        "th": "กงที่แอบมองอยู่ด้านหลังห้องเก็บของคิดเช่นนั้น",
+        "id": "Gon yang mengintip dari balik gudang berpikir demikian."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 25520,
       "ja": "ごんは物置のそばをはなれて、向うへいきかけますと、どこかで、いわしを売る声がします。",
       "rubyHtml": "ごんは<ruby>物置<rt>ものおき</rt></ruby>のそばをはなれて、<ruby>向<rt>むこ</rt></ruby>うへいきかけますと、どこかで、いわしを<ruby>売<rt>う</rt></ruby>る<ruby>声<rt>こえ</rt></ruby>がします。",
-      "translation": "权刚离开杂物间准备往那边走，就听见不知哪里传来卖沙丁鱼的吆喝声。"
+      "translation": "权刚离开杂物间准备往那边走，就听见不知哪里传来卖沙丁鱼的吆喝声。",
+      "translations": {
+        "zh-Hans": "权刚离开杂物间准备往那边走，就听见不知哪里传来卖沙丁鱼的吆喝声。",
+        "zh-Hant": "權剛離開雜物間準備往那邊走，就聽見不知哪裡傳來賣沙丁魚的吆喝聲。",
+        "en": "As Gon stepped away from the shed and started heading off, he heard someone calling out to sell sardines somewhere nearby.",
+        "ja": "ごんが物置のそばを離れて向こうへ行こうとすると、どこかからいわしを売る声が聞こえました。",
+        "ko": "곤이 창고 곁을 떠나 저쪽으로 가려던 참에, 어디선가 정어리를 파는 소리가 들려왔습니다.",
+        "vi": "Gon vừa rời khỏi nhà kho định đi sang phía kia thì nghe thấy từ đâu đó vang lên tiếng rao bán cá mòi.",
+        "th": "พอกงเดินออกจากข้างห้องเก็บของกำลังจะไปทางโน้น ก็ได้ยินเสียงร้องขายปลาซาร์ดีนดังมาจากที่ไหนสักแห่ง",
+        "id": "Saat Gon menjauh dari gudang dan hendak pergi ke seberang, terdengar suara orang menjajakan ikan sarden dari suatu tempat."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 29360,
       "ja": "「いわしのやすうりだアい。いきのいいいわしだアい」",
       "rubyHtml": "「いわしのやすうりだアい。いきのいいいわしだアい」",
-      "translation": "“便宜卖沙丁鱼啦！新鲜活蹦乱跳的沙丁鱼哟！”"
+      "translation": "“便宜卖沙丁鱼啦！新鲜活蹦乱跳的沙丁鱼哟！”",
+      "translations": {
+        "zh-Hans": "“便宜卖沙丁鱼啦！新鲜活蹦乱跳的沙丁鱼哟！”",
+        "zh-Hant": "「便宜賣沙丁魚啦！新鮮活蹦亂跳的沙丁魚喲！」",
+        "en": "\"Cheap sardines for sale! Fresh, lively sardines!\"",
+        "ja": "「安いいわしだよ！新鮮でおいしいいわしだよ！」",
+        "ko": "“정어리 싸게 팔아요! 싱싱한 정어리예요!”",
+        "vi": "\"Cá mòi giá rẻ đây! Cá mòi tươi rói đây!\"",
+        "th": "\"ปลาซาร์ดีนราคาถูกจ้า! ปลาซาร์ดีนสดๆ ใหม่ๆ จ้า!\"",
+        "id": "\"Ikan sarden murah! Ikan sarden segar baru ditangkap!\""
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 33060,
       "ja": "ごんは、その、いせいのいい声のする方へ走っていきました。",
       "rubyHtml": "ごんは、その、いせいのいい<ruby>声<rt>こえ</rt></ruby>のする<ruby>方<rt>ほう</rt></ruby>へ<ruby>走<rt>はし</rt></ruby>っていきました。",
-      "translation": "权朝着那阵响亮的吆喝声跑了过去。"
+      "translation": "权朝着那阵响亮的吆喝声跑了过去。",
+      "translations": {
+        "zh-Hans": "权朝着那阵响亮的吆喝声跑了过去。",
+        "zh-Hant": "權朝著那陣響亮的吆喝聲跑了過去。",
+        "en": "Gon ran toward that lively, booming voice.",
+        "ja": "ごんは、その元気な声がするほうへ走っていきました。",
+        "ko": "곤은 그 우렁찬 목소리가 들리는 쪽으로 달려갔습니다.",
+        "vi": "Gon chạy về phía có tiếng rao sang sảng đó.",
+        "th": "กงวิ่งตรงไปยังทิศทางของเสียงร้องอันคึกคักนั้น",
+        "id": "Gon berlari menuju arah suara yang lantang dan bersemangat itu."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 39080,
       "ja": "と、弥助のおかみさんが、裏戸口から、「いわしをおくれ。」と言いました。",
       "rubyHtml": "と、<ruby>弥助<rt>やすけ</rt></ruby>のおかみさんが、<ruby>裏戸口<rt>うらとぐち</rt></ruby>から、「いわしをおくれ。」と<ruby>言<rt>い</rt></ruby>いました。",
-      "translation": "这时，弥助的妻子从后门探出头说：“给我来点沙丁鱼。”"
+      "translation": "这时，弥助的妻子从后门探出头说：“给我来点沙丁鱼。”",
+      "translations": {
+        "zh-Hans": "这时，弥助的妻子从后门探出头说：“给我来点沙丁鱼。”",
+        "zh-Hant": "這時，彌助的妻子從後門探出頭說：「給我來點沙丁魚。」",
+        "en": "Just then, Yasuke's wife called out from her back door, \"Give me some sardines.\"",
+        "ja": "すると、弥助の奥さんが裏口から「いわしをください」と言いました。",
+        "ko": "그러자 야스케의 아내가 뒷문으로 나오며 “정어리 좀 주세요.”라고 말했습니다.",
+        "vi": "Đúng lúc đó, vợ của Yasuke từ cửa sau nói vọng ra: \"Bán cho tôi ít cá mòi nhé.\"",
+        "th": "ทันใดนั้น ภรรยาของยาสึเกะก็พูดออกมาจากประตูหลังว่า \"ขอซื้อปลาซาร์ดีนหน่อย\"",
+        "id": "Saat itu, istri Yasuke berkata dari pintu belakang, \"Beli ikan sardennya.\""
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 48260,
       "ja": "いわし売は、いわしのかごをつんだ車を、道ばたにおいて、ぴかぴか光るいわしを両手でつかんで、弥助の家の中へもってはいりました。",
       "rubyHtml": "いわし<ruby>売<rt>うり</rt></ruby>は、いわしのかごをつんだ<ruby>車<rt>くるま</rt></ruby>を、<ruby>道<rt>みち</rt></ruby>ばたにおいて、ぴかぴか<ruby>光<rt>ひか</rt></ruby>るいわしを<ruby>両手<rt>りょうて</rt></ruby>でつかんで、<ruby>弥助<rt>やすけ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へもってはいりました。",
-      "translation": "卖鱼贩把装着鱼筐的推车停在路边，双手捧起闪闪发亮的沙丁鱼走进了弥助家里。"
+      "translation": "卖鱼贩把装着鱼筐的推车停在路边，双手捧起闪闪发亮的沙丁鱼走进了弥助家里。",
+      "translations": {
+        "zh-Hans": "卖鱼贩把装着鱼筐的推车停在路边，双手捧起闪闪发亮的沙丁鱼走进了弥助家里。",
+        "zh-Hant": "賣魚販把裝著魚筐的推車停在路邊，雙手捧起閃閃發亮的沙丁魚走進了彌助家裡。",
+        "en": "The sardine seller left his cart loaded with fish baskets by the roadside, scooped up glistening sardines with both hands, and carried them into Yasuke's house.",
+        "ja": "いわし屋は、かごを乗せた車を道ばたに置いて、きらきら光るいわしを両手で持って、弥助の家の中へ入っていきました。",
+        "ko": "정어리 장수는 바구니를 실은 수레를 길가에 세워 두고, 반짝반짝 빛나는 정어리를 두 손으로 움켜쥐어 야스케의 집 안으로 들어갔습니다.",
+        "vi": "Người bán cá mòi để chiếc xe đẩy chở sọt cá bên vệ đường, dùng hai tay vốc những con cá mòi lấp lánh rồi mang vào trong nhà Yasuke.",
+        "th": "คนขายปลาซาร์ดีนจอดรถเข็นที่บรรทุกตะกร้าปลาไว้ข้างทาง แล้วใช้สองมือโกยปลาซาร์ดีนที่เปล่งประกายแวววาวเดินเข้าไปในบ้านของยาสึเกะ",
+        "id": "Penjual ikan sarden memarkir gerobak berisi keranjang ikannya di pinggir jalan, lalu meraup ikan sarden yang berkilauan dengan kedua tangan dan membawanya masuk ke rumah Yasuke."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 55640,
       "ja": "ごんはそのすきまに、かごの中から、五、六ぴきのいわしをつかみ出して、もと来た方へかけだしました。",
       "rubyHtml": "ごんはそのすきまに、かごの<ruby>中<rt>なか</rt></ruby>から、<ruby>五<rt>ご</rt></ruby>、<ruby>六<rt>ろっ</rt></ruby>ぴきのいわしをつかみ<ruby>出<rt>だ</rt></ruby>して、もと<ruby>来<rt>き</rt></ruby>た<ruby>方<rt>ほう</rt></ruby>へかけだしました。",
-      "translation": "权趁着这个空当，从筐里抓出五六条沙丁鱼，往原路飞奔而去。"
+      "translation": "权趁着这个空当，从筐里抓出五六条沙丁鱼，往原路飞奔而去。",
+      "translations": {
+        "zh-Hans": "权趁着这个空当，从筐里抓出五六条沙丁鱼，往原路飞奔而去。",
+        "zh-Hant": "權趁著這個空檔，從筐裡抓出五六條沙丁魚，往原路飛奔而去。",
+        "en": "Seizing the moment, Gon grabbed five or six sardines from the basket and dashed back the way he had come.",
+        "ja": "ごんはそのすきに、かごの中からいわしを五、六匹つかみ出して、来た道へ走って戻りました。",
+        "ko": "곤은 그 틈에 바구니에서 정어리 대여섯 마리를 낚아채어 왔던 길로 내달렸습니다.",
+        "vi": "Nhân lúc ấy, Gon thò tay tóm lấy năm sáu con cá mòi trong sọt rồi cắm đầu chạy ngược về lối cũ.",
+        "th": "กงอาศัยจังหวะนั้นคว้าปลาซาร์ดีนออกมาจากตะกร้าห้าหกตัว แล้ววิ่งกลับไปตามทางเดิม",
+        "id": "Memanfaatkan celah itu, Gon mengambil lima atau enam ekor ikan sarden dari keranjang dan langsung berlari kembali ke arah semula."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 63120,
       "ja": "そして、兵十の家の裏口から、家の中へいわしを投げこんで、穴へ向ってかけもどりました。",
       "rubyHtml": "そして、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>裏口<rt>うらぐち</rt></ruby>から、<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へいわしを<ruby>投<rt>な</rt></ruby>げこんで、<ruby>穴<rt>あな</rt></ruby>へ<ruby>向<rt>むか</rt></ruby>ってかけもどりました。",
-      "translation": "接着从兵十家的后门把沙丁鱼扔进屋里，转身朝自己的洞穴跑了回去。"
+      "translation": "接着从兵十家的后门把沙丁鱼扔进屋里，转身朝自己的洞穴跑了回去。",
+      "translations": {
+        "zh-Hans": "接着从兵十家的后门把沙丁鱼扔进屋里，转身朝自己的洞穴跑了回去。",
+        "zh-Hant": "接著從兵十家的後門把沙丁魚扔進屋裡，轉身朝自己的洞穴跑了回去。",
+        "en": "Then he tossed the sardines into Hyoju's house through the back door and ran back toward his burrow.",
+        "ja": "そして、兵十の家の裏口から家の中へいわしを投げ入れて、自分の穴のほうへ走って帰りました。",
+        "ko": "그리고 효주 집 뒷문으로 집 안에 정어리를 던져 넣고는 자기 굴을 향해 달려 돌아갔습니다.",
+        "vi": "Sau đó, nó ném mấy con cá mòi qua cửa sau vào trong nhà Hyoju rồi chạy vụt về phía hang của mình.",
+        "th": "จากนั้นก็โยนปลาซาร์ดีนเข้าไปในบ้านทางประตูหลังบ้านของเฮียวจู แล้ววิ่งกลับไปยังโพรงของตน",
+        "id": "Lalu ia melemparkan ikan-ikan sarden itu ke dalam rumah Hyoju lewat pintu belakang, kemudian berlari pulang menuju lubangnya."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 70580,
       "ja": "途中の坂の上でふりかえって見ますと、兵十がまだ、井戸のところで麦をといでいるのが小さく見えました。",
       "rubyHtml": "<ruby>途中<rt>とちゅう</rt></ruby>の<ruby>坂<rt>さか</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>でふりかえって<ruby>見<rt>み</rt></ruby>ますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がまだ、<ruby>井戸<rt>いど</rt></ruby>のところで<ruby>麦<rt>むぎ</rt></ruby>をといでいるのが<ruby>小<rt>ちい</rt></ruby>さく<ruby>見<rt>み</rt></ruby>えました。",
-      "translation": "跑到半路坡顶上回头一看，远远还能望见兵十小小的身影仍在井边淘麦子。"
+      "translation": "跑到半路坡顶上回头一看，远远还能望见兵十小小的身影仍在井边淘麦子。",
+      "translations": {
+        "zh-Hans": "跑到半路坡顶上回头一看，远远还能望见兵十小小的身影仍在井边淘麦子。",
+        "zh-Hant": "跑到半路坡頂上回頭一看，遠遠還能望見兵十小小的身影仍在井邊淘麥子。",
+        "en": "When he looked back from the top of the slope along the way, he could still see the tiny figure of Hyoju washing barley by the well.",
+        "ja": "帰る途中の坂の上で後ろを振り返ると、兵十がまだ井戸のそばで麦を洗っているのが小さく見えました。",
+        "ko": "돌아가는 길 언덕 위에서 뒤돌아보니, 효주가 아직도 우물가에서 보리를 씻고 있는 모습이 작게 보였습니다.",
+        "vi": "Trên đỉnh dốc giữa đường về, Gon ngoái đầu nhìn lại thì vẫn thấy bóng dáng nhỏ bé của Hyoju đang vo lúa mạch bên giếng.",
+        "th": "เมื่อหันกลับไปมองจากบนยอดเนินกลางทาง ก็ยังเห็นร่างเล็กๆ ของเฮียวจูกำลังซาวข้าวบาร์เลย์อยู่ที่บ่อน้ำอยู่เลย",
+        "id": "Ketika menoleh ke belakang dari puncak tanjakan di tengah jalan, ia masih bisa melihat sosok kecil Hyoju sedang mencuci jelai di dekat sumur."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 76200,
       "ja": "ごんは、うなぎのつぐないに、まず一つ、いいことをしたと思いました。",
       "rubyHtml": "ごんは、うなぎのつぐないに、まず<ruby>一<rt>ひと</rt></ruby>つ、いいことをしたと<ruby>思<rt>おも</rt></ruby>いました。",
-      "translation": "权心想，为了补偿那次偷鳗鱼的事，总算先做了一件好事。"
+      "translation": "权心想，为了补偿那次偷鳗鱼的事，总算先做了一件好事。",
+      "translations": {
+        "zh-Hans": "权心想，为了补偿那次偷鳗鱼的事，总算先做了一件好事。",
+        "zh-Hant": "權心想，為了補償那次偷鰻魚的事，總算先做了一件好事。",
+        "en": "Gon felt that he had at least done one good deed to begin making up for the eel.",
+        "ja": "ごんは、うなぎのつぐないとして、まずは一ついいことをしたと思いました。",
+        "ko": "곤은 장어에 대한 속죄로 우선 좋은 일을 하나 했다고 생각했습니다.",
+        "vi": "Gon thầm nghĩ rằng để đền bù cho chuyện con lươn, ít nhất mình cũng đã làm được một việc tốt trước tiên.",
+        "th": "กงคิดว่าเพื่อชดใช้เรื่องปลาไหล อย่างน้อยก็ได้ทำความดีไปหนึ่งอย่างแล้ว",
+        "id": "Gon berpikir bahwa sebagai tebusan atas belut itu, setidaknya ia sudah melakukan satu perbuatan baik."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 83580,
       "ja": "つぎの日には、ごんは山で栗をどっさりひろって、それをかかえて、兵十の家へいきました。",
       "rubyHtml": "つぎの<ruby>日<rt>ひ</rt></ruby>には、ごんは<ruby>山<rt>やま</rt></ruby>で<ruby>栗<rt>くり</rt></ruby>をどっさりひろって、それをかかえて、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>へいきました。",
-      "translation": "第二天，权在山上捡了一大堆栗子，抱在怀里来到兵十家。"
+      "translation": "第二天，权在山上捡了一大堆栗子，抱在怀里来到兵十家。",
+      "translations": {
+        "zh-Hans": "第二天，权在山上捡了一大堆栗子，抱在怀里来到兵十家。",
+        "zh-Hant": "第二天，權在山上撿了一大堆栗子，抱在懷裡來到兵十家。",
+        "en": "The next day, Gon gathered a whole heap of chestnuts in the mountains, cradled them in his arms, and went to Hyoju's house.",
+        "ja": "次の日、ごんは山で栗をたくさん拾って、それを抱えて兵十の家へ行きました。",
+        "ko": "다음 날 곤은 산에서 밤을 잔뜩 주워 품에 안고 효주의 집으로 갔습니다.",
+        "vi": "Hôm sau, Gon nhặt thật nhiều hạt dẻ trên núi, ôm đầy trong lòng rồi mang đến nhà Hyoju.",
+        "th": "วันรุ่งขึ้น กงเก็บเกาลัดบนภูเขามาได้กองใหญ่แล้วอุ้มเดินไปยังบ้านของเฮียวจู",
+        "id": "Keesokan harinya, Gon memungut banyak sekali kacang kastanye di gunung, memeluknya, lalu pergi ke rumah Hyoju."
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 92080,
       "ja": "裏口からのぞいて見ますと、兵十は、午飯をたべかけて、茶椀をもったまま、ぼんやりと考えこんでいました。",
       "rubyHtml": "<ruby>裏口<rt>うらぐち</rt></ruby>からのぞいて<ruby>見<rt>み</rt></ruby>ますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>は、<ruby>午飯<rt>ひるめし</rt></ruby>をたべかけて、<ruby>茶椀<rt>ちゃわん</rt></ruby>をもったまま、ぼんやりと<ruby>考<rt>かんが</rt></ruby>えこんでいました。",
-      "translation": "从后门往里一瞧，兵十午饭吃到一半，端着饭碗愣愣地出神想着心事。"
+      "translation": "从后门往里一瞧，兵十午饭吃到一半，端着饭碗愣愣地出神想着心事。",
+      "translations": {
+        "zh-Hans": "从后门往里一瞧，兵十午饭吃到一半，端着饭碗愣愣地出神想着心事。",
+        "zh-Hant": "從後門往裡一瞧，兵十午飯吃到一半，端著飯碗愣愣地出神想著心事。",
+        "en": "Peeking in through the back door, he saw Hyoju partway through his lunch, holding his rice bowl and staring blankly, lost in thought.",
+        "ja": "裏口から中をのぞいてみると、兵十はお昼ご飯を食べる途中で、茶わんを持ったままぼんやり考え込んでいました。",
+        "ko": "뒷문으로 안을 들여다보니, 효주는 점심을 먹다 말고 밥그릇을 든 채 멍하니 생각에 잠겨 있었습니다.",
+        "vi": "Nhìn qua cửa sau vào trong, Gon thấy Hyoju đang ăn dở bữa trưa, tay vẫn cầm bát cơm mà ngồi thẫn thờ suy tư.",
+        "th": "พอแอบมองเข้าไปทางประตูหลัง ก็เห็นเฮียวจูกินข้าวกลางวันไปได้ครึ่งทาง ยังถือชามข้าวค้างไว้พลางเหม่อลอยครุ่นคิดอยู่",
+        "id": "Saat mengintip dari pintu belakang, Hyoju sedang makan siang separuh jalan dan melamun termenung sambil masih memegang mangkuk nasinya."
+      }
     },
     {
       "index": 15,
@@ -151,7 +301,17 @@
       "endMs": 96280,
       "ja": "へんなことには兵十の頬ぺたに、かすり傷がついています。",
       "rubyHtml": "へんなことには<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>頬<rt>ほっ</rt></ruby>ぺたに、かすり<ruby>傷<rt>きず</rt></ruby>がついています。",
-      "translation": "奇怪的是，兵十的脸颊上竟有一道擦伤。"
+      "translation": "奇怪的是，兵十的脸颊上竟有一道擦伤。",
+      "translations": {
+        "zh-Hans": "奇怪的是，兵十的脸颊上竟有一道擦伤。",
+        "zh-Hant": "奇怪的是，兵十的臉頰上竟有一道擦傷。",
+        "en": "Strangely enough, there was a scrape on Hyoju's cheek.",
+        "ja": "不思議なことに、兵十のほっぺたに小さなけがのあとがありました。",
+        "ko": "이상하게도 효주의 뺨에 찰과상이 나 있었습니다.",
+        "vi": "Lạ một nỗi là trên má của Hyoju lại có một vết trầy xước.",
+        "th": "ที่น่าแปลกก็คือบนแก้มของเฮียวจูมีรอยถลอกอยู่ด้วย",
+        "id": "Anehnya, ada luka gores di pipi Hyoju."
+      }
     },
     {
       "index": 16,
@@ -159,7 +319,17 @@
       "endMs": 101580,
       "ja": "どうしたんだろうと、ごんが思っていますと、兵十がひとりごとをいいました。",
       "rubyHtml": "どうしたんだろうと、ごんが<ruby>思<rt>おも</rt></ruby>っていますと、<ruby>兵十<rt>ひょうじゅう</rt></ruby>がひとりごとをいいました。",
-      "translation": "权正纳闷怎么回事时，兵十自言自语了起来。"
+      "translation": "权正纳闷怎么回事时，兵十自言自语了起来。",
+      "translations": {
+        "zh-Hans": "权正纳闷怎么回事时，兵十自言自语了起来。",
+        "zh-Hant": "權正納悶怎麼回事時，兵十自言自語了起來。",
+        "en": "Just as Gon was wondering what had happened, Hyoju began talking to himself.",
+        "ja": "どうしたのだろうとごんが思っていると、兵十がひとりごとを言いました。",
+        "ko": "어찌 된 일일까 하고 곤이 생각하고 있는데, 효주가 혼잣말을 했습니다.",
+        "vi": "Trong lúc Gon đang thắc mắc không biết có chuyện gì, Hyoju bỗng lẩm bẩm nói một mình.",
+        "th": "ขณะที่กงกำลังสงสัยว่าเกิดอะไรขึ้น เฮียวจูก็พึมพำกับตัวเองขึ้นมา",
+        "id": "Saat Gon sedang bertanya-tanya apa yang terjadi, Hyoju mulai berbicara sendiri."
+      }
     }
   ],
   "vocab": [
@@ -167,31 +337,101 @@
       "word": "一人ぼっち",
       "reading": "ひとりぼっち",
       "meaning": "孤零零一个人",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "孤零零一个人",
+        "zh-Hant": "孤零零一個人",
+        "en": "all alone, solitary",
+        "ja": "だれもそばにいなくて一人きりのこと",
+        "ko": "외톨이, 혼자인 상태",
+        "vi": "một mình trơ trọi, cô độc",
+        "th": "อยู่ตัวคนเดียวอย่างโดดเดี่ยว",
+        "id": "sendirian, sebatang kara"
+      }
     },
     {
       "word": "物置",
       "reading": "ものおき",
       "meaning": "杂物间，储藏室",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "杂物间，储藏室",
+        "zh-Hant": "雜物間，儲藏室",
+        "en": "storage shed, storeroom",
+        "ja": "使わない道具や物をしまっておく小さな建物や部屋",
+        "ko": "창고, 헛간",
+        "vi": "nhà kho, phòng chứa đồ",
+        "th": "ห้องเก็บของ, โรงเก็บของ",
+        "id": "gudang, ruang penyimpanan"
+      }
     },
     {
       "word": "ふりかえる",
       "reading": "ふりかえる",
       "meaning": "回头看，回顾",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "回头看，回顾",
+        "zh-Hant": "回頭看，回顧",
+        "en": "to look back, to turn around",
+        "ja": "後ろを見る、過去を思い返す",
+        "ko": "뒤돌아보다, 되돌아보다",
+        "vi": "ngoái lại nhìn, nhìn lại",
+        "th": "หันกลับไปมอง, หวนระลึก",
+        "id": "menoleh ke belakang, mengenang kembali"
+      }
     },
     {
       "word": "つぐない",
       "reading": "つぐない",
       "meaning": "补偿，赎罪",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "补偿，赎罪",
+        "zh-Hant": "補償，贖罪",
+        "en": "atonement, making amends, compensation",
+        "ja": "悪いことをしたおわびに良いことをしたり弁償したりすること",
+        "ko": "속죄, 보상",
+        "vi": "sự đền bù, chuộc lỗi",
+        "th": "การชดใช้, การไถ่บาป",
+        "id": "tebusan, ganti rugi, penebusan kesalahan"
+      }
     },
     {
       "word": "ひとりごと",
       "reading": "ひとりごと",
       "meaning": "自言自语",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "自言自语",
+        "zh-Hant": "自言自語",
+        "en": "talking to oneself, soliloquy",
+        "ja": "だれにも向かわず一人で声に出して言うこと",
+        "ko": "혼잣말",
+        "vi": "lẩm bẩm một mình, độc thoại",
+        "th": "การพูดกับตัวเอง, การพึมพำคนเดียว",
+        "id": "berbicara sendiri, bergumam sendiri"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《权狐》第三章 · 沙丁鱼与栗子的补偿",
+    "zh-Hant": "N3 名著故事《權狐》第三章 · 沙丁魚與栗子的補償",
+    "en": "N3 Classic Story: Gon the Little Fox (Ch. 3) · Making Amends with Sardines and Chestnuts",
+    "ja": "N3 名作物語『ごん狐』（三）いわしと栗のつぐない",
+    "ko": "N3 명작 동화 《곤 여우》 제3장 · 정어리와 밤으로 하는 속죄",
+    "vi": "N3 Truyện kinh điển \"Cáo Gon\" (Chương 3) · Đền bù bằng cá mòi và hạt dẻ",
+    "th": "N3 วรรณกรรมคลาสสิก \"กง จิ้งจอกน้อย\" บทที่ 3 · การชดใช้ด้วยปลาซาร์ดีนและเกาลัด",
+    "id": "N3 Cerita Klasik \"Gon si Rubah\" (Bab 3) · Tebusan Ikan Sarden dan Kacang Kastanye"
+  },
+  "summary_i18n": {
+    "zh-Hans": "得知兵十成了孤身一人后，心怀愧疚的小狐狸权开始偷偷给兵十送沙丁鱼和山里的栗子作为补偿。",
+    "zh-Hant": "得知兵十成了孤身一人後，心懷愧疚的小狐狸權開始偷偷給兵十送沙丁魚和山裡的栗子作為補償。",
+    "en": "Upon learning that Hyoju is now all alone, the guilt-ridden little fox Gon begins secretly bringing him sardines and mountain chestnuts to make amends.",
+    "ja": "兵十が一人ぼっちになったことを知った子ぎつねのごんは、申し訳ない気持ちから、つぐないとしてこっそりいわしや山の栗を兵十に届け始めます。",
+    "ko": "효주가 혼자가 되었다는 사실을 알게 된 아기 여우 곤은 미안한 마음에 속죄로 효주에게 몰래 정어리와 산에서 주운 밤을 가져다주기 시작합니다.",
+    "vi": "Sau khi biết Hyoju giờ chỉ còn lại một mình, chú cáo nhỏ Gon mang lòng áy náy bắt đầu lén mang cá mòi và hạt dẻ trên núi đến tặng Hyoju để chuộc lỗi.",
+    "th": "เมื่อรู้ว่าเฮียวจูต้องอยู่ตัวคนเดียวแล้ว กงจิ้งจอกน้อยที่รู้สึกผิดก็เริ่มแอบนำปลาซาร์ดีนและเกาลัดจากบนภูเขามามอบให้เฮียวจูเพื่อชดใช้ความผิด",
+    "id": "Setelah mengetahui bahwa Hyoju kini hidup sebatang kara, rubah kecil Gon yang diliputi rasa bersalah mulai diam-diam mengantarkan ikan sarden dan kacang kastanye dari gunung untuk menebus kesalahannya."
+  }
 }

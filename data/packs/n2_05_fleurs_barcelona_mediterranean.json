@@ -31,7 +31,17 @@
       "endMs": 13100,
       "ja": "バルセロナの公用語はカタルーニャ語とスペイン語です。約半数がカタルーニャ語を好み、大多数がカタルーニャ語を理解し、ほぼ全員がスペイン語を知っています。",
       "rubyHtml": "バルセロナの<ruby>公用語<rt>こうようご</rt></ruby>はカタルーニャ<ruby>語<rt>ご</rt></ruby>とスペイン<ruby>語<rt>ご</rt></ruby>です。<ruby>約半数<rt>やくはんすう</rt></ruby>がカタルーニャ<ruby>語<rt>ご</rt></ruby>を<ruby>好<rt>この</rt></ruby>み、<ruby>大多数<rt>だいたすう</rt></ruby>がカタルーニャ<ruby>語<rt>ご</rt></ruby>を<ruby>理解<rt>りかい</rt></ruby>し、ほぼ<ruby>全員<rt>ぜんいん</rt></ruby>がスペイン<ruby>語<rt>ご</rt></ruby>を<ruby>知<rt>し</rt></ruby>っています。",
-      "translation": "巴塞罗那的官方语言是加泰罗尼亚语和西班牙语。约半数居民偏好使用加泰罗尼亚语，大多数人能听懂它，且几乎人人都会西班牙语。"
+      "translation": "巴塞罗那的官方语言是加泰罗尼亚语和西班牙语。约半数居民偏好使用加泰罗尼亚语，大多数人能听懂它，且几乎人人都会西班牙语。",
+      "translations": {
+        "zh-Hans": "巴塞罗那的官方语言是加泰罗尼亚语和西班牙语。约半数居民偏好使用加泰罗尼亚语，大多数人能听懂它，且几乎人人都会西班牙语。",
+        "zh-Hant": "巴塞隆納的官方語言是加泰隆尼亞語和西班牙語。約半數居民偏好使用加泰隆尼亞語，大多數人能聽懂它，且幾乎人人都會西班牙語。",
+        "en": "Barcelona's official languages are Catalan and Spanish. About half the population prefers Catalan, the vast majority understand it, and almost everyone knows Spanish.",
+        "ja": "バルセロナの公式な言葉はカタルーニャ語とスペイン語です。約半分の人がカタルーニャ語を好んで使い、ほとんどの人が理解できます。また、ほぼ全員がスペイン語を話せます。",
+        "ko": "바르셀로나의 공용어는 카탈루냐어와 스페인어입니다. 약 절반이 카탈루냐어를 선호하고 대다수가 카탈루냐어를 이해하며, 거의 모든 사람이 스페인어를 압니다.",
+        "vi": "Ngôn ngữ chính thức của Barcelona là tiếng Catalunya và tiếng Tây Ban Nha. Khoảng một nửa dân số ưa dùng tiếng Catalunya, phần lớn đều hiểu ngôn ngữ này, và hầu như ai cũng biết tiếng Tây Ban Nha.",
+        "th": "ภาษาราชการของบาร์เซโลนาคือภาษากาตาลันและภาษาสเปน ประชากรราวครึ่งหนึ่งนิยมใช้ภาษากาตาลัน คนส่วนใหญ่เข้าใจภาษานี้ และเกือบทุกคนรู้ภาษาสเปน",
+        "id": "Bahasa resmi Barcelona adalah bahasa Katalan dan Spanyol. Sekitar separuh penduduk lebih menyukai bahasa Katalan, sebagian besar memahaminya, dan hampir semua orang menguasai bahasa Spanyol."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 27220,
       "ja": "しかし、カタルーニャ語が第一公用語として法律で定められているため、ほとんどの標識がカタルーニャ語のみで表示されています。",
       "rubyHtml": "しかし、カタルーニャ<ruby>語<rt>ご</rt></ruby>が<ruby>第一公用語<rt>だいいちこうようご</rt></ruby>として<ruby>法律<rt>ほうりつ</rt></ruby>で<ruby>定<rt>さだ</rt></ruby>められているため、ほとんどの<ruby>標識<rt>ひょうしき</rt></ruby>がカタルーニャ<ruby>語<rt>ご</rt></ruby>のみで<ruby>表示<rt>ひょうじ</rt></ruby>されています。",
-      "translation": "不过，由于法律将加泰罗尼亚语定为第一官方语言，绝大多数标识都只用加泰罗尼亚语标注。"
+      "translation": "不过，由于法律将加泰罗尼亚语定为第一官方语言，绝大多数标识都只用加泰罗尼亚语标注。",
+      "translations": {
+        "zh-Hans": "不过，由于法律将加泰罗尼亚语定为第一官方语言，绝大多数标识都只用加泰罗尼亚语标注。",
+        "zh-Hant": "不過，由於法律將加泰隆尼亞語定為第一官方語言，絕大多數標誌都只用加泰隆尼亞語標註。",
+        "en": "However, because Catalan is designated by law as the first official language, most signs are displayed exclusively in Catalan.",
+        "ja": "しかし、法律でカタルーニャ語が第一の公用語と決められているため、ほとんどの看板や案内表示はカタルーニャ語だけで書かれています。",
+        "ko": "하지만 카탈루냐어가 제1공용어로 법에 규정되어 있기 때문에 대부분의 표지판이 카탈루냐어로만 표시되어 있습니다.",
+        "vi": "Tuy nhiên, vì luật pháp quy định tiếng Catalunya là ngôn ngữ chính thức thứ nhất nên hầu hết biển báo chỉ được ghi bằng tiếng Catalunya.",
+        "th": "อย่างไรก็ตาม เนื่องจากกฎหมายกำหนดให้ภาษากาตาลันเป็นภาษาราชการลำดับที่หนึ่ง ป้ายส่วนใหญ่จึงแสดงเป็นภาษากาตาลันเพียงภาษาเดียว",
+        "id": "Namun, karena bahasa Katalan ditetapkan secara hukum sebagai bahasa resmi pertama, sebagian besar papan petunjuk hanya ditampilkan dalam bahasa Katalan."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 54310,
       "ja": "メトロの構内や車内の定期アナウンスはカタルーニャ語のみですが、事故による遅延などの際には自動システムによってスペイン語、英語、フランス語、アラビア語、日本語といった各言語でアナウンスされます。",
       "rubyHtml": "メトロの<ruby>構内<rt>こうない</rt></ruby>や<ruby>車内<rt>しゃない</rt></ruby>の<ruby>定期<rt>ていき</rt></ruby>アナウンスはカタルーニャ<ruby>語<rt>ご</rt></ruby>のみですが、<ruby>事故<rt>じこ</rt></ruby>による<ruby>遅延<rt>ちえん</rt></ruby>などの<ruby>際<rt>さい</rt></ruby>には<ruby>自動<rt>じどう</rt></ruby>システムによってスペイン<ruby>語<rt>ご</rt></ruby>、<ruby>英語<rt>えいご</rt></ruby>、フランス<ruby>語<rt>ご</rt></ruby>、アラビア<ruby>語<rt>ご</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>といった<ruby>各言語<rt>かくげんご</rt></ruby>でアナウンスされます。",
-      "translation": "地铁站内和车厢里的常规广播只用加泰罗尼亚语，但在发生事故延误等情况时，自动系统会用西班牙语、英语、法语、阿拉伯语、日语等多种语言播报。"
+      "translation": "地铁站内和车厢里的常规广播只用加泰罗尼亚语，但在发生事故延误等情况时，自动系统会用西班牙语、英语、法语、阿拉伯语、日语等多种语言播报。",
+      "translations": {
+        "zh-Hans": "地铁站内和车厢里的常规广播只用加泰罗尼亚语，但在发生事故延误等情况时，自动系统会用西班牙语、英语、法语、阿拉伯语、日语等多种语言播报。",
+        "zh-Hant": "地鐵站內和車廂裡的常規廣播只用加泰隆尼亞語，但在發生事故延誤等情況時，自動系統會用西班牙語、英語、法語、阿拉伯語、日語等多種語言播報。",
+        "en": "Regular announcements in metro stations and trains are in Catalan only, but during delays caused by accidents or similar incidents, an automated system makes announcements in Spanish, English, French, Arabic, Japanese, and other languages.",
+        "ja": "地下鉄の駅や車内のふだんの放送はカタルーニャ語だけですが、事故による遅れなどがあったときは、自動システムがスペイン語・英語・フランス語・アラビア語・日本語などいろいろな言葉で案内します。",
+        "ko": "지하철 역사와 열차 내 정기 안내 방송은 카탈루냐어로만 나오지만, 사고로 인한 지연 등이 발생할 때는 자동 시스템을 통해 스페인어, 영어, 프랑스어, 아랍어, 일본어 등 여러 언어로 안내됩니다.",
+        "vi": "Thông báo định kỳ trong nhà ga và trên tàu điện ngầm chỉ dùng tiếng Catalunya, nhưng khi xảy ra sự cố gây chậm chuyến, hệ thống tự động sẽ phát thông báo bằng nhiều ngôn ngữ như tiếng Tây Ban Nha, tiếng Anh, tiếng Pháp, tiếng Ả Rập và tiếng Nhật.",
+        "th": "ประกาศปกติภายในสถานีและบนขบวนรถไฟใต้ดินใช้เฉพาะภาษากาตาลัน แต่เมื่อเกิดเหตุล่าช้าจากอุบัติเหตุ ระบบอัตโนมัติจะประกาศเป็นภาษาต่างๆ เช่น ภาษาสเปน ภาษาอังกฤษ ภาษาฝรั่งเศส ภาษาอาหรับ และภาษาญี่ปุ่น",
+        "id": "Pengumuman rutin di dalam stasiun dan kereta metro hanya menggunakan bahasa Katalan, tetapi saat terjadi keterlambatan akibat kecelakaan, sistem otomatis akan mengumumkannya dalam berbagai bahasa seperti Spanyol, Inggris, Prancis, Arab, dan Jepang."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 69330,
       "ja": "マヨルカ島の料理は、地中海の他の地域と同様に、パン、野菜、肉（特に豚肉）を主な食材とし、オリーブオイルを多用します。",
       "rubyHtml": "マヨルカ<ruby>島<rt>とう</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>は、<ruby>地中海<rt>ちちゅうかい</rt></ruby>の<ruby>他<rt>ほか</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>と<ruby>同様<rt>どうよう</rt></ruby>に、パン、<ruby>野菜<rt>やさい</rt></ruby>、<ruby>肉<rt>にく</rt></ruby>（<ruby>特<rt>とく</rt></ruby>に<ruby>豚肉<rt>ぶたにく</rt></ruby>）を<ruby>主<rt>おも</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>とし、オリーブオイルを<ruby>多用<rt>たよう</rt></ruby>します。",
-      "translation": "马略卡岛的料理与其他地中海地区一样，以面包、蔬菜和肉类（特别是猪肉）为主食材，并大量使用橄榄油。"
+      "translation": "马略卡岛的料理与其他地中海地区一样，以面包、蔬菜和肉类（特别是猪肉）为主食材，并大量使用橄榄油。",
+      "translations": {
+        "zh-Hans": "马略卡岛的料理与其他地中海地区一样，以面包、蔬菜和肉类（特别是猪肉）为主食材，并大量使用橄榄油。",
+        "zh-Hant": "馬約卡島的料理與其他地中海地區一樣，以麵包、蔬菜和肉類（特別是豬肉）為主食材，並大量使用橄欖油。",
+        "en": "Like other Mediterranean regions, Mallorcan cuisine relies primarily on bread, vegetables, and meat (especially pork), with generous use of olive oil.",
+        "ja": "マヨルカ島の料理はほかの地中海の地域と同じように、パン・野菜・肉（とくに豚肉）を主な材料にして、オリーブオイルをたくさん使います。",
+        "ko": "마요르카섬의 요리는 지중해의 다른 지역과 마찬가지로 빵, 채소, 고기(특히 돼지고기)를 주재료로 삼으며 올리브 오일을 많이 사용합니다.",
+        "vi": "Ẩm thực của đảo Mallorca cũng giống như các vùng Địa Trung Hải khác, lấy bánh mì, rau củ và thịt (đặc biệt là thịt lợn) làm nguyên liệu chính và dùng rất nhiều dầu ô liu.",
+        "th": "อาหารของเกาะมายอร์กาก็เช่นเดียวกับภูมิภาคเมดิเตอร์เรเนียนอื่นๆ ที่ใช้ขนมปัง ผัก และเนื้อสัตว์ (โดยเฉพาะเนื้อหมู) เป็นวัตถุดิบหลัก และใช้น้ำมันมะกอกในปริมาณมาก",
+        "id": "Seperti daerah Mediterania lainnya, masakan Pulau Mallorca menggunakan roti, sayuran, dan daging (terutama daging babi) sebagai bahan utama, serta banyak memakai minyak zaitun."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 82150,
       "ja": "特に夏場には、オリーブオイルを塗ったパンにトマトとチーズ、チューナなどの調味料を加えた「パンボリ」というシンプルな料理が人気です。",
       "rubyHtml": "<ruby>特<rt>とく</rt></ruby>に<ruby>夏場<rt>なつば</rt></ruby>には、オリーブオイルを<ruby>塗<rt>ぬ</rt></ruby>ったパンにトマトとチーズ、チューナなどの<ruby>調味料<rt>ちょうみりょう</rt></ruby>を<ruby>加<rt>くわ</rt></ruby>えた「パンボリ」というシンプルな<ruby>料理<rt>りょうり</rt></ruby>が<ruby>人気<rt>にんき</rt></ruby>です。",
-      "translation": "尤其是在夏季，一种名为“油涂面包（Pa amb oli）”的简约美食颇受欢迎——在抹上橄榄油的面包上搭配番茄、奶酪、金枪鱼等配料即可享用。"
+      "translation": "尤其是在夏季，一种名为“油涂面包（Pa amb oli）”的简约美食颇受欢迎——在抹上橄榄油的面包上搭配番茄、奶酪、金枪鱼等配料即可享用。",
+      "translations": {
+        "zh-Hans": "尤其是在夏季，一种名为“油涂面包（Pa amb oli）”的简约美食颇受欢迎——在抹上橄榄油的面包上搭配番茄、奶酪、金枪鱼等配料即可享用。",
+        "zh-Hant": "尤其是在夏季，一種名為「油塗麵包（Pa amb oli）」的簡約美食頗受歡迎——在抹上橄欖油的麵包上搭配番茄、起司、鮪魚等配料即可享用。",
+        "en": "Especially in summer, a simple dish called \"pa amb oli\" is popular—made by spreading olive oil on bread and topping it with ingredients like tomato, cheese, and tuna.",
+        "ja": "とくに夏には、オリーブオイルをぬったパンにトマトやチーズ、ツナなどをのせて食べる「パンボリ」というシンプルな料理が人気です。",
+        "ko": "특히 여름철에는 올리브 오일을 바른 빵에 토마토, 치즈, 참치 등을 곁들인 '판볼리'라는 소박한 요리가 인기입니다.",
+        "vi": "Đặc biệt vào mùa hè, món ăn giản dị mang tên \"pa amb oli\" rất được ưa chuộng, gồm bánh mì phết dầu ô liu ăn kèm với cà chua, phô mai, cá ngừ và các loại gia vị khác.",
+        "th": "โดยเฉพาะในช่วงฤดูร้อน เมนูเรียบง่ายที่เรียกว่า \"ปาอัมโอลี\" (Pa amb oli) ซึ่งเป็นขนมปังทาน้ำมันมะกอกแล้วใส่มะเขือเทศ ชีส และทูน่าเป็นที่นิยมอย่างมาก",
+        "id": "Terutama di musim panas, hidangan sederhana bernama \"pa amb oli\" sangat populer, yakni roti yang diolesi minyak zaitun lalu diberi tambahan tomat, keju, tuna, dan pelengkap lainnya."
+      }
     }
   ],
   "vocab": [
@@ -71,25 +121,85 @@
       "word": "公用語",
       "reading": "こうようご",
       "meaning": "官方语言",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "官方语言",
+        "zh-Hant": "官方語言",
+        "en": "official language",
+        "ja": "国や地域で公式に使うと決められた言葉",
+        "ko": "공용어",
+        "vi": "ngôn ngữ chính thức",
+        "th": "ภาษาราชการ, ภาษาทางการ",
+        "id": "bahasa resmi"
+      }
     },
     {
       "word": "遅延",
       "reading": "ちえん",
       "meaning": "延误、晚点",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "延误、晚点",
+        "zh-Hant": "延誤、誤點",
+        "en": "delay, lateness",
+        "ja": "電車や予定などが決まった時間より遅れること",
+        "ko": "지연, 연착",
+        "vi": "chậm trễ, trễ chuyến",
+        "th": "ความล่าช้า, การดีเลย์",
+        "id": "keterlambatan, penundaan"
+      }
     },
     {
       "word": "食材",
       "reading": "しょくざい",
       "meaning": "食材",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "食材",
+        "zh-Hant": "食材",
+        "en": "food ingredients",
+        "ja": "料理に使う食べ物の材料",
+        "ko": "식재료",
+        "vi": "nguyên liệu nấu ăn, thực phẩm",
+        "th": "วัตถุดิบทำอาหาร",
+        "id": "bahan makanan, bahan masakan"
+      }
     },
     {
       "word": "調味料",
       "reading": "ちょうみりょう",
       "meaning": "调味料",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "调味料",
+        "zh-Hant": "調味料",
+        "en": "seasoning, condiment",
+        "ja": "料理の味をととのえるために加えるもの",
+        "ko": "조미료, 양념",
+        "vi": "gia vị",
+        "th": "เครื่องปรุงรส",
+        "id": "bumbu, penyedap rasa"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 游记：巴塞罗那双语城市与地中海美食",
+    "zh-Hant": "N2 遊記：巴塞隆納雙語城市與地中海美食",
+    "en": "N2 Travel Notes: Bilingual Barcelona and Mediterranean Cuisine",
+    "ja": "N2 旅行ガイド：バルセロナの言語事情と地中海料理",
+    "ko": "N2 여행기: 바르셀로나의 이중 언어와 지중해 요리",
+    "vi": "N2 Du ký: Thành phố song ngữ Barcelona và ẩm thực Địa Trung Hải",
+    "th": "N2 บันทึกการเดินทาง: เมืองสองภาษาบาร์เซโลนาและอาหารเมดิเตอร์เรเนียน",
+    "id": "N2 Catatan Perjalanan: Kota Dwibahasa Barcelona dan Kuliner Mediterania"
+  },
+  "summary_i18n": {
+    "zh-Hans": "5 句同源西班牙游记：了解加泰罗尼亚语与西班牙语的双语招牌、地铁多语应急播报，以及马略卡岛橄榄油面包美食。",
+    "zh-Hant": "5 句同源西班牙遊記：了解加泰隆尼亞語與西班牙語的雙語招牌、地鐵多語應急播報，以及馬約卡島橄欖油麵包美食。",
+    "en": "5 travel-culture sentences from Spain exploring Catalan and Spanish in Barcelona, multilingual emergency metro announcements, and Mallorca's beloved olive-oil bread dish, pa amb oli.",
+    "ja": "カタルーニャ語とスペイン語が使われるバルセロナの標識や多言語の地下鉄アナウンス、さらにマヨルカ島の定番料理「パンボリ」までを紹介する5文です。",
+    "ko": "카탈루냐어와 스페인어가 공존하는 바르셀로나의 표지판과 다국어 지하철 안내 방송, 그리고 마요르카섬의 올리브 오일 빵 요리 '판볼리'를 소개하는 5개 문장입니다.",
+    "vi": "5 câu du ký Tây Ban Nha: tìm hiểu về biển báo tiếng Catalunya và tiếng Tây Ban Nha, thông báo đa ngôn ngữ khi tàu điện ngầm gặp sự cố, cùng món bánh mì dầu ô liu đặc trưng của đảo Mallorca.",
+    "th": "5 ประโยคสารคดีท่องเที่ยวสเปน: เรียนรู้การใช้ภาษากาตาลันและภาษาสเปนบนป้ายเมืองบาร์เซโลนา การประกาศหลายภาษาในรถไฟใต้ดินยามฉุกเฉิน และเมนูขนมปังน้ำมันมะกอกยอดนิยมของเกาะมายอร์กา",
+    "id": "5 kalimat perjalanan Spanyol: mengenal penggunaan bahasa Katalan dan Spanyol di Barcelona, pengumuman darurat multibahasa di metro, serta hidangan roti minyak zaitun khas Pulau Mallorca."
+  }
 }

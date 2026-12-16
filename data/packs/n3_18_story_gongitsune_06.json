@@ -31,7 +31,17 @@
       "endMs": 4060,
       "ja": "そのあくる日もごんは、栗をもって、兵十の家へ出かけました。",
       "rubyHtml": "そのあくる<ruby>日<rt>ひ</rt></ruby>もごんは、<ruby>栗<rt>くり</rt></ruby>をもって、<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>へ<ruby>出<rt>で</rt></ruby>かけました。",
-      "translation": "第二天，权又带着栗子，往兵十家走去。"
+      "translation": "第二天，权又带着栗子，往兵十家走去。",
+      "translations": {
+        "zh-Hans": "第二天，权又带着栗子，往兵十家走去。",
+        "zh-Hant": "第二天，權又帶著栗子，往兵十家走去。",
+        "en": "The next day, Gon again set off for Hyoju's house carrying chestnuts.",
+        "ja": "次の日も、ごんは栗を持って兵十の家へ行きました。",
+        "ko": "그다음 날에도 곤은 밤을 가지고 효주의 집으로 갔습니다.",
+        "vi": "Ngày hôm sau, Gon lại mang hạt dẻ đi đến nhà Hyoju.",
+        "th": "วันรุ่งขึ้น กอนก็ถือเกาลัดออกเดินทางไปที่บ้านของเฮียวจูอีกเช่นเคย",
+        "id": "Keesokan harinya, Gon kembali berangkat ke rumah Hyoju sambil membawa kastanye."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 7700,
       "ja": "兵十は物置で縄をなっていました。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>は<ruby>物置<rt>ものおき</rt></ruby>で<ruby>縄<rt>なわ</rt></ruby>をなっていました。",
-      "translation": "兵十正在杂物间里搓草绳。"
+      "translation": "兵十正在杂物间里搓草绳。",
+      "translations": {
+        "zh-Hans": "兵十正在杂物间里搓草绳。",
+        "zh-Hant": "兵十正在雜物間裡搓草繩。",
+        "en": "Hyoju was twisting straw rope in the storeroom.",
+        "ja": "兵十は物置小屋でわらを使って縄を作っていました。",
+        "ko": "효주는 헛간에서 새끼줄을 꼬고 있었습니다.",
+        "vi": "Hyoju đang bện dây thừng rơm ở trong nhà kho.",
+        "th": "เฮียวจูกำลังฟั่นเชือกฟางอยู่ในห้องเก็บของ",
+        "id": "Hyoju sedang memilin tali jerami di dalam gudang."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 12300,
       "ja": "それでごんは家の裏口から、こっそり中へはいりました。",
       "rubyHtml": "それでごんは<ruby>家<rt>いえ</rt></ruby>の<ruby>裏口<rt>うらぐち</rt></ruby>から、こっそり<ruby>中<rt>なか</rt></ruby>へはいりました。",
-      "translation": "于是权从屋子的后门悄悄溜了进去。"
+      "translation": "于是权从屋子的后门悄悄溜了进去。",
+      "translations": {
+        "zh-Hans": "于是权从屋子的后门悄悄溜了进去。",
+        "zh-Hant": "於是權從屋子的後門悄悄溜了進去。",
+        "en": "So Gon slipped quietly inside through the back door of the house.",
+        "ja": "それで、ごんは家の後ろの入り口から静かに中へ入りました。",
+        "ko": "그래서 곤은 집 뒷문으로 몰래 안으로 들어갔습니다.",
+        "vi": "Thế nên Gon lén lút lẻn vào trong qua cửa sau của ngôi nhà.",
+        "th": "ดังนั้น กอนจึงแอบย่องเข้าไปข้างในทางประตูหลังของบ้านอย่างเงียบ ๆ",
+        "id": "Maka Gon pun menyelinap masuk diam-diam lewat pintu belakang rumah."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 16080,
       "ja": "そのとき兵十は、ふと顔をあげました。",
       "rubyHtml": "そのとき<ruby>兵十<rt>ひょうじゅう</rt></ruby>は、ふと<ruby>顔<rt>かお</rt></ruby>をあげました。",
-      "translation": "就在这时，兵十无意间抬起了头。"
+      "translation": "就在这时，兵十无意间抬起了头。",
+      "translations": {
+        "zh-Hans": "就在这时，兵十无意间抬起了头。",
+        "zh-Hant": "就在這時，兵十無意間抬起了頭。",
+        "en": "Just then, Hyoju happened to look up.",
+        "ja": "ちょうどその時、兵十は何気なく顔を上げました。",
+        "ko": "바로 그때 효주가 문득 고개를 들었습니다.",
+        "vi": "Đúng lúc đó, Hyoju bất giác ngẩng đầu lên.",
+        "th": "ในตอนนั้นเอง เฮียวจูเงยหน้าขึ้นโดยบังเอิญ",
+        "id": "Tepat pada saat itu, Hyoju tanpa sengaja mengangkat kepalanya."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 19820,
       "ja": "と狐が家の中へはいったではありませんか。",
       "rubyHtml": "と<ruby>狐<rt>きつね</rt></ruby>が<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へはいったではありませんか。",
-      "translation": "竟看见一只狐狸钻进了屋里！"
+      "translation": "竟看见一只狐狸钻进了屋里！",
+      "translations": {
+        "zh-Hans": "竟看见一只狐狸钻进了屋里！",
+        "zh-Hant": "竟看見一隻狐狸鑽進了屋裡！",
+        "en": "To his surprise, a fox had gone right inside the house!",
+        "ja": "すると、狐が家の中へ入っていくのが見えました。",
+        "ko": "그런데 여우 한 마리가 집 안으로 들어가는 것이 아니겠습니까.",
+        "vi": "Chẳng ngờ lại thấy một con cáo vừa chui tọt vào trong nhà!",
+        "th": "แล้วเขาก็ต้องตกใจเมื่อเห็นสุนัขจิ้งจอกตัวหนึ่งเดินเข้าไปในบ้าน!",
+        "id": "Betapa terkejutnya ia melihat seekor rubah masuk ke dalam rumah!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 26060,
       "ja": "こないだうなぎをぬすみやがったあのごん狐めが、またいたずらをしに来たな。",
       "rubyHtml": "こないだうなぎをぬすみやがったあのごん<ruby>狐<rt>ぎつね</rt></ruby>めが、またいたずらをしに<ruby>来<rt>き</rt></ruby>たな。",
-      "translation": "前些日子偷走鳗鱼的那只可恶权狐，又跑来捣乱了。"
+      "translation": "前些日子偷走鳗鱼的那只可恶权狐，又跑来捣乱了。",
+      "translations": {
+        "zh-Hans": "前些日子偷走鳗鱼的那只可恶权狐，又跑来捣乱了。",
+        "zh-Hant": "前些日子偷走鰻魚的那隻可惡權狐，又跑來搗亂了。",
+        "en": "That rotten fox Gon who stole my eel the other day has come back to cause trouble again.",
+        "ja": "この前うなぎを盗んだあの悪いごん狐が、またいたずらをしに来たな。",
+        "ko": "얼마 전 장어를 훔쳐 간 저 괘씸한 곤 여우 녀석이 또 장난을 치러 왔구나.",
+        "vi": "Con cáo Gon đáng ghét hôm nọ ăn trộm lươn lại mò tới phá phách nữa rồi.",
+        "th": "เจ้าจิ้งจอกกอนตัวแสบที่ขโมยปลาไหลไปวันก่อน กลับมาป่วนอีกแล้วสินะ",
+        "id": "Si rubah Gon kurang ajar yang mencuri belut tempo hari itu datang bikin ulah lagi."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 27120,
       "ja": "「ようし。」",
       "rubyHtml": "「ようし。」",
-      "translation": "“好家伙。”"
+      "translation": "“好家伙。”",
+      "translations": {
+        "zh-Hans": "“好家伙。”",
+        "zh-Hant": "「好傢伙。」",
+        "en": "\"All right then!\"",
+        "ja": "「よし、やってやるぞ。」",
+        "ko": "\"어디 보자.\"",
+        "vi": "\"Được lắm.\"",
+        "th": "\"เอาล่ะ\"",
+        "id": "\"Baiklah, awas kau.\""
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 33240,
       "ja": "兵十は立ちあがって、納屋にかけてある火縄銃をとって、火薬をつめました。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>は<ruby>立<rt>た</rt></ruby>ちあがって、<ruby>納屋<rt>なや</rt></ruby>にかけてある<ruby>火縄銃<rt>ひなわじゅう</rt></ruby>をとって、<ruby>火薬<rt>かやく</rt></ruby>をつめました。",
-      "translation": "兵十站起身，取下挂在柴房里的火绳枪，装上了火药。"
+      "translation": "兵十站起身，取下挂在柴房里的火绳枪，装上了火药。",
+      "translations": {
+        "zh-Hans": "兵十站起身，取下挂在柴房里的火绳枪，装上了火药。",
+        "zh-Hant": "兵十站起身，取下掛在柴房裡的火繩槍，裝上了火藥。",
+        "en": "Hyoju stood up, took down the matchlock gun hanging in the shed, and loaded it with gunpowder.",
+        "ja": "兵十は立ち上がって、小屋に掛けてあった古い鉄砲を取り、火薬を入れました。",
+        "ko": "효주는 자리에서 일어나 헛간에 걸려 있던 화승총을 내려 화약을 채웠습니다.",
+        "vi": "Hyoju đứng dậy, gỡ khẩu súng hỏa mai treo trong nhà củi xuống rồi nhồi thuốc súng.",
+        "th": "เฮียวจูลุกขึ้น หยิบปืนคาบชุดที่แขวนอยู่ในโรงเก็บฟืนลงมาแล้วบรรจุดินปืน",
+        "id": "Hyoju berdiri, mengambil senapan sumbu yang tergantung di gudang, lalu mengisinya dengan mesiu."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 40720,
       "ja": "そして足音をしのばせてちかよって、今戸口を出ようとするごんを、ドンと、うちました。",
       "rubyHtml": "そして<ruby>足音<rt>あしおと</rt></ruby>をしのばせてちかよって、<ruby>今<rt>いま</rt></ruby><ruby>戸口<rt>とぐち</rt></ruby>を<ruby>出<rt>で</rt></ruby>ようとするごんを、ドンと、うちました。",
-      "translation": "接着他放轻脚步悄然逼近，对着正要跨出门槛的权，“砰”地开了一枪。"
+      "translation": "接着他放轻脚步悄然逼近，对着正要跨出门槛的权，“砰”地开了一枪。",
+      "translations": {
+        "zh-Hans": "接着他放轻脚步悄然逼近，对着正要跨出门槛的权，“砰”地开了一枪。",
+        "zh-Hant": "接著他放輕腳步悄然逼近，對著正要跨出門檻的權，「砰」地開了一槍。",
+        "en": "Then he crept closer without making a sound, and just as Gon was about to step out the doorway, he fired with a loud bang.",
+        "ja": "そして、足音を立てないようにそっと近づき、ちょうど入り口から出ようとしていたごんを「ドン」と撃ちました。",
+        "ko": "그리고 발소리를 죽이며 살금살금 다가가, 막 문밖으로 나오려던 곤을 향해 '탕' 하고 총을 쏘았습니다.",
+        "vi": "Rồi anh rón rén lại gần không một tiếng động, nhắm thẳng vào Gon lúc chú vừa định bước ra khỏi cửa mà bóp cò \"đoàng\" một tiếng.",
+        "th": "จากนั้นเขาก็ย่องเข้าไปใกล้โดยไม่ให้มีเสียงฝีเท้า แล้วลั่นไก \"ปัง\" ใส่กอนที่กำลังจะก้าวออกจากประตูบ้าน",
+        "id": "Lalu ia mendekat tanpa suara, dan tepat saat Gon hendak melangkah keluar dari ambang pintu, ia menembak, \"Dor!\""
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 43660,
       "ja": "ごんは、ばたりとたおれました。",
       "rubyHtml": "ごんは、ばたりとたおれました。",
-      "translation": "权扑通一声倒在了地上。"
+      "translation": "权扑通一声倒在了地上。",
+      "translations": {
+        "zh-Hans": "权扑通一声倒在了地上。",
+        "zh-Hant": "權撲通一聲倒在了地上。",
+        "en": "Gon collapsed to the ground with a thud.",
+        "ja": "ごんは、どさっと地面に倒れました。",
+        "ko": "곤은 털썩 바닥에 쓰러졌습니다.",
+        "vi": "Gon ngã gục xuống đất đánh phịch một tiếng.",
+        "th": "กอนล้มฟุบลงกับพื้นทันที",
+        "id": "Gon pun tumbang ke tanah dengan suara debuman."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 46320,
       "ja": "兵十はかけよって来ました。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>はかけよって<ruby>来<rt>き</rt></ruby>ました。",
-      "translation": "兵十快步跑了过来。"
+      "translation": "兵十快步跑了过来。",
+      "translations": {
+        "zh-Hans": "兵十快步跑了过来。",
+        "zh-Hant": "兵十快步跑了過來。",
+        "en": "Hyoju came running up.",
+        "ja": "兵十は急いで走って来ました。",
+        "ko": "효주가 재빨리 달려왔습니다.",
+        "vi": "Hyoju vội vã chạy lại gần.",
+        "th": "เฮียวจูรีบวิ่งเข้ามาหา",
+        "id": "Hyoju berlari menghampiri."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 51000,
       "ja": "家の中を見ると、土間に栗が、かためておいてあるのが目につきました。",
       "rubyHtml": "<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>土間<rt>どま</rt></ruby>に<ruby>栗<rt>くり</rt></ruby>が、かためておいてあるのが<ruby>目<rt>め</rt></ruby>につきました。",
-      "translation": "往屋里一瞧，只见泥地门厅里整整齐齐堆着一堆栗子。"
+      "translation": "往屋里一瞧，只见泥地门厅里整整齐齐堆着一堆栗子。",
+      "translations": {
+        "zh-Hans": "往屋里一瞧，只见泥地门厅里整整齐齐堆着一堆栗子。",
+        "zh-Hant": "往屋裡一瞧，只見泥地門廳裡整整齊齊堆著一堆栗子。",
+        "en": "Looking inside the house, his eyes fell on a neat pile of chestnuts laid out on the earthen floor.",
+        "ja": "家の中を見ると、入り口の土の床に栗がまとめて置いてあるのが見えました。",
+        "ko": "집 안을 들여다보니, 흙바닥 현관에 밤이 가지런히 모아져 있는 것이 눈에 띄었습니다.",
+        "vi": "Nhìn vào trong nhà, anh chợt thấy trên nền đất ở gian cửa có một đống hạt dẻ được xếp gọn gàng.",
+        "th": "เมื่อมองเข้าไปในบ้าน เขาก็สะดุดตากับกองเกาลัดที่วางรวมกันไว้บนพื้นดินตรงโถงทางเข้า",
+        "id": "Ketika melongok ke dalam rumah, pandangannya tertuju pada setumpuk kastanye yang diletakkan rapi di lantai tanah."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 55480,
       "ja": "「おや」と兵十は、びっくりしてごんに目を落しました。",
       "rubyHtml": "「おや」と<ruby>兵十<rt>ひょうじゅう</rt></ruby>は、びっくりしてごんに<ruby>目<rt>め</rt></ruby>を<ruby>落<rt>おと</rt></ruby>しました。",
-      "translation": "“咦？”兵十吃了一惊，低头看向倒在地上的权。"
+      "translation": "“咦？”兵十吃了一惊，低头看向倒在地上的权。",
+      "translations": {
+        "zh-Hans": "“咦？”兵十吃了一惊，低头看向倒在地上的权。",
+        "zh-Hant": "「咦？」兵十吃了一驚，低頭看向倒在地上的權。",
+        "en": "\"What?\" Hyoju gasped in shock and looked down at Gon.",
+        "ja": "「おや」と兵十は驚いて、倒れているごんを見下ろしました。",
+        "ko": "\"어라?\" 효주는 깜짝 놀라 쓰러진 곤에게 시선을 떨구었습니다.",
+        "vi": "\"Ủa?\" Hyoju giật mình thốt lên rồi cúi nhìn Gon đang nằm trên đất.",
+        "th": "\"เอ๊ะ\" เฮียวจูตกใจแล้วก้มมองลงไปยังกอนที่นอนอยู่",
+        "id": "\"Loh?\" Hyoju terkejut dan menunduk menatap Gon."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 59900,
       "ja": "「ごん、お前だったのか。いつも栗をくれたのは」",
       "rubyHtml": "「ごん、お<ruby>前<rt>まい</rt></ruby>だったのか。いつも<ruby>栗<rt>くり</rt></ruby>をくれたのは」",
-      "translation": "“权，原来是你呀……一直送栗子给我的竟然是你。”"
+      "translation": "“权，原来是你呀……一直送栗子给我的竟然是你。”",
+      "translations": {
+        "zh-Hans": "“权，原来是你呀……一直送栗子给我的竟然是你。”",
+        "zh-Hant": "「權，原來是你呀……一直送栗子給我的竟然是你。」",
+        "en": "\"Gon, was it you? You were the one who's been bringing me chestnuts all this time?\"",
+        "ja": "「ごん、いつも栗をくれていたのはお前だったのか。」",
+        "ko": "\"곤, 너였구나. 늘 밤을 가져다준 게 바로 너였어.\"",
+        "vi": "\"Gon, hóa ra là mày sao? Người vẫn luôn mang hạt dẻ cho ta bấy lâu nay chính là mày ư?\"",
+        "th": "\"กอน เป็นแกเองหรอกเหรอ ที่เอาเกาลัดมาให้ฉันอยู่ตลอดน่ะ\"",
+        "id": "\"Gon, jadi ternyata kamu ya? Kamu yang selama ini selalu memberiku kastanye?\""
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 64020,
       "ja": "ごんは、ぐったりと目をつぶったまま、うなずきました。",
       "rubyHtml": "ごんは、ぐったりと<ruby>目<rt>め</rt></ruby>をつぶったまま、うなずきました。",
-      "translation": "权无力地闭着眼睛，轻轻点了点头。"
+      "translation": "权无力地闭着眼睛，轻轻点了点头。",
+      "translations": {
+        "zh-Hans": "权无力地闭着眼睛，轻轻点了点头。",
+        "zh-Hant": "權無力地閉著眼睛，輕輕點了點頭。",
+        "en": "Limp and with his eyes closed, Gon gave a gentle nod.",
+        "ja": "ごんは力なく目を閉じたまま、小さく首を縦に振りました。",
+        "ko": "곤은 힘없이 눈을 감은 채 고개를 끄덕였습니다.",
+        "vi": "Gon nằm lả đi, đôi mắt vẫn nhắm nghiền, khẽ gật đầu.",
+        "th": "กอนนอนหมดแรงหลับตาอยู่ แล้วค่อย ๆ พยักหน้าเบา ๆ",
+        "id": "Dengan tubuh lemas dan mata terpejam, Gon mengangguk pelan."
+      }
     },
     {
       "index": 15,
@@ -151,7 +301,17 @@
       "endMs": 68720,
       "ja": "兵十は火縄銃をばたりと、とり落しました。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>は<ruby>火縄銃<rt>ひなわじゅう</rt></ruby>をばたりと、とり<ruby>落<rt>おと</rt></ruby>しました。",
-      "translation": "兵十手中的火绳枪啪嗒一声滑落在地。"
+      "translation": "兵十手中的火绳枪啪嗒一声滑落在地。",
+      "translations": {
+        "zh-Hans": "兵十手中的火绳枪啪嗒一声滑落在地。",
+        "zh-Hant": "兵十手中的火繩槍啪嗒一聲滑落在地。",
+        "en": "Hyoju dropped the matchlock gun with a clatter.",
+        "ja": "兵十は持っていた火縄銃をぱたりと落としてしまいました。",
+        "ko": "효주는 들고 있던 화승총을 툭 하고 바닥에 떨어뜨렸습니다.",
+        "vi": "Khẩu súng hỏa mai trên tay Hyoju rơi bịch xuống đất.",
+        "th": "เฮียวจูทำปืนคาบชุดหลุดมือร่วงลงกับพื้นดังตุบ",
+        "id": "Senapan sumbu itu terlepas dari tangan Hyoju dan jatuh ke tanah."
+      }
     },
     {
       "index": 16,
@@ -159,7 +319,17 @@
       "endMs": 72880,
       "ja": "青い煙が、まだ筒口から細く出ていました。",
       "rubyHtml": "<ruby>青<rt>あお</rt></ruby>い<ruby>煙<rt>けむり</rt></ruby>が、まだ<ruby>筒口<rt>つつぐち</rt></ruby>から<ruby>細<rt>ほそ</rt></ruby>く<ruby>出<rt>で</rt></ruby>ていました。",
-      "translation": "一缕青烟，仍在枪口袅袅升起。"
+      "translation": "一缕青烟，仍在枪口袅袅升起。",
+      "translations": {
+        "zh-Hans": "一缕青烟，仍在枪口袅袅升起。",
+        "zh-Hant": "一縷青煙，仍在槍口嫋嫋升起。",
+        "en": "A thin wisp of blue smoke was still rising from the muzzle.",
+        "ja": "青い煙が、まだ鉄砲の先から細く立ち上っていました。",
+        "ko": "푸른 연기가 아직도 총구에서 가늘게 피어오르고 있었습니다.",
+        "vi": "Một làn khói xanh mảnh mai vẫn còn đang vương vấn bốc lên từ nòng súng.",
+        "th": "ควันสีฟ้าสายบาง ๆ ยังคงลอยอ้อยอิ่งออกมาจากปากกระบอกปืน",
+        "id": "Seutas tipis asap biru masih mengepul keluar dari ujung laras senapan."
+      }
     }
   ],
   "vocab": [
@@ -167,31 +337,101 @@
       "word": "こっそり",
       "reading": "こっそり",
       "meaning": "悄悄地，偷偷地",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "悄悄地，偷偷地",
+        "zh-Hant": "悄悄地，偷偷地",
+        "en": "secretly, quietly, stealthily",
+        "ja": "人に気づかれないように静かにすること",
+        "ko": "몰래, 살며시",
+        "vi": "lén lút, lặng lẽ",
+        "th": "อย่างลับ ๆ, อย่างเงียบ ๆ, แอบ",
+        "id": "diam-diam, sembunyi-sembunyi"
+      }
     },
     {
       "word": "火縄銃",
       "reading": "ひなわじゅう",
       "meaning": "火绳枪",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "火绳枪",
+        "zh-Hant": "火繩槍",
+        "en": "matchlock gun",
+        "ja": "火縄で火をつけて撃つ昔の鉄砲",
+        "ko": "화승총",
+        "vi": "súng hỏa mai",
+        "th": "ปืนคาบชุด",
+        "id": "senapan sumbu (matchlock)"
+      }
     },
     {
       "word": "土間",
       "reading": "どま",
       "meaning": "（日式房屋入口处的）泥土地面，堂屋",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "（日式房屋入口处的）泥土地面，堂屋",
+        "zh-Hant": "（日式房屋入口處的）泥土地面，堂屋",
+        "en": "earthen-floored entryway (in a traditional Japanese house)",
+        "ja": "古い日本の家の入り口にある、床板のない土のスペース",
+        "ko": "(일본 전통 가옥 입구의) 흙바닥 공간",
+        "vi": "gian nền đất (ở lối vào nhà truyền thống Nhật Bản)",
+        "th": "พื้นดินในบ้านแบบญี่ปุ่นโบราณบริเวณทางเข้า",
+        "id": "ruang berlantai tanah di pintu masuk rumah tradisional Jepang"
+      }
     },
     {
       "word": "うなずく",
       "reading": "うなずく",
       "meaning": "点头",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "点头",
+        "zh-Hant": "點頭",
+        "en": "to nod",
+        "ja": "同意や肯定の気持ちを表すために首を縦に振る",
+        "ko": "고개를 끄덕이다",
+        "vi": "gật đầu",
+        "th": "พยักหน้า",
+        "id": "mengangguk"
+      }
     },
     {
       "word": "煙",
       "reading": "けむり",
       "meaning": "烟，青烟",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "烟，青烟",
+        "zh-Hant": "煙，青煙",
+        "en": "smoke",
+        "ja": "物が燃えるときに出る気体",
+        "ko": "연기",
+        "vi": "khói",
+        "th": "ควัน",
+        "id": "asap"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《权狐》第六章 · 栗子与火绳枪的青烟",
+    "zh-Hant": "N3 名著故事《權狐》第六章・栗子與火繩槍的青煙",
+    "en": "N3 Classic Story: Gon the Fox (Ch. 6) — Chestnuts and Blue Smoke from the Matchlock",
+    "ja": "ごん狐（六）栗と火縄銃の青い煙",
+    "ko": "N3 명작 이야기 《곤 여우》 제6장 · 밤과 화승총의 푸른 연기",
+    "vi": "N3 Truyện kinh điển \"Cáo Gon\" Chương 6 · Hạt dẻ và làn khói xanh từ súng hỏa mai",
+    "th": "N3 เรื่องสั้นคลาสสิก \"จิ้งจอกกอน\" บทที่ 6 · เกาลัดและควันสีฟ้าจากปืนคาบชุด",
+    "id": "N3 Cerita Klasik \"Rubah Gon\" Bab 6 · Kastanye dan Asap Biru Senapan Sumbu"
+  },
+  "summary_i18n": {
+    "zh-Hans": "《权狐》令人心碎的终章：小狐狸权再次悄悄送栗子到兵十家，却被误会复仇的兵十开枪击中，直到看见土间里的栗子，兵十才幡然醒悟。",
+    "zh-Hant": "《權狐》令人心碎的終章：小狐狸權再次悄悄送栗子到兵十家，卻被誤會復仇的兵十開槍擊中，直到看見土間裡的栗子，兵十才幡然醒悟。",
+    "en": "The heartbreaking finale of \"Gon the Fox\": Little fox Gon quietly brings chestnuts to Hyoju's house again, only to be shot by Hyoju who thinks he is back to cause trouble. Only when he spots the chestnuts on the earthen floor does Hyoju realize the truth.",
+    "ja": "「ごん狐」の切ない最終章です。ごんは再び兵十の家にそっと栗を届けますが、いたずらをしに来たと誤解した兵十に火縄銃で撃たれてしまいます。土間の栗を見て、兵十はようやく真実に気づきます。",
+    "ko": "《곤 여우》의 가슴 아픈 마지막 장입니다. 작은 여우 곤이 다시 몰래 효주의 집에 밤을 가져다주지만, 장난을 치러 온 줄로 오해한 효주의 총에 맞고 맙니다. 흙바닥에 놓인 밤을 보고서야 효주는 비로소 진실을 깨닫습니다.",
+    "vi": "Chương kết đầy day dứt của \"Cáo Gon\": Chú cáo nhỏ Gon lại lặng lẽ mang hạt dẻ đến nhà Hyoju, nhưng bị Hyoju hiểu lầm là đến phá phách nên nổ súng bắn trúng. Chỉ đến khi nhìn thấy đống hạt dẻ nơi nền đất trong nhà, Hyoju mới bàng hoàng nhận ra sự thật.",
+    "th": "บทสุดท้ายอันสะเทือนใจของ \"จิ้งจอกกอน\" กอนแอบนำเกาลัดไปวางที่บ้านเฮียวจูอีกครั้ง แต่ถูกเฮียวจูที่เข้าใจผิดว่ามาแกล้งยิงเข้าอย่างจัง จนเมื่อเห็นกองเกาลัดที่พื้นดินในบ้าน เฮียวจูจึงเพิ่งตาสว่างและรู้ความจริง",
+    "id": "Bab penutup yang menyayat hati dari \"Rubah Gon\": Si rubah kecil Gon kembali diam-diam membawakan kastanye ke rumah Hyoju, tetapi malah ditembak oleh Hyoju yang mengira ia datang mengganggu lagi. Baru setelah melihat tumpukan kastanye di lantai tanah, Hyoju tersadar akan kebenarannya."
+  }
 }

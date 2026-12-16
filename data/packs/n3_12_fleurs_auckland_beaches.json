@@ -31,7 +31,17 @@
       "endMs": 10620,
       "ja": "オークランドは2つの港に恵まれ、ビーチがたくさんあります。人気のあるビーチは3つのエリアに分かれています。",
       "rubyHtml": "オークランドは2つの<ruby>港<rt>みなと</rt></ruby>に<ruby>恵<rt>めぐ</rt></ruby>まれ、ビーチがたくさんあります。<ruby>人気<rt>にんき</rt></ruby>のあるビーチは3つのエリアに<ruby>分<rt>わ</rt></ruby>かれています。",
-      "translation": "奥克兰坐拥两座海港，拥有众多海滩。热门海滩分为三个区域。"
+      "translation": "奥克兰坐拥两座海港，拥有众多海滩。热门海滩分为三个区域。",
+      "translations": {
+        "zh-Hans": "奥克兰坐拥两座海港，拥有众多海滩。热门海滩分为三个区域。",
+        "zh-Hant": "奧克蘭坐擁兩座海港，擁有眾多海灘。熱門海灘分為三個區域。",
+        "en": "Auckland is blessed with two harbors and numerous beaches. Its popular beaches are divided into three areas.",
+        "ja": "オークランドには二つの港とたくさんの海辺があり、人気のビーチは三つのエリアに分かれています。",
+        "ko": "오클랜드는 두 개의 항구를 끼고 있어 해변이 아주 많습니다. 인기 있는 해변은 세 구역으로 나뉘어 있습니다.",
+        "vi": "Auckland được thiên nhiên ưu đãi với hai bến cảng và rất nhiều bãi biển. Các bãi biển nổi tiếng được chia thành ba khu vực.",
+        "th": "โอ๊คแลนด์มีอ่าวท่าเรือถึงสองแห่งและมีชายหาดมากมาย โดยชายหาดยอดนิยมแบ่งออกเป็นสามโซน",
+        "id": "Auckland diberkahi dua pelabuhan dan banyak sekali pantai. Pantai-pantai populernya terbagi menjadi tiga kawasan."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 24060,
       "ja": "これらはたまに混雑する家族向けのビーチで、海岸にはさまざまな店舗が並んでいます。安全に泳ぐことができます。",
       "rubyHtml": "これらはたまに<ruby>混雑<rt>こんざつ</rt></ruby>する<ruby>家族向<rt>かぞくむ</rt></ruby>けのビーチで、<ruby>海岸<rt>かいがん</rt></ruby>にはさまざまな<ruby>店舗<rt>てんぽ</rt></ruby>が<ruby>並<rt>なら</rt></ruby>んでいます。<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>泳<rt>およ</rt></ruby>ぐことができます。",
-      "translation": "这些适合家庭游玩的海滩偶尔会比较拥挤，沿岸林立着各式商铺，海域也十分适合安全游泳。"
+      "translation": "这些适合家庭游玩的海滩偶尔会比较拥挤，沿岸林立着各式商铺，海域也十分适合安全游泳。",
+      "translations": {
+        "zh-Hans": "这些适合家庭游玩的海滩偶尔会比较拥挤，沿岸林立着各式商铺，海域也十分适合安全游泳。",
+        "zh-Hant": "這些適合家庭遊玩的海灘偶爾會比較擁擠，沿岸林立著各式商鋪，海域也十分適合安全游泳。",
+        "en": "These are family-friendly beaches that occasionally get crowded, with various shops lining the shore, and they are safe for swimming.",
+        "ja": "ここは家族みんなで楽しめるビーチで、ときどき混み合います。海辺にはいろいろなお店が並び、安心して泳げます。",
+        "ko": "이곳들은 가끔 붐비기도 하는 가족 친화적인 해변으로, 해안을 따라 다양한 상점이 늘어서 있으며 안전하게 수영할 수 있습니다.",
+        "vi": "Đây là những bãi biển dành cho gia đình, thỉnh thoảng hơi đông đúc, dọc bờ biển có nhiều cửa hàng đa dạng và du khách có thể bơi lội an toàn.",
+        "th": "ชายหาดเหล่านี้เหมาะสำหรับครอบครัว แม้บางครั้งจะค่อนข้างคึกคัก โดยมีร้านค้าหลากหลายตั้งเรียงรายอยู่ริมฝั่งและสามารถว่ายน้ำได้อย่างปลอดภัย",
+        "id": "Pantai-pantai ramah keluarga ini terkadang agak ramai, dengan berbagai toko berjajar di sepanjang pesisir, dan aman untuk berenang."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 34970,
       "ja": "ほとんどが砂浜で安全に泳ぐことができ、ポフツカワの木陰が日除けになります。",
       "rubyHtml": "ほとんどが<ruby>砂浜<rt>すなはま</rt></ruby>で<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>泳<rt>およ</rt></ruby>ぐことができ、ポフツカワの<ruby>木陰<rt>こかげ</rt></ruby>が<ruby>日除<rt>ひよ</rt></ruby>けになります。",
-      "translation": "这里大多是沙滩，可以安全游泳，新西兰圣诞树的树荫还能用来遮阳。"
+      "translation": "这里大多是沙滩，可以安全游泳，新西兰圣诞树的树荫还能用来遮阳。",
+      "translations": {
+        "zh-Hans": "这里大多是沙滩，可以安全游泳，新西兰圣诞树的树荫还能用来遮阳。",
+        "zh-Hant": "這裡大多是沙灘，可以安全游泳，紐西蘭聖誕樹的樹蔭還可以用來遮陽。",
+        "en": "Most of them are sandy beaches where you can swim safely, and the shade of pohutukawa trees provides shelter from the sun.",
+        "ja": "ほとんどが砂の海辺で安全に泳ぐことができ、ポフツカワという木の陰が強い日差しを防いでくれます。",
+        "ko": "대부분 모래사장이라 안전하게 수영할 수 있으며, 포후투카와 나무의 그늘이 햇볕을 가려 줍니다.",
+        "vi": "Phần lớn là bãi cát nên có thể bơi lội an toàn, và bóng râm của những tán cây pohutukawa giúp che nắng rất tốt.",
+        "th": "ส่วนใหญ่เป็นหาดทรายที่ว่ายน้ำได้อย่างปลอดภัย และมีร่มเงาของต้นโปฮูตูคาวาไว้ช่วยบังแดด",
+        "id": "Sebagian besar berupa pantai berpasir yang aman untuk berenang, dan naungan pohon pohutukawa menjadi tempat berteduh dari terik matahari."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 48530,
       "ja": "離岸流とは、砕けて浜辺に戻ってくる引き波のことで、多くの場合、岩礁やそれに似た場所で発生します。",
       "rubyHtml": "<ruby>離岸流<rt>りがんりゅう</rt></ruby>とは、<ruby>砕<rt>くだ</rt></ruby>けて<ruby>浜辺<rt>はまべ</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>ってくる<ruby>引<rt>ひ</rt></ruby>き<ruby>波<rt>なみ</rt></ruby>のことで、<ruby>多<rt>おお</rt></ruby>くの<ruby>場合<rt>ばあい</rt></ruby>、<ruby>岩礁<rt>がんしょう</rt></ruby>やそれに<ruby>似<rt>に</rt></ruby>た<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>発生<rt>はっせい</rt></ruby>します。",
-      "translation": "离岸流是指海浪拍碎后退回海中的强劲回流，通常在岩礁或类似地形附近形成。"
+      "translation": "离岸流是指海浪拍碎后退回海中的强劲回流，通常在岩礁或类似地形附近形成。",
+      "translations": {
+        "zh-Hans": "离岸流是指海浪拍碎后退回海中的强劲回流，通常在岩礁或类似地形附近形成。",
+        "zh-Hant": "離岸流是指海浪拍碎後退回海中的強勁回流，通常在岩礁或類似地形附近形成。",
+        "en": "A rip current is a strong receding flow of water returning seaward after waves break on shore, often forming near reefs or similar formations.",
+        "ja": "離岸流とは、波が岸に打ち寄せたあと海へ強く戻っていく流れのことで、岩場などの近くで起こりやすいです。",
+        "ko": "이안류란 파도가 부서진 뒤 해변에서 바다 쪽으로 빠져나가는 강한 물살을 말하며, 대개 암초나 그와 비슷한 지형 근처에서 발생합니다.",
+        "vi": "Dòng chảy xa bờ là luồng nước rút mạnh chảy ngược ra biển sau khi sóng vỗ vỡ vào bờ, thường hình thành gần các rạn đá hoặc địa hình tương tự.",
+        "th": "คลื่นดูดออกคือกระแสน้ำที่ไหลย้อนกลับลงสู่ทะเลอย่างแรงหลังจากคลื่นแตกตัวบนชายฝั่ง ซึ่งมักเกิดขึ้นบริเวณแนวหินหรือพื้นที่ที่มีลักษณะคล้ายกัน",
+        "id": "Arus retas adalah arus balik kuat yang mengalir kembali ke laut setelah ombak pecah di pantai, dan sering terbentuk di dekat karang atau bentuk pantai serupa."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 57660,
       "ja": "流れから抜け出れば、泳いで戻るのはそれほど難しくありません。",
       "rubyHtml": "<ruby>流<rt>なが</rt></ruby>れから<ruby>抜<rt>ぬ</rt></ruby>け<ruby>出<rt>で</rt></ruby>れば、<ruby>泳<rt>およ</rt></ruby>いで<ruby>戻<rt>もど</rt></ruby>るのはそれほど<ruby>難<rt>むずか</rt></ruby>しくありません。",
-      "translation": "只要脱离水流，游回去其实并没有那么困难。"
+      "translation": "只要脱离水流，游回去其实并没有那么困难。",
+      "translations": {
+        "zh-Hans": "只要脱离水流，游回去其实并没有那么困难。",
+        "zh-Hant": "只要脫離水流，游回去其實並沒有那麼困難。",
+        "en": "Once you get out of the current, swimming back to shore is not all that difficult.",
+        "ja": "その強い流れの外へ出られれば、岸まで泳いで戻るのはそれほど難しくありません。",
+        "ko": "물살에서 벗어나기만 하면 헤엄쳐 돌아오는 것은 그리 어렵지 않습니다.",
+        "vi": "Một khi đã thoát ra khỏi dòng chảy đó, việc bơi trở lại bờ thực ra không quá khó khăn.",
+        "th": "หากหลุดพ้นจากกระแสน้ำนั้นออกมาได้แล้ว การว่ายน้ำกลับเข้าฝั่งก็ไม่ได้ยากอย่างที่คิด",
+        "id": "Begitu Anda berhasil keluar dari arus tersebut, berenang kembali ke pantai sebenarnya tidak terlalu sulit."
+      }
     }
   ],
   "vocab": [
@@ -71,31 +121,101 @@
       "word": "恵まれる",
       "reading": "めぐまれる",
       "meaning": "得天独厚、享有",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "得天独厚、享有",
+        "zh-Hant": "得天獨厚、享有",
+        "en": "to be blessed with, to be rich in",
+        "ja": "よいものや環境を十分に持っている",
+        "ko": "혜택을 받다, 풍족히 갖추다",
+        "vi": "được ưu đãi, có sẵn lợi thế",
+        "th": "อุดมไปด้วย, โชคดีที่มี",
+        "id": "diberkahi, dianugerahi"
+      }
     },
     {
       "word": "砂浜",
       "reading": "すなはま",
       "meaning": "沙滩",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "沙滩",
+        "zh-Hant": "沙灘",
+        "en": "sandy beach",
+        "ja": "砂が広がっている海辺",
+        "ko": "모래사장, 백사장",
+        "vi": "bãi cát",
+        "th": "หาดทราย",
+        "id": "pantai berpasir"
+      }
     },
     {
       "word": "日除け",
       "reading": "ひよけ",
       "meaning": "遮阳",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "遮阳",
+        "zh-Hant": "遮陽",
+        "en": "shade, protection from the sun",
+        "ja": "強い太陽の光をさえぎること",
+        "ko": "햇볕 가림, 그늘막",
+        "vi": "che nắng",
+        "th": "ที่บังแดด, การกันแดด",
+        "id": "peneduh, pelindung dari matahari"
+      }
     },
     {
       "word": "離岸流",
       "reading": "りがんりゅう",
       "meaning": "离岸流、裂流",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "离岸流、裂流",
+        "zh-Hant": "離岸流、裂流",
+        "en": "rip current, riptide",
+        "ja": "海岸から沖へ向かって強く流れる海の流れ",
+        "ko": "이안류",
+        "vi": "dòng chảy xa bờ",
+        "th": "คลื่นดูดออก, กระแสน้ำย้อนกลับ",
+        "id": "arus retas, arus balik pantai"
+      }
     },
     {
       "word": "抜け出る",
       "reading": "ぬけでる",
       "meaning": "摆脱、脱身",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "摆脱、脱身",
+        "zh-Hant": "擺脫、脫身",
+        "en": "to get out of, to escape from",
+        "ja": "困った状況や場所から外へ出る",
+        "ko": "벗어나다, 빠져나오다",
+        "vi": "thoát khỏi, vượt ra khỏi",
+        "th": "หลุดพ้น, ออกมาจาก",
+        "id": "keluar dari, melepaskan diri"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 游记：新西兰奥克兰海滩与离岸流安全",
+    "zh-Hant": "N3 遊記：紐西蘭奧克蘭海灘與離岸流安全",
+    "en": "N3 Travelogue: Auckland Beaches & Rip Current Safety",
+    "ja": "オークランドのビーチと離岸流の注意点",
+    "ko": "N3 여행기: 뉴질랜드 오클랜드 해변과 이안류 안전 수칙",
+    "vi": "N3 Du ký: Bãi biển Auckland và lưu ý an toàn về dòng chảy xa bờ",
+    "th": "N3 บันทึกการเดินทาง: ชายหาดโอ๊คแลนด์และข้อควรระวังเรื่องคลื่นดูดออก",
+    "id": "N3 Catatan Perjalanan: Pantai Auckland dan Keselamatan Arus Retas"
+  },
+  "summary_i18n": {
+    "zh-Hans": "5 句同源新西兰海滨指南：介绍奥克兰家庭沙滩与树荫遮阳，同时科普什么是离岸流及脱险游回方法。",
+    "zh-Hant": "5 句同源紐西蘭海濱指南：介紹奧克蘭家庭沙灘與樹蔭遮陽，同時科普什麼是離岸流及脫險游回方法。",
+    "en": "A 5-sentence New Zealand coastal guide introducing Auckland's family-friendly sandy beaches and shaded shores, while explaining rip currents and how to swim back safely.",
+    "ja": "ニュージーランド・オークランドの海辺ガイド5文を収録。家族向けの砂浜や木陰の心地よさとともに、離岸流の仕組みと安全な戻り方を解説します。",
+    "ko": "뉴질랜드 오클랜드 해변 가이드 5문장: 가족 단위 방문객에게 좋은 모래사장과 나무 그늘을 소개하고, 이안류의 개념과 안전하게 빠져나오는 방법을 알려 줍니다.",
+    "vi": "5 câu cẩm nang biển New Zealand: giới thiệu các bãi cát phù hợp cho gia đình cùng bóng cây râm mát ở Auckland, đồng thời giải thích dòng chảy xa bờ và cách bơi thoát hiểm an toàn.",
+    "th": "คู่มือเที่ยวทะเลนิวซีแลนด์ 5 ประโยค แนะนำหาดทรายสำหรับครอบครัวและร่มเงาต้นไม้ในโอ๊คแลนด์ พร้อมอธิบายเรื่องคลื่นดูดออกและวิธีว่ายน้ำกลับเข้าฝั่งอย่างปลอดภัย",
+    "id": "5 kalimat panduan pantai Selandia Baru: memperkenalkan pantai berpasir ramah keluarga dan naungan pohon di Auckland, sekaligus menjelaskan arus retas dan cara berenang keluar dengan aman."
+  }
 }

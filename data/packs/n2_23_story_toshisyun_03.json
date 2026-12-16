@@ -31,7 +31,17 @@
       "endMs": 2060,
       "ja": "「お前は何を考えているのだ」",
       "rubyHtml": "「お<ruby>前<rt>まえ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えているのだ」",
-      "translation": "“你在想什么呢？”"
+      "translation": "“你在想什么呢？”",
+      "translations": {
+        "zh-Hans": "“你在想什么呢？”",
+        "zh-Hant": "「你在想什麼呢？」",
+        "en": "\"What are you thinking about?\"",
+        "ja": "「君はいま、何を考えているんだい？」",
+        "ko": "\"너는 지금 무슨 생각을 하고 있느냐?\"",
+        "vi": "\"Ngươi đang nghĩ gì vậy?\"",
+        "th": "\"เจ้ากำลังคิดอะไรอยู่หรือ\"",
+        "id": "\"Apa yang sedang kaupikirkan?\""
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 7760,
       "ja": "片目眇の老人は、三度杜子春の前へ来て、同じことを問いかけました。",
       "rubyHtml": "<ruby>片目<rt>かため</rt></ruby><ruby>眇<rt>すがめ</rt></ruby>の<ruby>老人<rt>ろうじん</rt></ruby>は、<ruby>三<rt>さん</rt></ruby><ruby>度<rt>ど</rt></ruby><ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>来<rt>き</rt></ruby>て、<ruby>同<rt>おな</rt></ruby>じことを<ruby>問<rt>と</rt></ruby>いかけました。",
-      "translation": "斜眼老人第三次走到杜子春面前，问出了同样的话。"
+      "translation": "斜眼老人第三次走到杜子春面前，问出了同样的话。",
+      "translations": {
+        "zh-Hans": "斜眼老人第三次走到杜子春面前，问出了同样的话。",
+        "zh-Hant": "斜眼老人第三次走到杜子春面前，問出了同樣的話。",
+        "en": "The squinting one-eyed old man came up to Toshishun for the third time and asked the very same question.",
+        "ja": "片目が細い老人は、三回目も杜子春の前にやって来て、前と同じ質問をしました。",
+        "ko": "한쪽 눈이 가느스름한 노인은 세 번째로 두자춘 앞에 와서 똑같은 말을 물었습니다.",
+        "vi": "Ông lão mắt lác lần thứ ba bước đến trước mặt Đỗ Tử Xuân và hỏi cùng một câu ấy.",
+        "th": "ชายชราตาเขเดินมาตรงหน้าโทชิชุนเป็นครั้งที่สาม แล้วเอ่ยถามคำถามเดิม",
+        "id": "Lelaki tua bermata juling itu datang ke hadapan Toshishun untuk ketiga kalinya dan menanyakan hal yang sama."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 17940,
       "ja": "勿論彼はその時も、洛陽の西の門の下に、ほそぼそと霞を破っている三日月の光を眺めながら、ぼんやり佇んでいたのです。",
       "rubyHtml": "<ruby>勿論<rt>もちろん</rt></ruby><ruby>彼<rt>かれ</rt></ruby>はその<ruby>時<rt>とき</rt></ruby>も、<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>西<rt>にし</rt></ruby>の<ruby>門<rt>もん</rt></ruby>の<ruby>下<rt>した</rt></ruby>に、ほそぼそと<ruby>霞<rt>かすみ</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>っている<ruby>三日月<rt>みかづき</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>を<ruby>眺<rt>なが</rt></ruby>めながら、ぼんやり<ruby>佇<rt>たたず</rt></ruby>んでいたのです。",
-      "translation": "不用说，彼时他也正站在洛阳西门之下，望着穿透薄霞的新月微光，茫然伫立。"
+      "translation": "不用说，彼时他也正站在洛阳西门之下，望着穿透薄霞的新月微光，茫然伫立。",
+      "translations": {
+        "zh-Hans": "不用说，彼时他也正站在洛阳西门之下，望着穿透薄霞的新月微光，茫然伫立。",
+        "zh-Hant": "不用說，彼時他也正站在洛陽西門之下，望著穿透薄霞的新月微光，茫然佇立。",
+        "en": "Needless to say, at that time too he was standing blankly beneath the West Gate of Luoyang, gazing at the faint crescent moonlight piercing the thin mist.",
+        "ja": "もちろんその時も、杜子春は洛陽の西の門の下で、薄いもやの間から細く光る三日月を見ながら、ぼんやり立っていました。",
+        "ko": "물론 그때도 그는 낙양 서문 아래에서 엷은 안개를 가늘게 뚫고 비치는 초승달빛을 바라보며 멍하니 서 있었습니다.",
+        "vi": "Dĩ nhiên lúc ấy chàng cũng đang đứng thẫn thờ dưới cổng Tây thành Lạc Dương, ngắm ánh trăng lưỡi liềm mảnh mai xuyên qua làn sương mỏng.",
+        "th": "แน่นอนว่าในตอนนั้น เขาก็กำลังยืนเหม่ออยู่ใต้ประตูทิศตะวันตกของเมืองลั่วหยาง พลางมองแสงจันทร์เสี้ยวอันเลือนรางที่ส่องทะลุหมอกบางๆ",
+        "id": "Tentu saja saat itu pun ia sedang berdiri termenung di bawah Gerbang Barat Luoyang, menatap cahaya bulan sabit tipis yang menembus kabut lembut."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 23940,
       "ja": "「私ですか。私は今夜寝る所もないので、どうしようかと思っているのです」",
       "rubyHtml": "「<ruby>私<rt>わたし</rt></ruby>ですか。<ruby>私<rt>わたし</rt></ruby>は<ruby>今夜<rt>こんや</rt></ruby><ruby>寝<rt>ね</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>もないので、どうしようかと<ruby>思<rt>おも</rt></ruby>っているのです」",
-      "translation": "“问我吗？我今晚连落脚睡觉的地方都没有，正盘算着该如何是好呢。”"
+      "translation": "“问我吗？我今晚连落脚睡觉的地方都没有，正盘算着该如何是好呢。”",
+      "translations": {
+        "zh-Hans": "“问我吗？我今晚连落脚睡觉的地方都没有，正盘算着该如何是好呢。”",
+        "zh-Hant": "「問我嗎？我今晚連落腳睡覺的地方都沒有，正盤算著該如何是好呢。」",
+        "en": "\"Me? I have nowhere to sleep tonight, so I'm wondering what on earth to do.\"",
+        "ja": "「私ですか。今夜寝る場所もないので、どうしようか考えているところです。」",
+        "ko": "\"저 말입니까? 오늘 밤 잘 곳조차 없어서 어떡하면 좋을지 생각하고 있습니다.\"",
+        "vi": "\"Hỏi tôi ư? Tối nay tôi đến chỗ ngủ cũng không có, đang nghĩ xem nên làm thế nào đây.\"",
+        "th": "\"ถามข้าหรือครับ คืนนี้ข้าไม่มีแม้แต่ที่ซุกหัวนอน เลยกำลังคิดอยู่ว่าจะทำอย่างไรดี\"",
+        "id": "\"Saya? Malam ini saya bahkan tidak punya tempat tidur, jadi saya sedang memikirkan harus berbuat apa.\""
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 26880,
       "ja": "「そうか。それは可哀そうだな。",
       "rubyHtml": "「そうか。それは<ruby>可哀<rt>かわい</rt></ruby>そうだな。",
-      "translation": "“哦，那可真够可怜的。"
+      "translation": "“哦，那可真够可怜的。",
+      "translations": {
+        "zh-Hans": "“哦，那可真够可怜的。",
+        "zh-Hant": "「哦，那可真夠可憐的。",
+        "en": "\"Is that so? That's pitiful indeed.",
+        "ja": "「そうか。それはかわいそうだな。",
+        "ko": "\"그런가. 참 딱하구나.",
+        "vi": "\"Vậy à. Thật đáng thương quá.",
+        "th": "\"อย่างนั้นหรือ น่าสงสารจริงนะ",
+        "id": "\"Begitu ya. Kasihan sekali kau."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 29480,
       "ja": "ではおれが好いことを教えてやろう。",
       "rubyHtml": "ではおれが<ruby>好<rt>い</rt></ruby>いことを<ruby>教<rt>おし</rt></ruby>えてやろう。",
-      "translation": "那我就指点你一件好事吧。"
+      "translation": "那我就指点你一件好事吧。",
+      "translations": {
+        "zh-Hans": "那我就指点你一件好事吧。",
+        "zh-Hant": "那我就指點你一件好事吧。",
+        "en": "Then let me tell you something good.",
+        "ja": "それなら、私がいいことを教えてあげよう。",
+        "ko": "그럼 내가 좋은 것을 하나 알려 주지.",
+        "vi": "Vậy để ta chỉ cho ngươi một việc tốt.",
+        "th": "ถ้างั้นข้าจะบอกเรื่องดีๆ ให้เอาไหม",
+        "id": "Kalau begitu, akan kuberi tahu sesuatu yang bagus."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 37280,
       "ja": "今この夕日の中へ立って、お前の影が地に映ったら、その腹に当る所を、夜中に掘って見るが好い。",
       "rubyHtml": "<ruby>今<rt>いま</rt></ruby>この<ruby>夕日<rt>ゆうひ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>へ<ruby>立<rt>た</rt></ruby>って、お<ruby>前<rt>まえ</rt></ruby>の<ruby>影<rt>かげ</rt></ruby>が<ruby>地<rt>ち</rt></ruby>に<ruby>映<rt>うつ</rt></ruby>ったら、その<ruby>腹<rt>はら</rt></ruby>に<ruby>当<rt>あた</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>を、<ruby>夜中<rt>よなか</rt></ruby>に<ruby>掘<rt>ほ</rt></ruby>って<ruby>見<rt>み</rt></ruby>るが<ruby>好<rt>い</rt></ruby>い。",
-      "translation": "现在站到这夕阳里，等你的影子投到地上，半夜去挖那影子腹部所落之处吧。"
+      "translation": "现在站到这夕阳里，等你的影子投到地上，半夜去挖那影子腹部所落之处吧。",
+      "translations": {
+        "zh-Hans": "现在站到这夕阳里，等你的影子投到地上，半夜去挖那影子腹部所落之处吧。",
+        "zh-Hant": "現在站到這夕陽裡，等你的影子投到地上，半夜去挖那影子腹部所落之處吧。",
+        "en": "Stand right here in this setting sun, and when your shadow falls on the ground, go at midnight and dig at the spot where its belly lies.",
+        "ja": "今この夕日の中に立って地面に影を映し、その影のお腹にあたる場所を、夜中に掘ってみるといい。",
+        "ko": "지금 이 석양 속에 서서 땅에 그림자가 비치면, 한밤중에 그 그림자의 배에 해당하는 곳을 파 보거라.",
+        "vi": "Bây giờ hãy đứng vào ánh chiều tà này, khi bóng ngươi in xuống đất thì nửa đêm hãy đào ngay chỗ phần bụng của cái bóng ấy.",
+        "th": "ตอนนี้ลองไปยืนกลางแสงอาทิตย์ยามเย็นนี้ พอเงาของเจ้าทอดลงบนพื้น กลางดึกให้ไปขุดตรงตำแหน่งท้องของเงานั้นดูสิ",
+        "id": "Sekarang berdirilah di bawah sinar senja ini; ketika bayanganmu jatuh ke tanah, galilah tepat di bagian perut bayangan itu pada tengah malam."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 39300,
       "ja": "きっと車に一ぱいの――」",
       "rubyHtml": "きっと<ruby>車<rt>くるま</rt></ruby>に<ruby>一<rt>いっ</rt></ruby>ぱいの――」",
-      "translation": "准能挖出满满一车的——”"
+      "translation": "准能挖出满满一车的——”",
+      "translations": {
+        "zh-Hans": "准能挖出满满一车的——”",
+        "zh-Hant": "準能挖出滿滿一車的——」",
+        "en": "You're sure to find a whole cartload of—\"",
+        "ja": "きっと荷車にいっぱいの――」",
+        "ko": "틀림없이 수레에 가득 찰 만큼의—\"",
+        "vi": "Chắc chắn sẽ đào được đầy một xe—\"",
+        "th": "รับรองว่าจะเจอเต็มคันรถเลยทีเดียว—\"",
+        "id": "Pasti akan keluar segerobak penuh—\""
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 45620,
       "ja": "老人がここまで言いかけると、杜子春は急に手を挙げて、その言葉を遮りました。",
       "rubyHtml": "<ruby>老人<rt>ろうじん</rt></ruby>がここまで<ruby>言<rt>い</rt></ruby>いかけると、<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>急<rt>きゅう</rt></ruby>に<ruby>手<rt>て</rt></ruby>を<ruby>挙<rt>あ</rt></ruby>げて、その<ruby>言葉<rt>ことば</rt></ruby>を<ruby>遮<rt>さえぎ</rt></ruby>りました。",
-      "translation": "老人刚说到这里，杜子春忽然抬起手，打断了他的话。"
+      "translation": "老人刚说到这里，杜子春忽然抬起手，打断了他的话。",
+      "translations": {
+        "zh-Hans": "老人刚说到这里，杜子春忽然抬起手，打断了他的话。",
+        "zh-Hant": "老人剛說到這裡，杜子春忽然抬起手，打斷了他的話。",
+        "en": "Just as the old man got that far, Toshishun suddenly raised his hand and cut him off.",
+        "ja": "老人がここまで話し始めたところで、杜子春は急に手を上げて、その話を止めました。",
+        "ko": "노인이 여기까지 말을 꺼내자, 두자춘은 갑자기 손을 들어 그의 말을 가로막았습니다.",
+        "vi": "Ông lão mới nói đến đây, Đỗ Tử Xuân bỗng giơ tay lên ngắt lời ông.",
+        "th": "พอชายชราพูดมาถึงตรงนี้ โทชิชุนก็รีบยกมือขึ้นขัดจังหวะคำพูดของเขาทันที",
+        "id": "Baru saja lelaki tua itu berkata sampai di situ, Toshishun tiba-tiba mengangkat tangannya dan memotong ucapannya."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 48720,
       "ja": "「いや、お金はもういらないのです」",
       "rubyHtml": "「いや、お<ruby>金<rt>かね</rt></ruby>はもういらないのです」",
-      "translation": "“不，钱我已经不需要了。”"
+      "translation": "“不，钱我已经不需要了。”",
+      "translations": {
+        "zh-Hans": "“不，钱我已经不需要了。”",
+        "zh-Hant": "「不，錢我已經不需要了。」",
+        "en": "\"No, I don't want money anymore.\"",
+        "ja": "「いいえ、お金はもう必要ありません。」",
+        "ko": "\"아니요, 돈은 이제 필요 없습니다.\"",
+        "vi": "\"Không, tiền bạc tôi không cần nữa đâu.\"",
+        "th": "\"ไม่ครับ ข้าไม่ต้องการเงินอีกแล้ว\"",
+        "id": "\"Tidak, saya tidak butuh uang lagi.\""
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 54800,
       "ja": "「金はもういらない？ははあ、では贅沢をするにはとうとう飽きてしまったと見えるな」",
       "rubyHtml": "「<ruby>金<rt>かね</rt></ruby>はもういらない？ははあ、では<ruby>贅沢<rt>ぜいたく</rt></ruby>をするにはとうとう<ruby>飽<rt>あ</rt></ruby>きてしまったと<ruby>見<rt>み</rt></ruby>えるな」",
-      "translation": "“钱不要了？哈哈，看来你是终于过腻了穷奢极欲的日子啦。”"
+      "translation": "“钱不要了？哈哈，看来你是终于过腻了穷奢极欲的日子啦。”",
+      "translations": {
+        "zh-Hans": "“钱不要了？哈哈，看来你是终于过腻了穷奢极欲的日子啦。”",
+        "zh-Hant": "「錢不要了？哈哈，看來你是終於過膩了窮奢極欲的日子啦。」",
+        "en": "\"Don't want money anymore? Haha, I see—so you've finally grown tired of living in luxury.\"",
+        "ja": "「お金はいらないのか？ははあ、ついにぜいたくな暮らしに飽きてしまったんだな。」",
+        "ko": "\"돈이 필요 없다고? 하하, 그럼 사치스러운 생활에 마침내 싫증이 난 모양이구나.\"",
+        "vi": "\"Không cần tiền nữa ư? Ha ha, xem ra cuối cùng ngươi cũng đã chán cảnh sống xa hoa rồi nhỉ.\"",
+        "th": "\"ไม่เอาเงินแล้วหรือ ฮ่าๆ ดูท่าเจ้าคงเบื่อชีวิตหรูหราฟุ่มเฟือยเสียแล้วสินะ\"",
+        "id": "\"Tidak butuh uang lagi? Haha, rupanya kau akhirnya bosan juga hidup bermewah-mewahan ya.\""
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 60220,
       "ja": "老人は審しそうな眼つきをしながら、じっと杜子春の顔を見つめました。",
       "rubyHtml": "<ruby>老人<rt>ろうじん</rt></ruby>は<ruby>審<rt>いぶか</rt></ruby>しそうな<ruby>眼<rt>め</rt></ruby>つきをしながら、じっと<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>つめました。",
-      "translation": "老人投来狐疑的目光，定定地凝视着杜子春的脸。"
+      "translation": "老人投来狐疑的目光，定定地凝视着杜子春的脸。",
+      "translations": {
+        "zh-Hans": "老人投来狐疑的目光，定定地凝视着杜子春的脸。",
+        "zh-Hant": "老人投來狐疑的目光，定定地凝視著杜子春的臉。",
+        "en": "With a suspicious look in his eye, the old man stared intently at Toshishun's face.",
+        "ja": "老人は不思議そうな目つきをして、じっと杜子春の顔を見つめました。",
+        "ko": "노인은 의아한 눈빛을 하며 두자춘의 얼굴을 뚫어지게 바라보았습니다.",
+        "vi": "Ông lão nhìn chằm chằm vào mặt Đỗ Tử Xuân với ánh mắt đầy vẻ nghi hoặc.",
+        "th": "ชายชราจ้องหน้าโทชิชุนเขม็งด้วยสายตาที่เต็มไปด้วยความเคลือบแคลงสงสัย",
+        "id": "Dengan tatapan penuh curiga, lelaki tua itu memandangi wajah Toshishun lekat-lekat."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 66020,
       "ja": "「何、贅沢に飽きたのじゃありません。人間というものに愛想がつきたのです」",
       "rubyHtml": "「<ruby>何<rt>なに</rt></ruby>、<ruby>贅沢<rt>ぜいたく</rt></ruby>に<ruby>飽<rt>あ</rt></ruby>きたのじゃありません。<ruby>人間<rt>にんげん</rt></ruby>というものに<ruby>愛想<rt>あいそ</rt></ruby>がつきたのです」",
-      "translation": "“哪里，并非厌倦了享乐，我是对‘人’这种东西彻底寒心了。”"
+      "translation": "“哪里，并非厌倦了享乐，我是对‘人’这种东西彻底寒心了。”",
+      "translations": {
+        "zh-Hans": "“哪里，并非厌倦了享乐，我是对‘人’这种东西彻底寒心了。”",
+        "zh-Hant": "「哪裡，並非厭倦了享樂，我是對『人』這種東西徹底寒心了。」",
+        "en": "\"Not at all—it isn't luxury I'm tired of. I've lost all faith in human beings.\"",
+        "ja": "「いいえ、ぜいたくに飽きたわけではありません。人間というものにすっかり嫌気がさしたのです。」",
+        "ko": "\"아니요, 사치에 질린 게 아닙니다. 인간이라는 존재 자체에 정이 뚝 떨어졌을 뿐입니다.\"",
+        "vi": "\"Đâu có, không phải tôi chán xa hoa, mà là tôi đã hoàn toàn thất vọng với cái giống người rồi.\"",
+        "th": "\"เปล่าเลยครับ ข้าไม่ได้เบื่อความหรูหรา แต่ข้าสิ้นศรัทธาในสิ่งที่เรียกว่ามนุษย์ต่างหาก\"",
+        "id": "\"Bukan, saya bukan bosan dengan kemewahan. Saya sudah benar-benar muak pada makhluk yang bernama manusia.\""
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 70400,
       "ja": "杜子春は不平そうな顔をしながら、突慳貪にこう言いました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>不平<rt>ふへい</rt></ruby>そうな<ruby>顔<rt>かお</rt></ruby>をしながら、<ruby>突慳貪<rt>つっけんどん</rt></ruby>にこう<ruby>言<rt>い</rt></ruby>いました。",
-      "translation": "杜子春面露愤懑，没好气地说道。"
+      "translation": "杜子春面露愤懑，没好气地说道。",
+      "translations": {
+        "zh-Hans": "杜子春面露愤懑，没好气地说道。",
+        "zh-Hant": "杜子春面露憤懣，沒好氣地說道。",
+        "en": "Toshishun said bluntly, wearing a sullen, resentful expression.",
+        "ja": "杜子春は不満そうな顔をして、冷たくぶっきらぼうにこう言いました。",
+        "ko": "두자춘은 불만스러운 표정을 지으며 퉁명스럽게 말했습니다.",
+        "vi": "Đỗ Tử Xuân lộ vẻ bất mãn, nói một cách cộc lốc khó chịu.",
+        "th": "โทชิชุนทำสีหน้าไม่พอใจแล้วพูดออกมาอย่างห้วนๆ",
+        "id": "Toshishun mengatakannya dengan ketus sambil menunjukkan wajah penuh kekesalan."
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 74640,
       "ja": "「それは面白いな。どうして又人間に愛想が尽きたのだ？」",
       "rubyHtml": "「それは<ruby>面白<rt>おもしろ</rt></ruby>いな。どうして<ruby>又<rt>また</rt></ruby><ruby>人間<rt>にんげん</rt></ruby>に<ruby>愛想<rt>あいそ</rt></ruby>が<ruby>尽<rt>つ</rt></ruby>きたのだ？」",
-      "translation": "“这倒有趣。你又为何对人心寒了呢？”"
+      "translation": "“这倒有趣。你又为何对人心寒了呢？”",
+      "translations": {
+        "zh-Hans": "“这倒有趣。你又为何对人心寒了呢？”",
+        "zh-Hant": "「這倒有趣。你又為何對人心寒了呢？」",
+        "en": "\"Now that's interesting. Why on earth have you lost faith in humanity?\"",
+        "ja": "「それは面白いな。どうしてまた人間に失望したんだい？」",
+        "ko": "\"그것 참 흥미롭구나. 대체 어째서 인간에게 정이 떨어진 것이냐?\"",
+        "vi": "\"Chuyện đó thú vị đấy. Vì sao ngươi lại chán ngán con người thế?\"",
+        "th": "\"น่าสนใจดีนี่ แล้วทำไมเจ้าถึงได้หมดศรัทธาในมนุษย์ล่ะ\"",
+        "id": "\"Menarik sekali. Kenapa pula kau sampai muak terhadap manusia?\""
+      }
     }
   ],
   "vocab": [
@@ -151,31 +301,101 @@
       "word": "佇む",
       "reading": "たたずむ",
       "meaning": "伫立，呆立",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "伫立，呆立",
+        "zh-Hant": "佇立，呆立",
+        "en": "to stand still, to linger",
+        "ja": "しばらくじっと立ち止まっていること",
+        "ko": "우두커니 서다, 멈춰 서다",
+        "vi": "đứng lặng, đứng thẫn thờ",
+        "th": "ยืนนิ่ง, ยืนเหม่อ",
+        "id": "berdiri diam, termenung"
+      }
     },
     {
       "word": "遮る",
       "reading": "さえぎる",
       "meaning": "打断，遮挡",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "打断，遮挡",
+        "zh-Hant": "打斷，遮擋",
+        "en": "to interrupt, to block",
+        "ja": "話や動きを途中で止めること、ふさぐこと",
+        "ko": "가로막다, 말을 끊다",
+        "vi": "ngắt lời, chặn lại",
+        "th": "ขัดจังหวะ, ขวางกั้น",
+        "id": "memotong pembicaraan, menghalangi"
+      }
     },
     {
       "word": "審しそう",
       "reading": "いぶかしそう",
       "meaning": "狐疑的样子，疑惑不解",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "狐疑的样子，疑惑不解",
+        "zh-Hant": "狐疑的樣子，疑惑不解",
+        "en": "looking suspicious or puzzled",
+        "ja": "不思議で疑わしく思っている様子",
+        "ko": "의아한 듯한, 미심쩍어 보이는",
+        "vi": "vẻ nghi hoặc, ngờ vực",
+        "th": "ดูสงสัย, เคลือบแคลงใจ",
+        "id": "tampak curiga, keheranan"
+      }
     },
     {
       "word": "愛想が尽きる",
       "reading": "あいそがつきる",
       "meaning": "彻底失望，寒心厌倦",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "彻底失望，寒心厌倦",
+        "zh-Hant": "徹底失望，寒心厭倦",
+        "en": "to lose all patience/faith, to be completely disillusioned",
+        "ja": "すっかり嫌気がさして失望すること",
+        "ko": "정이 떨어지다, 완전히 환멸을 느끼다",
+        "vi": "chán ngấy, hoàn toàn thất vọng",
+        "th": "หมดศรัทธา, เอือมระอาอย่างถึงที่สุด",
+        "id": "habis kesabaran, benar-benar kecewa dan muak"
+      }
     },
     {
       "word": "突慳貪",
       "reading": "つっけんどん",
       "meaning": "生硬冷淡，没好气",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "生硬冷淡，没好气",
+        "zh-Hant": "生硬冷淡，沒好氣",
+        "en": "blunt, curt, brusque",
+        "ja": "冷たくてぶっきらぼうな態度",
+        "ko": "퉁명스러움, 쌀쌀맞음",
+        "vi": "cộc lốc, lạnh nhạt khó chịu",
+        "th": "ห้วนๆ, เย็นชาไร้ไมตรี",
+        "id": "ketus, dingin dan kasar"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《杜子春》第三章 · 拒辞黄金与厌倦人间",
+    "zh-Hant": "N2 名著故事《杜子春》第三章 · 拒辭黃金與厭倦人間",
+    "en": "N2 Classic Story: Toshishun Ch. 3 — Refusing Gold and Growing Disillusioned with Humanity",
+    "ja": "N2 名作物語『杜子春』（三）黄金を断り人間に愛想を尽かす",
+    "ko": "N2 명작 이야기 『두자춘』 제3장 · 황금을 거절하고 인간 세상에 환멸을 느끼다",
+    "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" Chương 3 · Từ chối vàng bạc và chán ngán nhân gian",
+    "th": "N2 วรรณกรรมคลาสสิก \"โทชิชุน\" บทที่ 3 · ปฏิเสธทองคำและเบื่อหน่ายโลกมนุษย์",
+    "id": "N2 Cerita Klasik \"Toshishun\" Bab 3 · Menolak Emas dan Muak terhadap Manusia"
+  },
+  "summary_i18n": {
+    "zh-Hans": "二度散尽家财后，杜子春在洛阳西门下第三次遇见独眼老人；这一次他打断老人赠金的指点，直言已对虚伪的人间彻底寒心。",
+    "zh-Hant": "二度散盡家財後，杜子春在洛陽西門下第三次遇見獨眼老人；這一次他打斷老人贈金的指點，直言已對虛偽的人間徹底寒心。",
+    "en": "After squandering his fortune a second time, Toshishun meets the one-eyed old man for a third time beneath the West Gate of Luoyang; this time he cuts off the old man's offer of gold and declares he is completely disillusioned with hypocritical humanity.",
+    "ja": "二度目の財産も使い果たした杜子春は、洛陽の西門の下で片目の老人と三度目の再会をします。今回彼は大金を授けようとする老人の言葉を遮り、偽りに満ちた人間にすっかり愛想が尽きたと打ち明けます。",
+    "ko": "두 번째로 재산을 모두 탕진한 뒤, 두자춘은 낙양 서문 아래에서 애꾸눈 노인과 세 번째로 마주칩니다. 이번에는 황금을 주려는 노인의 말을 가로막고 위선적인 인간 세상에 완전히 정이 떨어졌다고 털어놓습니다.",
+    "vi": "Sau khi tiêu sạch gia tài lần thứ hai, Đỗ Tử Xuân gặp lại ông lão chột mắt lần thứ ba dưới cổng Tây Lạc Dương; lần này chàng ngắt lời chỉ dẫn tìm vàng của ông lão, thẳng thắn bày tỏ mình đã hoàn toàn thất vọng với nhân tình giả dối.",
+    "th": "หลังจากผลาญทรัพย์สมบัติจนหมดตัวเป็นครั้งที่สอง โทชิชุนได้พบชายชราตาบอดข้างเดียวเป็นครั้งที่สามใต้ประตูทิศตะวันตกเมืองลั่วหยาง ครั้งนี้เขาขัดจังหวะคำชี้แนะเรื่องขุมทองของชายชรา และกล่าวตรงๆ ว่าสิ้นหวังกับความเสแสร้งของมนุษย์อย่างถึงที่สุดแล้ว",
+    "id": "Setelah menghabiskan hartanya untuk kedua kalinya, Toshishun bertemu kembali dengan lelaki tua bermata satu untuk ketiga kalinya di bawah Gerbang Barat Luoyang; kali ini ia memotong petunjuk pemberian emas sang kakek dan mengaku telah sepenuhnya muak pada manusia yang munafik."
+  }
 }

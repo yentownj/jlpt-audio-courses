@@ -31,7 +31,17 @@
       "endMs": 1740,
       "ja": "海岸に、小さな町がありました。",
       "rubyHtml": "<ruby>海岸<rt>かいがん</rt></ruby>に、<ruby>小<rt>ちい</rt></ruby>さな<ruby>町<rt>まち</rt></ruby>がありました。",
-      "translation": "海岸边，有一座小小的城镇。"
+      "translation": "海岸边，有一座小小的城镇。",
+      "translations": {
+        "zh-Hans": "海岸边，有一座小小的城镇。",
+        "zh-Hant": "海岸邊，有一座小小的城鎮。",
+        "en": "By the seashore, there was a small town.",
+        "ja": "海のそばに、小さな町がありました。",
+        "ko": "바닷가에 작은 마을이 하나 있었습니다.",
+        "vi": "Bên bờ biển có một thị trấn nhỏ.",
+        "th": "ริมชายฝั่งทะเลมีเมืองเล็กๆ แห่งหนึ่งตั้งอยู่",
+        "id": "Di tepi pantai, terdapat sebuah kota kecil."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 10340,
       "ja": "町には、いろいろな店がありましたが、お宮のある山の下に、貧しげなろうそくをあきなっている店がありました。",
       "rubyHtml": "<ruby>町<rt>まち</rt></ruby>には、いろいろな<ruby>店<rt>みせ</rt></ruby>がありましたが、お<ruby>宮<rt>みや</rt></ruby>のある<ruby>山<rt>やま</rt></ruby>の<ruby>下<rt>した</rt></ruby>に、<ruby>貧<rt>まず</rt></ruby>しげなろうそくをあきなっている<ruby>店<rt>みせ</rt></ruby>がありました。",
-      "translation": "镇上有各式各样的店铺，在建有神社的山脚下，有一家看上去颇为寒酸的蜡烛铺。"
+      "translation": "镇上有各式各样的店铺，在建有神社的山脚下，有一家看上去颇为寒酸的蜡烛铺。",
+      "translations": {
+        "zh-Hans": "镇上有各式各样的店铺，在建有神社的山脚下，有一家看上去颇为寒酸的蜡烛铺。",
+        "zh-Hant": "鎮上有各式各樣的店鋪，在建有神社的山腳下，有一家看上去頗為寒酸的蠟燭鋪。",
+        "en": "There were all kinds of shops in the town, and at the foot of the mountain where the shrine stood, there was a humble-looking shop selling candles.",
+        "ja": "町にはいろいろな店があり、神社のある山の下に、小さくて質素なろうそく屋がありました。",
+        "ko": "마을에는 여러 가지 가게가 있었는데, 신사가 있는 산 아래에는 초라해 보이는 양초 가게가 있었습니다.",
+        "vi": "Trong thị trấn có đủ loại cửa hàng, và dưới chân ngọn núi có ngôi đền, có một tiệm bán nến trông khá nghèo nàn.",
+        "th": "ในเมืองมีร้านค้ามากมาย และที่เชิงเขาซึ่งมีศาลเจ้าตั้งอยู่ มีร้านขายเทียนที่ดูซอมซ่ออยู่ร้านหนึ่ง",
+        "id": "Di kota itu ada bermacam-macam toko, dan di kaki gunung tempat kuil berada, ada sebuah toko lilin yang tampak sederhana."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 13920,
       "ja": "その家には、年よりの夫婦が住んでいました。",
       "rubyHtml": "その<ruby>家<rt>いえ</rt></ruby>には、<ruby>年<rt>とし</rt></ruby>よりの<ruby>夫婦<rt>ふうふ</rt></ruby>が<ruby>住<rt>す</rt></ruby>んでいました。",
-      "translation": "那屋子里住着一对年迈的夫妇。"
+      "translation": "那屋子里住着一对年迈的夫妇。",
+      "translations": {
+        "zh-Hans": "那屋子里住着一对年迈的夫妇。",
+        "zh-Hant": "那屋子裡住著一對年邁的夫婦。",
+        "en": "An elderly couple lived in that house.",
+        "ja": "その家には、年をとった夫婦が住んでいました。",
+        "ko": "그 집에는 나이 든 노부부가 살고 있었습니다.",
+        "vi": "Trong ngôi nhà đó có một đôi vợ chồng già sinh sống.",
+        "th": "ในบ้านหลังนั้นมีสองตายายคู่หนึ่งอาศัยอยู่",
+        "id": "Di rumah itu tinggallah sepasang suami istri yang sudah tua."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 19100,
       "ja": "おじいさんがろうそくを造って、おばあさんが店で売っていたのであります。",
       "rubyHtml": "おじいさんがろうそくを<ruby>造<rt>つく</rt></ruby>って、おばあさんが<ruby>店<rt>みせ</rt></ruby>で<ruby>売<rt>う</rt></ruby>っていたのであります。",
-      "translation": "老爷爷制作蜡烛，老奶奶则在铺子里售卖。"
+      "translation": "老爷爷制作蜡烛，老奶奶则在铺子里售卖。",
+      "translations": {
+        "zh-Hans": "老爷爷制作蜡烛，老奶奶则在铺子里售卖。",
+        "zh-Hant": "老爺爺製作蠟燭，老奶奶則在鋪子裡售賣。",
+        "en": "The old man made the candles, and the old woman sold them in the shop.",
+        "ja": "おじいさんがろうそくを作り、おばあさんがお店で売っていました。",
+        "ko": "할아버지가 양초를 만들고, 할머니가 가게에서 팔았습니다.",
+        "vi": "Ông lão làm nến, còn bà lão thì bán ở cửa tiệm.",
+        "th": "คุณตาเป็นคนทำเทียน ส่วนคุณยายเป็นคนขายอยู่ในร้าน",
+        "id": "Sang kakek membuat lilin, sedangkan sang nenek menjualnya di toko."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 28700,
       "ja": "この町の人や、また付近の漁師がお宮へおまいりをするときに、この店に立ち寄って、ろうそくを買って山へ上りました。",
       "rubyHtml": "この<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>や、また<ruby>付近<rt>ふきん</rt></ruby>の<ruby>漁師<rt>りょうし</rt></ruby>がお<ruby>宮<rt>みや</rt></ruby>へおまいりをするときに、この<ruby>店<rt>みせ</rt></ruby>に<ruby>立<rt>た</rt></ruby>ち<ruby>寄<rt>よ</rt></ruby>って、ろうそくを<ruby>買<rt>か</rt></ruby>って<ruby>山<rt>やま</rt></ruby>へ<ruby>上<rt>のぼ</rt></ruby>りました。",
-      "translation": "镇上的居民以及附近的渔夫前去神社参拜时，都会顺路走进这家小店，买些蜡烛再上山。"
+      "translation": "镇上的居民以及附近的渔夫前去神社参拜时，都会顺路走进这家小店，买些蜡烛再上山。",
+      "translations": {
+        "zh-Hans": "镇上的居民以及附近的渔夫前去神社参拜时，都会顺路走进这家小店，买些蜡烛再上山。",
+        "zh-Hant": "鎮上的居民以及附近的漁夫前去神社參拜時，都會順路走進這家小店，買些蠟燭再上山。",
+        "en": "When townspeople and nearby fishermen went to worship at the shrine, they would stop by this shop to buy candles before climbing the mountain.",
+        "ja": "町の人や近くの漁師が神社へお参りに行くとき、この店に寄ってろうそくを買ってから山に登りました。",
+        "ko": "마을 사람들이나 근처 어부들이 신사에 참배하러 갈 때면 이 가게에 들러 양초를 사서 산에 올랐습니다.",
+        "vi": "Khi người dân trong thị trấn hay ngư dân gần đó đi lễ đền, họ đều ghé qua tiệm này mua nến rồi mới lên núi.",
+        "th": "เวลาชาวเมืองหรือชาวประมงแถวนั้นจะไปสักการะศาลเจ้า ก็จะแวะร้านนี้เพื่อซื้อเทียนแล้วค่อยเดินขึ้นเขา",
+        "id": "Ketika penduduk kota atau nelayan di sekitar sana hendak beribadah ke kuil, mereka mampir ke toko ini untuk membeli lilin sebelum mendaki gunung."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 32160,
       "ja": "山の上には、松の木が生えていました。",
       "rubyHtml": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>には、<ruby>松<rt>まつ</rt></ruby>の<ruby>木<rt>き</rt></ruby>が<ruby>生<rt>は</rt></ruby>えていました。",
-      "translation": "山顶上长着松树。"
+      "translation": "山顶上长着松树。",
+      "translations": {
+        "zh-Hans": "山顶上长着松树。",
+        "zh-Hant": "山頂上長著松樹。",
+        "en": "Pine trees grew atop the mountain.",
+        "ja": "山の上には松の木が生えていました。",
+        "ko": "산 위에는 소나무가 자라고 있었습니다.",
+        "vi": "Trên đỉnh núi có những cây thông mọc lên.",
+        "th": "บนยอดเขามีต้นสนขึ้นอยู่",
+        "id": "Di atas gunung tumbuh pohon-pohon pinus."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 35020,
       "ja": "その中にお宮がありました。",
       "rubyHtml": "その<ruby>中<rt>なか</rt></ruby>にお<ruby>宮<rt>みや</rt></ruby>がありました。",
-      "translation": "神社就坐落在这片松林之中。"
+      "translation": "神社就坐落在这片松林之中。",
+      "translations": {
+        "zh-Hans": "神社就坐落在这片松林之中。",
+        "zh-Hant": "神社就坐落在這片松林之中。",
+        "en": "The shrine stood nestled among them.",
+        "ja": "その松の木の中に神社がありました。",
+        "ko": "그 소나무 숲속에 신사가 있었습니다.",
+        "vi": "Ngôi đền nằm giữa rừng thông ấy.",
+        "th": "ศาลเจ้าตั้งอยู่ท่ามกลางดงสนเหล่านั้น",
+        "id": "Kuil itu berada di tengah-tengah pepohonan pinus tersebut."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 41740,
       "ja": "海の方から吹いてくる風が、松のこずえに当たって、昼も、夜も、ゴーゴーと鳴っています。",
       "rubyHtml": "<ruby>海<rt>うみ</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>から<ruby>吹<rt>ふ</rt></ruby>いてくる<ruby>風<rt>かぜ</rt></ruby>が、<ruby>松<rt>まつ</rt></ruby>のこずえに<ruby>当<rt>あ</rt></ruby>たって、<ruby>昼<rt>ひる</rt></ruby>も、<ruby>夜<rt>よる</rt></ruby>も、ゴーゴーと<ruby>鳴<rt>な</rt></ruby>っています。",
-      "translation": "从海上吹来的风掠过松梢，不论白昼还是黑夜，都呼呼地作响。"
+      "translation": "从海上吹来的风掠过松梢，不论白昼还是黑夜，都呼呼地作响。",
+      "translations": {
+        "zh-Hans": "从海上吹来的风掠过松梢，不论白昼还是黑夜，都呼呼地作响。",
+        "zh-Hant": "從海上吹來的風掠過松梢，不論白晝還是黑夜，都呼呼地作響。",
+        "en": "The wind blowing in from the sea struck the pine treetops, roaring day and night.",
+        "ja": "海から吹いてくる風が松の木の高い枝に当たって、昼も夜もごうごうと大きな音を立てています。",
+        "ko": "바다 쪽에서 불어오는 바람이 소나무 가지 끝에 부딪혀 낮에도 밤에도 윙윙 소리를 냅니다.",
+        "vi": "Gió từ ngoài biển thổi vào chạm qua ngọn thông, gào rít ù ù suốt cả ngày lẫn đêm.",
+        "th": "ลมที่พัดมาจากทะเลปะทะยอดสน ส่งเสียงดังกึกก้องทั้งกลางวันและกลางคืน",
+        "id": "Angin yang bertiup dari laut menerpa pucuk-pucuk pinus, menderu keras siang dan malam."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 51720,
       "ja": "そして、毎晩のように、そのお宮にあがったろうそくの火影が、ちらちらと揺らめいているのが、遠い海の上から望まれたのであります。",
       "rubyHtml": "そして、<ruby>毎晩<rt>まいばん</rt></ruby>のように、そのお<ruby>宮<rt>みや</rt></ruby>にあがったろうそくの<ruby>火影<rt>ほかげ</rt></ruby>が、ちらちらと<ruby>揺<rt>ゆ</rt></ruby>らめいているのが、<ruby>遠<rt>とお</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>から<ruby>望<rt>のぞ</rt></ruby>まれたのであります。",
-      "translation": "而且几乎每晚，从遥远的海面上，都能望见神社里供奉的烛光微微摇曳。"
+      "translation": "而且几乎每晚，从遥远的海面上，都能望见神社里供奉的烛光微微摇曳。",
+      "translations": {
+        "zh-Hans": "而且几乎每晚，从遥远的海面上，都能望见神社里供奉的烛光微微摇曳。",
+        "zh-Hant": "而且幾乎每晚，從遙遠的海面上，都能望見神社裡供奉的燭光微微搖曳。",
+        "en": "And almost every night, the flickering light of the candles offered at the shrine could be seen from far out at sea.",
+        "ja": "そしてほとんど毎晩、神社に供えられたろうそくの光がゆらゆら揺れているのを、遠い海の上から見ることができました。",
+        "ko": "그리고 거의 매일 밤, 그 신사에 바쳐진 촛불이 가물가물 흔들리는 모습이 먼 바다 위에서도 바라보였습니다.",
+        "vi": "Và hầu như đêm nào cũng vậy, từ ngoài mặt biển xa xôi người ta đều có thể trông thấy ánh nến dâng trong đền lập lòe lay động.",
+        "th": "และแทบทุกคืน แสงเทียนที่จุดถวายในศาลเจ้าซึ่งสั่นไหวริบหรี่ก็สามารถมองเห็นได้จากกลางทะเลอันไกลโพ้น",
+        "id": "Dan hampir setiap malam, cahaya lilin yang dipersembahkan di kuil terlihat berkelap-kelip dari jauh di atas laut."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 54280,
       "ja": "ある夜のことでありました。",
       "rubyHtml": "ある<ruby>夜<rt>よ</rt></ruby>のことでありました。",
-      "translation": "那是某个夜晚的事。"
+      "translation": "那是某个夜晚的事。",
+      "translations": {
+        "zh-Hans": "那是某个夜晚的事。",
+        "zh-Hant": "那是某個夜晚的事。",
+        "en": "It happened one night.",
+        "ja": "ある夜のことでした。",
+        "ko": "어느 날 밤의 일이었습니다.",
+        "vi": "Đó là chuyện xảy ra vào một đêm nọ.",
+        "th": "เหตุการณ์เกิดขึ้นในคืนหนึ่ง",
+        "id": "Itu terjadi pada suatu malam."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 62380,
       "ja": "おばあさんは、おじいさんに向かって、「私たちが、こうして暮らしているのも、みんな神さまのお蔭だ。",
       "rubyHtml": "おばあさんは、おじいさんに<ruby>向<rt>む</rt></ruby>かって、「<ruby>私<rt>わたし</rt></ruby>たちが、こうして<ruby>暮<rt>く</rt></ruby>らしているのも、みんな<ruby>神<rt>かみ</rt></ruby>さまのお<ruby>蔭<rt>かげ</rt></ruby>だ。",
-      "translation": "老奶奶对老爷爷说：“我们能够像这样安稳度日，全都是托神明的福。"
+      "translation": "老奶奶对老爷爷说：“我们能够像这样安稳度日，全都是托神明的福。",
+      "translations": {
+        "zh-Hans": "老奶奶对老爷爷说：“我们能够像这样安稳度日，全都是托神明的福。",
+        "zh-Hant": "老奶奶對老爺爺說：「我們能夠像這樣安穩度日，全都是託神明的福。",
+        "en": "The old woman said to the old man, \"It is entirely thanks to the god that we are able to live like this.",
+        "ja": "おばあさんはおじいさんに、「私たちがこうして生活できるのも、すべて神様のおかげです。",
+        "ko": "할머니가 할아버지를 향해 말했습니다. “우리가 이렇게 살아가는 것도 모두 신님 덕분이에요.",
+        "vi": "Bà lão nói với ông lão: “Vợ chồng mình sống được như thế này tất cả đều nhờ ơn thần linh cả.",
+        "th": "คุณยายพูดกับคุณตาว่า “ที่เราสองคนอยู่กินกันได้แบบนี้ ก็เพราะบารมีของเทพเจ้าทั้งนั้น",
+        "id": "Sang nenek berkata kepada sang kakek, \"Kita bisa hidup seperti ini semuanya berkat dewa."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 66040,
       "ja": "この山にお宮がなかったら、ろうそくは売れない。",
       "rubyHtml": "この<ruby>山<rt>やま</rt></ruby>にお<ruby>宮<rt>みや</rt></ruby>がなかったら、ろうそくは<ruby>売<rt>う</rt></ruby>れない。",
-      "translation": "要是这座山上没有神社，蜡烛就卖不出去。"
+      "translation": "要是这座山上没有神社，蜡烛就卖不出去。",
+      "translations": {
+        "zh-Hans": "要是这座山上没有神社，蜡烛就卖不出去。",
+        "zh-Hant": "要是這座山上沒有神社，蠟燭就賣不出去。",
+        "en": "If there were no shrine on this mountain, our candles wouldn't sell.",
+        "ja": "この山に神社がなければ、ろうそくは売れません。",
+        "ko": "이 산에 신사가 없었다면 양초는 팔리지 않았을 거예요.",
+        "vi": "Nếu trên ngọn núi này không có ngôi đền, nến của chúng ta sẽ chẳng bán được.",
+        "th": "ถ้าบนเขานี้ไม่มีศาลเจ้า เทียนก็คงขายไม่ได้",
+        "id": "Seandainya tidak ada kuil di gunung ini, lilin kita tidak akan laku."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 69680,
       "ja": "私どもは、ありがたいと思わなければなりません。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>どもは、ありがたいと<ruby>思<rt>おも</rt></ruby>わなければなりません。",
-      "translation": "我们一定要心怀感激才行。"
+      "translation": "我们一定要心怀感激才行。",
+      "translations": {
+        "zh-Hans": "我们一定要心怀感激才行。",
+        "zh-Hant": "我們一定要心懷感激才行。",
+        "en": "We must be truly grateful.",
+        "ja": "私たちは神様に感謝しなければなりません。",
+        "ko": "우리는 늘 감사하는 마음을 가져야 해요.",
+        "vi": "Chúng ta nhất định phải biết ơn mới được.",
+        "th": "เราต้องสำนึกในพระคุณให้มากนะ",
+        "id": "Kita harus selalu bersyukur."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 76720,
       "ja": "そう思ったついでに、私は、これからお山へ上っておまいりをしてきましょう。」といいました。",
       "rubyHtml": "そう<ruby>思<rt>おも</rt></ruby>ったついでに、<ruby>私<rt>わたし</rt></ruby>は、これからお<ruby>山<rt>やま</rt></ruby>へ<ruby>上<rt>のぼ</rt></ruby>っておまいりをしてきましょう。」といいました。",
-      "translation": "既然想到了这事，我现在就顺便上山参拜一趟吧。”她说。"
+      "translation": "既然想到了这事，我现在就顺便上山参拜一趟吧。”她说。",
+      "translations": {
+        "zh-Hans": "既然想到了这事，我现在就顺便上山参拜一趟吧。”她说。",
+        "zh-Hant": "既然想到了這事，我現在就順便上山參拜一趟吧。」她說。",
+        "en": "Now that I've thought of it, I'll go climb the mountain and pay my respects right now,\" she said.",
+        "ja": "そう思ったので、私はこれから山に登ってお参りしてきます。」と言いました。",
+        "ko": "그 생각이 난 김에 저는 지금 산에 올라가서 참배하고 올게요.”라고 말했습니다.",
+        "vi": "Nhân lúc nghĩ đến chuyện này, bây giờ tôi lên núi lễ bái một chuyến đây.” bà nói.",
+        "th": "ไหนๆ ก็นึกขึ้นมาได้แล้ว ฉันขอขึ้นเขาไปสักการะเดี๋ยวนี้เลยนะ” คุณยายกล่าว",
+        "id": "Mumpung terpikir, sekarang saya akan naik ke gunung untuk berdoa sebentar,\" katanya."
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "夫婦",
       "reading": "ふうふ",
       "meaning": "夫妇，夫妻",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "夫妇，夫妻",
+        "zh-Hant": "夫婦，夫妻",
+        "en": "married couple; husband and wife",
+        "ja": "結婚している夫と妻。",
+        "ko": "부부",
+        "vi": "vợ chồng",
+        "th": "สามีภรรยา, คู่สมรส",
+        "id": "pasangan suami istri"
+      }
     },
     {
       "word": "付近",
       "reading": "ふきん",
       "meaning": "附近，周围",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "附近，周围",
+        "zh-Hant": "附近，周圍",
+        "en": "vicinity; neighborhood; nearby area",
+        "ja": "その場所の近く。あたり。",
+        "ko": "부근, 근처, 주변",
+        "vi": "vùng lân cận, khu vực xung quanh",
+        "th": "บริเวณใกล้เคียง, แถวๆ นั้น",
+        "id": "sekitar, daerah dekat"
+      }
     },
     {
       "word": "立ち寄る",
       "reading": "たちよる",
       "meaning": "顺路拜访，顺便停靠",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "顺路拜访，顺便停靠",
+        "zh-Hant": "順路拜訪，順便停靠",
+        "en": "to stop by; to drop in along the way",
+        "ja": "何かのついでに少しだけ寄ること。",
+        "ko": "들르다, 잠깐 방문하다",
+        "vi": "ghé qua, tạt qua trên đường đi",
+        "th": "แวะ, แวะพักระหว่างทาง",
+        "id": "mampir, singgah sebentar"
+      }
     },
     {
       "word": "暮らす",
       "reading": "くらす",
       "meaning": "生活，度日",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "生活，度日",
+        "zh-Hant": "生活，度日",
+        "en": "to live; to make a living; to spend one's days",
+        "ja": "毎日を生活して過ごすこと。",
+        "ko": "살다, 생활하다, 지내다",
+        "vi": "sống, sinh sống, trải qua ngày tháng",
+        "th": "ใช้ชีวิต, อาศัยอยู่, ครองชีพ",
+        "id": "hidup, menjalani kehidupan, tinggal"
+      }
     },
     {
       "word": "お蔭",
       "reading": "おかげ",
       "meaning": "托……的福，承蒙庇佑",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "托……的福，承蒙庇佑",
+        "zh-Hant": "託……的福，承蒙庇佑",
+        "en": "thanks to; by the grace of; owing to",
+        "ja": "他の人や神様の助けによるよい結果。",
+        "ko": "덕분, 은혜",
+        "vi": "nhờ ơn, nhờ phúc của",
+        "th": "เพราะบารมีของ, ด้วยความช่วยเหลือของ",
+        "id": "berkat, karena jasa atau pertolongan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N4 名著故事《红蜡烛与人鱼》第二章 · 山下的蜡烛铺",
+    "zh-Hant": "N4 名著故事《紅蠟燭與人魚》第二章 · 山下的蠟燭鋪",
+    "en": "N4 Classic Story: The Red Candles and the Mermaid (Ch. 2) — The Candle Shop Below the Mountain",
+    "ja": "赤いろうそくと人魚（二）山の下のろうそく屋",
+    "ko": "N4 명작 이야기 『붉은 양초와 인어』 제2장 · 산 아래 양초 가게",
+    "vi": "N4 Truyện kinh điển \"Nến đỏ và nàng tiên cá\" (Chương 2) · Tiệm nến dưới chân núi",
+    "th": "N4 วรรณกรรมคลาสสิก \"เทียนสีแดงกับนางเงือก\" บทที่ 2 · ร้านขายเทียนเชิงเขา",
+    "id": "N4 Cerita Klasik \"Lilin Merah dan Putri Duyung\" (Bab 2) · Toko Lilin di Bawah Gunung"
+  },
+  "summary_i18n": {
+    "zh-Hans": "小川未明经典童话《红蜡烛与人鱼》节选：在海边小镇的神社山下，一对年迈的夫妇以制作和售卖蜡烛为生，某夜老奶奶感念神恩，决定上山参拜。",
+    "zh-Hant": "小川未明經典童話《紅蠟燭與人魚》節選：在海邊小鎮的神社山下，一對年邁的夫婦以製作和售賣蠟燭為生，某夜老奶奶感念神恩，決定上山參拜。",
+    "en": "Excerpt from Mimei Ogawa's classic fairy tale \"The Red Candles and the Mermaid\": Below a shrine-topped mountain in a seaside town, an elderly couple makes a living crafting and selling candles. One night, grateful for the shrine deity's blessings, the old woman decides to climb the mountain to pray.",
+    "ja": "小川未明の名作童話『赤いろうそくと人魚』の抜粋です。海辺の町の神社がある山の下で、ろうそくを作って売って暮らす老夫婦が登場し、ある夜おばあさんが神様への感謝を込めてお参りに出かけます。",
+    "ko": "오가와 미메이의 고전 동화 『붉은 양초와 인어』 발췌: 바닷가 작은 마을의 신사가 있는 산 아래에서 노부부가 양초를 만들어 팔며 살고 있습니다. 어느 날 밤, 할머니는 신의 은혜에 감사하며 산으로 참배하러 가기로 합니다.",
+    "vi": "Trích đoạn truyện cổ tích kinh điển \"Nến đỏ và nàng tiên cá\" của Ogawa Mimei: Dưới chân ngọn núi có ngôi đền ở một thị trấn ven biển, đôi vợ chồng già sống bằng nghề làm và bán nến. Một đêm nọ, bà lão cảm tạ ơn thần linh và quyết định lên núi lễ bái.",
+    "th": "คัดตอนจากนิทานคลาสสิก \"เทียนสีแดงกับนางเงือก\" ของโองาวะ มิเม: ณ เชิงเขาที่มีศาลเจ้าในเมืองริมทะเล สองตายายเลี้ยงชีพด้วยการทำและขายเทียน คืนหนึ่งคุณยายสำนึกในพระคุณของเทพเจ้า จึงตัดสินใจขึ้นเขาไปสักการะ",
+    "id": "Cuplikan dongeng klasik \"Lilin Merah dan Putri Duyung\" karya Mimei Ogawa: Di kaki gunung tempat berdirinya kuil di sebuah kota tepi laut, sepasang suami istri tua hidup dari membuat dan menjual lilin. Suatu malam, sang nenek bersyukur atas berkah dewa dan memutuskan naik ke gunung untuk berdoa."
+  }
 }

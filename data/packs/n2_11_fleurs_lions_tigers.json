@@ -31,7 +31,17 @@
       "endMs": 12180,
       "ja": "ライオンは最も社交的なネコ科の動物であり、プライドと呼ばれる大集団で生活しています。",
       "rubyHtml": "ライオンは<ruby>最<rt>もっと</rt></ruby>も<ruby>社交的<rt>しゃこうてき</rt></ruby>なネコ<ruby>科<rt>か</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>であり、プライドと<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>大集団<rt>だいしゅうだん</rt></ruby>で<ruby>生活<rt>せいかつ</rt></ruby>しています。",
-      "translation": "狮子是最具社交性的猫科动物，生活在被称为“狮群”的大型群体中。"
+      "translation": "狮子是最具社交性的猫科动物，生活在被称为“狮群”的大型群体中。",
+      "translations": {
+        "zh-Hans": "狮子是最具社交性的猫科动物，生活在被称为“狮群”的大型群体中。",
+        "zh-Hant": "獅子是最具社交性的貓科動物，生活在被稱為「獅群」的大型群體中。",
+        "en": "Lions are the most social members of the cat family and live in large groups called prides.",
+        "ja": "ライオンはネコ科の中でいちばん仲間と暮らす性質が強く、「プライド」と呼ばれる大きな群れで生活しています。",
+        "ko": "사자는 고양잇과 동물 중 가장 사교적이며 '프라이드'라고 불리는 큰 무리를 지어 생활합니다.",
+        "vi": "Sư tử là loài có tính xã hội cao nhất trong họ mèo và sống thành từng bầy lớn gọi là đàn sư tử.",
+        "th": "สิงโตเป็นสัตว์ตระกูลแมวที่เข้าสังคมเก่งที่สุด โดยอาศัยอยู่รวมกันเป็นฝูงใหญ่ที่เรียกว่าไพรด์",
+        "id": "Singa adalah anggota keluarga kucing yang paling sosial dan hidup dalam kelompok besar yang disebut kawanan."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 23560,
       "ja": "プライドは、1～3頭の血縁関係にあるオスと30頭余りのメスと子供たちで構成されます。",
       "rubyHtml": "プライドは、1～3<ruby>頭<rt>とう</rt></ruby>の<ruby>血縁関係<rt>けつえんかんけい</rt></ruby>にあるオスと30<ruby>頭<rt>とう</rt></ruby><ruby>余<rt>あま</rt></ruby>りのメスと<ruby>子供<rt>こども</rt></ruby>たちで<ruby>構成<rt>こうせい</rt></ruby>されます。",
-      "translation": "一个狮群通常由1至3头有血缘关系的雄狮以及30余头雌狮和幼狮组成。"
+      "translation": "一个狮群通常由1至3头有血缘关系的雄狮以及30余头雌狮和幼狮组成。",
+      "translations": {
+        "zh-Hans": "一个狮群通常由1至3头有血缘关系的雄狮以及30余头雌狮和幼狮组成。",
+        "zh-Hant": "一個獅群通常由1至3頭有血緣關係的雄獅以及30餘頭雌獅和幼獅組成。",
+        "en": "A pride consists of one to three related males along with roughly thirty females and their cubs.",
+        "ja": "プライドは、血のつながった1頭から3頭のオスと、30頭あまりのメスや子どもたちでできています。",
+        "ko": "프라이드는 혈연관계에 있는 수컷 1~3마리와 암컷 및 새끼 30여 마리로 구성됩니다.",
+        "vi": "Một bầy sư tử gồm 1 đến 3 con đực có quan hệ huyết thống cùng hơn 30 con cái và sư tử con.",
+        "th": "ฝูงสิงโตหนึ่งฝูงประกอบด้วยตัวผู้ที่มีสายเลือดเดียวกัน 1 ถึง 3 ตัว กับตัวเมียและลูกๆ อีกราว 30 ตัว",
+        "id": "Satu kawanan terdiri dari satu hingga tiga singa jantan yang masih sedarah bersama sekitar tiga puluh betina dan anak-anaknya."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 39100,
       "ja": "ライオンのプライドは、狼や犬の群れに似た行動を示し、動物は驚くほど行動のライオン（が、他の大きな猫）に似ていて、獲物を逃さずに仕留めます。",
       "rubyHtml": "ライオンのプライドは、<ruby>狼<rt>おおかみ</rt></ruby>や<ruby>犬<rt>いぬ</rt></ruby>の<ruby>群<rt>む</rt></ruby>れに<ruby>似<rt>に</rt></ruby>た<ruby>行動<rt>こうどう</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>し、<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>驚<rt>おどろ</rt></ruby>くほど<ruby>行動<rt>こうどう</rt></ruby>のライオン（が、<ruby>他<rt>ほか</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>猫<rt>ねこ</rt></ruby>）に<ruby>似<rt>に</rt></ruby>ていて、<ruby>獲物<rt>えもの</rt></ruby>を<ruby>逃<rt>のが</rt></ruby>さずに<ruby>仕留<rt>しと</rt></ruby>めます。",
-      "translation": "狮群的协作行为与狼群或犬群颇为相似，它们配合默契，能稳准狠地将猎物收入囊中。"
+      "translation": "狮群的协作行为与狼群或犬群颇为相似，它们配合默契，能稳准狠地将猎物收入囊中。",
+      "translations": {
+        "zh-Hans": "狮群的协作行为与狼群或犬群颇为相似，它们配合默契，能稳准狠地将猎物收入囊中。",
+        "zh-Hant": "獅群的協作行為與狼群或犬群頗為相似，牠們配合默契，能穩準狠地將獵物收入囊中。",
+        "en": "Lion prides behave much like packs of wolves or dogs, cooperating closely to bring down their prey without letting it escape.",
+        "ja": "ライオンの群れは狼や犬の群れに似た行動をとり、仲間と息を合わせて獲物を逃さず捕まえます。",
+        "ko": "사자 무리는 늑대나 개 무리와 비슷한 행동을 보이며, 호흡을 맞춰 사냥감을 놓치지 않고 잡아냅니다.",
+        "vi": "Bầy sư tử thể hiện tập tính khá giống đàn sói hay đàn chó, phối hợp ăn ý để hạ gục con mồi mà không để nó chạy thoát.",
+        "th": "ฝูงสิงโตมีพฤติกรรมคล้ายฝูงหมาป่าหรือสุนัข พวกมันประสานงานกันอย่างยอดเยี่ยมเพื่อจับเหยื่อไม่ให้หลุดรอดไปได้",
+        "id": "Kawanan singa menunjukkan perilaku yang mirip dengan kawanan serigala atau anjing; mereka bekerja sama dengan sangat padu untuk melumpuhkan mangsa tanpa membiarkannya lolos."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 64750,
       "ja": "実に均整の取れた体で運動能力の高い虎は、（うまくはないものの）登ったり、泳いだり、長い距離を跳んだり、たくましい人間の5倍の力で引っ張ったりできます。",
       "rubyHtml": "<ruby>実<rt>じつ</rt></ruby>に<ruby>均整<rt>きんせい</rt></ruby>の<ruby>取<rt>と</rt></ruby>れた<ruby>体<rt>からだ</rt></ruby>で<ruby>運動能力<rt>うんどうのうりょく</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>虎<rt>とら</rt></ruby>は、（うまくはないものの）<ruby>登<rt>のぼ</rt></ruby>ったり、<ruby>泳<rt>およ</rt></ruby>いだり、<ruby>長<rt>なが</rt></ruby>い<ruby>距離<rt>きょり</rt></ruby>を<ruby>跳<rt>と</rt></ruby>んだり、たくましい<ruby>人間<rt>にんげん</rt></ruby>の5<ruby>倍<rt>ばい</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>引<rt>ひ</rt></ruby>っ<ruby>張<rt>ぱ</rt></ruby>ったりできます。",
-      "translation": "体态匀称、运动能力极强的老虎不仅能攀爬、游泳、远跳，拖拽力量更是强壮成年人的五倍。"
+      "translation": "体态匀称、运动能力极强的老虎不仅能攀爬、游泳、远跳，拖拽力量更是强壮成年人的五倍。",
+      "translations": {
+        "zh-Hans": "体态匀称、运动能力极强的老虎不仅能攀爬、游泳、远跳，拖拽力量更是强壮成年人的五倍。",
+        "zh-Hant": "體態勻稱、運動能力極強的老虎不僅能攀爬、游泳、遠跳，拖拽力量更是強壯成年人的五倍。",
+        "en": "Remarkably well-proportioned and athletic, tigers can climb (if clumsily), swim, leap great distances, and pull with five times the strength of a strong human.",
+        "ja": "体のバランスがよく運動能力がとても高い虎は、得意ではないものの木に登ったり、泳いだり、遠くまで跳んだりでき、力強い人間の5倍の力で物を引っ張ることができます。",
+        "ko": "매우 균형 잡힌 체격과 뛰어난 운동 능력을 지닌 호랑이는 서툴기는 해도 나무에 오르고, 헤엄치고, 먼 거리를 뛰어넘으며, 건장한 성인의 다섯 배에 달하는 힘으로 끌어당길 수 있습니다.",
+        "vi": "Sở hữu thân hình cân đối và khả năng vận động vượt trội, loài hổ có thể leo trèo (dù không quá khéo), bơi lội, nhảy xa và kéo với sức mạnh gấp năm lần một người trưởng thành lực lưỡng.",
+        "th": "เสือที่มีรูปร่างสมส่วนและสมรรถภาพร่างกายสูงมากสามารถปีนป่าย (แม้จะไม่คล่องนัก) ว่ายน้ำ กระโดดได้ไกล และมีแรงลากมากกว่าผู้ใหญ่ที่แข็งแรงถึงห้าเท่า",
+        "id": "Dengan tubuh yang sangat proporsional dan atletis, harimau mampu memanjat (meski tidak terlalu lihai), berenang, melompat jauh, serta menarik beban dengan kekuatan lima kali lipat manusia dewasa yang kuat."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 77170,
       "ja": "虎の咆哮は、ライオンのような雄叫びではなく、どちらかというと威圧的な脅し文句のような咆哮です。",
       "rubyHtml": "<ruby>虎<rt>とら</rt></ruby>の<ruby>咆哮<rt>ほうこう</rt></ruby>は、ライオンのような<ruby>雄叫<rt>おたけ</rt></ruby>びではなく、どちらかというと<ruby>威圧的<rt>いあつてき</rt></ruby>な<ruby>脅<rt>おど</rt></ruby>し<ruby>文句<rt>もんく</rt></ruby>のような<ruby>咆哮<rt>ほうこう</rt></ruby>です。",
-      "translation": "老虎的咆哮并非像狮子那样的怒吼，而更像是一种极具威慑力的恐吓低吼。"
+      "translation": "老虎的咆哮并非像狮子那样的怒吼，而更像是一种极具威慑力的恐吓低吼。",
+      "translations": {
+        "zh-Hans": "老虎的咆哮并非像狮子那样的怒吼，而更像是一种极具威慑力的恐吓低吼。",
+        "zh-Hant": "老虎的咆哮並非像獅子那樣的怒吼，而更像是一種極具威懾力的恐嚇低吼。",
+        "en": "A tiger's roar is not a booming bellow like a lion's, but rather an intimidating, threatening growl.",
+        "ja": "虎のほえ声はライオンのような大きく響く叫び声ではなく、相手を威嚇して怖がらせるような低い声です。",
+        "ko": "호랑이의 포효는 사자처럼 우렁찬 외침이라기보다는 상대를 압도하는 위협적인 으르렁거림에 가깝습니다.",
+        "vi": "Tiếng gầm của hổ không vang dội như tiếng rống của sư tử, mà giống một tiếng gầm trầm đầy uy hiếp và đe dọa hơn.",
+        "th": "เสียงคำรามของเสือไม่ใช่เสียงร้องกึกก้องเหมือนสิงโต แต่ค่อนไปทางเสียงขู่คำรามต่ำที่สร้างความหวาดเกรงมากกว่า",
+        "id": "Auman harimau bukanlah raungan menggelegar seperti singa, melainkan lebih mirip geraman rendah yang mengintimidasi dan mengancam."
+      }
     }
   ],
   "vocab": [
@@ -71,31 +121,101 @@
       "word": "社交的",
       "reading": "しゃこうてき",
       "meaning": "群居的、善交际的",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "群居的、善交际的",
+        "zh-Hant": "群居的、善交際的",
+        "en": "social, sociable, gregarious",
+        "ja": "仲間と関わり合いながら行動する性質があること",
+        "ko": "사교적인, 무리 지어 사는",
+        "vi": "có tính xã hội, sống theo bầy đàn",
+        "th": "เข้าสังคมเก่ง, ชอบอยู่รวมฝูง",
+        "id": "sosial, suka berkelompok"
+      }
     },
     {
       "word": "血縁",
       "reading": "けつえん",
       "meaning": "血缘",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "血缘",
+        "zh-Hant": "血緣",
+        "en": "blood relationship, kinship",
+        "ja": "親子や兄弟など血がつながっている関係",
+        "ko": "혈연",
+        "vi": "huyết thống",
+        "th": "สายเลือด",
+        "id": "hubungan darah, kekerabatan"
+      }
     },
     {
       "word": "獲物",
       "reading": "えもの",
       "meaning": "猎物",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "猎物",
+        "zh-Hant": "獵物",
+        "en": "prey, game",
+        "ja": "動物が狩りをして捕まえる相手の生き物",
+        "ko": "사냥감, 먹잇감",
+        "vi": "con mồi",
+        "th": "เหยื่อ",
+        "id": "mangsa, buruan"
+      }
     },
     {
       "word": "均整",
       "reading": "きんせい",
       "meaning": "匀称、均衡",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "匀称、均衡",
+        "zh-Hant": "勻稱、均衡",
+        "en": "symmetry, well-proportioned balance",
+        "ja": "全体のバランスがきれいに整っていること",
+        "ko": "균형, 균정",
+        "vi": "cân đối, hài hòa",
+        "th": "ความสมส่วน, ความสมดุล",
+        "id": "proporsi seimbang, keserasian"
+      }
     },
     {
       "word": "咆哮",
       "reading": "ほうこう",
       "meaning": "咆哮、怒吼",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "咆哮、怒吼",
+        "zh-Hant": "咆哮、怒吼",
+        "en": "roar, bellow",
+        "ja": "ライオンや虎などの猛獣が大きくほえること",
+        "ko": "포효, 울부짖음",
+        "vi": "tiếng gầm, gầm rú",
+        "th": "เสียงคำราม",
+        "id": "auman, raungan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 科普：非洲狮群与猛虎的狩猎习性",
+    "zh-Hant": "N2 科普：非洲獅群與猛虎的狩獵習性",
+    "en": "N2 Nature: Lion Prides and the Remarkable Athleticism of Tigers",
+    "ja": "N2 教養：ライオンの群れと虎の驚くべき運動能力",
+    "ko": "N2 교양: 사자 무리와 호랑이의 놀라운 운동 능력",
+    "vi": "N2 Kiến thức: Bầy sư tử và khả năng vận động đáng kinh ngạc của loài hổ",
+    "th": "N2 สาระน่ารู้: ฝูงสิงโตกับสมรรถภาพอันน่าทึ่งของเสือ",
+    "id": "N2 Pengetahuan: Kawanan Singa dan Kemampuan Fisik Harimau yang Luar Biasa"
+  },
+  "summary_i18n": {
+    "zh-Hans": "5 句同源大型猫科动物纪录片解说：剖析狮群（Pride）的社会结构与协作捕猎，对比老虎的攀爬力量与低沉威慑咆哮。",
+    "zh-Hant": "5 句同源大型貓科動物紀錄片解說：剖析獅群（Pride）的社會結構與協作捕獵，對比老虎的攀爬力量與低沉威懾咆哮。",
+    "en": "Five documentary narration sentences on big cats: examining the social structure and cooperative hunting of lion prides alongside the climbing strength and intimidating roar of tigers.",
+    "ja": "大型ネコ科動物についてのドキュメンタリー解説5文。ライオンの群れ（プライド）の社会構造や連携した狩り、虎の高い身体能力と威圧的な咆哮を対比して紹介します。",
+    "ko": "대형 고양잇과 동물에 관한 다큐멘터리 해설 5문장. 사자 무리(프라이드)의 사회 구조와 협동 사냥을 살펴보고, 호랑이의 뛰어난 신체 능력과 위협적인 포효를 비교합니다.",
+    "vi": "5 câu thuyết minh phim tài liệu về các loài mèo lớn: phân tích cấu trúc xã hội và tập tính săn mồi theo bầy của sư tử, đồng thời đối chiếu với sức mạnh vận động và tiếng gầm răn đe của loài hổ.",
+    "th": "บทบรรยายสารคดีสัตว์ตระกูลแมวขนาดใหญ่ 5 ประโยค เจาะลึกโครงสร้างสังคมและการล่าเป็นทีมของฝูงสิงโต เทียบกับพละกำลังการปีนป่ายและเสียงคำรามอันน่าเกรงขามของเสือ",
+    "id": "Lima kalimat narasi dokumenter kucing besar: mengulas struktur sosial dan perburuan berkelompok kawanan singa sekaligus membandingkannya dengan kekuatan fisik serta auman mengintimidasi dari harimau."
+  }
 }

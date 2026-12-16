@@ -31,7 +31,17 @@
       "endMs": 5880,
       "ja": "文壇の、或る老大家が亡くなって、その告別式の終り頃から、雨が降りはじめた。",
       "rubyHtml": "<ruby>文壇<rt>ぶんだん</rt></ruby>の、<ruby>或<rt>あ</rt></ruby>る<ruby>老大家<rt>ろうたいか</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなって、その<ruby>告別式<rt>こくべつしき</rt></ruby>の<ruby>終<rt>おわ</rt></ruby>り<ruby>頃<rt>ごろ</rt></ruby>から、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りはじめた。",
-      "translation": "文坛某位老前辈去世了，告别式快结束时，天空下起了雨。"
+      "translation": "文坛某位老前辈去世了，告别式快结束时，天空下起了雨。",
+      "translations": {
+        "zh-Hans": "文坛某位老前辈去世了，告别式快结束时，天空下起了雨。",
+        "zh-Hant": "文壇某位老前輩去世了，告別式快結束時，天空下起了雨。",
+        "en": "A certain grand old master of the literary world passed away, and just as his funeral service was drawing to a close, it began to rain.",
+        "ja": "文学の世界で有名な年配の作家が亡くなって、お葬式が終わる頃に雨が降りはじめました。",
+        "ko": "문단의 어느 원로 대가가 세상을 떠나, 영결식이 끝날 무렵부터 비가 내리기 시작했다.",
+        "vi": "Một bậc lão thành nọ trong giới văn đàn qua đời, và vào khoảng cuối lễ tiễn biệt ông thì trời bắt đầu đổ mưa.",
+        "th": "นักเขียนอาวุโสผู้มีชื่อเสียงคนหนึ่งในวงการวรรณกรรมเสียชีวิตลง และช่วงใกล้จบพิธีไว้อาลัย ฝนก็เริ่มตกลงมา",
+        "id": "Seorang sastrawan senior terkemuka di dunia sastra meninggal dunia, dan menjelang berakhirnya upacara pemakamannya, hujan mulai turun."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 7780,
       "ja": "早春の雨である。",
       "rubyHtml": "<ruby>早春<rt>そうしゅん</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>である。",
-      "translation": "那是早春的雨。"
+      "translation": "那是早春的雨。",
+      "translations": {
+        "zh-Hans": "那是早春的雨。",
+        "zh-Hant": "那是早春的雨。",
+        "en": "It was an early spring rain.",
+        "ja": "春が始まったばかりの頃の雨でした。",
+        "ko": "이른 봄비였다.",
+        "vi": "Đó là cơn mưa đầu xuân.",
+        "th": "เป็นสายฝนแห่งต้นฤดูใบไม้ผลิ",
+        "id": "Itu adalah hujan awal musim semi."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 12060,
       "ja": "その帰り、二人の男が相合傘で歩いている。",
       "rubyHtml": "その<ruby>帰<rt>かえ</rt></ruby>り、<ruby>二人<rt>ふたり</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>が<ruby>相合傘<rt>あいあいがさ</rt></ruby>で<ruby>歩<rt>ある</rt></ruby>いている。",
-      "translation": "回程路上，两个男人合撑着一把伞走着。"
+      "translation": "回程路上，两个男人合撑着一把伞走着。",
+      "translations": {
+        "zh-Hans": "回程路上，两个男人合撑着一把伞走着。",
+        "zh-Hant": "回程路上，兩個男人合撐著一把傘走著。",
+        "en": "On the way home, two men are walking together under a single umbrella.",
+        "ja": "帰り道で、二人の男性が一本の傘に一緒に入って歩いています。",
+        "ko": "돌아가는 길에 두 남자가 우산 하나를 함께 쓰고 걷고 있다.",
+        "vi": "Trên đường về, hai người đàn ông đang đi chung dưới một chiếc ô.",
+        "th": "ระหว่างทางกลับ ชายสองคนกำลังเดินกางร่มคันเดียวกันไปตามทาง",
+        "id": "Dalam perjalanan pulang, dua orang pria berjalan bersama di bawah satu payung."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 19860,
       "ja": "いずれも、その逝去した老大家には、お義理一ぺん、話題は、女に就いての、極めて不きんしんな事。",
       "rubyHtml": "いずれも、その<ruby>逝去<rt>せいきょ</rt></ruby>した<ruby>老大家<rt>ろうたいか</rt></ruby>には、お<ruby>義理<rt>ぎり</rt></ruby><ruby>一<rt>いっ</rt></ruby>ぺん、<ruby>話題<rt>わだい</rt></ruby>は、<ruby>女<rt>おんな</rt></ruby>に<ruby>就<rt>つ</rt></ruby>いての、<ruby>極<rt>きわ</rt></ruby>めて<ruby>不<rt>ふ</rt></ruby>きんしんな<ruby>事<rt>こと</rt></ruby>。",
-      "translation": "两人对那位故去的老前辈都不过是敷衍应酬罢了，嘴上聊的净是些关于女人的极不庄重的话题。"
+      "translation": "两人对那位故去的老前辈都不过是敷衍应酬罢了，嘴上聊的净是些关于女人的极不庄重的话题。",
+      "translations": {
+        "zh-Hans": "两人对那位故去的老前辈都不过是敷衍应酬罢了，嘴上聊的净是些关于女人的极不庄重的话题。",
+        "zh-Hant": "兩人對那位故去的老前輩都不過是敷衍應酬罷了，嘴上聊的淨是些關於女人的極不莊重的話題。",
+        "en": "For both of them, attending the late master's funeral was purely out of social obligation, and their conversation is an utterly improper one about women.",
+        "ja": "二人とも、亡くなった作家への気持ちは形だけの付き合いで、話している内容は女性についてのとても不謹慎なことばかりでした。",
+        "ko": "둘 다 세상을 떠난 원로 대가에게는 그저 의례적으로 참석했을 뿐이고, 화제는 여자에 관한 지극히 불경스러운 이야기였다.",
+        "vi": "Cả hai đều đến viếng vị lão tiền bối quá cố chỉ vì phép xã giao, còn câu chuyện họ bàn tán lại là những chuyện hết sức thiếu đứng đắn về phụ nữ.",
+        "th": "ทั้งคู่ต่างมาร่วมงานของนักเขียนอาวุโสผู้ล่วงลับเพียงตามมารยาทเท่านั้น ส่วนเรื่องที่คุยกันกลับเป็นเรื่องผู้หญิงที่ไม่เหมาะสมอย่างยิ่ง",
+        "id": "Keduanya hadir bagi mendiang sastrawan senior itu semata-mata karena basa-basi belaka, dan topik obrolan mereka hanyalah hal yang sangat tidak pantas tentang wanita."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 23520,
       "ja": "紋服の初老の大男は、文士。",
       "rubyHtml": "<ruby>紋服<rt>もんぷく</rt></ruby>の<ruby>初老<rt>しょろう</rt></ruby>の<ruby>大男<rt>おおおとこ</rt></ruby>は、<ruby>文士<rt>ぶんし</rt></ruby>。",
-      "translation": "身穿家纹礼服、年近半百的高大汉子，是个文人。"
+      "translation": "身穿家纹礼服、年近半百的高大汉子，是个文人。",
+      "translations": {
+        "zh-Hans": "身穿家纹礼服、年近半百的高大汉子，是个文人。",
+        "zh-Hant": "身穿家紋禮服、年近半百的高大漢子，是個文人。",
+        "en": "The large, middle-aged man wearing a formal crested kimono is a writer.",
+        "ja": "家紋の入った礼服を着た、五十歳くらいの体の大きな男性は作家です。",
+        "ko": "가문의 문장이 들어간 예복을 입은 초로의 건장한 사내는 문사다.",
+        "vi": "Người đàn ông to lớn chừng ngũ tuần mặc lễ phục có gia huy là một văn sĩ.",
+        "th": "ชายร่างใหญ่วัยกลางคนผู้สวมชุดกิโมโนพิธีการที่มีตราประจำตระกูลเป็นนักเขียน",
+        "id": "Pria bertubuh besar setengah baya yang mengenakan kimono formal berlambang keluarga itu adalah seorang sastrawan."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 28600,
       "ja": "それよりずっと若いロイド眼鏡、縞ズボンの好男子は、編集者。",
       "rubyHtml": "それよりずっと<ruby>若<rt>わか</rt></ruby>いロイド<ruby>眼鏡<rt>めがね</rt></ruby>、<ruby>縞<rt>しま</rt></ruby>ズボンの<ruby>好男子<rt>こうだんし</rt></ruby>は、<ruby>編集者<rt>へんしゅうしゃ</rt></ruby>。",
-      "translation": "比他年轻得多、戴着黑框圆眼镜、穿条纹西裤的俊朗男子，是个编辑。"
+      "translation": "比他年轻得多、戴着黑框圆眼镜、穿条纹西裤的俊朗男子，是个编辑。",
+      "translations": {
+        "zh-Hans": "比他年轻得多、戴着黑框圆眼镜、穿条纹西裤的俊朗男子，是个编辑。",
+        "zh-Hant": "比他年輕得多、戴著黑框圓眼鏡、穿條紋西褲的俊朗男子，是個編輯。",
+        "en": "The handsome man, much younger than him, wearing thick round tortoiseshell glasses and striped trousers, is an editor.",
+        "ja": "それよりずっと若くて、丸い黒ぶちの眼鏡をかけ、しま模様のズボンをはいたハンサムな男性は編集者です。",
+        "ko": "그보다 훨씬 젊고 뿔테 동그란 안경에 줄무늬 바지를 입은 미남자는 편집자다.",
+        "vi": "Người đàn ông tuấn tú trẻ hơn hẳn, đeo kính gọng tròn dày và mặc quần âu kẻ sọc, là một biên tập viên.",
+        "th": "ส่วนชายหนุ่มรูปหล่อที่อายุน้อยกว่ามาก สวมแว่นตากรอบกลมหนาและกางเกงลายทางเป็นบรรณาธิการ",
+        "id": "Pria tampan yang jauh lebih muda darinya, berkacamata bulat berbingkai tebal dan bercelana panjang bergaris, adalah seorang editor."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 31840,
       "ja": "「あいつも、」と文士は言う。",
       "rubyHtml": "「あいつも、」と<ruby>文士<rt>ぶんし</rt></ruby>は<ruby>言<rt>い</rt></ruby>う。",
-      "translation": "“那家伙也是，”文人说道，"
+      "translation": "“那家伙也是，”文人说道，",
+      "translations": {
+        "zh-Hans": "“那家伙也是，”文人说道，",
+        "zh-Hant": "「那傢伙也是，」文人說道，",
+        "en": "\"He too,\" says the writer,",
+        "ja": "「あの人もね」と作家は言います。",
+        "ko": "“그 녀석도 말야,” 문사가 말한다.",
+        "vi": "\"Lão ấy cũng thế,\" nhà văn nói,",
+        "th": "“หมอนั่นเองก็เหมือนกัน” นักเขียนเอ่ยขึ้น",
+        "id": "\"Dia juga,\" kata sang sastrawan,"
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 36740,
       "ja": "「女が好きだったらしいな。お前も、そろそろ年貢のおさめ時じゃねえのか。",
       "rubyHtml": "「<ruby>女<rt>おんな</rt></ruby>が<ruby>好<rt>す</rt></ruby>きだったらしいな。お<ruby>前<rt>まえ</rt></ruby>も、そろそろ<ruby>年貢<rt>ねんぐ</rt></ruby>のおさめ<ruby>時<rt>どき</rt></ruby>じゃねえのか。",
-      "translation": "“听说生前也是个好色之徒呢。你也差不多该收心、了结风流债了吧？"
+      "translation": "“听说生前也是个好色之徒呢。你也差不多该收心、了结风流债了吧？",
+      "translations": {
+        "zh-Hans": "“听说生前也是个好色之徒呢。你也差不多该收心、了结风流债了吧？",
+        "zh-Hant": "「聽說生前也是個好色之徒呢。你也差不多該收心、了結風流債了吧？",
+        "en": "\"was quite a ladies' man, I hear. Isn't it about time you settled down and gave up your wild ways too?",
+        "ja": "「女性が好きだったそうだな。君もそろそろ遊びをやめて落ち着く時期じゃないのか。",
+        "ko": "“여자를 꽤 좋아했다더군. 자네도 슬슬 바람기를 접고 정신 차릴 때가 되지 않았나?",
+        "vi": "\"nghe nói cũng mê phụ nữ lắm đấy. Cậu cũng sắp đến lúc phải tu tâm dưỡng tính, chấm dứt thói trăng hoa rồi chứ?",
+        "th": "“ได้ยินว่าตอนมีชีวิตอยู่ก็เจ้าชู้ไม่เบาเหมือนกันนะ นายเองก็ใกล้จะถึงเวลาเลิกเจ้าชู้เสียทีได้แล้วไม่ใช่หรือ",
+        "id": "\"katanya dulu juga suka main perempuan. Bukankah sudah waktunya bagimu juga untuk berhenti bermain-main dan tobat?"
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 38080,
       "ja": "やつれたぜ。」",
       "rubyHtml": "やつれたぜ。」",
-      "translation": "瞧你都憔悴成什么样了。”"
+      "translation": "瞧你都憔悴成什么样了。”",
+      "translations": {
+        "zh-Hans": "瞧你都憔悴成什么样了。”",
+        "zh-Hant": "瞧你都憔悴成什麼樣了。」",
+        "en": "You're looking worn out.\"",
+        "ja": "ずいぶん疲れてやせたぞ。」",
+        "ko": "얼굴이 아주 수척해졌군.”",
+        "vi": "Trông cậu tiều tụy lắm rồi đấy.\"",
+        "th": "ดูสิ ซูบโทรมไปหมดแล้วนะ”",
+        "id": "Lihat, wajahmu sudah tampak letih dan kuyu.\""
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 40440,
       "ja": "「全部、やめるつもりでいるんです。」",
       "rubyHtml": "「<ruby>全部<rt>ぜんぶ</rt></ruby>、やめるつもりでいるんです。」",
-      "translation": "“我正打算全部断干净呢。”"
+      "translation": "“我正打算全部断干净呢。”",
+      "translations": {
+        "zh-Hans": "“我正打算全部断干净呢。”",
+        "zh-Hant": "「我正打算全部斷乾淨呢。」",
+        "en": "\"I'm planning to quit all of them.\"",
+        "ja": "「全部やめるつもりなんです。」",
+        "ko": "“전부 다 그만둘 생각입니다.”",
+        "vi": "\"Tôi đang định chấm dứt tất cả đây ạ.\"",
+        "th": "“ผมตั้งใจว่าจะเลิกให้หมดทุกเรื่องเลยครับ”",
+        "id": "\"Saya memang berniat menghentikan semuanya.\""
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 43900,
       "ja": "その編集者は、顔を赤くして答える。",
       "rubyHtml": "その<ruby>編集者<rt>へんしゅうしゃ</rt></ruby>は、<ruby>顔<rt>かお</rt></ruby>を<ruby>赤<rt>あか</rt></ruby>くして<ruby>答<rt>こた</rt></ruby>える。",
-      "translation": "那编辑涨红了脸答道。"
+      "translation": "那编辑涨红了脸答道。",
+      "translations": {
+        "zh-Hans": "那编辑涨红了脸答道。",
+        "zh-Hant": "那編輯漲紅了臉答道。",
+        "en": "The editor replies, blushing.",
+        "ja": "その編集者は顔を赤くして答えました。",
+        "ko": "그 편집자는 얼굴을 붉히며 대답한다.",
+        "vi": "Người biên tập viên đỏ bừng mặt đáp lại.",
+        "th": "บรรณาธิการหนุ่มตอบพลางหน้าแดงก่ำ",
+        "id": "Editor itu menjawab dengan wajah memerah."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 60940,
       "ja": "この文士、ひどく露骨で、下品な口をきくので、その好男子の編集者はかねがね敬遠していたのだが、きょうは自身に傘の用意が無かったので、仕方なく、文士の蛇の目傘にいれてもらい、かくは油をしぼられる結果となった。",
       "rubyHtml": "この<ruby>文士<rt>ぶんし</rt></ruby>、ひどく<ruby>露骨<rt>ろこつ</rt></ruby>で、<ruby>下品<rt>げひん</rt></ruby>な<ruby>口<rt>くち</rt></ruby>をきくので、その<ruby>好男子<rt>こうだんし</rt></ruby>の<ruby>編集者<rt>へんしゅうしゃ</rt></ruby>はかねがね<ruby>敬遠<rt>けいえん</rt></ruby>していたのだが、きょうは<ruby>自身<rt>じしん</rt></ruby>に<ruby>傘<rt>かさ</rt></ruby>の<ruby>用意<rt>ようい</rt></ruby>が<ruby>無<rt>な</rt></ruby>かったので、<ruby>仕方<rt>しかた</rt></ruby>なく、<ruby>文士<rt>ぶんし</rt></ruby>の<ruby>蛇<rt>じゃ</rt></ruby>の<ruby>目傘<rt>めがさ</rt></ruby>にいれてもらい、かくは<ruby>油<rt>あぶら</rt></ruby>をしぼられる<ruby>結果<rt>けっか</rt></ruby>となった。",
-      "translation": "这位文人说话一向露骨粗俗，俊朗的编辑平时早就对他敬而远之；可今天自己没带伞，只得勉强蹭进文人的蛇目伞下，结果落得如此被狠狠数落一番的下场。"
+      "translation": "这位文人说话一向露骨粗俗，俊朗的编辑平时早就对他敬而远之；可今天自己没带伞，只得勉强蹭进文人的蛇目伞下，结果落得如此被狠狠数落一番的下场。",
+      "translations": {
+        "zh-Hans": "这位文人说话一向露骨粗俗，俊朗的编辑平时早就对他敬而远之；可今天自己没带伞，只得勉强蹭进文人的蛇目伞下，结果落得如此被狠狠数落一番的下场。",
+        "zh-Hant": "這位文人說話一向露骨粗俗，俊朗的編輯平時早就對他敬而遠之；可今天自己沒帶傘，只得勉強蹭進文人的蛇目傘下，結果落得如此被狠狠數落一番的下場。",
+        "en": "Because this writer spoke so bluntly and vulgarly, the handsome editor had long kept his distance from him; yet having brought no umbrella of his own today, he had no choice but to step under the writer's oiled-paper umbrella and ended up getting thoroughly lectured like this.",
+        "ja": "この作家はとてもあけすけで下品な話し方をするので、ハンサムな編集者は以前から付き合わないようにしていたのですが、今日は自分の傘を持っていなかったので、仕方なく作家の傘に入れてもらい、このように厳しく説教される羽目になってしまいました。",
+        "ko": "이 문사는 워낙 노골적이고 저속한 말을 해서 잘생긴 편집자는 평소 그를 멀리하고 있었지만, 오늘은 자신이 우산을 준비하지 못해 어쩔 수 없이 문사의 우산에 함께 들어갔다가 이처럼 호되게 잔소리를 듣는 꼴이 되고 말았다.",
+        "vi": "Vị văn sĩ này vốn ăn nói hết sức lỗ mãng và thô tục nên chàng biên tập viên điển trai từ lâu đã giữ khoảng cách, nhưng hôm nay anh lại không mang ô nên đành miễn cưỡng đi ké dưới chiếc ô giấy dầu của ông ta, kết quả là bị mắng mỏ một trận tơi bời như thế này.",
+        "th": "นักเขียนคนนี้พูดจาโผงผางหยาบคายมาก บรรณาธิการหนุ่มรูปหล่อจึงพยายามอยู่ห่าง ๆ มาตลอด แต่วันนี้ตัวเขาเองไม่ได้เตรียมร่มมา จึงจำใจต้องขออาศัยร่มกระดาษญี่ปุ่นของนักเขียน และลงเอยด้วยการถูกสวดยับเช่นนี้",
+        "id": "Karena sastrawan ini berbicara sangat blak-blakan dan kasar, editor tampan itu sejak lama selalu menghindarinya; namun hari ini ia tidak membawa payung sendiri, sehingga terpaksa menumpang di bawah payung kertas milik sastrawan itu dan akhirnya berakhir diceramahi habis-habisan seperti ini."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 63740,
       "ja": "全部、やめるつもりでいるんです。",
       "rubyHtml": "<ruby>全部<rt>ぜんぶ</rt></ruby>、やめるつもりでいるんです。",
-      "translation": "我正打算全部断干净呢。"
+      "translation": "我正打算全部断干净呢。",
+      "translations": {
+        "zh-Hans": "我正打算全部断干净呢。",
+        "zh-Hant": "我正打算全部斷乾淨呢。",
+        "en": "I'm planning to quit all of them.",
+        "ja": "全部やめるつもりなんです。",
+        "ko": "전부 다 그만둘 생각입니다.",
+        "vi": "Tôi đang định chấm dứt tất cả.",
+        "th": "ผมตั้งใจว่าจะเลิกให้หมดจริง ๆ ครับ",
+        "id": "Saya memang berniat menghentikan semuanya."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 66560,
       "ja": "しかし、それは、まんざら嘘で無かった。",
       "rubyHtml": "しかし、それは、まんざら<ruby>嘘<rt>うそ</rt></ruby>で<ruby>無<rt>な</rt></ruby>かった。",
-      "translation": "然而，这话也并非全是假话。"
+      "translation": "然而，这话也并非全是假话。",
+      "translations": {
+        "zh-Hans": "然而，这话也并非全是假话。",
+        "zh-Hant": "然而，這話也並非全是假話。",
+        "en": "Yet that was not altogether a lie.",
+        "ja": "でも、その言葉はまったくの嘘ではありませんでした。",
+        "ko": "하지만 그 말은 전혀 거짓이 아니었다.",
+        "vi": "Tuy nhiên, lời đó không hẳn là hoàn toàn dối trá.",
+        "th": "ทว่าคำพูดนั้นก็หาใช่เรื่องโกหกเสียทีเดียวไม่",
+        "id": "Namun, ucapan itu tidak sepenuhnya bohong."
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 69560,
       "ja": "何かしら、変って来ていたのである。",
       "rubyHtml": "<ruby>何<rt>なに</rt></ruby>かしら、<ruby>変<rt>かわ</rt></ruby>って<ruby>来<rt>き</rt></ruby>ていたのである。",
-      "translation": "他内心深处，确实有什么正在悄然改变。"
+      "translation": "他内心深处，确实有什么正在悄然改变。",
+      "translations": {
+        "zh-Hans": "他内心深处，确实有什么正在悄然改变。",
+        "zh-Hant": "他內心深處，確實有什麼正在悄然改變。",
+        "en": "Something or other had indeed begun to change within him.",
+        "ja": "彼の心の中で、何か少しずつ変わってきていたのです。",
+        "ko": "무언가가 서서히 변해 가고 있었던 것이다.",
+        "vi": "Có điều gì đó trong lòng anh thực sự đang dần thay đổi.",
+        "th": "บางสิ่งบางอย่างในใจเขากำลังค่อย ๆ เปลี่ยนแปลงไปจริง ๆ",
+        "id": "Sesuatu dalam dirinya memang perlahan mulai berubah."
+      }
     }
   ],
   "vocab": [
@@ -151,31 +301,101 @@
       "word": "相合傘",
       "reading": "あいあいがさ",
       "meaning": "合打一把伞，共伞",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "合打一把伞，共伞",
+        "zh-Hant": "合打一把傘，共傘",
+        "en": "sharing an umbrella",
+        "ja": "二人で一本の傘に一緒に入ること",
+        "ko": "한 우산을 둘이 함께 씀",
+        "vi": "đi chung một chiếc ô",
+        "th": "การกางร่มคันเดียวกันสองคน",
+        "id": "berbagi satu payung berdua"
+      }
     },
     {
       "word": "露骨",
       "reading": "ろこつ",
       "meaning": "露骨，直白无忌",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "露骨，直白无忌",
+        "zh-Hant": "露骨，直白無忌",
+        "en": "blunt; explicit; undisguised",
+        "ja": "隠さずにありのまま表すこと",
+        "ko": "노골적임, 직설적임",
+        "vi": "lộ liễu, thẳng thừng không che giấu",
+        "th": "ตรงไปตรงมาเกินไป, โจ่งแจ้ง, ไม่อ้อมค้อม",
+        "id": "blak-blakan; terlalu terus terang"
+      }
     },
     {
       "word": "敬遠",
       "reading": "けいえん",
       "meaning": "敬而远之",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "敬而远之",
+        "zh-Hant": "敬而遠之",
+        "en": "keeping at a distance; avoiding",
+        "ja": "関わりを持たないように距離を置くこと",
+        "ko": "경원함, 꺼려하여 멀리함",
+        "vi": "kính nhi viễn chi, giữ khoảng cách",
+        "th": "รักษาระยะห่าง, หลีกเลี่ยงไม่อยากข้องเกี่ยว",
+        "id": "menjaga jarak; menghindari"
+      }
     },
     {
       "word": "油をしぼる",
       "reading": "あぶらをしぼる",
       "meaning": "严厉训斥，狠狠数落",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "严厉训斥，狠狠数落",
+        "zh-Hant": "嚴厲訓斥，狠狠數落",
+        "en": "to scold severely; to give someone a hard time",
+        "ja": "厳しく叱ったり問い詰めたりすること",
+        "ko": "호되게 꾸짖다, 단단히 혼내다",
+        "vi": "mắng mỏ gay gắt, quở trách thậm tệ",
+        "th": "ดุด่าอย่างรุนแรง, สวดยับ, เค้นอย่างหนัก",
+        "id": "memarahi dengan keras; mencecar habis-habisan"
+      }
     },
     {
       "word": "まんざら",
       "reading": "まんざら",
       "meaning": "（后接否定）并非完全，不见得",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "（后接否定）并非完全，不见得",
+        "zh-Hant": "（後接否定）並非完全，不見得",
+        "en": "(with negative) not altogether; not entirely",
+        "ja": "（否定の言葉と一緒に使って）まったく～というわけではない",
+        "ko": "(부정어와 함께) 전혀 ~은 아닌, 아주 ~하지는 않은",
+        "vi": "(đi với phủ định) không hẳn là, không hoàn toàn",
+        "th": "(ใช้คู่กับรูปปฏิเสธ) ไม่ใช่เสียทีเดียว, ไม่ถึงกับทั้งหมด",
+        "id": "(dengan negasi) tidak sepenuhnya; tidak juga"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《グッド・バイ》第一章 · 早春雨中的同撑一伞",
+    "zh-Hant": "N2 名著故事《Good-Bye》第一章・早春雨中的同撐一傘",
+    "en": "N2 Classic Story: Good-Bye Ch. 1 — Early Spring Rain and Sharing an Umbrella",
+    "ja": "グッド・バイ（一）早春の雨と相合傘",
+    "ko": "N2 명작 이야기 《굿바이》 제1장 · 이른 봄비와 함께 쓴 우산",
+    "vi": "N2 Truyện kinh điển \"Good-Bye\" Chương 1 · Cơn mưa đầu xuân và chung một chiếc ô",
+    "th": "N2 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 1 · ฝนต้นฤดูใบไม้ผลิกับร่มคันเดียวกัน",
+    "id": "N2 Cerita Klasik \"Good-Bye\" Bab 1 · Hujan Awal Musim Semi dan Berbagi Payung"
+  },
+  "summary_i18n": {
+    "zh-Hans": "太宰治未完遗作《グッド・バイ》开篇：文坛老大家告别式散场时下起早春细雨，俊朗的年轻编辑田岛被迫钻进毒舌文士的蛇目伞下，被奚落风流债后坦言打算与所有情妇一刀两断。",
+    "zh-Hant": "太宰治未完遺作《Good-Bye》開篇：文壇老大家告別式散場時下起早春細雨，俊朗的年輕編輯田島被迫鑽進毒舌文士的蛇目傘下，被奚落風流債後坦言打算與所有情婦一刀兩斷。",
+    "en": "The opening of Osamu Dazai's unfinished work Good-Bye: as early spring rain begins at the end of a veteran author's funeral, handsome young editor Tajima has no choice but to share a traditional umbrella with a sharp-tongued writer, who teases him about his love affairs—prompting Tajima to confess he plans to break them all off.",
+    "ja": "太宰治の未完の遺作『グッド・バイ』の冒頭。文壇の老大家の告別式が終わる頃に早春の雨が降り出し、傘のない若い好男子の編集者・田島はやむなく口の悪い文士の蛇の目傘に入れてもらう。女性関係をからかわれた田島は、すべてやめるつもりだと打ち明ける。",
+    "ko": "다자이 오사무의 미완성 유작 《굿바이》의 도입부. 문단의 원로 대가 영결식이 끝날 무렵 이른 봄비가 내리기 시작하고, 잘생긴 젊은 편집자 다지마는 어쩔 수 없이 독설가 문사의 우산 속에 들어가게 된다. 여자 관계를 비아냥거림당한 그는 모든 연인들과 관계를 정리할 생각이라고 털어놓는다.",
+    "vi": "Phần mở đầu tác phẩm dang dở \"Good-Bye\" của Dazai Osamu: khi tang lễ một bậc lão thành văn đàn sắp tàn thì mưa đầu xuân rơi xuống, biên tập viên trẻ điển trai Tajima đành phải đi chung chiếc ô truyền thống với một nhà văn độc miệng và sau khi bị châm chọc chuyện tình ái đã thú nhận định cắt đứt với tất cả nhân tình.",
+    "th": "บทเปิดของ \"กู๊ดบาย\" ผลงานชิ้นสุดท้ายที่ยังเขียนไม่จบของดะไซ โอซามุ ขณะพิธีไว้อาลัยนักเขียนอาวุโสใกล้จบลง ฝนต้นฤดูใบไม้ผลิก็เริ่มโปรยปราย ทาจิมะ บรรณาธิการหนุ่มรูปหล่อจำต้องขออาศัยร่มคันเดียวกับนักเขียนปากจัด และเมื่อถูกเหน็บแนมเรื่องผู้หญิง เขาก็ยอมรับว่าตั้งใจจะตัดขาดกับทุกคนให้หมด",
+    "id": "Pembukaan karya belum rampung Osamu Dazai, \"Good-Bye\": saat hujan awal musim semi turun di akhir upacara pemakaman sastrawan senior, editor muda tampan Tajima terpaksa berbagi payung dengan seorang penulis bermulut tajam. Setelah disindir soal urusan asmaranya, ia mengaku berniat memutuskan semua hubungannya."
+  }
 }

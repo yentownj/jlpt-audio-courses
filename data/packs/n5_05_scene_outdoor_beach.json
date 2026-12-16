@@ -31,7 +31,17 @@
       "endMs": 5816,
       "ja": "今度の週末は友達と旅行するんだ！楽しみすぎて今からワクワクしてる！",
       "rubyHtml": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>するんだ！<ruby>楽<rt>たの</rt></ruby>しみすぎて<ruby>今<rt>いま</rt></ruby>からワクワクしてる！",
-      "translation": "这个周末要和朋友一起去旅行！太期待了，现在就开始激动啦！"
+      "translation": "这个周末要和朋友一起去旅行！太期待了，现在就开始激动啦！",
+      "translations": {
+        "zh-Hans": "这个周末要和朋友一起去旅行！太期待了，现在就开始激动啦！",
+        "zh-Hant": "這個週末要和朋友一起去旅行！太期待了，現在就開始激動啦！",
+        "en": "I'm going on a trip with my friends this weekend! I'm looking forward to it so much that I'm already excited!",
+        "ja": "次の週末に友達と旅行に行きます。とても楽しみで、今からどきどきしています。",
+        "ko": "이번 주말에 친구들과 여행을 가기로 했어! 너무 기대돼서 벌써부터 두근거려!",
+        "vi": "Cuối tuần này mình sẽ đi du lịch cùng bạn bè! Háo hức quá đi mất, giờ đã thấy phấn khích rồi!",
+        "th": "สุดสัปดาห์นี้จะไปเที่ยวกับเพื่อนล่ะ! ตั้งตารอจนตอนนี้ตื่นเต้นไปหมดแล้ว!",
+        "id": "Akhir pekan ini aku mau liburan bareng teman-teman! Saking menantikannya, dari sekarang saja sudah deg-degan!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 15668,
       "ja": "今日の山登りは最高だった！山頂で見た景色は言葉に表せないほど美しかった！絶頂の喜びが胸に溢れるよ！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>山登<rt>やまのぼ</rt></ruby>りは<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>山頂<rt>さんちょう</rt></ruby>で<ruby>見<rt>み</rt></ruby>た<ruby>景色<rt>けしき</rt></ruby>は<ruby>言葉<rt>ことば</rt></ruby>に<ruby>表<rt>あらわ</rt></ruby>せないほど<ruby>美<rt>うつく</rt></ruby>しかった！<ruby>絶頂<rt>ぜっちょう</rt></ruby>の<ruby>喜<rt>よろこ</rt></ruby>びが<ruby>胸<rt>むね</rt></ruby>に<ruby>溢<rt>あふ</rt></ruby>れるよ！",
-      "translation": "今天的登山太棒了！在山顶看到的景色美得难以言喻！满心洋溢着无比的喜悦！"
+      "translation": "今天的登山太棒了！在山顶看到的景色美得难以言喻！满心洋溢着无比的喜悦！",
+      "translations": {
+        "zh-Hans": "今天的登山太棒了！在山顶看到的景色美得难以言喻！满心洋溢着无比的喜悦！",
+        "zh-Hant": "今天的登山太棒了！在山頂看到的景色美得難以言喻！滿心洋溢著無比的喜悅！",
+        "en": "Today's hike was amazing! The view from the summit was beautiful beyond words! My heart is overflowing with pure joy!",
+        "ja": "今日の登山は最高でした。山の上から見た景色は、言葉にできないくらいきれいでした。とてもうれしい気持ちでいっぱいです。",
+        "ko": "오늘 등산은 정말 최고였어! 정상에서 본 풍경은 말로 다 표현할 수 없을 만큼 아름다웠어! 가슴에 벅찬 기쁨이 넘쳐흘러!",
+        "vi": "Chuyến leo núi hôm nay thật tuyệt vời! Cảnh đẹp nhìn từ đỉnh núi không lời nào tả xiết! Lòng mình tràn ngập niềm vui tột độ!",
+        "th": "การปีนเขาวันนี้ยอดเยี่ยมมากเลย! วิวที่เห็นบนยอดเขาสวยจนบรรยายเป็นคำพูดไม่ถูก! หัวใจพองโตไปด้วยความสุขสุดขีด!",
+        "id": "Pendakian hari ini luar biasa! Pemandangan di puncak gunung begitu indah sampai tak terungkapkan dengan kata-kata! Rasanya penuh kebahagiaan!"
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 24641,
       "ja": "今日のハイキングで見た山頂からの絶景は本当に素晴らしかった！空気も澄んでいて、心が洗われた感じがする。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のハイキングで<ruby>見<rt>み</rt></ruby>た<ruby>山頂<rt>さんちょう</rt></ruby>からの<ruby>絶景<rt>ぜっけい</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>素晴<rt>すば</rt></ruby>らしかった！<ruby>空気<rt>くうき</rt></ruby>も<ruby>澄<rt>す</rt></ruby>んでいて、<ruby>心<rt>こころ</rt></ruby>が<ruby>洗<rt>あら</rt></ruby>われた<ruby>感<rt>かん</rt></ruby>じがする。",
-      "translation": "今天徒步从山顶望见的绝景真是美极了！空气也很澄净，感觉心灵都被洗涤了一番。"
+      "translation": "今天徒步从山顶望见的绝景真是美极了！空气也很澄净，感觉心灵都被洗涤了一番。",
+      "translations": {
+        "zh-Hans": "今天徒步从山顶望见的绝景真是美极了！空气也很澄净，感觉心灵都被洗涤了一番。",
+        "zh-Hant": "今天徒步從山頂望見的絕景真是美極了！空氣也很澄淨，感覺心靈都被洗滌了一番。",
+        "en": "The spectacular view from the summit on today's hike was truly wonderful! The air was so crisp and clean, I feel like my soul has been refreshed.",
+        "ja": "今日のハイキングで見た山の上の景色は本当に素晴らしかったです。空気もきれいで、気持ちがすっきりしました。",
+        "ko": "오늘 하이킹에서 본 정상의 절경은 정말 멋졌어! 공기도 맑아서 마음이 깨끗이 씻겨 내려가는 기분이야.",
+        "vi": "Cảnh đẹp từ đỉnh núi trong chuyến đi bộ đường dài hôm nay thật sự tuyệt mỹ! Không khí cũng trong lành, cảm giác như tâm hồn được gột rửa vậy.",
+        "th": "วิวอันงดงามจากยอดเขาที่ได้เห็นระหว่างเดินป่าวันนี้ช่างวิเศษจริงๆ! อากาศก็บริสุทธิ์ รู้สึกเหมือนจิตใจได้รับการชำระล้างเลย",
+        "id": "Pemandangan spektakuler dari puncak saat mendaki hari ini sungguh indah! Udaranya juga jernih, rasanya hati jadi bersih dan segar kembali."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 31259,
       "ja": "昨日、サーフィンを初めて体験してきたよ！波に乗る感覚は最高だった！",
       "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>、サーフィンを<ruby>初<rt>はじ</rt></ruby>めて<ruby>体験<rt>たいけん</rt></ruby>してきたよ！<ruby>波<rt>なみ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る<ruby>感覚<rt>かんかく</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！",
-      "translation": "昨天第一次体验了冲浪！乘风破浪的感觉太棒了！"
+      "translation": "昨天第一次体验了冲浪！乘风破浪的感觉太棒了！",
+      "translations": {
+        "zh-Hans": "昨天第一次体验了冲浪！乘风破浪的感觉太棒了！",
+        "zh-Hant": "昨天第一次體驗了衝浪！乘風破浪的感覺太棒了！",
+        "en": "I tried surfing for the first time yesterday! The feeling of riding the waves was incredible!",
+        "ja": "きのう、初めてサーフィンをしてみました。波に乗る気持ちがとてもよかったです。",
+        "ko": "어제 처음으로 서핑을 체험해 보고 왔어! 파도를 타는 느낌이 정말 최고였어!",
+        "vi": "Hôm qua mình đã lần đầu tiên trải nghiệm lướt sóng đấy! Cảm giác cưỡi trên những con sóng thật quá đã!",
+        "th": "เมื่อวานได้ไปลองเล่นเซิร์ฟเป็นครั้งแรกด้วยนะ! ความรู้สึกตอนโต้คลื่นมันสุดยอดไปเลย!",
+        "id": "Kemarin aku pertama kalinya mencoba selancar! Sensasi menunggang ombaknya benar-benar mantap!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 40331,
       "ja": "今日は海で泳ぐのが本当に気持ちがいい！さっきまで暑かったのに、海に入ったら涼しい風が吹いて最高だったよ。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぐのが<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>気持<rt>きも</rt></ruby>ちがいい！さっきまで<ruby>暑<rt>あつ</rt></ruby>かったのに、<ruby>海<rt>うみ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ったら<ruby>涼<rt>すず</rt></ruby>しい<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いて<ruby>最高<rt>さいこう</rt></ruby>だったよ。",
-      "translation": "今天在海里游泳真是太舒服了！刚才还很热，一下海就吹来凉爽的海风，惬意极了。"
+      "translation": "今天在海里游泳真是太舒服了！刚才还很热，一下海就吹来凉爽的海风，惬意极了。",
+      "translations": {
+        "zh-Hans": "今天在海里游泳真是太舒服了！刚才还很热，一下海就吹来凉爽的海风，惬意极了。",
+        "zh-Hant": "今天在海裡游泳真是太舒服了！剛才還很熱，一下海就吹來涼爽的海風，愜意極了。",
+        "en": "Swimming in the ocean today feels amazing! It was so hot just a moment ago, but once I got in the water, a cool breeze blew by and it felt fantastic.",
+        "ja": "今日は海で泳ぐのがとても気持ちいいです。さっきまで暑かったけれど、海に入ると涼しい風が吹いて最高でした。",
+        "ko": "오늘 바다에서 수영하는 거 정말 기분 좋다! 아까까지 더웠는데, 바다에 들어가니까 시원한 바람이 불어서 최고였어.",
+        "vi": "Hôm nay bơi ở biển thích thật đấy! Vừa nãy trời còn nóng bức, thế mà vừa xuống biển đã có gió mát thổi qua, dễ chịu vô cùng.",
+        "th": "วันนี้ว่ายน้ำทะเลสบายตัวสุดๆ เลย! เมื่อกี้ยังร้อนอยู่เลย แต่พอลงทะเลก็มีลมพัดเย็นสบาย ยอดเยี่ยมมาก",
+        "id": "Berenang di laut hari ini rasanya segar sekali! Tadi padahal panas, begitu masuk ke laut langsung tertiup angin sejuk, enak banget."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 47643,
       "ja": "今日は友達と一緒に海に行って、泳いで、バーベキューして、とっても愉しい時間を過ごしたよ！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>海<rt>うみ</rt></ruby>に<ruby>行<rt>い</rt></ruby>って、<ruby>泳<rt>およ</rt></ruby>いで、バーベキューして、とっても<ruby>愉<rt>たの</rt></ruby>しい<ruby>時間<rt>じかん</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしたよ！",
-      "translation": "今天和朋友一起去了海边，游泳又烧烤，度过了非常愉快的时光！"
+      "translation": "今天和朋友一起去了海边，游泳又烧烤，度过了非常愉快的时光！",
+      "translations": {
+        "zh-Hans": "今天和朋友一起去了海边，游泳又烧烤，度过了非常愉快的时光！",
+        "zh-Hant": "今天和朋友一起去了海邊，游泳又燒烤，度過了非常愉快的時光！",
+        "en": "Today I went to the beach with my friends, swam, had a barbecue, and spent such a wonderful time together!",
+        "ja": "今日は友達と海へ行って、泳いだりバーベキューをしたりして、とても楽しい時間を過ごしました。",
+        "ko": "오늘 친구들과 같이 바다에 가서 수영하고 바비큐도 하며 정말 즐거운 시간을 보냈어!",
+        "vi": "Hôm nay mình cùng bạn bè ra biển bơi lội, tổ chức tiệc nướng BBQ, có một khoảng thời gian vô cùng vui vẻ!",
+        "th": "วันนี้ไปทะเลกับเพื่อนๆ ทั้งว่ายน้ำ ทั้งกินบาร์บีคิว ได้ใช้เวลาที่สนุกสนานมากๆ เลย!",
+        "id": "Hari ini aku pergi ke pantai bersama teman-teman, berenang dan barbeku, benar-benar menghabiskan waktu yang sangat menyenangkan!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "週末",
       "reading": "しゅうまつ",
       "meaning": "周末",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "周末",
+        "zh-Hant": "週末",
+        "en": "weekend",
+        "ja": "土曜日と日曜日、週の終わり",
+        "ko": "주말",
+        "vi": "cuối tuần",
+        "th": "วันสุดสัปดาห์",
+        "id": "akhir pekan"
+      }
     },
     {
       "word": "山頂",
       "reading": "さんちょう",
       "meaning": "山顶",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "山顶",
+        "zh-Hant": "山頂",
+        "en": "summit, mountaintop",
+        "ja": "山の一番高いところ",
+        "ko": "산 정상, 꼭대기",
+        "vi": "đỉnh núi",
+        "th": "ยอดเขา",
+        "id": "puncak gunung"
+      }
     },
     {
       "word": "景色",
       "reading": "けしき",
       "meaning": "风景",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "风景",
+        "zh-Hant": "風景",
+        "en": "scenery, view, landscape",
+        "ja": "目に見える自然や街の眺め",
+        "ko": "풍경, 경치",
+        "vi": "phong cảnh, quang cảnh",
+        "th": "ทิวทัศน์, วิว",
+        "id": "pemandangan"
+      }
     },
     {
       "word": "体験",
       "reading": "たいけん",
       "meaning": "体验",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "体验",
+        "zh-Hant": "體驗",
+        "en": "experience, trying out firsthand",
+        "ja": "自分で実際にやってみること",
+        "ko": "체험, 경험",
+        "vi": "trải nghiệm",
+        "th": "ประสบการณ์ตรง, การทดลองทำ",
+        "id": "pengalaman langsung"
+      }
     },
     {
       "word": "涼しい",
       "reading": "すずしい",
       "meaning": "凉爽的",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "凉爽的",
+        "zh-Hant": "涼爽的",
+        "en": "cool, refreshing",
+        "ja": "暑くなく、ちょうどよく冷たくて気持ちいい",
+        "ko": "시원하다, 서늘하다",
+        "vi": "mát mẻ",
+        "th": "เย็นสบาย",
+        "id": "sejuk"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N5 场景：周末户外登山与海边",
+    "zh-Hant": "N5 場景：週末戶外登山與海邊",
+    "en": "N5 Scene: Weekend Hiking & Beach Getaway",
+    "ja": "週末のハイキングと海辺の休日",
+    "ko": "N5 상황: 주말 야외 등산과 바닷가 휴일",
+    "vi": "N5 Tình huống: Leo núi cuối tuần và kỳ nghỉ bên biển",
+    "th": "N5 สถานการณ์: เดินป่าปีนเขาและเที่ยวทะเลวันสุดสัปดาห์",
+    "id": "N5 Situasi: Mendaki Gunung dan Liburan Pantai di Akhir Pekan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "从出发前期待周末旅行，到登山顶看绝景、海边初体验冲浪、海泳吹风与烧烤，尽情感受轻快声优语调。",
+    "zh-Hant": "從出發前期待週末旅行，到登山頂看絕景、海邊初體驗衝浪、海泳吹風與燒烤，盡情感受輕快聲優語調。",
+    "en": "From looking forward to a weekend trip before departure, to admiring breathtaking summit views, trying surfing for the first time, swimming in the sea breeze, and enjoying a beach barbecue—experience lively, cheerful spoken Japanese.",
+    "ja": "週末旅行へのワクワク感から始まり、山頂の絶景、初めてのサーフィン体験、涼しい海辺での海水浴やバーベキューまで、明るい話し言葉で楽しめます。",
+    "ko": "출발 전 주말 여행에 대한 설렘부터 산 정상의 절경 감상, 첫 서핑 체험, 바닷바람 맞으며 즐기는 해수욕과 바비큐까지 경쾌한 일본어 억양을 생생하게 느껴 보세요.",
+    "vi": "Từ cảm giác háo hức trước chuyến du lịch cuối tuần, đến ngắm tuyệt cảnh trên đỉnh núi, lần đầu trải nghiệm lướt sóng, bơi biển hóng gió mát và tiệc nướng BBQ với ngữ điệu tự nhiên, sôi nổi.",
+    "th": "ตั้งแต่ความตื่นเต้นก่อนออกเดินทางทริปสุดสัปดาห์ ชมวิวสุดตระการตาบนยอดเขา ลองเล่นเซิร์ฟครั้งแรก ว่ายน้ำรับลมทะเล และปิ้งย่างบาร์บีคิว สัมผัสน้ำเสียงพูดที่สดใสเป็นธรรมชาติ",
+    "id": "Mulai dari rasa antusias menjelang liburan akhir pekan, menikmati pemandangan menakjubkan dari puncak gunung, mencoba selancar untuk pertama kali, hingga berenang dan barbeku di pantai dengan intonasi yang ceria."
+  }
 }

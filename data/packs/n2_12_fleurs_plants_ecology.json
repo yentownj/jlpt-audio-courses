@@ -31,7 +31,17 @@
       "endMs": 8830,
       "ja": "植物は光合成によって太陽から養分を作りだします。日陰も作ってくれます。",
       "rubyHtml": "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>光合成<rt>こうごうせい</rt></ruby>によって<ruby>太陽<rt>たいよう</rt></ruby>から<ruby>養分<rt>ようぶん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りだします。<ruby>日陰<rt>ひかげ</rt></ruby>も<ruby>作<rt>つく</rt></ruby>ってくれます。",
-      "translation": "植物通过光合作用从太阳获取能量制造养分，同时还能为我们提供阴凉。"
+      "translation": "植物通过光合作用从太阳获取能量制造养分，同时还能为我们提供阴凉。",
+      "translations": {
+        "zh-Hans": "植物通过光合作用从太阳获取能量制造养分，同时还能为我们提供阴凉。",
+        "zh-Hant": "植物透過光合作用從太陽獲取能量製造養分，同時還能為我們提供陰涼。",
+        "en": "Plants produce nutrients from sunlight through photosynthesis, and they also give us shade.",
+        "ja": "植物は光合成という働きで太陽の光から栄養を作ります。また、日陰も作ってくれます。",
+        "ko": "식물은 광합성을 통해 태양으로부터 양분을 만들어 냅니다. 그늘도 만들어 줍니다.",
+        "vi": "Thực vật tạo ra chất dinh dưỡng từ ánh nắng mặt trời nhờ quá trình quang hợp, đồng thời còn mang lại bóng mát cho chúng ta.",
+        "th": "พืชสร้างสารอาหารจากแสงอาทิตย์ด้วยกระบวนการสังเคราะห์ด้วยแสง และยังช่วยสร้างร่มเงาให้เราอีกด้วย",
+        "id": "Tumbuhan menghasilkan zat gizi dari sinar matahari melalui fotosintesis, dan juga memberikan keteduhan bagi kita."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 19840,
       "ja": "植物は人間が吸う酸素を作り、人間が（息として）吐き出す二酸化炭素を取り込んでいます。",
       "rubyHtml": "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>人間<rt>にんげん</rt></ruby>が<ruby>吸<rt>す</rt></ruby>う<ruby>酸素<rt>さんそ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り、<ruby>人間<rt>にんげん</rt></ruby>が（<ruby>息<rt>いき</rt></ruby>として）<ruby>吐<rt>は</rt></ruby>き<ruby>出<rt>だ</rt></ruby>す<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>込<rt>こ</rt></ruby>んでいます。",
-      "translation": "植物制造人类呼吸所需的氧气，同时吸收人类呼出的二氧化碳。"
+      "translation": "植物制造人类呼吸所需的氧气，同时吸收人类呼出的二氧化碳。",
+      "translations": {
+        "zh-Hans": "植物制造人类呼吸所需的氧气，同时吸收人类呼出的二氧化碳。",
+        "zh-Hant": "植物製造人類呼吸所需的氧氣，同時吸收人類呼出的二氧化碳。",
+        "en": "Plants produce the oxygen that humans breathe in and absorb the carbon dioxide that humans breathe out.",
+        "ja": "植物は人間が吸う酸素を作り出し、人間が息として吐き出す二酸化炭素を吸い込んでいます。",
+        "ko": "식물은 인간이 들이마시는 산소를 만들고, 인간이 숨으로 내쉬는 이산화탄소를 흡수합니다.",
+        "vi": "Thực vật tạo ra khí oxy mà con người hít thở và hấp thụ khí cacbonic mà con người thở ra.",
+        "th": "พืชผลิตออกซิเจนที่มนุษย์ใช้หายใจเข้าไป และดูดซับคาร์บอนไดออกไซด์ที่มนุษย์หายใจออกมา",
+        "id": "Tumbuhan menghasilkan oksigen yang dihirup manusia dan menyerap karbon dioksida yang diembuskan manusia saat bernapas."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 38580,
       "ja": "私たちは植物で家を造り、植物から衣類を作ります。日々食べる食材の多くが植物です。植物がなければ動物は生きていけません。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちは<ruby>植物<rt>しょくぶつ</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>造<rt>つく</rt></ruby>り、<ruby>植物<rt>しょくぶつ</rt></ruby>から<ruby>衣類<rt>いるい</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。<ruby>日々<rt>ひび</rt></ruby><ruby>食<rt>た</rt></ruby>べる<ruby>食材<rt>しょくざい</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くが<ruby>植物<rt>しょくぶつ</rt></ruby>です。<ruby>植物<rt>しょくぶつ</rt></ruby>がなければ<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>生<rt>い</rt></ruby>きていけません。",
-      "translation": "我们用植物建造房屋、制作衣物，日常所吃的许多食材也来自植物。没有植物，动物就无法生存。"
+      "translation": "我们用植物建造房屋、制作衣物，日常所吃的许多食材也来自植物。没有植物，动物就无法生存。",
+      "translations": {
+        "zh-Hans": "我们用植物建造房屋、制作衣物，日常所吃的许多食材也来自植物。没有植物，动物就无法生存。",
+        "zh-Hant": "我們用植物建造房屋、製作衣物，日常所吃的許多食材也來自植物。沒有植物，動物就無法生存。",
+        "en": "We build houses with plants and make clothing from them. Much of the food we eat every day comes from plants. Without plants, animals could not survive.",
+        "ja": "私たちは植物を使って家を建て、服を作ります。毎日食べる食べ物の多くも植物です。植物がなければ動物は生きられません。",
+        "ko": "우리는 식물로 집을 짓고 식물에서 옷을 만듭니다. 매일 먹는 식재료의 상당수도 식물입니다. 식물이 없으면 동물은 살아갈 수 없습니다.",
+        "vi": "Chúng ta dùng thực vật để xây nhà và làm quần áo. Phần lớn thực phẩm chúng ta ăn hằng ngày đều là thực vật. Nếu không có thực vật, động vật sẽ không thể sinh tồn.",
+        "th": "เราใช้พืชสร้างบ้านและทำเสื้อผ้า วัตถุดิบอาหารจำนวนมากที่เรากินทุกวันก็มาจากพืช หากไม่มีพืช สัตว์ก็ไม่อาจมีชีวิตอยู่ได้",
+        "id": "Kita membangun rumah dan membuat pakaian dari tumbuhan. Sebagian besar bahan makanan yang kita makan setiap hari juga berasal dari tumbuhan. Tanpa tumbuhan, hewan tidak dapat bertahan hidup."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 52640,
       "ja": "植物は自然環境にあるときに最も見栄えがするのですから、「1本だけ」ならと標本に持ち帰りたい誘惑に負けないでください。",
       "rubyHtml": "<ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>自然環境<rt>しぜんかんきょう</rt></ruby>にあるときに<ruby>最<rt>もっと</rt></ruby>も<ruby>見栄<rt>みば</rt></ruby>えがするのですから、「1<ruby>本<rt>ぽん</rt></ruby>だけ」ならと<ruby>標本<rt>ひょうほん</rt></ruby>に<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>りたい<ruby>誘惑<rt>ゆうわく</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けないでください。",
-      "translation": "植物唯有生长在自然环境中才最具美感，请务必抵制住“只采一株做标本带回去”的诱惑。"
+      "translation": "植物唯有生长在自然环境中才最具美感，请务必抵制住“只采一株做标本带回去”的诱惑。",
+      "translations": {
+        "zh-Hans": "植物唯有生长在自然环境中才最具美感，请务必抵制住“只采一株做标本带回去”的诱惑。",
+        "zh-Hant": "植物唯有生長在自然環境中才最具美感，請務必抵制住「只採一株做標本帶回去」的誘惑。",
+        "en": "Plants look their very best in their natural environment, so please resist the temptation to pick \"just one\" to take home as a specimen.",
+        "ja": "植物は自然の中にあるときが一番美しいので、「1本だけなら」と標本にして持ち帰りたくなる気持ちに負けないでください。",
+        "ko": "식물은 자연환경 속에 있을 때 가장 아름다우므로, ‘딱 한 송이만’이라며 표본으로 가져가고 싶은 유혹에 넘어가지 마세요.",
+        "vi": "Thực vật chỉ đẹp nhất khi ở trong môi trường tự nhiên, vì vậy xin đừng khuất phục trước cám dỗ hái \"chỉ một nhánh thôi\" để mang về làm tiêu bản.",
+        "th": "พืชจะงดงามที่สุดเมื่ออยู่ในสภาพแวดล้อมตามธรรมชาติ ดังนั้นโปรดอย่าแพ้ต่อความอยากเด็ดติดมือกลับไปทำตัวอย่างพืชเพียงเพราะคิดว่า “แค่ต้นเดียวเอง”",
+        "id": "Tumbuhan terlihat paling indah saat berada di lingkungan alaminya, jadi jangan menyerah pada godaan untuk memetik \"satu batang saja\" guna dibawa pulang sebagai spesimen."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 65110,
       "ja": "もっと環境に優しい生活を始めてもいいし、環境運動に参加してもいいし、将来の苦しみをある程度軽減するために活動家になってもいいのです。",
       "rubyHtml": "もっと<ruby>環境<rt>かんきょう</rt></ruby>に<ruby>優<rt>やさ</rt></ruby>しい<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めてもいいし、<ruby>環境運動<rt>かんきょううんどう</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>してもいいし、<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しみをある程度<ruby>軽減<rt>けいげん</rt></ruby>するために<ruby>活動家<rt>かつどうか</rt></ruby>になってもいいのです。",
-      "translation": "你可以开始更环保的生活方式，也可以参与环保运动，甚至可以成为环保活动家来在一定程度上减轻未来的生态危机。"
+      "translation": "你可以开始更环保的生活方式，也可以参与环保运动，甚至可以成为环保活动家来在一定程度上减轻未来的生态危机。",
+      "translations": {
+        "zh-Hans": "你可以开始更环保的生活方式，也可以参与环保运动，甚至可以成为环保活动家来在一定程度上减轻未来的生态危机。",
+        "zh-Hant": "你可以開始更環保的生活方式，也可以參與環保運動，甚至可以成為環保活動家來在一定程度上減輕未來的生態危機。",
+        "en": "You can start living a more eco-friendly lifestyle, join environmental movements, or even become an activist to help ease future hardships to some degree.",
+        "ja": "もっと環境にやさしい生活を始めたり、環境を守る運動に参加したり、将来の問題を少しでも軽くするために活動家になることもできます。",
+        "ko": "더 친환경적인 생활을 시작해도 좋고, 환경 운동에 참여해도 좋으며, 미래의 고통을 어느 정도 줄이기 위해 환경 활동가가 되어도 좋습니다.",
+        "vi": "Bạn có thể bắt đầu lối sống thân thiện với môi trường hơn, tham gia các phong trào bảo vệ môi trường, hoặc thậm chí trở thành nhà hoạt động để góp phần giảm nhẹ những khó khăn trong tương lai.",
+        "th": "คุณสามารถเริ่มต้นใช้ชีวิตที่เป็นมิตรต่อสิ่งแวดล้อมมากขึ้น เข้าร่วมขบวนการอนุรักษ์สิ่งแวดล้อม หรือแม้กระทั่งเป็นนักเคลื่อนไหวเพื่อช่วยบรรเทาปัญหาในอนาคตได้ไม่มากก็น้อย",
+        "id": "Anda dapat mulai menjalani hidup yang lebih ramah lingkungan, ikut serta dalam gerakan lingkungan, atau bahkan menjadi aktivis untuk membantu meringankan kesulitan di masa depan."
+      }
     }
   ],
   "vocab": [
@@ -71,31 +121,101 @@
       "word": "光合成",
       "reading": "こうごうせい",
       "meaning": "光合作用",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "光合作用",
+        "zh-Hant": "光合作用",
+        "en": "photosynthesis",
+        "ja": "植物が太陽の光を使って養分と酸素を作る働き",
+        "ko": "광합성",
+        "vi": "quang hợp",
+        "th": "การสังเคราะห์ด้วยแสง",
+        "id": "fotosintesis"
+      }
     },
     {
       "word": "二酸化炭素",
       "reading": "にさんかたんそ",
       "meaning": "二氧化碳",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "二氧化碳",
+        "zh-Hant": "二氧化碳",
+        "en": "carbon dioxide",
+        "ja": "息を吐くときなどに出る気体（CO2）",
+        "ko": "이산화탄소",
+        "vi": "khí cacbonic (CO2)",
+        "th": "แก๊สคาร์บอนไดออกไซด์",
+        "id": "karbon dioksida"
+      }
     },
     {
       "word": "標本",
       "reading": "ひょうほん",
       "meaning": "标本",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "标本",
+        "zh-Hant": "標本",
+        "en": "specimen; sample",
+        "ja": "研究や観察のために保存した動物や植物",
+        "ko": "표본",
+        "vi": "tiêu bản, mẫu vật",
+        "th": "ตัวอย่างพืชหรือสัตว์ที่เก็บรักษาไว้ศึกษา",
+        "id": "spesimen; contoh awetan"
+      }
     },
     {
       "word": "誘惑",
       "reading": "ゆうわく",
       "meaning": "诱惑",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "诱惑",
+        "zh-Hant": "誘惑",
+        "en": "temptation; allure",
+        "ja": "してはいけないことに心が引かれること",
+        "ko": "유혹",
+        "vi": "sự cám dỗ",
+        "th": "สิ่งยั่วยวน, ความเย้ายวนใจ",
+        "id": "godaan"
+      }
     },
     {
       "word": "軽減",
       "reading": "けいげん",
       "meaning": "减轻、缓解",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "减轻、缓解",
+        "zh-Hant": "減輕、緩解",
+        "en": "reduction; mitigation; alleviation",
+        "ja": "負担や苦しさを少なくして軽くすること",
+        "ko": "경감, 완화",
+        "vi": "giảm nhẹ, xoa dịu",
+        "th": "การบรรเทา, การลดทอนให้เบาลง",
+        "id": "peringanan; pengurangan beban"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 科普：植物光合作用与生态保护",
+    "zh-Hant": "N2 科普：植物光合作用與生態保護",
+    "en": "N2 Science: Plant Photosynthesis, Daily Life, and Environmental Protection",
+    "ja": "植物の光合成と私たちの暮らし・環境保護",
+    "ko": "N2 과학: 식물의 광합성과 우리의 삶·환경 보호",
+    "vi": "N2 Khoa học thường thức: Quang hợp của thực vật và bảo vệ môi trường",
+    "th": "N2 สาระน่ารู้: การสังเคราะห์ด้วยแสงของพืชกับการอนุรักษ์สิ่งแวดล้อม",
+    "id": "N2 Sains Populer: Fotosintesis Tumbuhan dan Pelestarian Lingkungan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "5 句同源自然生态短篇：植物如何通过光合作用供氧吸碳、支撑人类衣食住行，以及保护野生植物与低碳行动倡议。",
+    "zh-Hant": "5 句同源自然生態短篇：植物如何透過光合作用供氧吸碳、支撐人類衣食住行，以及保護野生植物與低碳行動倡議。",
+    "en": "A 5-sentence nature and ecology passage explaining how plants produce oxygen and absorb carbon dioxide via photosynthesis, sustain human food, clothing, and shelter, and why we should protect wild plants and adopt eco-friendly habits.",
+    "ja": "自然環境を学ぶ5文の短文。植物が光合成で酸素を作り二酸化炭素を吸収し、私たちの衣食住を支えている仕組みと、自然のままの植物を守る環境行動の大切さを紹介する。",
+    "ko": "식물이 광합성을 통해 산소를 만들고 이산화탄소를 흡수하며 인간의 의식주를 지탱하는 원리와, 야생 식물 보호 및 친환경 실천의 중요성을 담은 5문장의 생태 짧은 글.",
+    "vi": "Đoạn văn sinh thái 5 câu giới thiệu cách thực vật quang hợp tạo oxy và hấp thụ khí CO2, nâng đỡ đời sống ăn mặc ở của con người, đồng thời kêu gọi bảo vệ thực vật tự nhiên và sống xanh.",
+    "th": "บทความสั้นด้านนิเวศวิทยา 5 ประโยค อธิบายว่าพืชสร้างออกซิเจนและดูดซับคาร์บอนไดออกไซด์ผ่านการสังเคราะห์ด้วยแสงอย่างไร ช่วยหล่อเลี้ยงปัจจัยสี่ของมนุษย์ พร้อมชวนอนุรักษ์พืชพรรณธรรมชาติและใช้ชีวิตเป็นมิตรต่อสิ่งแวดล้อม",
+    "id": "Bacaan ekologi 5 kalimat tentang bagaimana tumbuhan menghasilkan oksigen dan menyerap karbon dioksida melalui fotosintesis, menopang sandang, pangan, dan papan manusia, serta ajakan melindungi tumbuhan liar dan hidup ramah lingkungan."
+  }
 }

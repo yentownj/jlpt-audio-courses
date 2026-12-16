@@ -31,7 +31,17 @@
       "endMs": 8220,
       "ja": "羽を持ち、空を飛べるので、恐竜だと思っていない人も大勢います。",
       "rubyHtml": "<ruby>羽<rt>はね</rt></ruby>を<ruby>持<rt>も</rt></ruby>ち、<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>べるので、<ruby>恐竜<rt>きょうりゅう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>も<ruby>大勢<rt>おおぜい</rt></ruby>います。",
-      "translation": "因为它们长着羽毛且能在空中飞翔，所以很多人并不认为它们属于恐龙。"
+      "translation": "因为它们长着羽毛且能在空中飞翔，所以很多人并不认为它们属于恐龙。",
+      "translations": {
+        "zh-Hans": "因为它们长着羽毛且能在空中飞翔，所以很多人并不认为它们属于恐龙。",
+        "zh-Hant": "因為牠們長著羽毛且能在空中飛翔，所以很多人並不認為牠們屬於恐龍。",
+        "en": "Because they have feathers and can fly through the sky, many people do not think of them as dinosaurs.",
+        "ja": "羽があって空を飛ぶことができるため、鳥を恐竜の仲間だと思わない人がたくさんいます。",
+        "ko": "깃털을 가지고 하늘을 날 수 있기 때문에 이들을 공룡이라고 생각하지 않는 사람도 많습니다.",
+        "vi": "Vì chúng có lông vũ và có thể bay trên bầu trời nên rất nhiều người không nghĩ chúng là khủng long.",
+        "th": "เพราะพวกมันมีขนและบินบนท้องฟ้าได้ ผู้คนจำนวนมากจึงไม่คิดว่าพวกมันเป็นไดโนเสาร์",
+        "id": "Karena memiliki bulu dan bisa terbang di udara, banyak orang tidak menganggapnya sebagai dinosaurus."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 20940,
       "ja": "鱗と爪のついた足を持ち、卵胎生であり、ティラノサウルスのように後ろ脚2本で歩きます。",
       "rubyHtml": "<ruby>鱗<rt>うろこ</rt></ruby>と<ruby>爪<rt>つめ</rt></ruby>のついた<ruby>足<rt>あし</rt></ruby>を<ruby>持<rt>も</rt></ruby>ち、<ruby>卵胎生<rt>らんたいせい</rt></ruby>であり、ティラノサウルスのように<ruby>後<rt>うし</rt></ruby>ろ<ruby>脚<rt>あし</rt></ruby>2<ruby>本<rt>ほん</rt></ruby>で<ruby>歩<rt>ある</rt></ruby>きます。",
-      "translation": "它们长着带鳞片和利爪的脚，属于卵胎生，像霸王龙一样用两条后腿行走。"
+      "translation": "它们长着带鳞片和利爪的脚，属于卵胎生，像霸王龙一样用两条后腿行走。",
+      "translations": {
+        "zh-Hans": "它们长着带鳞片和利爪的脚，属于卵胎生，像霸王龙一样用两条后腿行走。",
+        "zh-Hant": "牠們長著帶鱗片和利爪的腳，屬於卵胎生，像暴龍一樣用兩條後腿行走。",
+        "en": "They have feet covered with scales and claws, are ovoviviparous, and walk on two hind legs just like Tyrannosaurus.",
+        "ja": "うろこと爪のある足をもち、卵胎生で、ティラノサウルスのように二本の後ろ足で歩きます。",
+        "ko": "비늘과 발톱이 달린 발을 가지고 난태생이며, 티라노사우루스처럼 두 개의 뒷다리로 걷습니다.",
+        "vi": "Chúng có đôi chân mang vảy và móng vuốt, thuộc loài noãn thai sinh và đi bằng hai chân sau giống như khủng long bạo chúa.",
+        "th": "พวกมันมีเท้าที่มีเกล็ดและกรงเล็บ ออกลูกเป็นไข่ที่ฟักในท้อง และเดินด้วยสองขาหลังเหมือนทีเร็กซ์",
+        "id": "Mereka memiliki kaki bersisik dan bercakar, bersifat ovovivipar, serta berjalan dengan dua kaki belakang seperti Tyrannosaurus."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 29100,
       "ja": "しかし、現在も鳥の外観は多くの点で恐竜に似ています。",
       "rubyHtml": "しかし、<ruby>現在<rt>げんざい</rt></ruby>も<ruby>鳥<rt>とり</rt></ruby>の<ruby>外観<rt>がいかん</rt></ruby>は<ruby>多<rt>おお</rt></ruby>くの<ruby>点<rt>てん</rt></ruby>で<ruby>恐竜<rt>きょうりゅう</rt></ruby>に<ruby>似<rt>に</rt></ruby>ています。",
-      "translation": "然而，如今鸟类的外观在许多方面依然与恐龙相似。"
+      "translation": "然而，如今鸟类的外观在许多方面依然与恐龙相似。",
+      "translations": {
+        "zh-Hans": "然而，如今鸟类的外观在许多方面依然与恐龙相似。",
+        "zh-Hant": "然而，如今鳥類的外觀在許多方面依然與恐龍相似。",
+        "en": "Even today, however, the appearance of birds resembles that of dinosaurs in many ways.",
+        "ja": "けれども、今でも鳥の見た目はいろいろな点で恐竜とよく似ています。",
+        "ko": "하지만 오늘날에도 새의 외형은 여러 면에서 공룡과 닮아 있습니다.",
+        "vi": "Tuy nhiên, ngay cả ngày nay ngoại hình của loài chim vẫn giống khủng long ở nhiều điểm.",
+        "th": "อย่างไรก็ตาม แม้ในปัจจุบันรูปลักษณ์ภายนอกของนกก็ยังคงคล้ายคลึงกับไดโนเสาร์ในหลายด้าน",
+        "id": "Namun demikian, hingga saat ini pun penampilan burung masih menyerupai dinosaurus dalam banyak hal."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 46450,
       "ja": "羽毛の構造から、飛行の目的ではなく、体温調節や視覚的効果に使用されていたと推測されます。研究者らは、これが若い恐竜の尾であるにもかかわらず、標本は大人の羽毛を示しており、ヒヨコの羽毛ではないことを示唆しました。",
       "rubyHtml": "<ruby>羽毛<rt>うもう</rt></ruby>の<ruby>構造<rt>こうぞう</rt></ruby>から、<ruby>飛行<rt>ひこう</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>ではなく、<ruby>体温調節<rt>たいおんちょうせつ</rt></ruby>や<ruby>視覚的<rt>しかくてき</rt></ruby><ruby>効果<rt>こうか</rt></ruby>に<ruby>使用<rt>しよう</rt></ruby>されていたと<ruby>推測<rt>すいそく</rt></ruby>されます。<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>らは、これが<ruby>若<rt>わか</rt></ruby>い<ruby>恐竜<rt>きょうりゅう</rt></ruby>の<ruby>尾<rt>お</rt></ruby>であるにもかかわらず、<ruby>標本<rt>ひょうほん</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>しており、ヒヨコの<ruby>羽毛<rt>うもう</rt></ruby>ではないことを<ruby>示唆<rt>しさ</rt></ruby>しました。",
-      "translation": "从羽毛结构推测，它并非用于飞行，而是用于调节体温或视觉展示。研究者指出，尽管标本来自幼年恐龙尾巴，其羽毛形态却属于成年羽毛而非雏鸟绒羽。"
+      "translation": "从羽毛结构推测，它并非用于飞行，而是用于调节体温或视觉展示。研究者指出，尽管标本来自幼年恐龙尾巴，其羽毛形态却属于成年羽毛而非雏鸟绒羽。",
+      "translations": {
+        "zh-Hans": "从羽毛结构推测，它并非用于飞行，而是用于调节体温或视觉展示。研究者指出，尽管标本来自幼年恐龙尾巴，其羽毛形态却属于成年羽毛而非雏鸟绒羽。",
+        "zh-Hant": "從羽毛結構推測，它並非用於飛行，而是用於調節體溫或視覺展示。研究者指出，儘管標本來自幼年恐龍尾巴，其羽毛形態卻屬於成年羽毛而非雛鳥絨羽。",
+        "en": "From the structure of the feathers, it is inferred that they were used not for flight, but for thermoregulation or visual display. Researchers suggested that even though the specimen is the tail of a young dinosaur, it displays adult feathers rather than chick down.",
+        "ja": "羽毛のつくりから、空を飛ぶためではなく体温を保ったり見た目をアピールしたりするために使われていたと考えられます。研究者たちは、この標本が若い恐竜の尻尾であるにもかかわらず、ひなではなく大人の羽毛の特徴を示していると述べています。",
+        "ko": "깃털의 구조로 미루어 보아 비행 목적이 아니라 체온 조절이나 시각적 효과를 위해 사용되었을 것으로 추정됩니다. 연구자들은 이 표본이 어린 공룡의 꼬리임에도 불구하고 새끼의 솜털이 아닌 성체의 깃털을 보여 준다고 시사했습니다.",
+        "vi": "Dựa vào cấu trúc lông vũ, giới chuyên môn suy đoán chúng không dùng để bay mà để điều hòa thân nhiệt hoặc tạo hiệu ứng thị giác. Các nhà nghiên cứu cho biết dù mẫu vật là đuôi của một con khủng long non, nó lại thể hiện dạng lông trưởng thành chứ không phải lông tơ chim non.",
+        "th": "จากโครงสร้างของขน คาดว่าไม่ได้ใช้เพื่อการบิน แต่ใช้เพื่อปรับอุณหภูมิร่างกายหรือสร้างจุดเด่นทางสายตา นักวิจัยชี้ว่าแม้ตัวอย่างนี้จะเป็นหางของไดโนเสาร์วัยเยาว์ แต่กลับแสดงลักษณะของขนตัวเต็มวัยไม่ใช่ขนอ่อนของลูกนก",
+        "id": "Dari struktur bulunya, diperkirakan bulu tersebut bukan untuk terbang melainkan untuk mengatur suhu tubuh atau efek visual. Para peneliti menunjukkan bahwa meskipun spesimen ini merupakan ekor dinosaurus muda, bulu yang terlihat adalah bulu dewasa dan bukan bulu halus anak burung."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 68950,
       "ja": "恐竜の羽毛には羽軸と呼ばれる十分に発達した軸がないものの、他の羽毛の特徴である綿羽や小羽枝があることから、研究者らは羽軸はこうした他の特徴よりも後に起きた進化であった可能性が高いと推測しています。",
       "rubyHtml": "<ruby>恐竜<rt>きょうりゅう</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>には<ruby>羽軸<rt>うじく</rt></ruby>と<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>発達<rt>はったつ</rt></ruby>した<ruby>軸<rt>じく</rt></ruby>がないものの、<ruby>他<rt>ほか</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>の<ruby>特徴<rt>とくちょう</rt></ruby>である<ruby>綿羽<rt>めんう</rt></ruby>や<ruby>小羽枝<rt>しょううし</rt></ruby>があることから、<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>らは<ruby>羽軸<rt>うじく</rt></ruby>はこうした<ruby>他<rt>ほか</rt></ruby>の<ruby>特徴<rt>とくちょう</rt></ruby>よりも<ruby>後<rt>あと</rt></ruby>に<ruby>起<rt>お</rt></ruby>きた<ruby>進化<rt>しんか</rt></ruby>であった<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いと<ruby>推測<rt>すいそく</rt></ruby>しています。",
-      "translation": "恐龙羽毛虽尚未长出成熟的羽轴，但已具备羽枝和小羽枝结构，研究者因此推断羽轴很可能是晚于这些特征才演化出来的。"
+      "translation": "恐龙羽毛虽尚未长出成熟的羽轴，但已具备羽枝和小羽枝结构，研究者因此推断羽轴很可能是晚于这些特征才演化出来的。",
+      "translations": {
+        "zh-Hans": "恐龙羽毛虽尚未长出成熟的羽轴，但已具备羽枝和小羽枝结构，研究者因此推断羽轴很可能是晚于这些特征才演化出来的。",
+        "zh-Hant": "恐龍羽毛雖尚未長出成熟的羽軸，但已具備羽枝和小羽枝結構，研究者因此推斷羽軸很可能是晚於這些特徵才演化出來的。",
+        "en": "Although dinosaur feathers lack a well-developed central shaft known as a rachis, they do possess other feather traits such as down and barbules; from this, researchers infer that the shaft likely evolved later than those other features.",
+        "ja": "恐竜の羽毛には羽軸というしっかりした中心の軸はありませんが、綿羽や小羽枝といった別の特徴はあるため、研究者たちは羽軸のほうが後から進化した可能性が高いと考えています。",
+        "ko": "공룡의 깃털에는 우축이라 불리는 충분히 발달한 중심축이 없지만 솜털이나 작은깃가지 같은 다른 깃털의 특징은 갖추고 있어, 연구자들은 우축이 이러한 다른 특징들보다 나중에 진화했을 가능성이 높다고 추정합니다.",
+        "vi": "Dù lông vũ khủng long chưa có trục lông phát triển hoàn chỉnh, chúng vẫn có các đặc điểm khác như lông tơ và nhánh lông nhỏ; từ đó các nhà nghiên cứu suy đoán trục lông rất có thể đã tiến hóa muộn hơn các đặc điểm này.",
+        "th": "แม้ขนไดโนเสาร์จะยังไม่มีแกนขนที่พัฒนาเต็มที่ แต่ก็มีลักษณะอื่นของขนอย่างขนปุยและแขนงขนย่อย นักวิจัยจึงสันนิษฐานว่าแกนขนน่าจะวิวัฒนาการขึ้นภายหลังลักษณะเหล่านั้น",
+        "id": "Meskipun bulu dinosaurus belum memiliki batang tengah yang berkembang sempurna yang disebut rakis, bulu tersebut sudah memiliki ciri lain seperti bulu halus dan barbula; dari sini para peneliti menduga batang bulu kemungkinan berevolusi lebih belakangan dibandingkan ciri lainnya."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 78230,
       "ja": "この発見はまた、鳥類の羽毛の進化について探るための手がかりとなるものでした。",
       "rubyHtml": "この<ruby>発見<rt>はっけん</rt></ruby>はまた、<ruby>鳥類<rt>ちょうるい</rt></ruby>の<ruby>羽毛<rt>うもう</rt></ruby>の<ruby>進化<rt>しんか</rt></ruby>について<ruby>探<rt>さぐ</rt></ruby>るための<ruby>手<rt>て</rt></ruby>がかりとなるものでした。",
-      "translation": "这一发现也为探索鸟类羽毛的进化过程提供了重要线索。"
+      "translation": "这一发现也为探索鸟类羽毛的进化过程提供了重要线索。",
+      "translations": {
+        "zh-Hans": "这一发现也为探索鸟类羽毛的进化过程提供了重要线索。",
+        "zh-Hant": "這一發現也為探索鳥類羽毛的進化過程提供了重要線索。",
+        "en": "This discovery also provided a valuable clue for investigating the evolution of bird feathers.",
+        "ja": "この発見は、鳥の羽毛がどのように進化してきたかを調べる大切な手がかりにもなりました。",
+        "ko": "이 발견은 또한 조류 깃털의 진화를 탐구하는 데 중요한 단서가 되었습니다.",
+        "vi": "Phát hiện này cũng trở thành manh mối quan trọng để tìm hiểu quá trình tiến hóa lông vũ của loài chim.",
+        "th": "การค้นพบนี้ยังเป็นเบาะแสสำคัญในการสืบค้นวิวัฒนาการของขนในสัตว์ปีกอีกด้วย",
+        "id": "Penemuan ini juga menjadi petunjuk penting untuk menelusuri evolusi bulu pada burung."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "外観",
       "reading": "がいかん",
       "meaning": "外观",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "外观",
+        "zh-Hant": "外觀",
+        "en": "external appearance, outward look",
+        "ja": "外から見た形や様子",
+        "ko": "외관, 겉모습",
+        "vi": "ngoại hình, vẻ bề ngoài",
+        "th": "รูปลักษณ์ภายนอก",
+        "id": "penampilan luar, wujud"
+      }
     },
     {
       "word": "体温調節",
       "reading": "たいおんちょうせつ",
       "meaning": "体温调节",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "体温调节",
+        "zh-Hant": "體溫調節",
+        "en": "thermoregulation, regulating body temperature",
+        "ja": "体の温度をちょうどよく保つこと",
+        "ko": "체온 조절",
+        "vi": "điều hòa thân nhiệt",
+        "th": "การปรับอุณหภูมิร่างกาย",
+        "id": "pengaturan suhu tubuh"
+      }
     },
     {
       "word": "示唆",
       "reading": "しさ",
       "meaning": "暗示、表明",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "暗示、表明",
+        "zh-Hant": "暗示、表明",
+        "en": "suggestion, indication, implication",
+        "ja": "はっきり言わずにそれとなく示すこと、ヒントを与えること",
+        "ko": "시사, 암시",
+        "vi": "gợi ý, cho thấy, ám chỉ",
+        "th": "การชี้แนะ, การบ่งชี้",
+        "id": "indikasi, isyarat, petunjuk"
+      }
     },
     {
       "word": "推測",
       "reading": "すいそく",
       "meaning": "推测",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "推测",
+        "zh-Hant": "推測",
+        "en": "inference, conjecture, estimation",
+        "ja": "わかっている情報から答えを予想して考えること",
+        "ko": "추측, 추정",
+        "vi": "suy đoán, phỏng đoán",
+        "th": "การสันนิษฐาน, การคาดคะเน",
+        "id": "dugaan, perkiraan"
+      }
     },
     {
       "word": "手がかり",
       "reading": "てがかり",
       "meaning": "线索",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "线索",
+        "zh-Hant": "線索",
+        "en": "clue, lead, key",
+        "ja": "問題や謎を解くためのきっかけとなる情報",
+        "ko": "단서, 실마리",
+        "vi": "manh mối, đầu mối",
+        "th": "เบาะแส",
+        "id": "petunjuk, jejak"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 科学：恐龙羽毛与现代鸟类的演化",
+    "zh-Hant": "N1 科學：恐龍羽毛與現代鳥類的演化",
+    "en": "N1 Science: Discovery of Dinosaur Feathers and Evolution into Birds",
+    "ja": "N1 科学：恐竜の羽毛の発見と鳥類への進化",
+    "ko": "N1 과학: 공룡 깃털의 발견과 조류로의 진화",
+    "vi": "N1 Khoa học: Phát hiện lông vũ khủng long và quá trình tiến hóa thành loài chim",
+    "th": "N1 วิทยาศาสตร์: การค้นพบขนไดโนเสาร์และวิวัฒนาการสู่นก",
+    "id": "N1 Sains: Penemuan Bulu Dinosaurus dan Evolusi Menuju Burung"
+  },
+  "summary_i18n": {
+    "zh-Hans": "6 句同源古生物研究报道：从鸟类与恐龙的相似形态切入，解读琥珀/化石标本中的羽毛结构与羽轴演化历程。",
+    "zh-Hant": "6 句同源古生物研究報導：從鳥類與恐龍的相似形態切入，解讀琥珀/化石標本中的羽毛結構與羽軸演化歷程。",
+    "en": "Six paleontology report sentences exploring the physical similarities between birds and dinosaurs, analyzing feather structure and the evolution of the feather shaft in fossilized specimens.",
+    "ja": "鳥類と恐竜の見た目の共通点から入り、化石標本に残された羽毛の構造や羽軸の進化の過程を読み解く6文の古生物学レポートです。",
+    "ko": "조류와 공룡의 유사한 형태에서 출발해 화석 표본 속 깃털 구조와 깃대(우축)의 진화 과정을 분석하는 6문장의 고생물학 보도입니다.",
+    "vi": "6 câu bản tin nghiên cứu cổ sinh vật học: bắt đầu từ nét tương đồng về hình thái giữa chim và khủng long, giải mã cấu trúc lông vũ và quá trình tiến hóa của trục lông trong mẫu vật hóa thạch.",
+    "th": "รายงานวิจัยบรรพชีวินวิทยา 6 ประโยค เริ่มจากลักษณะที่คล้ายคลึงกันระหว่างนกกับไดโนเสาร์ สู่การวิเคราะห์โครงสร้างขนและวิวัฒนาการของแกนขนในตัวอย่างฟอสซิล",
+    "id": "Enam kalimat laporan paleontologi: diawali dari kemiripan fisik burung dan dinosaurus, mengupas struktur bulu serta evolusi batang bulu pada spesimen fosil."
+  }
 }

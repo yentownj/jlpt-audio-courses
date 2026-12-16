@@ -31,7 +31,17 @@
       "endMs": 6282,
       "ja": "何度も夫婦喧嘩してどうするんだ？話し合いができないなら、別れた方がいいんじゃないか。",
       "rubyHtml": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>夫婦喧嘩<rt>ふうふげんか</rt></ruby>してどうするんだ？<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いができないなら、<ruby>別<rt>わか</rt></ruby>れた<ruby>方<rt>ほう</rt></ruby>がいいんじゃないか。",
-      "translation": "老是夫妻吵架有什么用？要是没法好好沟通，不如分开算了。"
+      "translation": "老是夫妻吵架有什么用？要是没法好好沟通，不如分开算了。",
+      "translations": {
+        "zh-Hans": "老是夫妻吵架有什么用？要是没法好好沟通，不如分开算了。",
+        "zh-Hant": "老是夫妻吵架有什麼用？要是沒法好好溝通，不如分開算了。",
+        "en": "What's the point of fighting as a couple over and over? If we can't talk things through, maybe we're better off splitting up.",
+        "ja": "何回も夫婦で喧嘩をして何になるんですか。ちゃんと話し合えないなら、別れたほうがいいのではないでしょうか。",
+        "ko": "몇 번이나 부부 싸움을 해서 어쩌자는 거야? 대화가 안 된다면 차라리 헤어지는 게 낫지 않아?",
+        "vi": "Vợ chồng cứ cãi nhau hết lần này đến lần khác thì được ích gì chứ? Nếu không thể nói chuyện đàng hoàng với nhau thì chia tay đi chẳng phải tốt hơn sao?",
+        "th": "ทะเลาะกันซ้ำแล้วซ้ำเล่าไปเพื่ออะไรกัน ถ้าคุยกันดี ๆ ไม่ได้ แยกทางกันไปเลยไม่ดีกว่าเหรอ",
+        "id": "Apa gunanya bertengkar terus-terusan sebagai suami istri? Kalau tidak bisa bicara baik-baik, bukankah lebih baik berpisah saja?"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 16479,
       "ja": "最近夫婦喧嘩が増えて、とうとう別居することになった。寂しくて泣きたくなる。",
       "rubyHtml": "<ruby>最近<rt>さいきん</rt></ruby><ruby>夫婦喧嘩<rt>ふうふげんか</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、とうとう<ruby>別居<rt>べっきょ</rt></ruby>することになった。<ruby>寂<rt>さび</rt></ruby>しくて<ruby>泣<rt>な</rt></ruby>きたくなる。",
-      "translation": "最近夫妻吵架越来越多，最后还是决定分居了。好寂寞，真想哭。"
+      "translation": "最近夫妻吵架越来越多，最后还是决定分居了。好寂寞，真想哭。",
+      "translations": {
+        "zh-Hans": "最近夫妻吵架越来越多，最后还是决定分居了。好寂寞，真想哭。",
+        "zh-Hant": "最近夫妻吵架越來越多，最後還是決定分居了。好寂寞，真想哭。",
+        "en": "Our arguments have been increasing lately, and we finally decided to live apart. I feel so lonely I want to cry.",
+        "ja": "最近夫婦での喧嘩が増えて、ついに別々に暮らすことになりました。寂しくて泣きそうです。",
+        "ko": "요즘 부부 싸움이 늘어나서 결국 별거하기로 했어. 너무 외로워서 눈물이 날 것 같아.",
+        "vi": "Gần đây vợ chồng cãi nhau ngày càng nhiều, cuối cùng đành quyết định sống ly thân. Cô đơn quá, chỉ muốn khóc thôi.",
+        "th": "ช่วงนี้ทะเลาะกันบ่อยขึ้นเรื่อย ๆ จนในที่สุดก็ต้องแยกกันอยู่ มันเหงาจนอยากจะร้องไห้เลย",
+        "id": "Akhir-akhir ini pertengkaran kami makin sering, hingga akhirnya kami memutuskan pisah rumah. Rasanya sepi sekali sampai ingin menangis."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 28817,
       "ja": "別れが近づいているのに、どうして彼は全然悲しんでいないんだろう。私だけが一人きりで切ない思いをしている。",
       "rubyHtml": "<ruby>別<rt>わか</rt></ruby>れが<ruby>近<rt>ちか</rt></ruby>づいているのに、どうして<ruby>彼<rt>かれ</rt></ruby>は<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>悲<rt>かな</rt></ruby>しんでいないんだろう。<ruby>私<rt>わたし</rt></ruby>だけが<ruby>一人<rt>ひとり</rt></ruby>きりで<ruby>切<rt>せつ</rt></ruby>ない<ruby>思<rt>おも</rt></ruby>いをしている。",
-      "translation": "离别明明近在眼前，他为什么一点都不难过呢。只有我独自一人怀着酸楚的心情。"
+      "translation": "离别明明近在眼前，他为什么一点都不难过呢。只有我独自一人怀着酸楚的心情。",
+      "translations": {
+        "zh-Hans": "离别明明近在眼前，他为什么一点都不难过呢。只有我独自一人怀着酸楚的心情。",
+        "zh-Hant": "離別明明近在眼前，他為什麼一點都不難過呢。只有我獨自一人懷著酸楚的心情。",
+        "en": "Our parting is right around the corner, so why doesn't he look sad at all? It feels like I'm the only one aching inside.",
+        "ja": "もうすぐ別れることになるのに、どうして彼はまったく悲しそうじゃないのでしょう。私だけが一人で苦しくて寂しい気持ちになっています。",
+        "ko": "이별이 코앞인데 왜 그는 전혀 슬퍼하지 않는 걸까. 나 혼자만 애타고 가슴 아픈 기분이다.",
+        "vi": "Ngày chia xa đã cận kề rồi, tại sao anh ấy chẳng buồn chút nào nhỉ? Chỉ có mình tôi lẻ loi mang nỗi lòng chua xót.",
+        "th": "ทั้งที่กำลังจะจากกันอยู่แล้ว ทำไมเขาถึงไม่ดูเศร้าเลยสักนิดนะ มีแค่ฉันคนเดียวที่รู้สึกเจ็บปวดและเหงาใจอยู่ลำพัง",
+        "id": "Padahal perpisahan sudah di depan mata, kenapa dia tidak terlihat sedih sama sekali ya? Rasanya cuma aku seorang diri yang merasa pilu."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 37037,
       "ja": "彼女にフラれたのは本当に悔しい。こんなに愛しているのに、どうして私とは一緒にいたくないのか。",
       "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>にフラれたのは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悔<rt>くや</rt></ruby>しい。こんなに<ruby>愛<rt>あい</rt></ruby>しているのに、どうして<ruby>私<rt>わたし</rt></ruby>とは<ruby>一緒<rt>いっしょ</rt></ruby>にいたくないのか。",
-      "translation": "被她甩了真的好不甘心。我这么爱她，为什么她不愿和我在一起呢？"
+      "translation": "被她甩了真的好不甘心。我这么爱她，为什么她不愿和我在一起呢？",
+      "translations": {
+        "zh-Hans": "被她甩了真的好不甘心。我这么爱她，为什么她不愿和我在一起呢？",
+        "zh-Hant": "被她甩了真的好不甘心。我這麼愛她，為什麼她不願和我在一起呢？",
+        "en": "Getting dumped by her really stings. I love her so much—why doesn't she want to be with me?",
+        "ja": "彼女に別れを告げられて本当に悔しいです。こんなに好きなのに、どうして私と一緒にいたくないのでしょうか。",
+        "ko": "그녀에게 차인 게 정말 분하다. 이렇게나 사랑하는데 왜 나와 함께 있고 싶지 않은 걸까.",
+        "vi": "Bị cô ấy đá thật sự rất ấm ức. Tôi yêu cô ấy nhiều đến vậy, tại sao cô ấy lại không muốn ở bên tôi chứ?",
+        "th": "โดนเธอบอกเลิกแบบนี้เจ็บใจชะมัด ทั้งที่รักเธอมากขนาดนี้ ทำไมเธอถึงไม่อยากอยู่กับฉันนะ",
+        "id": "Benar-benar menyakitkan dan tak rela diputuskan olehnya. Aku begitu mencintainya, kenapa dia tidak mau bersamaku?"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 48385,
       "ja": "彼と別れたけど、未練がまだあって、ずっと彼のことを考えてしまって、もう一度やり直したいと思うけど、もう無理だろうな。",
       "rubyHtml": "<ruby>彼<rt>かれ</rt></ruby>と<ruby>別<rt>わか</rt></ruby>れたけど、<ruby>未練<rt>みれん</rt></ruby>がまだあって、ずっと<ruby>彼<rt>かれ</rt></ruby>のことを<ruby>考<rt>かんが</rt></ruby>えてしまって、もう<ruby>一度<rt>いちど</rt></ruby>やり<ruby>直<rt>なお</rt></ruby>したいと<ruby>思<rt>おも</rt></ruby>うけど、もう<ruby>無理<rt>むり</rt></ruby>だろうな。",
-      "translation": "虽然和他分手了，但我心里还有留恋，总忍不住想起他，很想重新来过，大概已经不可能了吧。"
+      "translation": "虽然和他分手了，但我心里还有留恋，总忍不住想起他，很想重新来过，大概已经不可能了吧。",
+      "translations": {
+        "zh-Hans": "虽然和他分手了，但我心里还有留恋，总忍不住想起他，很想重新来过，大概已经不可能了吧。",
+        "zh-Hant": "雖然和他分手了，但我心裡還有留戀，總忍不住想起他，很想重新來過，大概已經不可能了吧。",
+        "en": "Even though we broke up, I still have lingering feelings and can't stop thinking about him. I want to start over, though I suppose it's impossible now.",
+        "ja": "彼と別れましたが、まだあきらめきれず、ずっと彼のことを考えてしまいます。もう一度付き合い直したいけれど、もう無理でしょうね。",
+        "ko": "그와 헤어졌지만 아직 미련이 남아서 계속 그 생각만 나고 다시 시작하고 싶지만, 이제는 무리겠지.",
+        "vi": "Dù đã chia tay anh ấy nhưng trong lòng tôi vẫn còn vương vấn, cứ nghĩ mãi về anh và muốn bắt đầu lại từ đầu, nhưng có lẽ không thể nữa rồi.",
+        "th": "ถึงจะเลิกกับเขาไปแล้ว แต่ใจก็ยังอาลัยอาวรณ์ เอาแต่คิดถึงเขาตลอดและอยากกลับไปเริ่มต้นใหม่ แต่คงเป็นไปไม่ได้แล้วสินะ",
+        "id": "Meski sudah putus dengannya, aku masih belum bisa merelakan dan terus saja memikirkannya. Aku ingin memulai lagi dari awal, tapi sepertinya sudah mustahil ya."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 56354,
       "ja": "あの時あんなこと言わなければよかった。今さら後悔しても仕方ないけど、悔しさで胸がいっぱいだ。",
       "rubyHtml": "あの<ruby>時<rt>とき</rt></ruby>あんなこと<ruby>言<rt>い</rt></ruby>わなければよかった。<ruby>今<rt>いま</rt></ruby>さら<ruby>後悔<rt>こうかい</rt></ruby>しても<ruby>仕方<rt>しかた</rt></ruby>ないけど、<ruby>悔<rt>くや</rt></ruby>しさで<ruby>胸<rt>むね</rt></ruby>がいっぱいだ。",
-      "translation": "那时候要是不说那种话就好了。虽然事到如今后悔也没用，但心里满是懊悔。"
+      "translation": "那时候要是不说那种话就好了。虽然事到如今后悔也没用，但心里满是懊悔。",
+      "translations": {
+        "zh-Hans": "那时候要是不说那种话就好了。虽然事到如今后悔也没用，但心里满是懊悔。",
+        "zh-Hant": "那時候要是不說那種話就好了。雖然事到如今後悔也沒用，但心裡滿是懊悔。",
+        "en": "I wish I hadn't said that back then. I know regretting it now won't change anything, yet my chest is full of remorse.",
+        "ja": "あのときあんなひどいことを言わなければよかったです。今になって悔やんでもどうしようもないけれど、後悔の気持ちでいっぱいです。",
+        "ko": "그때 그런 말을 하지 말았어야 했는데. 이제 와서 후회해도 소용없지만 아쉬움과 후회로 가슴이 꽉 찬다.",
+        "vi": "Giá như lúc đó tôi không nói ra những lời như vậy thì tốt biết mấy. Dù giờ có hối hận cũng chẳng ích gì, nhưng trong lòng đầy ắp nỗi ăn năn.",
+        "th": "ตอนนั้นไม่น่าพูดอะไรแบบนั้นออกไปเลย ถึงตอนนี้จะมานั่งเสียใจไปก็ช่วยอะไรไม่ได้แล้ว แต่ในอกมันเต็มไปด้วยความเจ็บใจและเสียดาย",
+        "id": "Andai saja waktu itu aku tidak mengucapkan kata-kata seperti itu. Percuma menyesal sekarang, tapi dadaku penuh dengan rasa sesal."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "夫婦喧嘩",
       "reading": "ふうふげんか",
       "meaning": "夫妻吵架",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "夫妻吵架",
+        "zh-Hant": "夫妻吵架",
+        "en": "marital quarrel, couple's argument",
+        "ja": "夫と妻が言い争うこと",
+        "ko": "부부 싸움",
+        "vi": "cãi vã vợ chồng",
+        "th": "การทะเลาะกันของสามีภรรยา",
+        "id": "pertengkaran suami istri"
+      }
     },
     {
       "word": "別居",
       "reading": "べっきょ",
       "meaning": "分居",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "分居",
+        "zh-Hant": "分居",
+        "en": "living separately, marital separation",
+        "ja": "結婚している夫婦などが別々の家で暮らすこと",
+        "ko": "별거",
+        "vi": "ly thân, sống riêng",
+        "th": "การแยกกันอยู่",
+        "id": "pisah rumah"
+      }
     },
     {
       "word": "切ない",
       "reading": "せつない",
       "meaning": "苦闷、伤感",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "苦闷、伤感",
+        "zh-Hant": "苦悶、傷感",
+        "en": "heartrending, wistful, painfully sad",
+        "ja": "悲しみや寂しさで胸が締めつけられるような気持ち",
+        "ko": "애틋하다, 가슴 아프다",
+        "vi": "chua xót, đau lòng, man mác buồn",
+        "th": "เศร้าสะเทือนใจ, ปวดร้าวใจ",
+        "id": "pilu, menyayat hati"
+      }
     },
     {
       "word": "未練",
       "reading": "みれん",
       "meaning": "留恋、恋恋不舍",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "留恋、恋恋不舍",
+        "zh-Hant": "留戀、戀戀不捨",
+        "en": "lingering attachment, inability to let go",
+        "ja": "あきらめきれない気持ち、思い残し",
+        "ko": "미련",
+        "vi": "vương vấn, lưu luyến",
+        "th": "ความอาลัยอาวรณ์, ความตัดใจไม่ได้",
+        "id": "rasa belum rela, keterikatan yang tersisa"
+      }
     },
     {
       "word": "後悔",
       "reading": "こうかい",
       "meaning": "后悔",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "后悔",
+        "zh-Hant": "後悔",
+        "en": "regret, remorse",
+        "ja": "あとから自分の行動を悔やむこと",
+        "ko": "후회",
+        "vi": "hối hận, hối tiếc",
+        "th": "ความเสียใจภายหลัง",
+        "id": "penyesalan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 场景：恋爱分手与情感摩擦",
+    "zh-Hant": "N3 場景：戀愛分手與情感摩擦",
+    "en": "N3 Scene: Breakups, Heartache, and Relationship Rifts",
+    "ja": "すれ違い・別れと後悔の気持ち",
+    "ko": "N3 상황: 연애 갈등, 이별과 후회의 감정",
+    "vi": "N3 Tình huống: Rạn nứt tình cảm, chia tay và hối tiếc",
+    "th": "N3 สถานการณ์: ความขัดแย้ง การเลิกรา และความเสียใจในความรัก",
+    "id": "N3 Situasi: Konflik Asmara, Perpisahan, dan Penyesalan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "从争吵不断、决定分居、临别伤感，到失恋不甘、分手后的留恋与后悔当初口不择言，体味真实情感语气。",
+    "zh-Hant": "從爭吵不斷、決定分居、臨別傷感，到失戀不甘、分手後的留戀與後悔當初口不擇言，體味真實情感語氣。",
+    "en": "Experience authentic emotional nuance—from repeated arguments, deciding to live apart, and the ache of parting, to heartbreak, lingering feelings, and regretting harsh words spoken in the past.",
+    "ja": "繰り返す夫婦喧嘩や別居の決断、別れ際の切なさ、失恋の悔しさ、別れた後の未練や過去の発言への後悔まで、リアルな感情表現を練習します。",
+    "ko": "끊이지 않는 다툼과 별거 결심, 이별을 앞둔 애틋함부터 실연의 분함, 헤어진 뒤의 미련과 지나간 말에 대한 후회까지 생생한 감정 어조를 익힙니다.",
+    "vi": "Cảm nhận sắc thái cảm xúc chân thực từ những cuộc cãi vã liên miên, quyết định ly thân, nỗi buồn lúc sắp xa nhau, đến sự uất ức khi thất tình, nỗi vương vấn sau chia tay và sự hối hận vì lỡ lời.",
+    "th": "ซึมซับน้ำเสียงทางอารมณ์ที่สมจริง ตั้งแต่การทะเลาะกันไม่หยุด การตัดสินใจแยกกันอยู่ ความเศร้าก่อนจากลา ความเจ็บใจเมื่ออกหัก ความอาลัยอาวรณ์หลังเลิกรา ไปจนถึงความเสียใจกับคำพูดที่พลั้งปากออกไป",
+    "id": "Hayati nuansa emosi yang nyata, mulai dari pertengkaran terus-menerus, keputusan pisah rumah, kesedihan menjelang perpisahan, rasa tak rela saat putus, kerinduan yang tersisa, hingga penyesalan atas ucapan di masa lalu."
+  }
 }

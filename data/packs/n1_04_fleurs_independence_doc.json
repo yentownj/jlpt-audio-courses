@@ -31,7 +31,17 @@
       "endMs": 12110,
       "ja": "映画「ナショナル・トレジャー」を見たことがある人は、アメリカ独立宣言書の裏に宝の地図が書かれていると思っているかもしれません。",
       "rubyHtml": "<ruby>映画<rt>えいが</rt></ruby>「ナショナル・トレジャー」を<ruby>見<rt>み</rt></ruby>たことがある<ruby>人<rt>ひと</rt></ruby>は、アメリカ<ruby>独立宣言書<rt>どくりつせんげんしょ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>宝<rt>たから</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>が<ruby>書<rt>か</rt></ruby>かれていると<ruby>思<rt>おも</rt></ruby>っているかもしれません。",
-      "translation": "看过电影《国家宝藏》的人，或许会以为美国《独立宣言》的背面真的藏着一张藏宝图。"
+      "translation": "看过电影《国家宝藏》的人，或许会以为美国《独立宣言》的背面真的藏着一张藏宝图。",
+      "translations": {
+        "zh-Hans": "看过电影《国家宝藏》的人，或许会以为美国《独立宣言》的背面真的藏着一张藏宝图。",
+        "zh-Hant": "看過電影《國家寶藏》的人，或許會以為美國《獨立宣言》的背面真的藏著一張藏寶圖。",
+        "en": "People who have seen the movie National Treasure might think there is a treasure map written on the back of the United States Declaration of Independence.",
+        "ja": "映画『ナショナル・トレジャー』を見たことがある人は、アメリカ独立宣言書の裏側に宝の地図が描かれていると思っているかもしれません。",
+        "ko": "영화 《내셔널 트레저》를 본 적이 있는 사람이라면 미국 독립선언서 뒷면에 보물지도가 그려져 있다고 생각할지도 모릅니다.",
+        "vi": "Những ai từng xem bộ phim Kho Báu Quốc Gia có thể nghĩ rằng mặt sau Bản Tuyên ngôn Độc lập Hoa Kỳ có vẽ một tấm bản đồ kho báu.",
+        "th": "คนที่เคยดูภาพยนตร์เรื่อง 'National Treasure' อาจคิดว่าด้านหลังของคำประกาศอิสรภาพสหรัฐอเมริกามีแผนที่สมบัติซ่อนอยู่",
+        "id": "Orang yang pernah menonton film National Treasure mungkin mengira ada peta harta karun yang tertulis di bagian belakang Deklarasi Kemerdekaan Amerika Serikat."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 21890,
       "ja": "しかし、そうではありませんでした。裏面に何か書かれていますが宝の地図ではありませんでした。",
       "rubyHtml": "しかし、そうではありませんでした。<ruby>裏面<rt>うらめん</rt></ruby>に<ruby>何<rt>なに</rt></ruby>か<ruby>書<rt>か</rt></ruby>かれていますが<ruby>宝<rt>たから</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>ではありませんでした。",
-      "translation": "然而事实并非如此。虽然背面写着一些内容，但那并不是藏宝图。"
+      "translation": "然而事实并非如此。虽然背面写着一些内容，但那并不是藏宝图。",
+      "translations": {
+        "zh-Hans": "然而事实并非如此。虽然背面写着一些内容，但那并不是藏宝图。",
+        "zh-Hant": "然而事實並非如此。雖然背面寫著一些內容，但那並不是藏寶圖。",
+        "en": "However, that was not the case. Although something is written on the back, it is not a treasure map.",
+        "ja": "しかし、それは事実ではありませんでした。裏側には文字が書かれていますが、宝の地図ではありません。",
+        "ko": "하지만 사실은 그렇지 않았습니다. 뒷면에 무언가 적혀 있기는 하지만 보물지도는 아니었습니다.",
+        "vi": "Tuy nhiên, thực tế không phải như vậy. Dù mặt sau đúng là có viết chữ, nhưng đó không phải là bản đồ kho báu.",
+        "th": "แต่ความจริงไม่ได้เป็นเช่นนั้น แม้ด้านหลังจะมีข้อความเขียนอยู่บ้าง แต่ก็ไม่ใช่แผนที่สมบัติแต่อย่างใด",
+        "id": "Namun, kenyataannya tidak demikian. Memang ada sesuatu yang tertulis di sisi belakangnya, tetapi itu bukanlah peta harta karun."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 34090,
       "ja": "一晩で150～200枚が複製され、現在では「ダンラップ・ブロードサイド」と呼ばれています。",
       "rubyHtml": "<ruby>一晩<rt>ひとばん</rt></ruby>で150～200<ruby>枚<rt>まい</rt></ruby>が<ruby>複製<rt>ふくせい</rt></ruby>され、<ruby>現在<rt>げんざい</rt></ruby>では「ダンラップ・ブロードサイド」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
-      "translation": "一夜之间印制了150至200份，如今被称为“邓拉普宽幅印本”。"
+      "translation": "一夜之间印制了150至200份，如今被称为“邓拉普宽幅印本”。",
+      "translations": {
+        "zh-Hans": "一夜之间印制了150至200份，如今被称为“邓拉普宽幅印本”。",
+        "zh-Hant": "一夜之間印製了150至200份，如今被稱為「鄧拉普寬幅印本」。",
+        "en": "Between 150 and 200 copies were printed overnight, and they are now known as the \"Dunlap Broadsides.\"",
+        "ja": "ひと晩のうちに150枚から200枚が印刷され、今では「ダンラップ・ブロードサイド」と呼ばれています。",
+        "ko": "하룻밤 사이에 150~200장이 복제되었으며, 오늘날 ‘던랩 브로드사이드’라고 불리고 있습니다.",
+        "vi": "Từ 150 đến 200 bản đã được in ra chỉ trong một đêm, và ngày nay chúng được gọi là \"bản in khổ rộng Dunlap\".",
+        "th": "มีการพิมพ์สำเนาออกมา 150 ถึง 200 ฉบับภายในคืนเดียว และปัจจุบันเรียกว่า 'ดันแลป บรอดไซด์'",
+        "id": "Sebanyak 150 hingga 200 lembar dicetak dalam semalam, dan sekarang dikenal sebagai \"Dunlap Broadside\"."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 50890,
       "ja": "現存することが知られている25枚のダンラップ・ブロードサイドは、現存する当該文献の最古の写しです。手書きによる原本は現存していません。",
       "rubyHtml": "<ruby>現存<rt>げんそん</rt></ruby>することが<ruby>知<rt>し</rt></ruby>られている25<ruby>枚<rt>まい</rt></ruby>のダンラップ・ブロードサイドは、<ruby>現存<rt>げんそん</rt></ruby>する<ruby>当該文献<rt>とうがいぶんけん</rt></ruby>の<ruby>最古<rt>さいこ</rt></ruby>の<ruby>写<rt>うつ</rt></ruby>しです。<ruby>手書<rt>てが</rt></ruby>きによる<ruby>原本<rt>げんぽん</rt></ruby>は<ruby>現存<rt>げんそん</rt></ruby>していません。",
-      "translation": "已知存世的 25 份“邓拉普单页印刷版”是《独立宣言》现存最古老的文本副本，最初的手写原稿已不复存在。"
+      "translation": "已知存世的 25 份“邓拉普单页印刷版”是《独立宣言》现存最古老的文本副本，最初的手写原稿已不复存在。",
+      "translations": {
+        "zh-Hans": "已知存世的 25 份“邓拉普单页印刷版”是《独立宣言》现存最古老的文本副本，最初的手写原稿已不复存在。",
+        "zh-Hant": "已知存世的 25 份「鄧拉普單頁印刷版」是《獨立宣言》現存最古老的文本副本，最初的手寫原稿已不復存在。",
+        "en": "The 25 Dunlap Broadsides known to survive today are the oldest existing copies of the document; the original handwritten manuscript no longer exists.",
+        "ja": "今残っていることがわかっている25枚のダンラップ・ブロードサイドは、この文書の最も古い写しです。手書きの本物はもう残っていません。",
+        "ko": "현존하는 것으로 알려진 25장의 던랩 브로드사이드는 해당 문헌 중 남아 있는 가장 오래된 사본입니다. 손으로 쓴 원본은 현재 남아 있지 않습니다.",
+        "vi": "25 bản in Dunlap được biết là còn tồn tại đến nay là những bản sao lâu đời nhất còn sót lại của văn kiện này; bản gốc viết tay ban đầu không còn nữa.",
+        "th": "เอกสารดันแลป บรอดไซด์ 25 ฉบับที่ทราบว่ายังคงหลงเหลืออยู่ เป็นสำเนาที่เก่าแก่ที่สุดของเอกสารฉบับนี้ ส่วนต้นฉบับที่เขียนด้วยลายมือนั้นไม่หลงเหลืออยู่แล้ว",
+        "id": "Ke-25 lembar Dunlap Broadside yang diketahui masih bertahan hingga kini merupakan salinan tertua yang masih ada dari dokumen tersebut; naskah asli tulisan tangannya sudah tidak ada lagi."
+      }
     }
   ],
   "vocab": [
@@ -63,25 +103,85 @@
       "word": "独立宣言",
       "reading": "どくりつせんげん",
       "meaning": "独立宣言",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "独立宣言",
+        "zh-Hant": "獨立宣言",
+        "en": "declaration of independence",
+        "ja": "ある国や地域が他国の支配から離れて独立すると公式に示すこと",
+        "ko": "독립선언",
+        "vi": "tuyên ngôn độc lập",
+        "th": "คำประกาศอิสรภาพ",
+        "id": "deklarasi kemerdekaan"
+      }
     },
     {
       "word": "裏面",
       "reading": "りめん",
       "meaning": "背面",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "背面",
+        "zh-Hant": "背面",
+        "en": "reverse side, back side",
+        "ja": "表とは反対側の面、裏側",
+        "ko": "뒷면, 이면",
+        "vi": "mặt sau, mặt trái",
+        "th": "ด้านหลัง",
+        "id": "sisi belakang, bagian belakang"
+      }
     },
     {
       "word": "複製",
       "reading": "ふくせい",
       "meaning": "复制、印制",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "复制、印制",
+        "zh-Hant": "複製、印製",
+        "en": "reproduction, duplication, printing copies",
+        "ja": "元のものと同じ写しをいくつも作ること",
+        "ko": "복제, 복사 제작",
+        "vi": "sao chép, nhân bản, in sao",
+        "th": "การทำสำเนา, การคัดลอก, การพิมพ์ซ้ำ",
+        "id": "reproduksi, penggandaan, pencetakan salinan"
+      }
     },
     {
       "word": "原本",
       "reading": "げんぽん",
       "meaning": "原稿、原本",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "原稿、原本",
+        "zh-Hant": "原稿、原本",
+        "en": "original manuscript, original document",
+        "ja": "コピーや印刷のもとになった最初の文書",
+        "ko": "원본, 원고",
+        "vi": "bản gốc, nguyên bản",
+        "th": "ต้นฉบับ, ฉบับดั้งเดิม",
+        "id": "naskah asli, dokumen asli"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 历史：美国《独立宣言》与电影彩蛋揭秘",
+    "zh-Hant": "N1 歷史：美國《獨立宣言》與電影彩蛋揭秘",
+    "en": "N1 History: The Back of the U.S. Declaration of Independence & the Dunlap Broadside",
+    "ja": "アメリカ独立宣言書の裏面とダンラップ版",
+    "ko": "N1 역사: 미국 독립선언서 뒷면의 진실과 던랩 인쇄본",
+    "vi": "N1 Lịch sử: Mặt sau Bản Tuyên ngôn Độc lập Hoa Kỳ và ấn bản Dunlap",
+    "th": "N1 ประวัติศาสตร์: ด้านหลังคำประกาศอิสรภาพสหรัฐฯ และฉบับพิมพ์ดันแลป",
+    "id": "N1 Sejarah: Sisi Belakang Deklarasi Kemerdekaan AS dan Edisi Dunlap Broadside"
+  },
+  "summary_i18n": {
+    "zh-Hans": "4 句同源趣闻历史：揭秘电影《国家宝藏》里“独立宣言背面藏宝图”的真相，以及连夜赶印、如今仅存 25 份的邓拉普初版。",
+    "zh-Hant": "4 句同源趣聞歷史：揭秘電影《國家寶藏》裡「獨立宣言背面藏寶圖」的真相，以及連夜趕印、如今僅存 25 份的鄧拉普初版。",
+    "en": "4 engaging historical trivia sentences uncovering the truth behind the 'treasure map on the back of the Declaration of Independence' from the film National Treasure, and the overnight Dunlap Broadside prints of which only 25 copies survive today.",
+    "ja": "映画『ナショナル・トレジャー』で有名な「独立宣言書の裏の宝の地図」の真相と、一晩で印刷され現在25枚のみ残るダンラップ版の歴史をたどる4文です。",
+    "ko": "영화 《내셔널 트레저》 속 ‘독립선언서 뒷면 보물지도’의 진실과, 하룻밤 사이에 인쇄되어 현재 25장만 남아 있는 던랩 브로드사이드의 역사를 담은 4문장입니다.",
+    "vi": "4 câu chuyện lịch sử thú vị: hé lộ sự thật đằng sau \"bản đồ kho báu mặt sau Tuyên ngôn Độc lập\" trong phim Kho Báu Quốc Gia và những bản in Dunlap được in cấp tốc trong một đêm mà nay chỉ còn 25 bản tồn tại.",
+    "th": "4 ประโยคเกร็ดประวัติศาสตร์สุดน่าสนใจ เปิดเผยความจริงเรื่อง 'แผนที่สมบัติหลังคำประกาศอิสรภาพ' จากภาพยนตร์ National Treasure และฉบับพิมพ์ดันแลปที่เร่งพิมพ์ภายในคืนเดียวซึ่งปัจจุบันเหลืออยู่เพียง 25 ฉบับ",
+    "id": "4 kalimat trivia sejarah menarik: mengungkap kebenaran di balik 'peta harta karun di belakang Deklarasi Kemerdekaan' dalam film National Treasure, serta cetakan Dunlap Broadside yang dibuat dalam semalam dan kini hanya tersisa 25 lembar."
+  }
 }

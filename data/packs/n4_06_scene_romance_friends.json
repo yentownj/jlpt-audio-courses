@@ -31,7 +31,17 @@
       "endMs": 6097,
       "ja": "彼女の誕生日プレゼント、ぴったりのものを見つけたんだ！喜んでもらえるといいな。",
       "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>プレゼント、ぴったりのものを<ruby>見<rt>み</rt></ruby>つけたんだ！<ruby>喜<rt>よろこ</rt></ruby>んでもらえるといいな。",
-      "translation": "我找到了特别适合她的生日礼物！希望她会喜欢。"
+      "translation": "我找到了特别适合她的生日礼物！希望她会喜欢。",
+      "translations": {
+        "zh-Hans": "我找到了特别适合她的生日礼物！希望她会喜欢。",
+        "zh-Hant": "我找到了特別適合她的生日禮物！希望她會喜歡。",
+        "en": "I found the perfect birthday present for her! I hope she likes it.",
+        "ja": "彼女の誕生日にちょうどいいプレゼントを見つけました！喜んでくれるとうれしいです。",
+        "ko": "그녀의 생일 선물로 딱 맞는 걸 찾았어! 좋아해 줬으면 좋겠다.",
+        "vi": "Mình đã tìm được món quà sinh nhật cực kỳ hợp với cô ấy! Hy vọng cô ấy sẽ thích.",
+        "th": "ฉันหาของขวัญวันเกิดที่เหมาะกับเธอสุดๆ เจอแล้วล่ะ! หวังว่าเธอจะชอบนะ",
+        "id": "Aku menemukan kado ulang tahun yang pas banget untuknya! Semoga dia suka."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 13484,
       "ja": "今日のデートはロマンティックだった！夜景を見ながら手を繋いで、とても幸せな気持ちになったよ。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のデートはロマンティックだった！<ruby>夜景<rt>やけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>ながら<ruby>手<rt>て</rt></ruby>を<ruby>繋<rt>つな</rt></ruby>いで、とても<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>気持<rt>きも</rt></ruby>ちになったよ。",
-      "translation": "今天的约会好浪漫！一边看夜景一边牵着手，感觉特别幸福。"
+      "translation": "今天的约会好浪漫！一边看夜景一边牵着手，感觉特别幸福。",
+      "translations": {
+        "zh-Hans": "今天的约会好浪漫！一边看夜景一边牵着手，感觉特别幸福。",
+        "zh-Hant": "今天的約會好浪漫！一邊看夜景一邊牽著手，感覺特別幸福。",
+        "en": "Today's date was so romantic! Holding hands while looking at the night view made me feel so happy.",
+        "ja": "今日のデートはすてきでした！きれいな夜の景色を見ながら手をつないで、とても幸せでした。",
+        "ko": "오늘 데이트 정말 로맨틱했어! 야경을 보면서 손을 잡으니 정말 행복한 기분이 들었어.",
+        "vi": "Buổi hẹn hò hôm nay lãng mạn quá! Vừa ngắm cảnh đêm vừa nắm tay nhau, cảm giác thật sự rất hạnh phúc.",
+        "th": "เดตวันนี้โรแมนติกมากเลย! ได้จับมือกันไปพลางชมวิวกลางคืนไปพลาง รู้สึกมีความสุขสุดๆ เลยล่ะ",
+        "id": "Kencan hari ini romantis sekali! Berpegangan tangan sambil menikmati pemandangan malam membuatku merasa sangat bahagia."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 21586,
       "ja": "彼女が私にほほ笑みを浮かべてくれたとき、とっても嬉しかったんだ。幸せな気持ちでいっぱいだ。",
       "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>が<ruby>私<rt>わたし</rt></ruby>にほほ<ruby>笑<rt>え</rt></ruby>みを<ruby>浮<rt>う</rt></ruby>かべてくれたとき、とっても<ruby>嬉<rt>うれ</rt></ruby>しかったんだ。<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>気持<rt>きも</rt></ruby>ちでいっぱいだ。",
-      "translation": "当她朝我露出微笑的时候，我真的好开心。心里满满都是幸福感。"
+      "translation": "当她朝我露出微笑的时候，我真的好开心。心里满满都是幸福感。",
+      "translations": {
+        "zh-Hans": "当她朝我露出微笑的时候，我真的好开心。心里满满都是幸福感。",
+        "zh-Hant": "當她朝我露出微笑的時候，我真的好開心。心裡滿滿都是幸福感。",
+        "en": "When she smiled at me, I was so happy. My heart is full of happiness.",
+        "ja": "彼女がわたしに優しく笑ってくれたとき、とてもうれしかったです。幸せな気持ちでいっぱいです。",
+        "ko": "그녀가 나를 향해 미소 지어 주었을 때 정말 기뻤어. 행복한 기분으로 가득해.",
+        "vi": "Khi cô ấy mỉm cười với mình, mình thực sự rất vui. Trong lòng tràn ngập cảm giác hạnh phúc.",
+        "th": "ตอนที่เธอยิ้มให้ฉัน ฉันดีใจมากเลย หัวใจพองโตเต็มไปด้วยความสุขไปหมด",
+        "id": "Saat dia tersenyum padaku, aku benar-benar senang. Hatiku dipenuhi rasa bahagia."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 30453,
       "ja": "久しぶりに会った友人と一緒に過ごす時間は最高だった！会話も盛り上がって、本当に楽しかった！",
       "rubyHtml": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>った<ruby>友人<rt>ゆうじん</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>会話<rt>かいわ</rt></ruby>も<ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>がって、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>楽<rt>たの</rt></ruby>しかった！",
-      "translation": "和久违的朋友一起度过的时光太棒了！聊得特别投机，真的好开心！"
+      "translation": "和久违的朋友一起度过的时光太棒了！聊得特别投机，真的好开心！",
+      "translations": {
+        "zh-Hans": "和久违的朋友一起度过的时光太棒了！聊得特别投机，真的好开心！",
+        "zh-Hant": "和久違的朋友一起度過的時光太棒了！聊得特別投機，真的好開心！",
+        "en": "Spending time with a friend I hadn't seen in a long time was the best! Our conversation was so lively, and I had a truly great time!",
+        "ja": "久しぶりに会った友達と過ごした時間は最高でした！話もとてもはずんで、本当に楽しかったです！",
+        "ko": "오랜만에 만난 친구와 함께 보낸 시간이 최고였어! 대화도 신나게 이어져서 정말 즐거웠어!",
+        "vi": "Khoảng thời gian bên người bạn lâu ngày mới gặp thật tuyệt vời! Chuyện trò vô cùng rôm rả, thực sự rất vui!",
+        "th": "ช่วงเวลาที่ได้อยู่กับเพื่อนที่ไม่ได้เจอกันนานยอดเยี่ยมมากเลย! คุยกันอย่างออกรส สนุกสุดๆ ไปเลย!",
+        "id": "Waktu yang kuhabiskan bersama teman yang sudah lama tak bertemu sungguh luar biasa! Obrolannya seru sekali dan aku benar-benar senang!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 36723,
       "ja": "今日は友達にたくさん手伝ってもらって、とっても感謝してるんだ。本当にありがたい！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>にたくさん<ruby>手伝<rt>てつだ</rt></ruby>ってもらって、とっても<ruby>感謝<rt>かんしゃ</rt></ruby>してるんだ。<ruby>本当<rt>ほんとう</rt></ruby>にありがたい！",
-      "translation": "今天朋友们帮了我好多忙，心里特别感激。真是太感谢了！"
+      "translation": "今天朋友们帮了我好多忙，心里特别感激。真是太感谢了！",
+      "translations": {
+        "zh-Hans": "今天朋友们帮了我好多忙，心里特别感激。真是太感谢了！",
+        "zh-Hant": "今天朋友們幫了我好多忙，心裡特別感激。真是太感謝了！",
+        "en": "My friends helped me out so much today, and I'm really grateful. I truly appreciate it!",
+        "ja": "今日は友達がたくさん助けてくれて、とても感謝しています。本当にありがたいです！",
+        "ko": "오늘 친구가 많이 도와줘서 정말 고마워하고 있어. 진짜 고맙더라!",
+        "vi": "Hôm nay được bạn bè giúp đỡ rất nhiều, mình vô cùng biết ơn. Thật sự cảm ơn rất nhiều!",
+        "th": "วันนี้เพื่อนช่วยฉันไว้เยอะแยะเลย รู้สึกซาบซึ้งใจมาก ขอบคุณจริงๆ นะ!",
+        "id": "Hari ini teman-teman banyak sekali membantuku, aku sangat berterima kasih. Sungguh sangat terbantu!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 45603,
       "ja": "今日は天気が良くて、友達と楽しく過ごせた！本当にいい気持ちだよね！また来週も会おう！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>が<ruby>良<rt>よ</rt></ruby>くて、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>楽<rt>たの</rt></ruby>しく<ruby>過<rt>す</rt></ruby>ごせた！<ruby>本当<rt>ほんとう</rt></ruby>にいい<ruby>気持<rt>きも</rt></ruby>ちだよね！また<ruby>来週<rt>らいしゅう</rt></ruby>も<ruby>会<rt>あ</rt></ruby>おう！",
-      "translation": "今天天气很好，和朋友玩得很开心！心情真舒畅啊！下周再聚吧！"
+      "translation": "今天天气很好，和朋友玩得很开心！心情真舒畅啊！下周再聚吧！",
+      "translations": {
+        "zh-Hans": "今天天气很好，和朋友玩得很开心！心情真舒畅啊！下周再聚吧！",
+        "zh-Hant": "今天天氣很好，和朋友玩得很開心！心情真舒暢啊！下週再聚吧！",
+        "en": "The weather was great today, and I had such a fun time with my friend! It feels so good, doesn't it? Let's meet again next week!",
+        "ja": "今日は天気が良くて、友達と楽しく遊べました！とてもいい気分ですね！来週もまた会いましょう！",
+        "ko": "오늘 날씨도 좋고 친구랑 즐겁게 보냈어! 정말 기분 좋지? 다음 주에 또 만나자!",
+        "vi": "Hôm nay thời tiết đẹp quá, lại được đi chơi thật vui cùng bạn! Tâm trạng thật sảng khoái nhỉ! Tuần sau lại gặp nhau nhé!",
+        "th": "วันนี้อากาศดีมาก ได้ใช้เวลาสนุกๆ กับเพื่อนด้วย! รู้สึกดีสุดๆ ไปเลยเนอะ! อาทิตย์หน้ามาเจอกันอีกนะ!",
+        "id": "Cuaca hari ini cerah dan aku bersenang-senang bersama teman! Rasanya menyenangkan sekali ya! Ayo ketemu lagi minggu depan!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "ぴったり",
       "reading": "ぴったり",
       "meaning": "正合适、恰如其分",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "正合适、恰如其分",
+        "zh-Hant": "正合適、恰如其分",
+        "en": "just right, exact fit, perfect",
+        "ja": "ちょうどよく合っている様子",
+        "ko": "딱 맞음, 알맞음",
+        "vi": "vừa vặn, cực kỳ phù hợp",
+        "th": "พอดีเป๊ะ, เหมาะเจาะ",
+        "id": "pas sekali, cocok, tepat"
+      }
     },
     {
       "word": "夜景",
       "reading": "やけい",
       "meaning": "夜景",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "夜景",
+        "zh-Hant": "夜景",
+        "en": "night view, nightscape",
+        "ja": "明かりがきれいな夜の景色",
+        "ko": "야경, 밤 풍경",
+        "vi": "cảnh đêm",
+        "th": "วิวกลางคืน, ทิวทัศน์ยามค่ำคืน",
+        "id": "pemandangan malam"
+      }
     },
     {
       "word": "ほほ笑み",
       "reading": "ほほえみ",
       "meaning": "微笑",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "微笑",
+        "zh-Hant": "微笑",
+        "en": "smile, gentle smile",
+        "ja": "声を出さずに優しくにっこり笑うこと",
+        "ko": "미소",
+        "vi": "nụ cười mỉm, nụ cười dịu dàng",
+        "th": "รอยยิ้ม, การยิ้มอย่างอ่อนโยน",
+        "id": "senyuman, senyum lembut"
+      }
     },
     {
       "word": "盛り上がる",
       "reading": "もりあがる",
       "meaning": "气氛热烈、聊得起劲",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "气氛热烈、聊得起劲",
+        "zh-Hant": "氣氛熱烈、聊得起勁",
+        "en": "to get lively, to get excited, to warm up (a conversation/party)",
+        "ja": "場や会話がとても楽しく活気づくこと",
+        "ko": "분위기가 무르익다, 신나게 달아오르다",
+        "vi": "sôi nổi, hào hứng, rôm rả",
+        "th": "คึกคัก, สนุกสนาน, คุยกันอย่างออกรส",
+        "id": "menjadi meriah, menjadi seru, mengasyikkan"
+      }
     },
     {
       "word": "感謝",
       "reading": "かんしゃ",
       "meaning": "感谢",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "感谢",
+        "zh-Hant": "感謝",
+        "en": "gratitude, thanks, appreciation",
+        "ja": "ありがたいと思ってお礼の気持ちを持つこと",
+        "ko": "감사",
+        "vi": "cảm ơn, biết ơn",
+        "th": "ความขอบคุณ, ความซาบซึ้งใจ",
+        "id": "rasa terima kasih, syukur"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N4 场景：约会浪漫与老友温情",
+    "zh-Hant": "N4 場景：約會浪漫與老友溫情",
+    "en": "N4 Everyday Scenes: Romantic Dates and Reuniting with Friends",
+    "ja": "N4 シーン別：ロマンティックなデートと友人との再会",
+    "ko": "N4 일상 회화: 로맨틱한 데이트와 오랜 친구와의 재회",
+    "vi": "N4 Tình huống: Hẹn hò lãng mạn và hội ngộ bạn cũ",
+    "th": "N4 สถานการณ์จริง: เดตสุดโรแมนติกและการกลับมาพบเพื่อนเก่า",
+    "id": "N4 Situasi Harian: Kencan Romantis dan Reuni dengan Teman"
+  },
+  "summary_i18n": {
+    "zh-Hans": "挑到完美生日礼物、浪漫夜景牵手约会、被温柔微笑治愈，以及和久违老友畅聊、感谢帮忙并相约下周再聚。",
+    "zh-Hant": "挑到完美生日禮物、浪漫夜景牽手約會、被溫柔微笑治癒，以及和久違老友暢聊、感謝幫忙並相約下週再聚。",
+    "en": "Finding the perfect birthday gift, holding hands under a romantic night view, being warmed by a gentle smile, catching up with an old friend, expressing gratitude for help, and planning to meet again next week.",
+    "ja": "ぴったりの誕生日プレゼントを見つけた喜びや夜景デート、優しいほほ笑みへの幸せな気持ち、さらに久しぶりの友人との楽しい時間や感謝の表現を学びます。",
+    "ko": "딱 맞는 생일 선물을 찾은 기쁨과 야경 데이트, 따뜻한 미소에 느끼는 행복감, 그리고 오랜만에 만난 친구와의 즐거운 수다와 감사 인사를 배워 봅니다.",
+    "vi": "Tìm được món quà sinh nhật hoàn hảo, hẹn hò nắm tay ngắm cảnh đêm lãng mạn, ấm lòng trước nụ cười dịu dàng, cùng những câu chuyện rôm rả, lời cảm ơn và hẹn gặp lại bạn cũ vào tuần sau.",
+    "th": "เรียนรู้การสื่อสารความสุขจากการหาของขวัญวันเกิดที่ถูกใจ เดตจับมือชมวิวกลางคืนสุดโรแมนติก รอยยิ้มอันอบอุ่น รวมถึงการพูดคุยอย่างออกรสกับเพื่อนที่ไม่ได้เจอกันนาน การขอบคุณ และนัดเจอกันใหม่สัปดาห์หน้า",
+    "id": "Belajar ungkapan bahagia saat menemukan kado ulang tahun yang pas, kencan romantis bergandengan tangan menikmati pemandangan malam, senyuman hangat, hingga obrolan seru, ucapan terima kasih, dan janji bertemu lagi dengan teman lama minggu depan."
+  }
 }

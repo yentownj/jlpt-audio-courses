@@ -31,7 +31,17 @@
       "endMs": 7888,
       "ja": "この映画は豪華キャストが出演していて、もうすぐ公開されるんだ。私は今から楽しみにしているよ！",
       "rubyHtml": "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>豪華<rt>ごうか</rt></ruby>キャストが<ruby>出演<rt>しゅつえん</rt></ruby>していて、もうすぐ<ruby>公開<rt>こうかい</rt></ruby>されるんだ。<ruby>私<rt>わたし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>から<ruby>楽<rt>たの</rt></ruby>しみにしているよ！",
-      "translation": "这部电影演员阵容超豪华，马上就要上映了。我现在就已经满怀期待了！"
+      "translation": "这部电影演员阵容超豪华，马上就要上映了。我现在就已经满怀期待了！",
+      "translations": {
+        "zh-Hans": "这部电影演员阵容超豪华，马上就要上映了。我现在就已经满怀期待了！",
+        "zh-Hant": "這部電影演員陣容超豪華，馬上就要上映了。我現在就已經滿懷期待了！",
+        "en": "This movie features a star-studded cast and is coming out soon. I'm already looking forward to it!",
+        "ja": "この映画には有名な俳優がたくさん出ていて、もうすぐ映画館で始まります。今からとても楽しみです！",
+        "ko": "이 영화는 호화 캐스팅으로 곧 개봉한대. 나 지금부터 기대하고 있어!",
+        "vi": "Bộ phim này quy tụ dàn diễn viên cực kỳ đình đám và sắp công chiếu rồi đấy. Ngay từ bây giờ mình đã rất mong chờ rồi!",
+        "th": "หนังเรื่องนี้มีนักแสดงระดับท็อปมาร่วมแสดงเยอะมาก และกำลังจะเข้าฉายเร็วๆ นี้แล้ว ฉันตั้งตารอดูตั้งแต่ตอนนี้เลย!",
+        "id": "Film ini dibintangi jajaran pemeran yang luar biasa dan akan segera tayang. Aku sudah menantikannya dari sekarang!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 13735,
       "ja": "あの新しい映画の音楽は有名な作曲家が作ったんですか？素晴らしい！",
       "rubyHtml": "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>映画<rt>えいが</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>作曲家<rt>さっきょくか</rt></ruby>が<ruby>作<rt>つく</rt></ruby>ったんですか？<ruby>素晴<rt>すば</rt></ruby>らしい！",
-      "translation": "那部新电影的配乐是著名作曲家创作的吗？太棒了！"
+      "translation": "那部新电影的配乐是著名作曲家创作的吗？太棒了！",
+      "translations": {
+        "zh-Hans": "那部新电影的配乐是著名作曲家创作的吗？太棒了！",
+        "zh-Hant": "那部新電影的配樂是著名作曲家創作的嗎？太棒了！",
+        "en": "Was the music for that new movie composed by a famous composer? That's wonderful!",
+        "ja": "あの新しい映画の音楽は、有名な作曲家が作ったのですか？すごいですね！",
+        "ko": "저 새 영화의 음악은 유명한 작곡가가 만든 건가요? 훌륭하네요!",
+        "vi": "Nhạc của bộ phim mới kia là do nhà soạn nhạc nổi tiếng sáng tác sao? Tuyệt vời quá!",
+        "th": "เพลงประกอบของหนังใหม่เรื่องนั้นแต่งโดยนักแต่งเพลงชื่อดังเหรอครับ/คะ? ยอดเยี่ยมมากเลย!",
+        "id": "Musik film baru itu diciptakan oleh komposer terkenal? Luar biasa!"
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 18901,
       "ja": "そのアニメの主人公の声優さんはこの人なんですか？！知らなかった！",
       "rubyHtml": "そのアニメの<ruby>主人公<rt>しゅじんこう</rt></ruby>の<ruby>声優<rt>せいゆう</rt></ruby>さんはこの<ruby>人<rt>ひと</rt></ruby>なんですか？！<ruby>知<rt>し</rt></ruby>らなかった！",
-      "translation": "那部动漫主角的声优原来是这位啊？！我完全不知道！"
+      "translation": "那部动漫主角的声优原来是这位啊？！我完全不知道！",
+      "translations": {
+        "zh-Hans": "那部动漫主角的声优原来是这位啊？！我完全不知道！",
+        "zh-Hant": "那部動漫主角的聲優原來是這位啊？！我完全不知道！",
+        "en": "This person is the voice actor for the main character of that anime?! I had no idea!",
+        "ja": "そのアニメの主人公の声を担当しているのはこの人なのですか？！知りませんでした！",
+        "ko": "그 애니메이션 주인공의 성우가 이분이었어요?! 전혀 몰랐어요!",
+        "vi": "Diễn viên lồng tiếng cho nhân vật chính của bộ anime đó lại là người này sao?! Mình không biết luôn đấy!",
+        "th": "นักพากย์ตัวเอกของอนิเมะเรื่องนั้นคือคนนี้เหรอครับ/คะเนี่ย?! ไม่รู้มาก่อนเลย!",
+        "id": "Pengisi suara tokoh utama anime itu ternyata orang ini?! Aku sama sekali tidak tahu!"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 22818,
       "ja": "あのゲームの攻略法を知っているんですか？すごい！",
       "rubyHtml": "あのゲームの<ruby>攻略法<rt>こうりゃくほう</rt></ruby>を<ruby>知<rt>し</rt></ruby>っているんですか？すごい！",
-      "translation": "你知道那个游戏的攻略方法吗？太厉害了！"
+      "translation": "你知道那个游戏的攻略方法吗？太厉害了！",
+      "translations": {
+        "zh-Hans": "你知道那个游戏的攻略方法吗？太厉害了！",
+        "zh-Hant": "你知道那個遊戲的攻略方法嗎？太厲害了！",
+        "en": "You know how to beat that game? Amazing!",
+        "ja": "あのゲームの上手なクリアの仕方を知っているのですか？すごいですね！",
+        "ko": "저 게임 공략법을 알고 계신가요? 대단하네요!",
+        "vi": "Bạn biết cách phá đảo trò chơi đó sao? Giỏi thật đấy!",
+        "th": "คุณรู้วิธีผ่านด่านของเกมนั้นด้วยเหรอครับ/คะ? สุดยอดเลย!",
+        "id": "Kamu tahu cara menaklukkan game itu? Hebat sekali!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 29306,
       "ja": "このアプリの更新速度が早い！たった数日で新しい機能が追加されるとは。",
       "rubyHtml": "このアプリの<ruby>更新<rt>こうしん</rt></ruby><ruby>速度<rt>そくど</rt></ruby>が<ruby>早<rt>はや</rt></ruby>い！たった<ruby>数日<rt>すうじつ</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>機能<rt>きのう</rt></ruby>が<ruby>追加<rt>ついか</rt></ruby>されるとは。",
-      "translation": "这款应用的更新速度真快！短短几天就加上了新功能。"
+      "translation": "这款应用的更新速度真快！短短几天就加上了新功能。",
+      "translations": {
+        "zh-Hans": "这款应用的更新速度真快！短短几天就加上了新功能。",
+        "zh-Hant": "這款應用的更新速度真快！短短幾天就加上了新功能。",
+        "en": "This app updates so fast! To think new features get added in just a few days.",
+        "ja": "このアプリはアップデートがとても早いです！たった数日で新しい機能がふえるなんて驚きです。",
+        "ko": "이 앱은 업데이트 속도가 정말 빠르네! 겨우 며칠 만에 새 기능이 추가되다니.",
+        "vi": "Ứng dụng này cập nhật nhanh thật đấy! Chỉ vài ngày thôi mà đã thêm tính năng mới rồi.",
+        "th": "แอปนี้อัปเดตไวมากเลย! ไม่น่าเชื่อว่าแค่ไม่กี่วันก็มีฟีเจอร์ใหม่เพิ่มเข้ามาแล้ว",
+        "id": "Kecepatan pembaruan aplikasi ini luar biasa cepat! Hanya dalam beberapa hari saja fitur baru sudah ditambahkan."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 36354,
       "ja": "このアプリはボタン一つで自動的に美しいグラフを生成できるんですか？すごい技術ですね！",
       "rubyHtml": "このアプリはボタン<ruby>一<rt>ひと</rt></ruby>つで<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>美<rt>うつく</rt></ruby>しいグラフを<ruby>生成<rt>せいせい</rt></ruby>できるんですか？すごい<ruby>技術<rt>ぎじゅつ</rt></ruby>ですね！",
-      "translation": "这款应用按一下按钮就能自动生成漂亮的图表吗？技术真厉害！"
+      "translation": "这款应用按一下按钮就能自动生成漂亮的图表吗？技术真厉害！",
+      "translations": {
+        "zh-Hans": "这款应用按一下按钮就能自动生成漂亮的图表吗？技术真厉害！",
+        "zh-Hant": "這款應用按一下按鈕就能自動生成漂亮的圖表嗎？技術真厲害！",
+        "en": "Can this app automatically generate beautiful charts with just one button? What amazing technology!",
+        "ja": "このアプリはボタンを1回押すだけで、自動的にきれいなグラフを作れるのですか？すごい技術ですね！",
+        "ko": "이 앱은 버튼 하나만으로 자동으로 멋진 그래프를 만들어 낼 수 있나요? 대단한 기술이네요!",
+        "vi": "Ứng dụng này chỉ cần nhấn một nút là có thể tự động tạo ra biểu đồ đẹp mắt sao? Công nghệ thật đáng nể!",
+        "th": "แอปนี้แค่กดปุ่มเดียวก็สร้างกราฟสวยๆ ได้โดยอัตโนมัติเลยเหรอครับ/คะ? เทคโนโลยีสุดยอดจริงๆ!",
+        "id": "Aplikasi ini bisa membuat grafik yang indah secara otomatis hanya dengan satu tombol? Teknologi yang luar biasa ya!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "豪華",
       "reading": "ごうか",
       "meaning": "豪华的",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "豪华的",
+        "zh-Hant": "豪華的",
+        "en": "luxurious, extravagant, star-studded",
+        "ja": "とてもりっぱでぜいたくな様子",
+        "ko": "호화로운, 화려한",
+        "vi": "sang trọng, lộng lẫy, đình đám",
+        "th": "หรูหรา, อลังการ, ยิ่งใหญ่",
+        "id": "mewah, megah, bertabur bintang"
+      }
     },
     {
       "word": "作曲家",
       "reading": "さっきょくか",
       "meaning": "作曲家",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "作曲家",
+        "zh-Hant": "作曲家",
+        "en": "composer",
+        "ja": "音楽の曲を作ることを仕事にしている人",
+        "ko": "작곡가",
+        "vi": "nhà soạn nhạc",
+        "th": "นักแต่งเพลง, คีตกวี",
+        "id": "komposer, penggubah lagu"
+      }
     },
     {
       "word": "声優",
       "reading": "せいゆう",
       "meaning": "配音演员、声优",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "配音演员、声优",
+        "zh-Hant": "配音演員、聲優",
+        "en": "voice actor, voice actress",
+        "ja": "アニメや映画などで声の演技をする俳優",
+        "ko": "성우",
+        "vi": "diễn viên lồng tiếng",
+        "th": "นักพากย์เสียง",
+        "id": "pengisi suara, seiyu"
+      }
     },
     {
       "word": "攻略法",
       "reading": "こうりゃくほう",
       "meaning": "攻略方法",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "攻略方法",
+        "zh-Hant": "攻略方法",
+        "en": "strategy guide, walkthrough, method for clearing a game",
+        "ja": "ゲームやむずかしい課題をうまくクリアするための方法",
+        "ko": "공략법",
+        "vi": "cách phá đảo, hướng dẫn chơi game",
+        "th": "วิธีผ่านด่าน, คู่มือการเล่นเกม",
+        "id": "panduan strategi, cara menaklukkan (game)"
+      }
     },
     {
       "word": "生成",
       "reading": "せいせい",
       "meaning": "生成",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "生成",
+        "zh-Hant": "生成",
+        "en": "generation, creation, producing",
+        "ja": "新しいものやデータなどを作り出すこと",
+        "ko": "생성",
+        "vi": "tạo ra, sản sinh, kết xuất",
+        "th": "การสร้างขึ้น, การประมวลผลสร้าง",
+        "id": "pembuatan, penghasilan, generasi"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 场景：影视、游戏与科技新品聊不停",
+    "zh-Hant": "N2 場景：影視、遊戲與科技新品聊不停",
+    "en": "N2 Everyday Scenes: Talking Movies, Anime, Games & New Apps",
+    "ja": "N2 シーン別：新作映画・アニメ・ゲームと最新アプリ",
+    "ko": "N2 일상 회화: 신작 영화·애니·게임과 최신 앱 수다",
+    "vi": "N2 Tình huống: Trò chuyện về phim ảnh, anime, game và ứng dụng mới",
+    "th": "N2 สถานการณ์จริง: คุยเรื่องหนังใหม่ อนิเมะ เกม และแอปพลิเคชันล่าสุด",
+    "id": "N2 Situasi Harian: Obrolan Film Baru, Anime, Game & Aplikasi Terbaru"
+  },
+  "summary_i18n": {
+    "zh-Hans": "聊新片豪华阵容与名家配乐、惊叹动画声优阵容、讨论游戏攻略，以及夸赞 App 极速更新与一键生成图表。",
+    "zh-Hant": "聊新片豪華陣容與名家配樂、驚歎動畫聲優陣容、討論遊戲攻略，以及誇讚 App 極速更新與一鍵生成圖表。",
+    "en": "Chatting about a star-studded upcoming film and its famed composer, reacting in surprise to an anime voice actor, discussing game walkthroughs, and praising an app's rapid updates and one-click chart generation.",
+    "ja": "豪華キャストの新作映画や名作曲家の音楽、アニメの声優への驚き、ゲームの攻略法、さらにアプリの素早い更新や自動グラフ生成機能など、エンタメとITの話題を練習します。",
+    "ko": "화려한 출연진의 신작 영화와 유명 작곡가의 음악, 애니메이션 성우에 대한 놀라움, 게임 공략법, 빠른 앱 업데이트와 원클릭 그래프 생성 기능까지 엔터테인먼트와 IT 화제를 연습합니다.",
+    "vi": "Trò chuyện về dàn diễn viên đình đám và nhạc phim của tác phẩm mới, trầm trồ trước diễn viên lồng tiếng anime, bàn về mẹo phá đảo game, cũng như khen ngợi ứng dụng cập nhật siêu tốc và tạo biểu đồ chỉ bằng một nút bấm.",
+    "th": "ฝึกพูดคุยเรื่องหนังใหม่ที่มีนักแสดงระดับแม่เหล็กและเพลงประกอบจากนักแต่งเพลงชื่อดัง ตื่นเต้นกับนักพากย์อนิเมะ คุยเรื่องวิธีผ่านด่านเกม รวมถึงชื่นชมแอปที่อัปเดตไวและสร้างกราฟสวยๆ ได้ในปุ่มเดียว",
+    "id": "Berlatih percakapan seputar film baru bertabur bintang dan komposer ternama, terkejut mengetahui pengisi suara anime, membahas panduan game, serta memuji pembaruan cepat aplikasi dan fitur pembuatan grafik otomatis."
+  }
 }

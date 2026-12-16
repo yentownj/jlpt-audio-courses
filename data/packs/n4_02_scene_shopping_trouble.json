@@ -31,7 +31,17 @@
       "endMs": 4671,
       "ja": "無駄遣いばかりして何が楽しいの？金を大事にしろよ。",
       "rubyHtml": "<ruby>無駄遣<rt>むだづか</rt></ruby>いばかりして<ruby>何<rt>なに</rt></ruby>が<ruby>楽<rt>たの</rt></ruby>しいの？<ruby>金<rt>かね</rt></ruby>を<ruby>大事<rt>だいじ</rt></ruby>にしろよ。",
-      "translation": "老是乱花钱到底有什么好玩的？珍惜一点钱吧。"
+      "translation": "老是乱花钱到底有什么好玩的？珍惜一点钱吧。",
+      "translations": {
+        "zh-Hans": "老是乱花钱到底有什么好玩的？珍惜一点钱吧。",
+        "zh-Hant": "老是亂花錢到底有什麼好玩的？珍惜一點錢吧。",
+        "en": "What's so fun about wasting money all the time? Take better care of your money!",
+        "ja": "いらないことにお金ばかり使って何が楽しいの？お金をもっと大切にしなさい。",
+        "ko": "낭비만 해서 뭐가 재밌어? 돈을 좀 아껴 써.",
+        "vi": "Cứ tiêu xài phung phí mãi thì có gì vui chứ? Hãy biết quý trọng đồng tiền đi.",
+        "th": "เอาแต่ใช้เงินฟุ่มเฟือยมันสนุกตรงไหนกัน? รู้จักเห็นคุณค่าของเงินหน่อยสิ",
+        "id": "Apa serunya terus-terusan boros? Hargai uangmu dong!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 9336,
       "ja": "こんなに如何わしい商売しているとは知らなかったよ！信用していたのに。",
       "rubyHtml": "こんなに<ruby>如何<rt>いかが</rt></ruby>わしい<ruby>商売<rt>しょうばい</rt></ruby>しているとは<ruby>知<rt>し</rt></ruby>らなかったよ！<ruby>信用<rt>しんよう</rt></ruby>していたのに。",
-      "translation": "真没想到你在做这么不正经的生意！我本来还那么信任你。"
+      "translation": "真没想到你在做这么不正经的生意！我本来还那么信任你。",
+      "translations": {
+        "zh-Hans": "真没想到你在做这么不正经的生意！我本来还那么信任你。",
+        "zh-Hant": "真沒想到你在做這麼不正經的生意！我本來還那麼信任你。",
+        "en": "I had no idea you were running such a shady business! And here I trusted you.",
+        "ja": "こんなに怪しい商売をしているとは知りませんでした！信じていたのに。",
+        "ko": "이렇게 수상한 장사를 하고 있을 줄은 몰랐어! 믿고 있었는데.",
+        "vi": "Tôi không ngờ anh lại làm ăn mờ ám đến thế! Vậy mà tôi đã tin tưởng anh.",
+        "th": "ไม่นึกเลยว่าจะทำธุรกิจไม่ชอบมาพากลขนาดนี้! ทั้งที่เคยไว้ใจแท้ ๆ",
+        "id": "Aku tidak menyangka kau menjalankan bisnis seburuk dan semencurigakan ini! Padahal aku sudah memercayaimu."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 14427,
       "ja": "こんなインチキ商品を売っているとは何事だ！お金を返せ！",
       "rubyHtml": "こんなインチキ<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>売<rt>う</rt></ruby>っているとは<ruby>何事<rt>なにごと</rt></ruby>だ！お<ruby>金<rt>かね</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>せ！",
-      "translation": "卖这种假冒伪劣商品算怎么回事！快把钱退回来！"
+      "translation": "卖这种假冒伪劣商品算怎么回事！快把钱退回来！",
+      "translations": {
+        "zh-Hans": "卖这种假冒伪劣商品算怎么回事！快把钱退回来！",
+        "zh-Hant": "賣這種假冒偽劣商品算怎麼回事！快把錢退回來！",
+        "en": "What is the meaning of selling rip-off goods like this?! Give me my money back!",
+        "ja": "こんなごまかしの商品を売るなんてひどい！お金を返してください！",
+        "ko": "이런 엉터리 상품을 팔다니 이게 무슨 짓이야! 당장 돈 돌려줘!",
+        "vi": "Bán thứ hàng lừa đảo thế này là sao hả?! Trả lại tiền cho tôi!",
+        "th": "เอาของปลอมหลอกลวงแบบนี้มาขายได้ยังไงกัน! เอาเงินคืนมาเดี๋ยวนี้!",
+        "id": "Apa-apaan menjual barang tipuan seperti ini?! Kembalikan uangku!"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 21633,
       "ja": "本物と思ったら偽者だったなんて本当に信じられない。気持ち悪い！",
       "rubyHtml": "<ruby>本物<rt>ほんもの</rt></ruby>と<ruby>思<rt>おも</rt></ruby>ったら<ruby>偽者<rt>にせもの</rt></ruby>だったなんて<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>信<rt>しん</rt></ruby>じられない。<ruby>気持<rt>きも</rt></ruby>ち<ruby>悪<rt>わる</rt></ruby>い！",
-      "translation": "以为是正品结果竟然是假货，真是难以置信。太恶心了！"
+      "translation": "以为是正品结果竟然是假货，真是难以置信。太恶心了！",
+      "translations": {
+        "zh-Hans": "以为是正品结果竟然是假货，真是难以置信。太恶心了！",
+        "zh-Hant": "以為是正品結果竟然是假貨，真是難以置信。太噁心了！",
+        "en": "I can't believe what I thought was genuine turned out to be a fake. That's disgusting!",
+        "ja": "本物だと思っていたのに偽物だったなんて本当に信じられません。嫌な気分です！",
+        "ko": "진짜인 줄 알았는데 가짜였다니 정말 믿을 수가 없어. 기분 나빠!",
+        "vi": "Cứ tưởng là hàng thật ai ngờ lại là đồ giả, thật không thể tin nổi. Thấy ghê quá đi!",
+        "th": "นึกว่าเป็นของแท้ ที่ไหนได้กลับเป็นของปลอม ไม่อยากจะเชื่อเลย น่าขยะแขยงจริง ๆ!",
+        "id": "Benar-benar tak percaya barang yang kukira asli ternyata palsu. Menjijikkan sekali!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 27374,
       "ja": "国の通貨危機で物価が暴騰して、買い物ができなくなるかもしれない。",
       "rubyHtml": "<ruby>国<rt>くに</rt></ruby>の<ruby>通貨<rt>つうか</rt></ruby><ruby>危機<rt>きき</rt></ruby>で<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>暴騰<rt>ぼうとう</rt></ruby>して、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>ができなくなるかもしれない。",
-      "translation": "受国家货币危机影响，物价暴涨，说不定以后都买不起东西了。"
+      "translation": "受国家货币危机影响，物价暴涨，说不定以后都买不起东西了。",
+      "translations": {
+        "zh-Hans": "受国家货币危机影响，物价暴涨，说不定以后都买不起东西了。",
+        "zh-Hant": "受國家貨幣危機影響，物價暴漲，說不定以後都買不起東西了。",
+        "en": "Prices are skyrocketing due to the nation's currency crisis, so we might not even be able to afford shopping anymore.",
+        "ja": "国のお金の価値が大きく下がったせいで物の値段が急に高くなり、買い物ができなくなるかもしれません。",
+        "ko": "국가의 통화 위기로 물가가 폭등해서 물건을 못 사게 될지도 몰라.",
+        "vi": "Vì khủng hoảng tiền tệ của đất nước mà vật giá tăng vọt, có khi sắp chẳng mua sắm nổi nữa rồi.",
+        "th": "วิกฤตค่าเงินของประเทศทำให้ราคาสินค้าพุ่งสูงขึ้นอย่างหนัก จนต่อไปอาจจะซื้อของไม่ไหวแล้วก็ได้",
+        "id": "Akibat krisis mata uang negara, harga-harga melonjak tajam sehingga kita mungkin tidak akan mampu berbelanja lagi."
+      }
     }
   ],
   "vocab": [
@@ -71,31 +121,101 @@
       "word": "無駄遣い",
       "reading": "むだづかい",
       "meaning": "乱花钱、浪费",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "乱花钱、浪费",
+        "zh-Hant": "亂花錢、浪費",
+        "en": "wasteful spending; squandering money",
+        "ja": "必要のないことにお金を使うこと",
+        "ko": "낭비, 헛되이 돈을 씀",
+        "vi": "tiêu xài hoang phí, lãng phí",
+        "th": "การใช้เงินฟุ่มเฟือย, ความสุรุ่ยสุร่าย",
+        "id": "pemborosan; menghambur-hamburkan uang"
+      }
     },
     {
       "word": "商売",
       "reading": "しょうばい",
       "meaning": "生意、买卖",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "生意、买卖",
+        "zh-Hant": "生意、買賣",
+        "en": "business; trade; commerce",
+        "ja": "物を売ったりサービスを提供してお金を稼ぐ仕事",
+        "ko": "장사, 사업",
+        "vi": "việc buôn bán, kinh doanh",
+        "th": "การค้าขาย, ธุรกิจ",
+        "id": "dagang; bisnis; usaha"
+      }
     },
     {
       "word": "商品",
       "reading": "しょうひん",
       "meaning": "商品",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "商品",
+        "zh-Hant": "商品",
+        "en": "goods; product; merchandise",
+        "ja": "店などで売るための品物",
+        "ko": "상품, 물건",
+        "vi": "hàng hóa, sản phẩm",
+        "th": "สินค้า",
+        "id": "barang dagangan; produk"
+      }
     },
     {
       "word": "偽者",
       "reading": "にせもの",
       "meaning": "假货、冒牌货",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "假货、冒牌货",
+        "zh-Hant": "假貨、冒牌貨",
+        "en": "fake; counterfeit; impostor",
+        "ja": "本物に似せて作った偽の物や人",
+        "ko": "가짜, 짝퉁",
+        "vi": "hàng giả, kẻ giả mạo",
+        "th": "ของปลอม, ตัวปลอม",
+        "id": "barang palsu; tiruan"
+      }
     },
     {
       "word": "物価",
       "reading": "ぶっか",
       "meaning": "物价",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "物价",
+        "zh-Hant": "物價",
+        "en": "prices of goods; cost of living",
+        "ja": "世の中のいろいろな品物の値段",
+        "ko": "물가",
+        "vi": "vật giá, giá cả hàng hóa",
+        "th": "ราคาสินค้า, ค่าครองชีพ",
+        "id": "harga barang; tingkat harga"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N4 场景：购物踩雷与消费吐槽",
+    "zh-Hant": "N4 場景：購物踩雷與消費吐槽",
+    "en": "N4 Scenario: Spending Warnings and Shopping Troubles",
+    "ja": "無駄遣い注意と買い物トラブル",
+    "ko": "N4 상황: 낭비 주의와 쇼핑 트러블",
+    "vi": "N4 Tình huống: Nhắc nhở tiêu xài hoang phí và rắc rối khi mua sắm",
+    "th": "N4 สถานการณ์: เตือนเรื่องใช้เงินฟุ่มเฟือยและปัญหาจากการซื้อของ",
+    "id": "N4 Situasi: Peringatan Boros dan Masalah Belanja"
+  },
+  "summary_i18n": {
+    "zh-Hans": "从劝告少乱花钱、质疑黑心商家、怒怼假冒伪劣商品要求退钱，到感慨物价上涨的真实消费维权语气。",
+    "zh-Hant": "從勸告少亂花錢、質疑黑心商家、怒懟假冒偽劣商品要求退錢，到感慨物價上漲的真實消費維權語氣。",
+    "en": "Authentic consumer expressions ranging from warning against wasteful spending, confronting shady sellers, and demanding refunds for counterfeit goods to worrying about skyrocketing prices.",
+    "ja": "無駄遣いへの注意、怪しい商売や偽物商品に対する怒りと返金要求、さらに物価上昇への不安まで、リアルな買い物トラブルの表現。",
+    "ko": "과소비에 대한 충고, 수상한 장사와 짝퉁 상품에 대한 항의 및 환불 요구, 물가 폭등에 대한 걱정까지 생생한 소비 트러블 표현을 담았습니다.",
+    "vi": "Các cách diễn đạt thực tế khi gặp rắc rối mua sắm: từ khuyên bớt tiêu hoang, chất vấn gian thương, nổi giận đòi hoàn tiền vì hàng giả cho đến lo lắng vật giá leo thang.",
+    "th": "สำนวนปัญหาการจับจ่ายที่สมจริง ตั้งแต่การเตือนไม่ให้ใช้เงินสุรุ่ยสุร่าย การต่อว่าร้านค้าไม่สุจริตและทวงเงินคืนจากสินค้าปลอม ไปจนถึงความกังวลเรื่องราคาสินค้าที่พุ่งสูงขึ้น",
+    "id": "Ungkapan nyata seputar masalah belanja, mulai dari menegur pemborosan, memprotes pedagang curang dan menuntut pengembalian uang atas barang palsu, hingga kekhawatiran akan lonjakan harga."
+  }
 }

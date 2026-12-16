@@ -31,7 +31,17 @@
       "endMs": 11450,
       "ja": "香港島は、その名のとおり香港の領土であり、観光の目玉として多くの観光客が訪れる場所です。",
       "rubyHtml": "<ruby>香港島<rt>ほんこんとう</rt></ruby>は、その<ruby>名<rt>な</rt></ruby>のとおり<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>領土<rt>りょうど</rt></ruby>であり、<ruby>観光<rt>かんこう</rt></ruby>の<ruby>目玉<rt>めだま</rt></ruby>として<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れる<ruby>場所<rt>ばしょ</rt></ruby>です。",
-      "translation": "香港岛顾名思义是香港的组成部分，也是作为旅游亮点吸引众多游客造访的地方。"
+      "translation": "香港岛顾名思义是香港的组成部分，也是作为旅游亮点吸引众多游客造访的地方。",
+      "translations": {
+        "zh-Hans": "香港岛顾名思义是香港的组成部分，也是作为旅游亮点吸引众多游客造访的地方。",
+        "zh-Hant": "香港島顧名思義是香港的組成部分，也是作為旅遊亮點吸引眾多遊客造訪的地方。",
+        "en": "Hong Kong Island is, as its name suggests, part of Hong Kong's territory, and a prime sightseeing attraction visited by countless tourists.",
+        "ja": "香港島はその名前の通り香港の土地の一部で、観光の一番の見どころとしてたくさんの旅行者が訪れる場所です。",
+        "ko": "홍콩섬은 그 이름대로 홍콩의 영토이며, 관광의 핵심 명소로 많은 관광객이 찾는 곳입니다.",
+        "vi": "Đảo Hồng Kông đúng như tên gọi là phần lãnh thổ của Hồng Kông, đồng thời là điểm nhấn du lịch thu hút đông đảo du khách ghé thăm.",
+        "th": "เกาะฮ่องกงเป็นดินแดนของฮ่องกงสมดังชื่อ และเป็นไฮไลต์ด้านการท่องเที่ยวที่มีนักท่องเที่ยวจำนวนมากเดินทางมาเยือน",
+        "id": "Sesuai namanya, Pulau Hong Kong merupakan wilayah Hong Kong sekaligus daya tarik wisata utama yang dikunjungi banyak wisatawan."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 30200,
       "ja": "ここはイギリスの植民地支配者が自分たちの領土とした場所なので、植民地時代の証拠を探そうとする方は、ここから始めるのが良いでしょう。",
       "rubyHtml": "ここはイギリスの<ruby>植民地<rt>しょくみんち</rt></ruby><ruby>支配者<rt>しはいしゃ</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>たちの<ruby>領土<rt>りょうど</rt></ruby>とした<ruby>場所<rt>ばしょ</rt></ruby>なので、<ruby>植民地時代<rt>しょくみんちじだい</rt></ruby>の<ruby>証拠<rt>しょうこ</rt></ruby>を<ruby>探<rt>さが</rt></ruby>そうとする<ruby>方<rt>かた</rt></ruby>は、ここから<ruby>始<rt>はじ</rt></ruby>めるのが<ruby>良<rt>よ</rt></ruby>いでしょう。",
-      "translation": "这里曾是英国殖民统治者划为领土的区域，因此想探寻殖民时期历史印记的游客，最好从这里开始游览。"
+      "translation": "这里曾是英国殖民统治者划为领土的区域，因此想探寻殖民时期历史印记的游客，最好从这里开始游览。",
+      "translations": {
+        "zh-Hans": "这里曾是英国殖民统治者划为领土的区域，因此想探寻殖民时期历史印记的游客，最好从这里开始游览。",
+        "zh-Hant": "這裡曾是英國殖民統治者劃為領土的區域，因此想探尋殖民時期歷史印記的遊客，最好從這裡開始遊覽。",
+        "en": "Because this is where British colonial rulers originally claimed their territory, anyone looking for traces of the colonial era should start here.",
+        "ja": "ここは昔イギリスが自分たちの土地として支配していた場所なので、植民地時代の跡を見たい人は、まずここから見て回るとよいでしょう。",
+        "ko": "이곳은 과거 영국 식민지 통치자들이 자신들의 영토로 삼았던 곳이므로, 식민지 시대의 흔적을 찾고자 하는 분들은 여기서부터 둘러보는 것이 좋습니다.",
+        "vi": "Đây từng là nơi các nhà cai trị thực dân Anh biến thành lãnh thổ của họ, nên những ai muốn tìm dấu tích của thời kỳ thuộc địa thì tốt nhất hãy bắt đầu từ đây.",
+        "th": "ที่นี่เคยเป็นพื้นที่ที่ผู้ปกครองอาณานิคมอังกฤษยึดครองเป็นดินแดนของตน ดังนั้นผู้ที่อยากตามหาร่องรอยสมัยอาณานิคมจึงควรเริ่มต้นเที่ยวชมจากที่นี่",
+        "id": "Karena tempat ini dulunya dijadikan wilayah oleh penguasa kolonial Inggris, siapa pun yang ingin mencari jejak zaman kolonial sebaiknya memulai perjalanannya dari sini."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 45890,
       "ja": "香港の地平線を描いて立ち並ぶビル群は、ビクトリア・ハーバーの水の存在によって、きらびやかな棒グラフに例えられています。",
       "rubyHtml": "<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>地平線<rt>ちへいせん</rt></ruby>を<ruby>描<rt>えが</rt></ruby>いて<ruby>立<rt>た</rt></ruby>ち<ruby>並<rt>なら</rt></ruby>ぶビル<ruby>群<rt>ぐん</rt></ruby>は、ビクトリア・ハーバーの<ruby>水<rt>みず</rt></ruby>の<ruby>存在<rt>そんざい</rt></ruby>によって、きらびやかな<ruby>棒<rt>ぼう</rt></ruby>グラフに<ruby>例<rt>たと</rt></ruby>えられています。",
-      "translation": "勾勒出香港天际线的林立高楼，在维多利亚港水面的映衬下，常被比作璀璨耀眼的柱状图。"
+      "translation": "勾勒出香港天际线的林立高楼，在维多利亚港水面的映衬下，常被比作璀璨耀眼的柱状图。",
+      "translations": {
+        "zh-Hans": "勾勒出香港天际线的林立高楼，在维多利亚港水面的映衬下，常被比作璀璨耀眼的柱状图。",
+        "zh-Hant": "勾勒出香港天際線的林立高樓，在維多利亞港水面的映襯下，常被比作璀璨耀眼的長條圖。",
+        "en": "The skyscrapers lined up along Hong Kong's skyline, set off by the waters of Victoria Harbour, are often likened to a glittering bar chart.",
+        "ja": "香港の空にずらりと並ぶ高いビル群は、ビクトリア・ハーバーの海と一緒に見ると、きらきら輝く棒グラフのようだと言われます。",
+        "ko": "홍콩의 스카이라인을 그리며 빼곡히 늘어선 빌딩 숲은 빅토리아 하버의 바다와 어우러져 화려한 막대그래프에 비유됩니다.",
+        "vi": "Những dãy cao ốc mọc san sát vẽ nên đường chân trời Hồng Kông, khi soi bóng xuống mặt nước cảng Victoria, thường được ví như một biểu đồ cột rực rỡ.",
+        "th": "กลุ่มตึกระฟ้าที่ตั้งเรียงรายวาดเป็นเส้นขอบฟ้าของฮ่องกง เมื่อมีผืนน้ำของอ่าววิกตอเรียขับเน้น ก็มักถูกเปรียบเทียบกับกราฟแท่งที่เปล่งประกายระยิบระยับ",
+        "id": "Deretan gedung pencakar langit yang membentuk cakrawala Hong Kong, dipadukan dengan perairan Pelabuhan Victoria, kerap diibaratkan sebagai diagram batang yang berkilauan."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 55910,
       "ja": "香港の最高の景色を見るには、島から出て九龍のウォーターフロントに向かいましょう。",
       "rubyHtml": "<ruby>香港<rt>ほんこん</rt></ruby>の<ruby>最高<rt>さいこう</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>を<ruby>見<rt>み</rt></ruby>るには、<ruby>島<rt>しま</rt></ruby>から<ruby>出<rt>で</rt></ruby>て<ruby>九龍<rt>きゅうりゅう</rt></ruby>のウォーターフロントに<ruby>向<rt>む</rt></ruby>かいましょう。",
-      "translation": "想要欣赏香港最迷人的景致，就离开香港岛，前往九龙海滨吧。"
+      "translation": "想要欣赏香港最迷人的景致，就离开香港岛，前往九龙海滨吧。",
+      "translations": {
+        "zh-Hans": "想要欣赏香港最迷人的景致，就离开香港岛，前往九龙海滨吧。",
+        "zh-Hant": "想要欣賞香港最迷人的景致，就離開香港島，前往九龍海濱吧。",
+        "en": "To take in the very best view of Hong Kong, leave the island and head over to the Kowloon waterfront.",
+        "ja": "香港で一番すばらしい景色を見るためには、香港島を出て九龍の海辺へ行ってみましょう。",
+        "ko": "홍콩의 가장 멋진 경치를 감상하려면 홍콩섬을 벗어나 구룡의 해변 산책로로 향해 보세요.",
+        "vi": "Để chiêm ngưỡng khung cảnh đẹp nhất của Hồng Kông, hãy rời khỏi đảo và đi sang khu bờ biển Cửu Long.",
+        "th": "หากต้องการชมทิวทัศน์ที่สวยที่สุดของฮ่องกง ให้ออกจากเกาะแล้วมุ่งหน้าไปยังริมน้ำฝั่งเกาลูนกันเถอะ",
+        "id": "Untuk menyaksikan pemandangan terbaik Hong Kong, tinggalkan pulau ini dan pergilah menuju kawasan tepi laut Kowloon."
+      }
     }
   ],
   "vocab": [
@@ -63,25 +103,85 @@
       "word": "領土",
       "reading": "りょうど",
       "meaning": "领土",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "领土",
+        "zh-Hant": "領土",
+        "en": "territory; domain",
+        "ja": "その国が治めている土地の範囲。",
+        "ko": "영토",
+        "vi": "lãnh thổ",
+        "th": "ดินแดน, อาณาเขต",
+        "id": "wilayah, teritori"
+      }
     },
     {
       "word": "目玉",
       "reading": "めだま",
       "meaning": "最大亮点、招牌",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "最大亮点、招牌",
+        "zh-Hant": "最大亮點、招牌",
+        "en": "main attraction; centerpiece; highlight",
+        "ja": "一番の見どころや人気を集める中心となるもの。",
+        "ko": "핵심 명소, 간판 상품, 가장 큰 볼거리",
+        "vi": "điểm nhấn nổi bật nhất, điểm thu hút chính",
+        "th": "ไฮไลต์, จุดเด่นหลัก",
+        "id": "daya tarik utama, sorotan utama"
+      }
     },
     {
       "word": "地平線",
       "reading": "ちへいせん",
       "meaning": "地平线",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "地平线",
+        "zh-Hant": "地平線",
+        "en": "horizon; skyline",
+        "ja": "地面と空の境目に見える線。",
+        "ko": "지평선",
+        "vi": "đường chân trời",
+        "th": "เส้นขอบฟ้า",
+        "id": "cakrawala, garis horizon"
+      }
     },
     {
       "word": "立ち並ぶ",
       "reading": "たちならぶ",
       "meaning": "林立、并排矗立",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "林立、并排矗立",
+        "zh-Hant": "林立、並排矗立",
+        "en": "to stand in a row; to line up side by side",
+        "ja": "ビルや木などが横にずらりと並んでいること。",
+        "ko": "늘어서다, 나란히 서다",
+        "vi": "mọc san sát, đứng nối tiếp nhau",
+        "th": "ตั้งเรียงราย, เรียงตัวเป็นแถว",
+        "id": "berjejer, berdiri berderet"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 游记：香港岛与维多利亚港观光",
+    "zh-Hant": "N3 遊記：香港島與維多利亞港觀光",
+    "en": "N3 Travelogue: Hong Kong Island & Victoria Harbour Views",
+    "ja": "香港島とビクトリア・ハーバーの絶景",
+    "ko": "N3 여행기: 홍콩섬과 빅토리아 하버의 절경",
+    "vi": "N3 Du ký: Đảo Hồng Kông và tuyệt cảnh cảng Victoria",
+    "th": "N3 บันทึกการเดินทาง: เกาะฮ่องกงและทิวทัศน์อ่าววิกตอเรีย",
+    "id": "N3 Catatan Perjalanan: Pulau Hong Kong & Panorama Pelabuhan Victoria"
+  },
+  "summary_i18n": {
+    "zh-Hans": "4 句同源香港旅行短篇：探访香港岛的历史印记，远眺维多利亚港璀璨摩天楼天际线与九龙海滨全景。",
+    "zh-Hant": "4 句同源香港旅行短篇：探訪香港島的歷史印記，遠眺維多利亞港璀璨摩天樓天際線與九龍海濱全景。",
+    "en": "A four-sentence Hong Kong travel passage exploring Hong Kong Island's colonial history, the glittering skyline along Victoria Harbour, and the best views from the Kowloon waterfront.",
+    "ja": "香港島の歴史的な背景や、ビクトリア・ハーバー沿いに並ぶ高層ビル群のきらびやかな景観、九龍の海辺から楽しむ絶景を紹介する4文の旅行記事です。",
+    "ko": "홍콩섬의 역사적 흔적을 살펴보고, 빅토리아 하버의 찬란한 마천루 스카이라인과 구룡 해변의 절경을 조망하는 4문장 홍콩 여행 단편입니다.",
+    "vi": "Đoạn du ký Hồng Kông gồm 4 câu: khám phá dấu ấn lịch sử trên đảo Hồng Kông, chiêm ngưỡng đường chân trời rực rỡ các tòa nhà chọc trời bên cảng Victoria và toàn cảnh bờ biển Cửu Long.",
+    "th": "บทความท่องเที่ยวฮ่องกง 4 ประโยค พาสำรวจร่องรอยประวัติศาสตร์บนเกาะฮ่องกง ชมเส้นขอบฟ้าตึกระฟ้าตระการตาริมอ่าววิกตอเรีย และจุดชมวิวที่สวยที่สุดฝั่งริมน้ำเกาลูน",
+    "id": "Kisah perjalanan singkat Hong Kong dalam 4 kalimat: menelusuri jejak sejarah di Pulau Hong Kong, mengagumi cakrawala gedung pencakar langit Pelabuhan Victoria yang gemerlap, serta panorama tepi laut Kowloon."
+  }
 }

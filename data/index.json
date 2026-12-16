@@ -24,6 +24,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://tatoeba.org/en/sentences/show/88248",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N5 热身：母语者高频极短句（8 句）",
+        "zh-Hant": "N5 熱身：母語者高頻極短句（8 句）",
+        "en": "N5 Warm-Up: 8 Essential Native Short Phrases",
+        "ja": "N5 ウォームアップ：ネイティブの基本フレーズ8選",
+        "ko": "N5 워밍업: 원어민 필수 초단문 표현 8선",
+        "vi": "N5 Khởi động: 8 câu ngắn thông dụng của người bản xứ",
+        "th": "N5 วอร์มอัพ: 8 วลีสั้นพื้นฐานที่ใช้บ่อยของเจ้าของภาษา",
+        "id": "N5 Pemanasan: 8 Frasa Pendek Dasar Penutur Asli"
+      },
+      "summary_i18n": {
+        "zh-Hans": "独立极短句热身训练：母语者真实发音的 8 句日常高频短句，专注掌握疑问升调与自然停顿。",
+        "zh-Hant": "獨立極短句熱身訓練：母語者真實發音的 8 句日常高頻短句，專注掌握疑問升調與自然停頓。",
+        "en": "Standalone short-phrase warm-up: 8 high-frequency everyday phrases spoken by native speakers, focusing on rising question intonation and natural pauses.",
+        "ja": "短いフレーズで始めるウォームアップ練習です。ネイティブの自然な発音による日常の定番フレーズ8つを通して、疑問のイントネーションや自然な間を身につけます。",
+        "ko": "짧은 문장으로 시작하는 워밍업 훈련입니다. 원어민의 자연스러운 발음으로 녹음된 일상 필수 표현 8개를 통해 의문문 억양과 자연스러운 끊어 말하기를 익혀 보세요.",
+        "vi": "Bài tập khởi động với các câu cực ngắn độc lập: 8 câu giao tiếp hằng ngày thông dụng do người bản xứ phát âm, tập trung nắm vững ngữ điệu lên giọng câu hỏi và nhịp ngắt tự nhiên.",
+        "th": "แบบฝึกวอร์มอัพด้วยประโยคสั้นๆ แยกเดี่ยว: 8 ประโยคที่ใช้บ่อยในชีวิตประจำวันจากเสียงเจ้าของภาษา เน้นฝึกโทนเสียงสูงในประโยคคำถามและการเว้นจังหวะอย่างเป็นธรรมชาติ",
+        "id": "Latihan pemanasan dengan frasa super pendek: 8 ungkapan harian frekuensi tinggi dengan pelafalan asli penutur jati, berfokus pada intonasi naik untuk kalimat tanya dan jeda alami."
       }
     },
     {
@@ -49,6 +69,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://tatoeba.org/en/sentences/show/13511590",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N5 热身：简短反问与情绪回应（8 句）",
+        "zh-Hant": "N5 熱身：簡短反問與情緒回應（8 句）",
+        "en": "N5 Warm-Up: Short Questions and Emotional Reactions (8 Sentences)",
+        "ja": "短い返事と気持ちの表現",
+        "ko": "N5 워밍업: 짧은 되묻기와 감정 표현 (8문장)",
+        "vi": "N5 Khởi động: Câu hỏi ngắn và phản hồi cảm xúc (8 câu)",
+        "th": "N5 อุ่นเครื่อง: คำถามสั้นและการตอบสนองทางอารมณ์ (8 ประโยค)",
+        "id": "N5 Pemanasan: Pertanyaan Singkat dan Respons Emosional (8 Kalimat)"
+      },
+      "summary_i18n": {
+        "zh-Hans": "独立短句语调对比：听辨「行くの？／行くのか。／行くか？」等真实尾音差别，建立母语语感。",
+        "zh-Hant": "獨立短句語調對比：聽辨「行くの？／行くのか。／行くか？」等真實尾音差別，建立母語語感。",
+        "en": "Intonation contrast with standalone short sentences: hear the subtle sentence-ending differences like \"Iku no? / Iku no ka. / Iku ka?\" to build natural native-like intuition.",
+        "ja": "短い文のイントネーションを聞き比べる練習です。「行くの？／行くのか。／行くか？」など語尾の微妙な違いを聞き分けて、自然な日本語の感覚を身につけます。",
+        "ko": "독립된 짧은 문장의 억양 비교 연습입니다. 「行くの？／行くのか。／行くか？」 같은 실제 어미의 미묘한 차이를 듣고 구별하며 원어민 같은 어감을 길러 봅니다.",
+        "vi": "Luyện so sánh ngữ điệu qua các câu ngắn độc lập: nghe phân biệt sắc thái đuôi câu thực tế như \"行くの？／行くのか。／行くか？\" để hình thành cảm giác ngôn ngữ như người bản xứ.",
+        "th": "ฝึกเปรียบเทียบโทนเสียงจากประโยคสั้น ๆ แยกแยะความแตกต่างของคำลงท้ายจริงอย่าง \"行くの？／行くのか。／行くか？\" เพื่อสร้างความคุ้นเคยทางภาษาแบบเจ้าของภาษา",
+        "id": "Perbandingan intonasi kalimat pendek mandiri: latih kepekaan membedakan nuansa akhiran seperti \"行くの？／行くのか。／行くか？\" untuk membangun intuisi bahasa layaknya penutur asli."
       }
     },
     {
@@ -74,6 +114,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N5 场景：美食与晚餐时光",
+        "zh-Hant": "N5 場景：美食與晚餐時光",
+        "en": "N5 Scene: Delicious Food & Dinner Time",
+        "ja": "おいしい食事と晩ごはんの時間",
+        "ko": "N5 상황: 맛있는 식사와 저녁 시간",
+        "vi": "N5 Tình huống: Ẩm thực ngon miệng và giờ ăn tối",
+        "th": "N5 สถานการณ์: อาหารอร่อยและมื้อค่ำแสนสุข",
+        "id": "N5 Situasi: Makanan Lezat dan Waktu Makan Malam"
+      },
+      "summary_i18n": {
+        "zh-Hans": "围绕晚餐聚餐、手工披萨、牛排大餐与解锁新菜谱的 6 句真人声优口语，连贯练透美食评价表达。",
+        "zh-Hant": "圍繞晚餐聚餐、手工披薩、牛排大餐與解鎖新菜譜的 6 句真人聲優口語，連貫練透美食評價表達。",
+        "en": "Six natural voice-acted spoken sentences about dinner meals, homemade pizza, a steak feast, and trying new recipes to help you master food-review expressions.",
+        "ja": "晩ごはん、手作りピザ、牛ステーキ、新しいレシピへの挑戦などをテーマにした6文の会話表現で、おいしい食事の感想を自然に言えるよう練習します。",
+        "ko": "저녁 식사, 수제 피자, 스테이크 만찬, 새로운 레시피 도전 등을 주제로 한 6개의 자연스러운 구어 문장으로 음식 감상 표현을 집중 연습합니다.",
+        "vi": "6 câu khẩu ngữ tự nhiên xoay quanh bữa tối, pizza tự làm, bít tết thịnh soạn và thử công thức nấu ăn mới, giúp bạn luyện nhuần nhuyễn cách khen ngợi món ngon.",
+        "th": "ฝึกพูดภาษาญี่ปุ่นอย่างเป็นธรรมชาติจาก 6 ประโยคเกี่ยวกับมื้อเย็น พิซซ่าทำเอง สเต็กมื้อพิเศษ และการลองสูตรอาหารใหม่ เพื่อใช้ชมความอร่อยได้อย่างคล่องแคล่ว",
+        "id": "Enam kalimat percakapan alami bertema makan malam, piza buatan sendiri, hidangan steik mewah, dan mencoba resep baru untuk melatih ungkapan memuji makanan."
       }
     },
     {
@@ -99,6 +159,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N5 场景：居家整理与好天气散步",
+        "zh-Hant": "N5 場景：居家整理與好天氣散步",
+        "en": "N5 Scene: Tidying Up at Home & an Evening Walk",
+        "ja": "部屋の片付けから夕方の散歩まで",
+        "ko": "N5 상황: 방 정리부터 저녁 산책까지",
+        "vi": "N5 Tình huống: Dọn dẹp nhà cửa và đi dạo buổi chiều",
+        "th": "N5 สถานการณ์: จัดเก็บห้องจนถึงเดินเล่นยามเย็น",
+        "id": "N5 Situasi: Merapikan Kamar hingga Jalan-Jalan Sore"
+      },
+      "summary_i18n": {
+        "zh-Hans": "从催促收拾房间、整理完神清气爽，到傍晚凉风散步看夕阳、夜晚盖暖毛毯，串联完整一天的日常口语。",
+        "zh-Hant": "從催促收拾房間、整理完神清氣爽，到傍晚涼風散步看夕陽、夜晚蓋暖毛毯，串聯完整一天的日常口語。",
+        "en": "Everyday spoken phrases spanning a full day: urging someone to clean a messy room, feeling refreshed after tidying up, strolling in a cool evening breeze to admire the sunset, and sleeping cozily under a warm blanket.",
+        "ja": "部屋を片付けるよう注意する場面から、掃除後のすっきりした気分、涼しい夕方の散歩や美しい夕陽、寒い夜に暖かい毛布で眠るまでをつないだ日常会話フレーズです。",
+        "ko": "방 정리를 재촉하는 말부터 정리 후의 상쾌한 기분, 선선한 저녁 바람을 맞으며 석양을 보는 산책, 밤에 따뜻한 담요를 덮고 자는 순간까지 하루의 일상 회화를 담았습니다.",
+        "vi": "Những câu giao tiếp thường ngày nối liền cả một ngày: từ việc nhắc nhở dọn phòng, cảm giác sảng khoái sau khi thu dọn, đến đi dạo đón gió mát ngắm hoàng hôn và đắp chăn ấm khi đêm về.",
+        "th": "รวมบทสนทนาประจำวันตลอดทั้งวัน ตั้งแต่การเตือนให้เก็บห้อง ความรู้สึกสดชื่นหลังจัดห้องเสร็จ การเดินเล่นชมพระอาทิตย์ตกยามเย็นรับลมเย็นสบาย ไปจนถึงการห่มผ้าห่มอุ่นๆ นอนหลับในคืนที่หนาวเย็น",
+        "id": "Ungkapan percakapan sehari-hari sepanjang hari: mulai dari menyuruh merapikan kamar dan rasa lega setelah selesai, berjalan santai menikmati angin sore dan matahari terbenam, hingga tidur nyenyak berselimut hangat di malam hari."
       }
     },
     {
@@ -124,6 +204,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N5 场景：周末户外登山与海边",
+        "zh-Hant": "N5 場景：週末戶外登山與海邊",
+        "en": "N5 Scene: Weekend Hiking & Beach Getaway",
+        "ja": "週末のハイキングと海辺の休日",
+        "ko": "N5 상황: 주말 야외 등산과 바닷가 휴일",
+        "vi": "N5 Tình huống: Leo núi cuối tuần và kỳ nghỉ bên biển",
+        "th": "N5 สถานการณ์: เดินป่าปีนเขาและเที่ยวทะเลวันสุดสัปดาห์",
+        "id": "N5 Situasi: Mendaki Gunung dan Liburan Pantai di Akhir Pekan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "从出发前期待周末旅行，到登山顶看绝景、海边初体验冲浪、海泳吹风与烧烤，尽情感受轻快声优语调。",
+        "zh-Hant": "從出發前期待週末旅行，到登山頂看絕景、海邊初體驗衝浪、海泳吹風與燒烤，盡情感受輕快聲優語調。",
+        "en": "From looking forward to a weekend trip before departure, to admiring breathtaking summit views, trying surfing for the first time, swimming in the sea breeze, and enjoying a beach barbecue—experience lively, cheerful spoken Japanese.",
+        "ja": "週末旅行へのワクワク感から始まり、山頂の絶景、初めてのサーフィン体験、涼しい海辺での海水浴やバーベキューまで、明るい話し言葉で楽しめます。",
+        "ko": "출발 전 주말 여행에 대한 설렘부터 산 정상의 절경 감상, 첫 서핑 체험, 바닷바람 맞으며 즐기는 해수욕과 바비큐까지 경쾌한 일본어 억양을 생생하게 느껴 보세요.",
+        "vi": "Từ cảm giác háo hức trước chuyến du lịch cuối tuần, đến ngắm tuyệt cảnh trên đỉnh núi, lần đầu trải nghiệm lướt sóng, bơi biển hóng gió mát và tiệc nướng BBQ với ngữ điệu tự nhiên, sôi nổi.",
+        "th": "ตั้งแต่ความตื่นเต้นก่อนออกเดินทางทริปสุดสัปดาห์ ชมวิวสุดตระการตาบนยอดเขา ลองเล่นเซิร์ฟครั้งแรก ว่ายน้ำรับลมทะเล และปิ้งย่างบาร์บีคิว สัมผัสน้ำเสียงพูดที่สดใสเป็นธรรมชาติ",
+        "id": "Mulai dari rasa antusias menjelang liburan akhir pekan, menikmati pemandangan menakjubkan dari puncak gunung, mencoba selancar untuk pertama kali, hingga berenang dan barbeku di pantai dengan intonasi yang ceria."
       }
     },
     {
@@ -149,6 +249,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N5 场景：假期度假与演唱会追星",
+        "zh-Hant": "N5 場景：假期度假與演唱會追星",
+        "en": "N5 Scene: Resort Vacation and Favorite Concert",
+        "ja": "N5 シーン：有休リゾートと大好きなコンサート",
+        "ko": "N5 상황: 휴가 리조트 여행과 좋아하는 콘서트",
+        "vi": "N5 Tình huống: Kỳ nghỉ dưỡng và buổi hòa nhạc yêu thích",
+        "th": "N5 สถานการณ์: พักร้อนที่รีสอร์ตและคอนเสิร์ตสุดโปรด",
+        "id": "N5 Situasi: Liburan di Resor dan Konser Favorit"
+      },
+      "summary_i18n": {
+        "zh-Hans": "请年假去夏威夷度假、泳池放松、发现宝藏露营地，再到演唱会抢票、沉浸现场与偶像合影的假日体验。",
+        "zh-Hant": "請年假去夏威夷度假、泳池放鬆、發現寶藏露營地，再到演唱會搶票、沉浸現場與偶像合影的假日體驗。",
+        "en": "Holiday experiences from taking paid leave for Hawaii, relaxing by a resort pool, and finding a hidden-gem campsite, to chasing concert tickets, enjoying the live show, and taking a photo with a famous artist.",
+        "ja": "有給休暇でハワイ旅行へ出かけたり、リゾートプールやおすすめのキャンプ場を楽しんだり、大好きなアーティストのコンサートや記念写真まで味わう休日の表現集です。",
+        "ko": "연차를 내고 하와이 여행을 떠나 리조트 수영장에서 쉬거나 멋진 캠핑장을 찾고, 인기 콘서트 티켓과 공연 감상, 유명 아티스트와의 기념사진까지 즐기는 휴일 표현 모음입니다.",
+        "vi": "Trải nghiệm kỳ nghỉ từ việc xin nghỉ phép đi Hawaii, thư giãn bên hồ bơi khu nghỉ dưỡng, khám phá khu cắm trại lý tưởng cho đến săn vé hòa nhạc, thưởng thức buổi diễn và chụp ảnh cùng nghệ sĩ nổi tiếng.",
+        "th": "ประสบการณ์วันหยุดตั้งแต่การลาพักร้อนไปเที่ยวฮาวาย ผ่อนคลายในสระว่ายน้ำรีสอร์ต ค้นพบลานกางเต็นท์สุดพิเศษ ไปจนถึงการจองบัตรคอนเสิร์ต ดื่มด่ำกับโชว์สด และถ่ายรูปคู่กับศิลปินชื่อดัง",
+        "id": "Pengalaman liburan mulai dari mengambil cuti berbayar ke Hawaii, bersantai di kolam resor, menemukan lokasi berkemah idaman, hingga berburu tiket konser, menikmati pertunjukan, dan berfoto bersama artis terkenal."
       }
     },
     {
@@ -174,6 +294,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 场景：发奖金、购物捡漏与理财",
+        "zh-Hant": "N4 場景：發獎金、購物撿漏與理財",
+        "en": "N4 Scenario: Bonuses, Great Bargains & Smart Spending",
+        "ja": "ボーナスとお得なショッピング",
+        "ko": "N4 상황: 보너스와 알뜰 쇼핑",
+        "vi": "N4 Tình huống: Tiền thưởng, săn hàng hời và chi tiêu thông minh",
+        "th": "N4 สถานการณ์: โบนัส ช้อปปิ้งสุดคุ้ม และการออมเงิน",
+        "id": "N4 Situasi: Bonus, Belanja Hemat & Mengatur Keuangan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "发奖金、工资超预期、超市意外返现、600日元捡漏好书、买新手机到信用卡里程兑换的消费小确幸。",
+        "zh-Hant": "發獎金、薪水超預期、超市意外回饋現金、600日圓撿漏好書、買新手機到信用卡哩程兌換的消費小確幸。",
+        "en": "Everyday financial joys: receiving a bonus, getting a bigger paycheck than expected, surprise supermarket cashback, scoring a 600-yen book deal, buying a new smartphone, and cashing in credit card miles.",
+        "ja": "ボーナスや予想以上の給料、スーパーでのキャッシュバック、600円の掘り出し物の本、新しいスマホの購入、クレジットカードのマイル換金まで、お得な買い物の喜びを表現します。",
+        "ko": "보너스 수령, 기대 이상의 월급, 마트에서의 뜻밖의 캐시백, 600엔짜리 득템 도서, 새 스마트폰 구매, 신용카드 마일리지 환전까지 알뜰 소비의 소소한 행복을 담았습니다.",
+        "vi": "Những niềm vui mua sắm nhỏ bé: nhận tiền thưởng, lương cao hơn dự kiến, bất ngờ được hoàn tiền ở siêu thị, mua sách hời giá 600 yên, tậu điện thoại mới và đổi dặm bay thẻ tín dụng ra tiền mặt.",
+        "th": "ความสุขเล็กๆ ด้านการเงินและการช้อปปิ้ง ตั้งแต่ได้โบนัส เงินเดือนเกินคาด ได้เงินคืนจากซูเปอร์มาร์เก็ต เจอหนังสือดีราคา 600 เยน ซื้อสมาร์ทโฟนใหม่ ไปจนถึงแลกไมล์บัตรเครดิตเป็นเงินสด",
+        "id": "Kebahagiaan kecil seputar belanja dan keuangan: menerima bonus, gaji melebihi perkiraan, cashback tak terduga di supermarket, dapat buku murah 600 yen, beli ponsel baru, hingga menukar poin mil kartu kredit."
       }
     },
     {
@@ -199,6 +339,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 场景：购物踩雷与消费吐槽",
+        "zh-Hant": "N4 場景：購物踩雷與消費吐槽",
+        "en": "N4 Scenario: Spending Warnings and Shopping Troubles",
+        "ja": "無駄遣い注意と買い物トラブル",
+        "ko": "N4 상황: 낭비 주의와 쇼핑 트러블",
+        "vi": "N4 Tình huống: Nhắc nhở tiêu xài hoang phí và rắc rối khi mua sắm",
+        "th": "N4 สถานการณ์: เตือนเรื่องใช้เงินฟุ่มเฟือยและปัญหาจากการซื้อของ",
+        "id": "N4 Situasi: Peringatan Boros dan Masalah Belanja"
+      },
+      "summary_i18n": {
+        "zh-Hans": "从劝告少乱花钱、质疑黑心商家、怒怼假冒伪劣商品要求退钱，到感慨物价上涨的真实消费维权语气。",
+        "zh-Hant": "從勸告少亂花錢、質疑黑心商家、怒懟假冒偽劣商品要求退錢，到感慨物價上漲的真實消費維權語氣。",
+        "en": "Authentic consumer expressions ranging from warning against wasteful spending, confronting shady sellers, and demanding refunds for counterfeit goods to worrying about skyrocketing prices.",
+        "ja": "無駄遣いへの注意、怪しい商売や偽物商品に対する怒りと返金要求、さらに物価上昇への不安まで、リアルな買い物トラブルの表現。",
+        "ko": "과소비에 대한 충고, 수상한 장사와 짝퉁 상품에 대한 항의 및 환불 요구, 물가 폭등에 대한 걱정까지 생생한 소비 트러블 표현을 담았습니다.",
+        "vi": "Các cách diễn đạt thực tế khi gặp rắc rối mua sắm: từ khuyên bớt tiêu hoang, chất vấn gian thương, nổi giận đòi hoàn tiền vì hàng giả cho đến lo lắng vật giá leo thang.",
+        "th": "สำนวนปัญหาการจับจ่ายที่สมจริง ตั้งแต่การเตือนไม่ให้ใช้เงินสุรุ่ยสุร่าย การต่อว่าร้านค้าไม่สุจริตและทวงเงินคืนจากสินค้าปลอม ไปจนถึงความกังวลเรื่องราคาสินค้าที่พุ่งสูงขึ้น",
+        "id": "Ungkapan nyata seputar masalah belanja, mulai dari menegur pemborosan, memprotes pedagang curang dan menuntut pengembalian uang atas barang palsu, hingga kekhawatiran akan lonjakan harga."
       }
     },
     {
@@ -224,6 +384,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 场景：运动健身与球赛逆转（热血篇）",
+        "zh-Hant": "N4 場景：運動健身與球賽逆轉（熱血篇）",
+        "en": "N4 Scenario: Workout Training and a Dramatic Comeback Victory",
+        "ja": "トレーニングと劇的な逆転勝利",
+        "ko": "N4 상황: 트레이닝과 극적인 역전승",
+        "vi": "N4 Tình huống: Luyện tập thể thao và màn lội ngược dòng kịch tính",
+        "th": "N4 สถานการณ์: การออกกำลังกายและชัยชนะพลิกล็อกสุดเร้าใจ",
+        "id": "N4 Situasi: Latihan Olahraga dan Kemenangan Balik yang Dramatis"
+      },
+      "summary_i18n": {
+        "zh-Hans": "从开始慢跑和力量训练、马拉松夺冠，到球场先拔头筹、换投手逆转、决赛绝杀欢呼的热血体育时刻。",
+        "zh-Hant": "從開始慢跑和力量訓練、馬拉松奪冠，到球場先拔頭籌、換投手逆轉、決賽絕殺歡呼的熱血體育時刻。",
+        "en": "Passionate sports moments spanning jogging and strength training, winning a marathon, scoring the opening goal, a clutch pitching change comeback, and cheering a game-winning goal.",
+        "ja": "ジョギングや筋トレの開始、マラソン優勝から、先制ゴール、ピッチャー交代による逆転勝利、決勝ゴールの歓喜までを描く熱いスポーツ場面。",
+        "ko": "조깅과 근력 운동 시작, 마라톤 우승부터 선제골, 투수 교체로 이뤄낸 역전승, 결승골의 환호까지 열정적인 스포츠 순간들을 담았습니다.",
+        "vi": "Những khoảnh khắc thể thao đầy nhiệt huyết: từ bắt đầu chạy bộ, tập thể lực, vô địch marathon đến ghi bàn mở tỷ số, thay cầu thủ ném bóng lội ngược dòng và vỡ òa với bàn thắng quyết định.",
+        "th": "ช่วงเวลากีฬาสุดเร้าใจ ตั้งแต่การเริ่มวิ่งจ็อกกิ้งและฝึกกล้ามเนื้อ คว้าแชมป์มาราธอน ไปจนถึงการทำประตูขึ้นนำ การเปลี่ยนพิชเชอร์จนพลิกกลับมาชนะ และเสียงเฮจากประตูชัย",
+        "id": "Momen olahraga penuh semangat mulai dari memulai joging dan latihan beban, menjuarai maraton, mencetak gol pembuka, pergantian pelempar yang membalikkan keadaan, hingga sorak-sorai gol penentu kemenangan."
       }
     },
     {
@@ -249,6 +429,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 场景：比赛失利与社团青春（低谷篇）",
+        "zh-Hant": "N4 場景：比賽失利與社團青春（低谷篇）",
+        "en": "N4 Scene: Painful Defeats & Club Memories",
+        "ja": "悔しい敗戦と部活動の思い出",
+        "ko": "N4 상황: 아쉬운 패배와 동아리 활동의 추억",
+        "vi": "N4 Tình huống: Thất bại đầy tiếc nuối và kỷ niệm câu lạc bộ",
+        "th": "N4 สถานการณ์: ความพ่ายแพ้อันเจ็บใจและความทรงจำของชมรม",
+        "id": "N4 Situasi: Kekalahan yang Menyesakkan dan Kenangan Klub Sekolah"
+      },
+      "summary_i18n": {
+        "zh-Hans": "马拉松中途放弃、被逆转失利、惨败不甘、自责拖后腿到决心加练，以及面对社团废部的青春不舍。",
+        "zh-Hant": "馬拉松中途放棄、被逆轉失利、慘敗不甘、自責拖後腿到決心加練，以及面對社團廢部的青春不捨。",
+        "en": "From dropping out of a marathon, suffering a comeback loss, and blaming oneself for holding the team back, to vowing to practice harder and grieving the disbanding of a beloved school club.",
+        "ja": "マラソンの途中棄権、逆転負け、大敗の悔しさ、チームへの申し訳なさから練習への決意、そして部活動の廃部を惜しむ気持ちまでを学ぶ6文です。",
+        "ko": "마라톤 완주 실패, 역전패와 대패의 아쉬움, 팀에 민폐를 끼쳤다는 자책에서 더 연습하겠다는 다짐, 그리고 동아리 폐부에 대한 애틋한 마음까지 담은 6문장입니다.",
+        "vi": "Từ việc bỏ cuộc giữa chừng cuộc thi marathon, thua ngược đầy cay đắng, tự trách mình kéo lùi cả đội cho đến quyết tâm tập luyện chăm chỉ hơn và nỗi buồn khi câu lạc bộ bị giải thể.",
+        "th": "เรื่องราวตั้งแต่การวิ่งมาราธอนไม่ถึงเส้นชัย การแพ้แบบถูกพลิกแซง ความเจ็บใจที่พ่ายแพ้ยับเยิน โทษตัวเองว่าเป็นตัวถ่วง ไปจนถึงความมุ่งมั่นฝึกซ้อมให้หนักขึ้น และความอาลัยเมื่อชมรมต้องถูกยุบ",
+        "id": "Mulai dari gagal mencapai garis finis maraton, kalah tipis karena terkejar, merasa menyesal telah menghambat tim hingga bertekad berlatih lebih keras, serta kesedihan saat klub sekolah dibubarkan."
       }
     },
     {
@@ -274,6 +474,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 场景：校园备考、考证与升学",
+        "zh-Hant": "N4 場景：校園備考、考證與升學",
+        "en": "N4 Scene: Studying for Exams, Certifications, and Getting Accepted",
+        "ja": "受験勉強と合格通知の瞬間",
+        "ko": "N4 상황: 수험 공부, 자격증 취득과 합격 통지의 순간",
+        "vi": "N4 Tình huống: Ôn thi, thi chứng chỉ và khoảnh khắc nhận giấy báo đỗ",
+        "th": "N4 สถานการณ์: อ่านหนังสือสอบ สอบใบรับรอง และวินาทีที่ได้รับผลสอบผ่าน",
+        "id": "N4 Situasi: Belajar Ujian, Sertifikasi, dan Momen Diterima Kuliah"
+      },
+      "summary_i18n": {
+        "zh-Hans": "埋头学习一整天的充实感、测验进步、英语资格合格、收到大学录取通知书的狂喜，以及考砸后的焦虑心声。",
+        "zh-Hant": "埋頭學習一整天的充實感、測驗進步、英語資格合格、收到大學錄取通知書的狂喜，以及考砸後的焦慮心聲。",
+        "en": "Follow the emotional highs and lows of exam preparation: the fulfillment of studying all day, improving test scores, earning an English certification, jumping for joy at a university acceptance letter, and the despair of a low score.",
+        "ja": "一日中勉強した充実感やテストでの成長、英語の資格合格、大学合格通知を受け取った喜び、そして試験の点数が悪くて落ち込む気持ちまで表現する学習シーンの会話集です。",
+        "ko": "하루 종일 공부한 뿌듯함, 시험 성적 향상, 영어 자격시험 합격, 대학 합격 통지서를 받았을 때의 기쁨, 그리고 시험을 망쳤을 때의 절망감까지 담은 수험 표현 모음입니다.",
+        "vi": "Trọn vẹn cung bậc cảm xúc mùa thi: cảm giác trọn vẹn sau một ngày học hết mình, tiến bộ qua bài kiểm tra, đỗ chứng chỉ tiếng Anh, niềm vui vỡ òa khi nhận giấy báo trúng tuyển đại học và nỗi lo âu khi điểm thi thấp.",
+        "th": "ถ่ายทอดความรู้สึกหลากหลายของวัยเรียน ตั้งแต่ความอิ่มเอมใจหลังอ่านหนังสือทั้งวัน ผลการสอบที่ดีขึ้น การสอบผ่านใบรับรองภาษาอังกฤษ ความดีใจสุดขีดเมื่อได้รับใบตอบรับเข้ามหาวิทยาลัย ไปจนถึงความท้อใจเมื่อได้คะแนนต่ำ",
+        "id": "Rangkaian ungkapan dunia belajar: rasa puas setelah belajar seharian, peningkatan hasil tes, lulus ujian sertifikasi bahasa Inggris, luapan kegembiraan menerima surat kelulusan universitas, hingga rasa putus asa saat nilai ujian rendah."
       }
     },
     {
@@ -299,6 +519,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 场景：约会浪漫与老友温情",
+        "zh-Hant": "N4 場景：約會浪漫與老友溫情",
+        "en": "N4 Everyday Scenes: Romantic Dates and Reuniting with Friends",
+        "ja": "N4 シーン別：ロマンティックなデートと友人との再会",
+        "ko": "N4 일상 회화: 로맨틱한 데이트와 오랜 친구와의 재회",
+        "vi": "N4 Tình huống: Hẹn hò lãng mạn và hội ngộ bạn cũ",
+        "th": "N4 สถานการณ์จริง: เดตสุดโรแมนติกและการกลับมาพบเพื่อนเก่า",
+        "id": "N4 Situasi Harian: Kencan Romantis dan Reuni dengan Teman"
+      },
+      "summary_i18n": {
+        "zh-Hans": "挑到完美生日礼物、浪漫夜景牵手约会、被温柔微笑治愈，以及和久违老友畅聊、感谢帮忙并相约下周再聚。",
+        "zh-Hant": "挑到完美生日禮物、浪漫夜景牽手約會、被溫柔微笑治癒，以及和久違老友暢聊、感謝幫忙並相約下週再聚。",
+        "en": "Finding the perfect birthday gift, holding hands under a romantic night view, being warmed by a gentle smile, catching up with an old friend, expressing gratitude for help, and planning to meet again next week.",
+        "ja": "ぴったりの誕生日プレゼントを見つけた喜びや夜景デート、優しいほほ笑みへの幸せな気持ち、さらに久しぶりの友人との楽しい時間や感謝の表現を学びます。",
+        "ko": "딱 맞는 생일 선물을 찾은 기쁨과 야경 데이트, 따뜻한 미소에 느끼는 행복감, 그리고 오랜만에 만난 친구와의 즐거운 수다와 감사 인사를 배워 봅니다.",
+        "vi": "Tìm được món quà sinh nhật hoàn hảo, hẹn hò nắm tay ngắm cảnh đêm lãng mạn, ấm lòng trước nụ cười dịu dàng, cùng những câu chuyện rôm rả, lời cảm ơn và hẹn gặp lại bạn cũ vào tuần sau.",
+        "th": "เรียนรู้การสื่อสารความสุขจากการหาของขวัญวันเกิดที่ถูกใจ เดตจับมือชมวิวกลางคืนสุดโรแมนติก รอยยิ้มอันอบอุ่น รวมถึงการพูดคุยอย่างออกรสกับเพื่อนที่ไม่ได้เจอกันนาน การขอบคุณ และนัดเจอกันใหม่สัปดาห์หน้า",
+        "id": "Belajar ungkapan bahagia saat menemukan kado ulang tahun yang pas, kencan romantis bergandengan tangan menikmati pemandangan malam, senyuman hangat, hingga obrolan seru, ucapan terima kasih, dan janji bertemu lagi dengan teman lama minggu depan."
       }
     },
     {
@@ -324,6 +564,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 名著故事《红蜡烛与美人鱼》第一章 · 北海人鱼的向往",
+        "zh-Hant": "N4 名著故事《紅蠟燭與美人魚》第一章・北海人魚的嚮往",
+        "en": "N4 Classic Story: Red Candles and the Mermaid Ch. 1 — Longing for the Human Town",
+        "ja": "赤い蝋燭と人魚（一）北の海と人間の町へのあこがれ",
+        "ko": "N4 명작 이야기 《붉은 양초와 인어》 제1장 · 북쪽 바다와 인간 마을에 대한 동경",
+        "vi": "N4 Truyện kinh điển \"Ngọn nến đỏ và nàng tiên cá\" Chương 1 · Nỗi khao khát thị trấn loài người",
+        "th": "N4 วรรณกรรมคลาสสิก \"เทียนสีแดงกับเงือกน้อย\" บทที่ 1 · ทะเลทางเหนือและความใฝ่ฝันถึงเมืองมนุษย์",
+        "id": "N4 Cerita Klasik \"Lilin Merah dan Putri Duyung\" Bab 1 · Kerinduan akan Kota Manusia"
+      },
+      "summary_i18n": {
+        "zh-Hans": "小川未明经典童话《红蜡烛与美人鱼》开篇：栖居在幽暗寒冷北海中的人鱼每逢月夜浮出水面歇息于礁石，心怀孤独，憧憬着传说中美丽温柔的人间城镇。",
+        "zh-Hant": "小川未明經典童話《紅蠟燭與美人魚》開篇：棲居在幽暗寒冷北海中的人魚每逢月夜浮出水面歇息於礁石，心懷孤獨，憧憬著傳說中美麗溫柔的人間城鎮。",
+        "en": "The opening of Mimei Ogawa's classic fairy tale Red Candles and the Mermaid: a mermaid living in the dark, cold northern sea rises to rest on the rocks on moonlit nights, feeling deeply lonely and longing for the rumored beauty and kindness of human towns.",
+        "ja": "小川未明の有名な童話『赤い蝋燭と人魚』の始まり。暗くて冷たい北の海に住む人魚は、月の明るい夜に岩の上で休みながら孤独を感じ、美しくてやさしいと聞く人間の町にあこがれる。",
+        "ko": "오가와 미메이의 명작 동화 《붉은 양초와 인어》의 도입부. 어둡고 차가운 북쪽 바다에 사는 인어는 달 밝은 밤마다 수면 위로 올라와 바위에서 쉬며 고독을 느끼고, 아름답고 다정하다는 인간 마을을 동경한다.",
+        "vi": "Phần mở đầu truyện cổ tích kinh điển \"Ngọn nến đỏ và nàng tiên cá\" của Ogawa Mimei: nàng tiên cá sống nơi biển bắc tối tăm lạnh lẽo mỗi đêm trăng lại nổi lên nghỉ trên mỏm đá, mang nỗi cô đơn và khao khát thị trấn loài người được đồn là xinh đẹp, dịu dàng.",
+        "th": "บทเปิดของนิทานคลาสสิก \"เทียนสีแดงกับเงือกน้อย\" โดยโองาวะ มิเมอิ นางเงือกที่อาศัยอยู่ในทะเลทางเหนืออันหนาวเหน็บและมืดมิดมักโผล่ขึ้นมานั่งพักบนโขดหินในคืนจันทร์สว่างด้วยความอ้างว้าง พลางเฝ้าฝันถึงเมืองของมนุษย์ที่ร่ำลือว่างดงามและอ่อนโยน",
+        "id": "Pembukaan dongeng klasik \"Lilin Merah dan Putri Duyung\" karya Mimei Ogawa: seekor putri duyung yang tinggal di laut utara yang gelap dan dingin kerap naik ke atas karang di malam terang bulan, diliputi kesepian dan mendambakan kota manusia yang konon indah dan ramah."
       }
     },
     {
@@ -349,6 +609,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N4 名著故事《红蜡烛与人鱼》第二章 · 山下的蜡烛铺",
+        "zh-Hant": "N4 名著故事《紅蠟燭與人魚》第二章 · 山下的蠟燭鋪",
+        "en": "N4 Classic Story: The Red Candles and the Mermaid (Ch. 2) — The Candle Shop Below the Mountain",
+        "ja": "赤いろうそくと人魚（二）山の下のろうそく屋",
+        "ko": "N4 명작 이야기 『붉은 양초와 인어』 제2장 · 산 아래 양초 가게",
+        "vi": "N4 Truyện kinh điển \"Nến đỏ và nàng tiên cá\" (Chương 2) · Tiệm nến dưới chân núi",
+        "th": "N4 วรรณกรรมคลาสสิก \"เทียนสีแดงกับนางเงือก\" บทที่ 2 · ร้านขายเทียนเชิงเขา",
+        "id": "N4 Cerita Klasik \"Lilin Merah dan Putri Duyung\" (Bab 2) · Toko Lilin di Bawah Gunung"
+      },
+      "summary_i18n": {
+        "zh-Hans": "小川未明经典童话《红蜡烛与人鱼》节选：在海边小镇的神社山下，一对年迈的夫妇以制作和售卖蜡烛为生，某夜老奶奶感念神恩，决定上山参拜。",
+        "zh-Hant": "小川未明經典童話《紅蠟燭與人魚》節選：在海邊小鎮的神社山下，一對年邁的夫婦以製作和售賣蠟燭為生，某夜老奶奶感念神恩，決定上山參拜。",
+        "en": "Excerpt from Mimei Ogawa's classic fairy tale \"The Red Candles and the Mermaid\": Below a shrine-topped mountain in a seaside town, an elderly couple makes a living crafting and selling candles. One night, grateful for the shrine deity's blessings, the old woman decides to climb the mountain to pray.",
+        "ja": "小川未明の名作童話『赤いろうそくと人魚』の抜粋です。海辺の町の神社がある山の下で、ろうそくを作って売って暮らす老夫婦が登場し、ある夜おばあさんが神様への感謝を込めてお参りに出かけます。",
+        "ko": "오가와 미메이의 고전 동화 『붉은 양초와 인어』 발췌: 바닷가 작은 마을의 신사가 있는 산 아래에서 노부부가 양초를 만들어 팔며 살고 있습니다. 어느 날 밤, 할머니는 신의 은혜에 감사하며 산으로 참배하러 가기로 합니다.",
+        "vi": "Trích đoạn truyện cổ tích kinh điển \"Nến đỏ và nàng tiên cá\" của Ogawa Mimei: Dưới chân ngọn núi có ngôi đền ở một thị trấn ven biển, đôi vợ chồng già sống bằng nghề làm và bán nến. Một đêm nọ, bà lão cảm tạ ơn thần linh và quyết định lên núi lễ bái.",
+        "th": "คัดตอนจากนิทานคลาสสิก \"เทียนสีแดงกับนางเงือก\" ของโองาวะ มิเม: ณ เชิงเขาที่มีศาลเจ้าในเมืองริมทะเล สองตายายเลี้ยงชีพด้วยการทำและขายเทียน คืนหนึ่งคุณยายสำนึกในพระคุณของเทพเจ้า จึงตัดสินใจขึ้นเขาไปสักการะ",
+        "id": "Cuplikan dongeng klasik \"Lilin Merah dan Putri Duyung\" karya Mimei Ogawa: Di kaki gunung tempat berdirinya kuil di sebuah kota tepi laut, sepasang suami istri tua hidup dari membuat dan menjual lilin. Suatu malam, sang nenek bersyukur atas berkah dewa dan memutuskan naik ke gunung untuk berdoa."
       }
     },
     {
@@ -374,6 +654,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 场景：恋爱分手与情感摩擦",
+        "zh-Hant": "N3 場景：戀愛分手與情感摩擦",
+        "en": "N3 Scene: Breakups, Heartache, and Relationship Rifts",
+        "ja": "すれ違い・別れと後悔の気持ち",
+        "ko": "N3 상황: 연애 갈등, 이별과 후회의 감정",
+        "vi": "N3 Tình huống: Rạn nứt tình cảm, chia tay và hối tiếc",
+        "th": "N3 สถานการณ์: ความขัดแย้ง การเลิกรา และความเสียใจในความรัก",
+        "id": "N3 Situasi: Konflik Asmara, Perpisahan, dan Penyesalan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "从争吵不断、决定分居、临别伤感，到失恋不甘、分手后的留恋与后悔当初口不择言，体味真实情感语气。",
+        "zh-Hant": "從爭吵不斷、決定分居、臨別傷感，到失戀不甘、分手後的留戀與後悔當初口不擇言，體味真實情感語氣。",
+        "en": "Experience authentic emotional nuance—from repeated arguments, deciding to live apart, and the ache of parting, to heartbreak, lingering feelings, and regretting harsh words spoken in the past.",
+        "ja": "繰り返す夫婦喧嘩や別居の決断、別れ際の切なさ、失恋の悔しさ、別れた後の未練や過去の発言への後悔まで、リアルな感情表現を練習します。",
+        "ko": "끊이지 않는 다툼과 별거 결심, 이별을 앞둔 애틋함부터 실연의 분함, 헤어진 뒤의 미련과 지나간 말에 대한 후회까지 생생한 감정 어조를 익힙니다.",
+        "vi": "Cảm nhận sắc thái cảm xúc chân thực từ những cuộc cãi vã liên miên, quyết định ly thân, nỗi buồn lúc sắp xa nhau, đến sự uất ức khi thất tình, nỗi vương vấn sau chia tay và sự hối hận vì lỡ lời.",
+        "th": "ซึมซับน้ำเสียงทางอารมณ์ที่สมจริง ตั้งแต่การทะเลาะกันไม่หยุด การตัดสินใจแยกกันอยู่ ความเศร้าก่อนจากลา ความเจ็บใจเมื่ออกหัก ความอาลัยอาวรณ์หลังเลิกรา ไปจนถึงความเสียใจกับคำพูดที่พลั้งปากออกไป",
+        "id": "Hayati nuansa emosi yang nyata, mulai dari pertengkaran terus-menerus, keputusan pisah rumah, kesedihan menjelang perpisahan, rasa tak rela saat putus, kerinduan yang tersisa, hingga penyesalan atas ucapan di masa lalu."
       }
     },
     {
@@ -399,6 +699,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 场景：新入职与职场高光时刻",
+        "zh-Hant": "N3 場景：新入職與職場高光時刻",
+        "en": "N3 Scene: Starting a New Job & Career Highlights",
+        "ja": "新しい職場となじんだ仲間・昇進の喜び",
+        "ko": "N3 상황: 새 직장 적응과 커리어 하이라이트",
+        "vi": "N3 Tình huống: Gia nhập môi trường mới và khoảnh khắc tỏa sáng nơi công sở",
+        "th": "N3 สถานการณ์: เริ่มงานใหม่และช่วงเวลาแห่งความสำเร็จในที่ทำงาน",
+        "id": "N3 Situasi: Masuk Kerja Baru dan Momen Gemilang di Kantor"
+      },
+      "summary_i18n": {
+        "zh-Hans": "入职第一天虽紧张但很快融入友善团队，遇到诚实同事，到 PPT 演讲获赞、成功升职、项目收官收获成就感。",
+        "zh-Hant": "入職第一天雖緊張但很快融入友善團隊，遇到誠實同事，到 PPT 演講獲讚、成功升職、專案收官收穫成就感。",
+        "en": "From feeling nervous on day one yet quickly fitting into a welcoming team and meeting sincere colleagues, to earning praise for a presentation, getting promoted, and feeling rewarded upon completing a tough project.",
+        "ja": "新しい職場での初日の緊張から、優しい同僚との出会い、プレゼン成功や昇進、プロジェクト完了の達成感まで、前向きな職場表現を学びます。",
+        "ko": "입사 첫날의 긴장감에서 따뜻한 팀에 빠르게 적응하고 성실한 동료를 만나, 프레젠테이션 호평과 승진, 프로젝트 완수의 보람까지 긍정적인 직장 회화를 익힙니다.",
+        "vi": "Từ sự hồi hộp ngày đầu đi làm nhưng nhanh chóng hòa nhập vào tập thể thân thiện, gặp gỡ đồng nghiệp chân thành, đến bài thuyết trình được khen ngợi, thăng chức và cảm giác thành tựu khi hoàn thành dự án.",
+        "th": "ตั้งแต่ความตื่นเต้นในวันแรกที่เข้าทำงานจนปรับตัวเข้ากับทีมที่เป็นมิตรได้อย่างรวดเร็ว พบเพื่อนร่วมงานที่จริงใจ ไปจนถึงคำชมจากการนำเสนองาน การเลื่อนตำแหน่ง และความภาคภูมิใจเมื่อปิดโปรเจกต์สำเร็จ",
+        "id": "Dari rasa gugup di hari pertama kerja lalu cepat beradaptasi dengan tim yang ramah dan rekan yang tulus, hingga presentasi yang dipuji, promosi jabatan, dan rasa puas saat menyelesaikan proyek."
       }
     },
     {
@@ -424,6 +744,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 场景：职场高压、加班与失误崩盘",
+        "zh-Hant": "N3 場景：職場高壓、加班與失誤崩盤",
+        "en": "N3 Scene: Tardiness, Overtime, Clashes with the Boss, and Mistakes",
+        "ja": "N3 シーン：遅刻・残業・上司とのすれ違いとミス",
+        "ko": "N3 상황: 지각·야근·상사와의 갈등 그리고 실수",
+        "vi": "N3 Tình huống: Đi muộn, tăng ca, mâu thuẫn với sếp và sai sót công việc",
+        "th": "N3 สถานการณ์: มาสาย ทำโอที ขัดแย้งกับหัวหน้า และความผิดพลาดในงาน",
+        "id": "N3 Situasi: Terlambat, Lembur, Konflik dengan Atasan, dan Kesalahan Kerja"
+      },
+      "summary_i18n": {
+        "zh-Hans": "从早上睡过头迟到、天天加班难陪家人、面对专横上司不敢发声、提案被驳回，到误删关键数据的职场高压写照。",
+        "zh-Hant": "從早上睡過頭遲到、天天加班難陪家人、面對專橫上司不敢發聲、提案被駁回，到誤刪關鍵數據的職場高壓寫照。",
+        "en": "A candid portrait of workplace stress: oversleeping and arriving late, endless overtime cutting into family time, enduring a domineering boss, having proposals rejected, and accidentally deleting critical data.",
+        "ja": "朝の寝坊による遅刻、家族と過ごせないほどの毎日の残業、厳しい上司への不満や提案の却下、大切なデータの削除ミスまで、職場のストレスを描く表現集です。",
+        "ko": "아침 늦잠으로 인한 지각, 가족과 함께할 시간조차 없는 매일의 야근, 독단적인 상사 앞에서의 침묵, 제안 기각, 중요 데이터 삭제 실수까지 직장 스트레스를 담은 표현 모음입니다.",
+        "vi": "Bức tranh chân thực về áp lực công sở: ngủ quên đi làm muộn, tăng ca triền miên không có thời gian cho gia đình, không dám lên tiếng trước người sếp độc đoán, đề xuất bị bác bỏ và lỡ tay xóa mất dữ liệu quan trọng.",
+        "th": "ภาพสะท้อนความกดดันในที่ทำงาน ตั้งแต่ตื่นสายจนมาทำงานสาย ทำโอทีทุกวันจนแทบไม่ได้อยู่กับครอบครัว ไม่กล้าเถียงหัวหน้าที่เอาแต่ใจ ข้อเสนอถูกตีตก ไปจนถึงเผลอลบข้อมูลสำคัญ",
+        "id": "Potret tekanan dunia kerja mulai dari bangun kesiangan dan terlambat, lembur setiap hari hingga jarang bersama keluarga, tak berani membantah atasan yang otoriter, proposal ditolak, hingga tak sengaja menghapus data penting."
       }
     },
     {
@@ -449,6 +789,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 场景：团队业绩与公司成长",
+        "zh-Hant": "N3 場景：團隊業績與公司成長",
+        "en": "N3 Scenario: Hit Products, Team Performance & Company Growth",
+        "ja": "新製品のヒットとチームの躍進",
+        "ko": "N3 상황: 신제품 흥행과 팀의 도약",
+        "vi": "N3 Tình huống: Thành tích nhóm và sự phát triển của công ty",
+        "th": "N3 สถานการณ์: ผลงานทีมและการเติบโตของบริษัท",
+        "id": "N3 Situasi: Kesuksesan Produk Baru & Pertumbuhan Perusahaan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "新产品走红、月销售额环比大涨 20%、营收翻倍启动新项目、凭借出色领导力获客户致谢并迈向全球市场。",
+        "zh-Hant": "新產品走紅、月銷售額較上月大漲 20%、營收翻倍啟動新專案、憑藉出色領導力獲客戶致謝並邁向全球市場。",
+        "en": "Celebrate workplace milestones: a hit new product boosting brand recognition, a 20% month-over-month sales jump, doubled revenue enabling new projects, strong leadership earning customer praise, and global expansion.",
+        "ja": "新製品のヒットによる知名度アップ、前月比20％の売上向上、収益倍増による新プロジェクト始動、リーダーシップへの感謝や世界進出など、ビジネスの成長を喜ぶ表現を学びます。",
+        "ko": "신제품의 흥행, 전월 대비 월 매출 20% 상승, 수익 두 배 증가에 따른 신규 프로젝트 착수, 뛰어난 리더십으로 얻은 고객의 감사와 글로벌 시장 진출을 다룹니다.",
+        "vi": "Các cột mốc tăng trưởng trong công việc: sản phẩm mới gây tiếng vang, doanh số tháng tăng 20% so với tháng trước, doanh thu tăng gấp đôi để khởi động dự án mới, lãnh đạo xuất sắc nhận lời cảm ơn từ khách hàng và tiến ra thị trường toàn cầu.",
+        "th": "เรื่องราวความสำเร็จในที่ทำงาน ตั้งแต่สินค้าใหม่ยอดฮิต ยอดขายรายเดือนพุ่งขึ้น 20% จากเดือนก่อน รายได้เพิ่มเป็นสองเท่าจนเริ่มโปรเจกต์ใหม่ได้ ภาวะผู้นำที่ได้รับคำขอบคุณจากลูกค้า ไปจนถึงการขยายสู่ตลาดโลก",
+        "id": "Berbagai pencapaian bisnis: produk baru yang melejit, penjualan bulanan naik 20% dari bulan lalu, pendapatan berlipat ganda untuk memulai proyek baru, kepemimpinan hebat yang mendapat apresiasi pelanggan, hingga ekspansi global."
       }
     },
     {
@@ -474,6 +834,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 游记：南非克鲁格国家公园游猎指南",
+        "zh-Hant": "N3 遊記：南非克魯格國家公園遊獵指南",
+        "en": "N3 Travelogue: South Africa's Kruger National Park Safari Guide",
+        "ja": "南アフリカ・クルーガー国立公園サファリ案内",
+        "ko": "N3 여행기: 남아프리카 크루거 국립공원 사파리 안내",
+        "vi": "N3 Du ký: Cẩm nang safari tại Vườn quốc gia Kruger, Nam Phi",
+        "th": "N3 บันทึกการเดินทาง: คู่มือซาฟารีอุทยานแห่งชาติครูเกอร์ แอฟริกาใต้",
+        "id": "N3 Catatan Perjalanan: Panduan Safari Taman Nasional Kruger, Afrika Selatan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "8 句同源非洲游记：从非洲游猎的定义、近距离观赏大象长颈鹿，到克鲁格公园地理、14 个生态圈与 Wild Card 通票攻略。",
+        "zh-Hant": "8 句同源非洲遊記：從非洲遊獵的定義、近距離觀賞大象長頸鹿，到克魯格公園地理、14 個生態圈與 Wild Card 通票攻略。",
+        "en": "An 8-sentence Africa travelogue: from what a safari is and spotting elephants and giraffes up close, to Kruger National Park's geography, 14 ecozones, and Wild Card pass tips.",
+        "ja": "アフリカの旅行記8文を収録。サファリの定義や象・キリンの観察から、クルーガー国立公園の地理、14の生態圏、お得なワイルドカードまで紹介します。",
+        "ko": "아프리카 여행기 8문장: 사파리의 정의와 코끼리·기린 관찰부터 크루거 국립공원의 지리, 14개 생태권, 와일드카드 패스 활용법까지 소개합니다.",
+        "vi": "8 câu du ký châu Phi: từ định nghĩa về safari và ngắm voi, hươu cao cổ ở cự ly gần, đến vị trí địa lý, 14 vùng sinh thái của Vườn quốc gia Kruger và mẹo mua thẻ thông hành Wild Card.",
+        "th": "บันทึกการเดินทางแอฟริกา 8 ประโยค: ตั้งแต่ความหมายของซาฟารีและการชมช้างกับยีราฟอย่างใกล้ชิด ไปจนถึงภูมิศาสตร์ของอุทยานแห่งชาติครูเกอร์ 14 เขตนิเวศ และเคล็ดลับบัตรผ่าน Wild Card",
+        "id": "8 kalimat catatan perjalanan Afrika: mulai dari definisi safari dan mengamati gajah serta jerapah dari dekat, hingga geografi Taman Nasional Kruger, 14 zona ekologi, dan tips kartu pas Wild Card."
       }
     },
     {
@@ -499,6 +879,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 游记：埃及吉萨金字塔与夜间声光秀",
+        "zh-Hant": "N3 遊記：埃及吉薩金字塔與夜間聲光秀",
+        "en": "N3 Travelogue: The Great Pyramid of Giza and the Night Sound and Light Show",
+        "ja": "ギザの大ピラミッドと夜の音と光のショー",
+        "ko": "N3 여행기: 이집트 기자 대피라미드와 야간 음향·조명 쇼",
+        "vi": "N3 Du ký: Đại kim tự tháp Giza và màn trình diễn âm thanh ánh sáng ban đêm",
+        "th": "N3 บันทึกการเดินทาง: มหาพีระมิดแห่งกิซาและการแสดงแสงสีเสียงยามค่ำคืน",
+        "id": "N3 Catatan Perjalanan: Piramida Agung Giza dan Pertunjukan Suara dan Cahaya Malam"
+      },
+      "summary_i18n": {
+        "zh-Hans": "6 句同源埃及游记：走近世界七大奇迹中唯一现存的吉萨大金字塔，体验夜幕下如绘本般梦幻的声光秀。",
+        "zh-Hant": "6 句同源埃及遊記：走近世界七大奇蹟中唯一現存的吉薩大金字塔，體驗夜幕下如繪本般夢幻的聲光秀。",
+        "en": "A 6-sentence Egypt travelogue exploring the Great Pyramid of Giza—the only surviving Wonder of the Ancient World—and experiencing its storybook-like sound and light show under the night sky.",
+        "ja": "エジプトを巡る6文の旅行記。世界の七不思議の中で唯一現存するギザの大ピラミッドを訪ね、夜空の下で絵本のように広がる音と光のショーを体感する。",
+        "ko": "세계 7대 불가사의 중 유일하게 현존하는 기자의 대피라미드를 찾아가고, 밤하늘 아래 그림책처럼 펼쳐지는 음향·조명 쇼를 체험하는 6문장의 이집트 여행기.",
+        "vi": "Bài du ký Ai Cập gồm 6 câu: khám phá Đại kim tự tháp Giza—kỳ quan cổ đại duy nhất còn tồn tại—và trải nghiệm màn trình diễn âm thanh ánh sáng huyền ảo như sách tranh dưới màn đêm.",
+        "th": "บันทึกการเดินทางอียิปต์ 6 ประโยค พาไปชมมหาพีระมิดแห่งกิซา หนึ่งเดียวในเจ็ดสิ่งมหัศจรรย์ยุคโบราณที่ยังคงหลงเหลืออยู่ พร้อมสัมผัสการแสดงแสงสีเสียงยามค่ำคืนอันงดงามราวกับหนังสือนิทานภาพ",
+        "id": "Catatan perjalanan Mesir 6 kalimat: menyambangi Piramida Agung Giza—satu-satunya dari Tujuh Keajaiban Dunia Kuno yang masih berdiri—serta menikmati pertunjukan suara dan cahaya malam yang memukau bak buku bergambar."
       }
     },
     {
@@ -524,6 +924,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《权狐》第二章 · 村里的葬礼",
+        "zh-Hant": "N3 名著故事《權狐》第二章 · 村裡的葬禮",
+        "en": "N3 Classic Story: Gon the Little Fox (Part 2) – The Village Funeral",
+        "ja": "ごん狐（二）村の葬列とひがん花",
+        "ko": "N3 명작 이야기 《곤 여우》 제2장 · 마을의 장례 행렬",
+        "vi": "N3 Truyện kinh điển: Cáo Gon (Phần 2) · Đám tang trong làng",
+        "th": "N3 นิทานคลาสสิก: จิ้งจอกกง (ตอนที่ 2) · ขบวนศพในหมู่บ้าน",
+        "id": "N3 Cerita Klasik: Rubah Gon (Bab 2) · Pemakaman di Desa"
+      },
+      "summary_i18n": {
+        "zh-Hans": "新美南吉经典童话《权狐》节选：调皮的小狐狸权发现村里异常忙碌，藏在六地藏背后远远望见兵十家传来的钟声与葬列。",
+        "zh-Hant": "新美南吉經典童話《權狐》節選：調皮的小狐狸權發現村裡異常忙碌，藏在六地藏背後遠遠望見兵十家傳來的鐘聲與葬列。",
+        "en": "An excerpt from Nankichi Niimi's classic tale 'Gon the Little Fox': mischievous little fox Gon notices unusual commotion in the village, hides behind the Six Jizo statues, and watches the funeral procession coming from Hyoju's house as the bell tolls.",
+        "ja": "新美南吉の名作童話『ごん狐』の抜粋です。いたずら好きの子ぎつねのごんが村の普段と違う様子に気づき、六地蔵の後ろに隠れて兵十の家から来る葬列と鐘の音を遠くから見守ります。",
+        "ko": "니이미 난키치의 명작 동화 《곤 여우》 발췌: 장난꾸러기 아기 여우 곤이 마을이 평소와 달리 분주한 것을 알아채고, 육지장보살 뒤에 숨어 효주의 집에서 울려 퍼지는 종소리와 장례 행렬을 멀리서 바라봅니다.",
+        "vi": "Trích đoạn truyện cổ tích kinh điển 'Cáo Gon' của Nankichi Niimi: chú cáo nhỏ tinh nghịch Gon phát hiện trong làng bận rộn khác thường, liền nấp sau tượng Lục Địa Tạng nhìn từ xa đoàn đưa tang và nghe tiếng chuông vang lên từ nhà Hyoju.",
+        "th": "ตอนหนึ่งจากนิทานคลาสสิก 'จิ้งจอกกง' ของ นันคิจิ นิอิมิ: กง จิ้งจอกน้อยจอมซนสังเกตเห็นความวุ่นวายผิดปกติในหมู่บ้าน จึงแอบซ่อนหลังรูปปั้นจิโซทั้งหก มองดูขบวนศพและฟังเสียงระฆังที่ดังมาจากบ้านของเฮียวจูอยู่ไกลๆ",
+        "id": "Cuplikan dongeng klasik karya Nankichi Niimi 'Rubah Gon': rubah kecil yang nakal, Gon, menyadari kesibukan tak biasa di desa, lalu bersembunyi di balik patung Enam Jizo sambil menyaksikan iring-iringan pemakaman dan bunyi lonceng dari rumah Hyoju."
       }
     },
     {
@@ -549,6 +969,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《权狐》第三章 · 沙丁鱼与栗子的补偿",
+        "zh-Hant": "N3 名著故事《權狐》第三章 · 沙丁魚與栗子的補償",
+        "en": "N3 Classic Story: Gon the Little Fox (Ch. 3) · Making Amends with Sardines and Chestnuts",
+        "ja": "N3 名作物語『ごん狐』（三）いわしと栗のつぐない",
+        "ko": "N3 명작 동화 《곤 여우》 제3장 · 정어리와 밤으로 하는 속죄",
+        "vi": "N3 Truyện kinh điển \"Cáo Gon\" (Chương 3) · Đền bù bằng cá mòi và hạt dẻ",
+        "th": "N3 วรรณกรรมคลาสสิก \"กง จิ้งจอกน้อย\" บทที่ 3 · การชดใช้ด้วยปลาซาร์ดีนและเกาลัด",
+        "id": "N3 Cerita Klasik \"Gon si Rubah\" (Bab 3) · Tebusan Ikan Sarden dan Kacang Kastanye"
+      },
+      "summary_i18n": {
+        "zh-Hans": "得知兵十成了孤身一人后，心怀愧疚的小狐狸权开始偷偷给兵十送沙丁鱼和山里的栗子作为补偿。",
+        "zh-Hant": "得知兵十成了孤身一人後，心懷愧疚的小狐狸權開始偷偷給兵十送沙丁魚和山裡的栗子作為補償。",
+        "en": "Upon learning that Hyoju is now all alone, the guilt-ridden little fox Gon begins secretly bringing him sardines and mountain chestnuts to make amends.",
+        "ja": "兵十が一人ぼっちになったことを知った子ぎつねのごんは、申し訳ない気持ちから、つぐないとしてこっそりいわしや山の栗を兵十に届け始めます。",
+        "ko": "효주가 혼자가 되었다는 사실을 알게 된 아기 여우 곤은 미안한 마음에 속죄로 효주에게 몰래 정어리와 산에서 주운 밤을 가져다주기 시작합니다.",
+        "vi": "Sau khi biết Hyoju giờ chỉ còn lại một mình, chú cáo nhỏ Gon mang lòng áy náy bắt đầu lén mang cá mòi và hạt dẻ trên núi đến tặng Hyoju để chuộc lỗi.",
+        "th": "เมื่อรู้ว่าเฮียวจูต้องอยู่ตัวคนเดียวแล้ว กงจิ้งจอกน้อยที่รู้สึกผิดก็เริ่มแอบนำปลาซาร์ดีนและเกาลัดจากบนภูเขามามอบให้เฮียวจูเพื่อชดใช้ความผิด",
+        "id": "Setelah mengetahui bahwa Hyoju kini hidup sebatang kara, rubah kecil Gon yang diliputi rasa bersalah mulai diam-diam mengantarkan ikan sarden dan kacang kastanye dari gunung untuk menebus kesalahannya."
       }
     },
     {
@@ -574,6 +1014,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《权狐》第四章 · 月夜的奇妙对话",
+        "zh-Hant": "N3 名著故事《權狐》第四章 · 月夜的奇妙對話",
+        "en": "N3 Classic Story: Gon, the Little Fox (Part 4) · A Strange Conversation on a Moonlit Night",
+        "ja": "ごん狐（四）月のいい晩の不思議な話",
+        "ko": "N3 명작 동화 《곤 여우》 제4장 · 달 밝은 밤의 신비한 이야기",
+        "vi": "N3 Truyện kinh điển: Cáo Gon (Phần 4) · Câu chuyện kỳ lạ đêm trăng sáng",
+        "th": "N3 นิทานคลาสสิก 'จิ้งจอกน้อยกอน' บทที่ 4 · บทสนทนาประหลาดในคืนจันทร์กระจ่าง",
+        "id": "N3 Cerita Klasik: Rubah Kecil Gon (Bagian 4) · Percakapan Aneh di Malam Terang Bulan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "月色皎洁的夜晚，权在虫鸣小径旁偶遇兵十与加助，偷听到兵十说起每天神秘出现的栗子与松茸。",
+        "zh-Hant": "月色皎潔的夜晚，權在蟲鳴小徑旁偶遇兵十與加助，偷聽到兵十說起每天神秘出現的栗子與松茸。",
+        "en": "On a bright moonlit night, Gon encounters Hyoju and Kasuke along a narrow path filled with insect chirps and overhears Hyoju talking about the chestnuts and matsutake mushrooms mysteriously left for him every day.",
+        "ja": "月のきれいな夜、ごんは虫の声が聞こえる細い道で兵十と加助に出会い、毎日だれかが栗やまつたけを置いていくという兵十の不思議な話を盗み聞きします。",
+        "ko": "달빛이 환한 밤, 곤은 풀벌레 소리가 울리는 오솔길에서 효주와 가스케를 마주치고, 매일 누군가 몰래 밤과 송이버섯을 두고 간다는 효주의 신기한 이야기를 엿듣습니다.",
+        "vi": "Vào một đêm trăng sáng vằng vặc, Gon tình cờ gặp Hyoju và Kasuke bên con đường nhỏ rộn tiếng côn trùng, và nghe lỏm được Hyoju kể về hạt dẻ cùng nấm tùng nhung bí ẩn xuất hiện mỗi ngày.",
+        "th": "ในคืนที่พระจันทร์สว่างไสว กอนบังเอิญพบเฮียวจูและคาสุเกะบนทางเดินแคบที่เต็มไปด้วยเสียงแมลงร้อง และแอบได้ยินเฮียวจูเล่าเรื่องเกาลัดกับเห็ดมัตสึทาเกะที่ปรากฏขึ้นอย่างลึกลับทุกวัน",
+        "id": "Di malam bulan purnama yang terang, Gon berpapasan dengan Hyoju dan Kasuke di jalan setapak penuh suara serangga, lalu mencuri dengar cerita Hyoju tentang kastanye dan jamur matsutake yang muncul misterius setiap hari."
       }
     },
     {
@@ -599,6 +1059,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《权狐》第五章 · 神明的恩赐",
+        "zh-Hant": "N3 名著故事《權狐》第五章 · 神明的恩賜",
+        "en": "N3 Classic Story: Gon the Little Fox (Ch. 5) — The Work of the Gods",
+        "ja": "ごん狐（五）神さまのしわざ",
+        "ko": "N3 명작 이야기 『곤 여우』 제5장 · 신님의 소행",
+        "vi": "N3 Truyện kinh điển \"Chú cáo Gon\" (Chương 5) · Ơn ban của thần linh",
+        "th": "N3 วรรณกรรมคลาสสิก \"กอน จิ้งจอกน้อย\" บทที่ 5 · ฝีมือของเทพเจ้า",
+        "id": "N3 Cerita Klasik \"Rubah Gon\" (Bab 5) · Perbuatan Dewa"
+      },
+      "summary_i18n": {
+        "zh-Hans": "《权狐》第五章完整精听：权踩着兵十的影子一路尾随，却听到加助把栗子和松茸归功于神明，小狐狸心里又委屈又好笑。",
+        "zh-Hant": "《權狐》第五章完整精聽：權踩著兵十的影子一路尾隨，卻聽到加助把栗子和松茸歸功於神明，小狐狸心裡又委屈又好笑。",
+        "en": "Full Chapter 5 listening practice of \"Gon the Little Fox\": Gon follows behind Hyoju stepping on his shadow, only to overhear Kasuke credit the chestnuts and matsutake mushrooms to the gods, leaving the little fox feeling both slighted and amused.",
+        "ja": "『ごん狐』第五章の精聴です。ごんは兵十の影を踏みながら後をつけていきますが、栗や松たけを神様のおかげだと言う加助の話を聞き、少し不満で拍子抜けした気持ちになります。",
+        "ko": "『곤 여우』 제5장 집중 듣기: 곤은 효주의 그림자를 밟으며 뒤를 따라가다가, 가즈케가 밤과 송이버섯을 신님의 은덕으로 돌리는 말을 듣고 억울하면서도 어이없는 기분이 듭니다.",
+        "vi": "Luyện nghe trọn vẹn Chương 5 \"Chú cáo Gon\": Gon giẫm lên bóng của Hyoju đi theo sau, nhưng lại nghe Kasuke cho rằng hạt dẻ và nấm matsutake là do thần linh ban tặng, khiến chú cáo nhỏ vừa ấm ức vừa buồn cười.",
+        "th": "ฝึกฟังฉบับเต็มบทที่ 5 ของ \"กอน จิ้งจอกน้อย\": กอนเดินเหยียบเงาตามเฮียวจูไปเรื่อยๆ แต่กลับได้ยินคาสุเกะยกความดีเรื่องลูกเกาลัดและเห็ดมัตสึทาเกะให้เทพเจ้า ทำเอาเจ้าจิ้งจอกน้อยรู้สึกทั้งน้อยใจและเซ็งขึ้นมา",
+        "id": "Latihan menyimak lengkap Bab 5 \"Rubah Gon\": Gon membuntuti Hyoju sambil menginjak bayangannya, tetapi mendengar Kasuke menganggap buah kastanya dan jamur matsutake sebagai pemberian dewa, membuat rubah kecil itu merasa kesal sekaligus geli."
       }
     },
     {
@@ -624,6 +1104,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 游记：香港岛与维多利亚港观光",
+        "zh-Hant": "N3 遊記：香港島與維多利亞港觀光",
+        "en": "N3 Travelogue: Hong Kong Island & Victoria Harbour Views",
+        "ja": "香港島とビクトリア・ハーバーの絶景",
+        "ko": "N3 여행기: 홍콩섬과 빅토리아 하버의 절경",
+        "vi": "N3 Du ký: Đảo Hồng Kông và tuyệt cảnh cảng Victoria",
+        "th": "N3 บันทึกการเดินทาง: เกาะฮ่องกงและทิวทัศน์อ่าววิกตอเรีย",
+        "id": "N3 Catatan Perjalanan: Pulau Hong Kong & Panorama Pelabuhan Victoria"
+      },
+      "summary_i18n": {
+        "zh-Hans": "4 句同源香港旅行短篇：探访香港岛的历史印记，远眺维多利亚港璀璨摩天楼天际线与九龙海滨全景。",
+        "zh-Hant": "4 句同源香港旅行短篇：探訪香港島的歷史印記，遠眺維多利亞港璀璨摩天樓天際線與九龍海濱全景。",
+        "en": "A four-sentence Hong Kong travel passage exploring Hong Kong Island's colonial history, the glittering skyline along Victoria Harbour, and the best views from the Kowloon waterfront.",
+        "ja": "香港島の歴史的な背景や、ビクトリア・ハーバー沿いに並ぶ高層ビル群のきらびやかな景観、九龍の海辺から楽しむ絶景を紹介する4文の旅行記事です。",
+        "ko": "홍콩섬의 역사적 흔적을 살펴보고, 빅토리아 하버의 찬란한 마천루 스카이라인과 구룡 해변의 절경을 조망하는 4문장 홍콩 여행 단편입니다.",
+        "vi": "Đoạn du ký Hồng Kông gồm 4 câu: khám phá dấu ấn lịch sử trên đảo Hồng Kông, chiêm ngưỡng đường chân trời rực rỡ các tòa nhà chọc trời bên cảng Victoria và toàn cảnh bờ biển Cửu Long.",
+        "th": "บทความท่องเที่ยวฮ่องกง 4 ประโยค พาสำรวจร่องรอยประวัติศาสตร์บนเกาะฮ่องกง ชมเส้นขอบฟ้าตึกระฟ้าตระการตาริมอ่าววิกตอเรีย และจุดชมวิวที่สวยที่สุดฝั่งริมน้ำเกาลูน",
+        "id": "Kisah perjalanan singkat Hong Kong dalam 4 kalimat: menelusuri jejak sejarah di Pulau Hong Kong, mengagumi cakrawala gedung pencakar langit Pelabuhan Victoria yang gemerlap, serta panorama tepi laut Kowloon."
       }
     },
     {
@@ -649,6 +1149,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 游记：新西兰奥克兰海滩与离岸流安全",
+        "zh-Hant": "N3 遊記：紐西蘭奧克蘭海灘與離岸流安全",
+        "en": "N3 Travelogue: Auckland Beaches & Rip Current Safety",
+        "ja": "オークランドのビーチと離岸流の注意点",
+        "ko": "N3 여행기: 뉴질랜드 오클랜드 해변과 이안류 안전 수칙",
+        "vi": "N3 Du ký: Bãi biển Auckland và lưu ý an toàn về dòng chảy xa bờ",
+        "th": "N3 บันทึกการเดินทาง: ชายหาดโอ๊คแลนด์และข้อควรระวังเรื่องคลื่นดูดออก",
+        "id": "N3 Catatan Perjalanan: Pantai Auckland dan Keselamatan Arus Retas"
+      },
+      "summary_i18n": {
+        "zh-Hans": "5 句同源新西兰海滨指南：介绍奥克兰家庭沙滩与树荫遮阳，同时科普什么是离岸流及脱险游回方法。",
+        "zh-Hant": "5 句同源紐西蘭海濱指南：介紹奧克蘭家庭沙灘與樹蔭遮陽，同時科普什麼是離岸流及脫險游回方法。",
+        "en": "A 5-sentence New Zealand coastal guide introducing Auckland's family-friendly sandy beaches and shaded shores, while explaining rip currents and how to swim back safely.",
+        "ja": "ニュージーランド・オークランドの海辺ガイド5文を収録。家族向けの砂浜や木陰の心地よさとともに、離岸流の仕組みと安全な戻り方を解説します。",
+        "ko": "뉴질랜드 오클랜드 해변 가이드 5문장: 가족 단위 방문객에게 좋은 모래사장과 나무 그늘을 소개하고, 이안류의 개념과 안전하게 빠져나오는 방법을 알려 줍니다.",
+        "vi": "5 câu cẩm nang biển New Zealand: giới thiệu các bãi cát phù hợp cho gia đình cùng bóng cây râm mát ở Auckland, đồng thời giải thích dòng chảy xa bờ và cách bơi thoát hiểm an toàn.",
+        "th": "คู่มือเที่ยวทะเลนิวซีแลนด์ 5 ประโยค แนะนำหาดทรายสำหรับครอบครัวและร่มเงาต้นไม้ในโอ๊คแลนด์ พร้อมอธิบายเรื่องคลื่นดูดออกและวิธีว่ายน้ำกลับเข้าฝั่งอย่างปลอดภัย",
+        "id": "5 kalimat panduan pantai Selandia Baru: memperkenalkan pantai berpasir ramah keluarga dan naungan pohon di Auckland, sekaligus menjelaskan arus retas dan cara berenang keluar dengan aman."
       }
     },
     {
@@ -674,6 +1194,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 科普：厨房烘焙、咖喱分类与化学 pH 实验",
+        "zh-Hant": "N3 科普：廚房烘焙、咖哩分類與化學 pH 實驗",
+        "en": "N3 Science & Cooking: Dough & Fabric Care, Curry Types, and Red Cabbage pH",
+        "ja": "N3 豆知識：生地づくり・カレーと紫キャベツの科学",
+        "ko": "N3 생활 과학: 반죽과 원단 관리, 카레 분류 및 적양배추 pH 실험",
+        "vi": "N3 Khoa học đời sống: Làm bột, phân loại cà ri và thí nghiệm pH bắp cải tím",
+        "th": "N3 ความรู้คู่ครัว: การนวดแป้ง ประเภทของแกงกะหรี่ และการทดลองค่า pH กะหล่ำปลีม่วง",
+        "id": "N3 Sains Dapur: Mengolah Adonan, Jenis Kari, dan Eksperimen pH Kubis Ungu"
+      },
+      "summary_i18n": {
+        "zh-Hans": "7 句生活美食与厨房科学：揉面团控温防焦技巧、干湿咖喱分类，以及用紫甘蓝汁测试溶液酸碱度的趣味实验。",
+        "zh-Hant": "7 句生活美食與廚房科學：揉麵糰控溫防焦技巧、乾濕咖哩分類，以及用紫甘藍汁測試溶液酸鹼度的趣味實驗。",
+        "en": "7 everyday food and kitchen-science sentences covering kneading dry powders, heat control to prevent shrinking or scorching, dry vs. wet curries, and testing pH with red cabbage juice.",
+        "ja": "粉のこね方や生地の温度管理のコツ、ドライとウェットのカレー分類、さらに紫キャベツの汁で酸性・アルカリ性を調べる実験まで、暮らしと料理にまつわる科学の7文です。",
+        "ko": "가루 반죽법과 온도 조절 요령, 드라이·웨트 카레의 분류, 적양배추 즙으로 산성과 알칼리성을 판별하는 재미있는 실험까지 요리 속 과학을 담은 7개 문장입니다.",
+        "vi": "7 câu về ẩm thực và khoa học nhà bếp: kỹ thuật nhào bột và kiểm soát nhiệt độ tránh cháy, phân loại cà ri khô và ướt, cùng thí nghiệm thú vị đo độ pH bằng nước ép bắp cải tím.",
+        "th": "7 ประโยคความรู้เรื่องอาหารและวิทยาศาสตร์ในครัว: เทคนิคการนวดแป้งและควบคุมอุณหภูมิไม่ให้ไหม้ การจำแนกแกงกะหรี่แบบแห้งและแบบน้ำ รวมถึงการทดลองวัดค่ากรด-ด่างด้วยน้ำกะหล่ำปลีม่วง",
+        "id": "7 kalimat kuliner dan sains dapur: teknik menguleni tepung dan menjaga suhu agar tidak gosong, klasifikasi kari kering dan basah, serta eksperimen seru menguji pH dengan sari kubis ungu."
       }
     },
     {
@@ -699,6 +1239,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 指南：冬季冰雪与乡村山路安全驾驶",
+        "zh-Hant": "N3 指南：冬季冰雪與鄉村山路安全駕駛",
+        "en": "N3 Guide: Safe Driving on Snowy Roads and Country Lanes",
+        "ja": "雪道と田舎道での安全運転ガイド",
+        "ko": "N3 가이드: 눈길과 시골길 안전 운전 안내",
+        "vi": "N3 Hướng dẫn: Lái xe an toàn trên đường tuyết và đường nông thôn",
+        "th": "N3 คู่มือ: การขับขี่อย่างปลอดภัยบนถนนหิมะและถนนชนบท",
+        "id": "N3 Panduan: Mengemudi Aman di Jalan Bersalju dan Jalan Pedesaan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "5 句实用自驾安全指南：冰雪路面防滑常识、高纬度山口行车准备，以及乡村陡坡窄道急弯的驾驶警示。",
+        "zh-Hant": "5 句實用自駕安全指南：冰雪路面防滑常識、高緯度山口行車準備，以及鄉村陡坡窄道急彎的駕駛警示。",
+        "en": "5 practical driving safety guidelines covering low-traction snowy and icy roads, preparing for high-latitude mountain passes, and staying alert for steep slopes, narrow lanes, and sharp curves on country roads.",
+        "ja": "雪道や凍結路面での注意点、高緯度地域や峠道での備え、急な坂や狭い車線・急カーブが多い田舎道での安全運転のコツをまとめた実用ガイド5文です。",
+        "ko": "눈길·빙판길 미끄럼 주의 상식, 고위도 지역과 고갯길 주행 대비, 그리고 시골길의 급경사·좁은 차선·급커브 운전 주의사항을 담은 실용 안전 운전 가이드 5문장입니다.",
+        "vi": "5 câu hướng dẫn lái xe an toàn thực tế: kiến thức chống trượt trên đường tuyết băng, chuẩn bị khi đi qua vùng vĩ độ cao hay đèo núi, và cảnh báo khi lái trên đường quê dốc đứng, hẹp, nhiều khúc cua gấp.",
+        "th": "5 ประโยคคู่มือขับขี่ปลอดภัยที่ใช้งานได้จริง ครอบคลุมความรู้เรื่องถนนหิมะและน้ำแข็งที่ลื่น การเตรียมตัวขับรถบนเส้นทางภูเขาหรือพื้นที่ละติจูดสูง และข้อควรระวังบนถนนชนบทที่ลาดชัน แคบ และโค้งหักศอก",
+        "id": "5 kalimat panduan praktis keselamatan berkendara: dasar berkendara di jalan bersalju dan licin, persiapan melewati daerah lintang tinggi dan celah gunung, serta kewaspadaan terhadap tanjakan curam, lajur sempit, dan tikungan tajam di jalan pedesaan."
       }
     },
     {
@@ -724,6 +1284,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《权狐》第一章 · 孤单小狐与雨后溪畔",
+        "zh-Hant": "N3 名著故事《權狐》第一章 · 孤單小狐與雨後溪畔",
+        "en": "N3 Classic Story: Gon, the Little Fox (Part 1) · The Lonely Little Fox by the Stream After Rain",
+        "ja": "ごん狐（一）ひとりぼっちの小狐と雨あがりの川",
+        "ko": "N3 명작 동화 《곤 여우》 제1장 · 외로운 아기 여우와 비 갠 뒤 개울가",
+        "vi": "N3 Truyện kinh điển: Cáo Gon (Phần 1) · Chú cáo nhỏ cô đơn và dòng suối sau cơn mưa",
+        "th": "N3 นิทานคลาสสิก 'จิ้งจอกน้อยกอน' บทที่ 1 · จิ้งจอกน้อยผู้โดดเดี่ยวกับลำธารหลังฝนตก",
+        "id": "N3 Cerita Klasik: Rubah Kecil Gon (Bagian 1) · Rubah Kecil yang Kesepian di Sungai Usai Hujan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "新美南吉经典童话《权狐》开篇：孤单调皮的小狐狸权住在中山附近的森林洞穴里，秋雨放晴后漫步至涨水的小溪边，发现了溪中的人影。",
+        "zh-Hant": "新美南吉經典童話《權狐》開篇：孤單調皮的小狐狸權住在中山附近的森林洞穴裡，秋雨放晴後漫步至漲水的小溪邊，發現了溪中的人影。",
+        "en": "The opening of Nankichi Niimi's classic tale 'Gon, the Little Fox': lonely and mischievous little fox Gon lives in a forest burrow near Nakayama. After autumn rains clear, he strolls to the swollen stream and spots a figure in the water.",
+        "ja": "新美南吉の名作童話『ごん狐』の始まりです。中山の近くの森にひとりで住むいたずら好きな子ぎつねのごんが、秋雨がやんだあと水が増えた小川へ出かけ、川の中にいる人を見つけます。",
+        "ko": "니이미 난키치의 명작 동화 《곤 여우》의 첫 부분입니다. 나카야마 근처 숲속 굴에 혼자 사는 장난꾸러기 아기 여우 곤이 가을비가 갠 뒤 물이 불어난 개울가로 나갔다가 물속의 인영을 발견합니다.",
+        "vi": "Phần mở đầu truyện cổ tích kinh điển 'Cáo Gon' của Nankichi Niimi: chú cáo nhỏ cô đơn và nghịch ngợm tên Gon sống trong hang giữa khu rừng gần Nakayama. Sau cơn mưa thu tạnh ráo, chú đi dạo ra con suối nước dâng cao và phát hiện bóng người dưới suối.",
+        "th": "ตอนเปิดเรื่องของนิทานคลาสสิก 'จิ้งจอกน้อยกอน' โดยนันคิจิ นิอิมิ: กอน จิ้งจอกน้อยจอมซนผู้โดดเดี่ยวอาศัยอยู่ในโพรงป่าใกล้นากายามะ หลังฝนฤดูใบไม้ร่วงหยุดตก มันเดินเล่นไปยังลำธารที่น้ำเอ่อล้นและพบเงาคนอยู่ในน้ำ",
+        "id": "Pembukaan dongeng klasik 'Rubah Kecil Gon' karya Nankichi Niimi: Gon, rubah kecil yang kesepian dan usil, tinggal di liang hutan dekat Nakayama. Setelah hujan musim gugur reda, ia berjalan ke tepi sungai yang meluap dan melihat sosok orang di dalam air."
       }
     },
     {
@@ -749,6 +1329,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/gongitsune_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《权狐》第六章 · 栗子与火绳枪的青烟",
+        "zh-Hant": "N3 名著故事《權狐》第六章・栗子與火繩槍的青煙",
+        "en": "N3 Classic Story: Gon the Fox (Ch. 6) — Chestnuts and Blue Smoke from the Matchlock",
+        "ja": "ごん狐（六）栗と火縄銃の青い煙",
+        "ko": "N3 명작 이야기 《곤 여우》 제6장 · 밤과 화승총의 푸른 연기",
+        "vi": "N3 Truyện kinh điển \"Cáo Gon\" Chương 6 · Hạt dẻ và làn khói xanh từ súng hỏa mai",
+        "th": "N3 เรื่องสั้นคลาสสิก \"จิ้งจอกกอน\" บทที่ 6 · เกาลัดและควันสีฟ้าจากปืนคาบชุด",
+        "id": "N3 Cerita Klasik \"Rubah Gon\" Bab 6 · Kastanye dan Asap Biru Senapan Sumbu"
+      },
+      "summary_i18n": {
+        "zh-Hans": "《权狐》令人心碎的终章：小狐狸权再次悄悄送栗子到兵十家，却被误会复仇的兵十开枪击中，直到看见土间里的栗子，兵十才幡然醒悟。",
+        "zh-Hant": "《權狐》令人心碎的終章：小狐狸權再次悄悄送栗子到兵十家，卻被誤會復仇的兵十開槍擊中，直到看見土間裡的栗子，兵十才幡然醒悟。",
+        "en": "The heartbreaking finale of \"Gon the Fox\": Little fox Gon quietly brings chestnuts to Hyoju's house again, only to be shot by Hyoju who thinks he is back to cause trouble. Only when he spots the chestnuts on the earthen floor does Hyoju realize the truth.",
+        "ja": "「ごん狐」の切ない最終章です。ごんは再び兵十の家にそっと栗を届けますが、いたずらをしに来たと誤解した兵十に火縄銃で撃たれてしまいます。土間の栗を見て、兵十はようやく真実に気づきます。",
+        "ko": "《곤 여우》의 가슴 아픈 마지막 장입니다. 작은 여우 곤이 다시 몰래 효주의 집에 밤을 가져다주지만, 장난을 치러 온 줄로 오해한 효주의 총에 맞고 맙니다. 흙바닥에 놓인 밤을 보고서야 효주는 비로소 진실을 깨닫습니다.",
+        "vi": "Chương kết đầy day dứt của \"Cáo Gon\": Chú cáo nhỏ Gon lại lặng lẽ mang hạt dẻ đến nhà Hyoju, nhưng bị Hyoju hiểu lầm là đến phá phách nên nổ súng bắn trúng. Chỉ đến khi nhìn thấy đống hạt dẻ nơi nền đất trong nhà, Hyoju mới bàng hoàng nhận ra sự thật.",
+        "th": "บทสุดท้ายอันสะเทือนใจของ \"จิ้งจอกกอน\" กอนแอบนำเกาลัดไปวางที่บ้านเฮียวจูอีกครั้ง แต่ถูกเฮียวจูที่เข้าใจผิดว่ามาแกล้งยิงเข้าอย่างจัง จนเมื่อเห็นกองเกาลัดที่พื้นดินในบ้าน เฮียวจูจึงเพิ่งตาสว่างและรู้ความจริง",
+        "id": "Bab penutup yang menyayat hati dari \"Rubah Gon\": Si rubah kecil Gon kembali diam-diam membawakan kastanye ke rumah Hyoju, tetapi malah ditembak oleh Hyoju yang mengira ia datang mengganggu lagi. Baru setelah melihat tumpukan kastanye di lantai tanah, Hyoju tersadar akan kebenarannya."
       }
     },
     {
@@ -774,6 +1374,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《红蜡烛与人鱼》第三章 · 人鱼手绘的红蜡烛",
+        "zh-Hant": "N3 名著故事《紅蠟燭與人魚》第三章 · 人魚手繪的紅蠟燭",
+        "en": "N3 Classic Story: Red Candles and the Mermaid (Ch. 3) · The Mermaid's Painted Candles",
+        "ja": "N3 名作物語『赤いろうそくと人魚』（三）人魚の描いた絵ろうそく",
+        "ko": "N3 명작 동화 《붉은 양초와 인어》 제3장 · 인어가 그린 그림 양초",
+        "vi": "N3 Truyện kinh điển \"Ngọn nến đỏ và nàng tiên cá\" (Chương 3) · Nến vẽ tay của nàng tiên cá",
+        "th": "N3 วรรณกรรมคลาสสิก \"เทียนสีแดงกับเงือกสาว\" บทที่ 3 · เทียนวาดลวดลายของเงือกสาว",
+        "id": "N3 Cerita Klasik \"Lilin Merah dan Putri Duyung\" (Bab 3) · Lilin Lukis Karya Putri Duyung"
+      },
+      "summary_i18n": {
+        "zh-Hans": "小川未明经典童话《红蜡烛与人鱼》节选：长大后容貌绝美却性格内向的人鱼姑娘用红色颜料在白蜡烛上绘制海洋图案，画作充满神奇魅力，更在镇上传出能保出海平安的传说。",
+        "zh-Hant": "小川未明經典童話《紅蠟燭與人魚》節選：長大後容貌絕美卻性格內向的人魚姑娘用紅色顏料在白蠟燭上繪製海洋圖案，畫作充滿神奇魅力，更在鎮上傳出能保出海平安的傳說。",
+        "en": "An excerpt from Mimei Ogawa's classic tale \"Red Candles and the Mermaid\": now grown into a shy yet breathtakingly beautiful girl, the mermaid paints sea motifs in red on white candles—creations so enchanting that rumors spread across town that they protect sailors at sea.",
+        "ja": "小川未明の名作童話『赤いろうそくと人魚』より。美しく成長した内気な人魚の娘が白いろうそくに赤い絵の具で海の絵を描くと、その不思議な魅力が評判となり、海での災難を防ぐといううわさまで広がります。",
+        "ko": "오가와 미메이의 명작 동화 《붉은 양초와 인어》 발췌편입니다. 아름답게 자랐지만 내성적인 인어 소녀가 흰 양초에 붉은 물감으로 바다 그림을 그리자, 신비로운 매력이 입소문을 타며 바다의 재난을 막아 준다는 소문까지 퍼집니다.",
+        "vi": "Trích đoạn truyện cổ tích kinh điển \"Ngọn nến đỏ và nàng tiên cá\" của Ogawa Mimei: Cô gái tiên cá trưởng thành với vẻ đẹp tuyệt trần nhưng tính tình rụt rè đã dùng màu đỏ vẽ họa tiết biển lên nến trắng; những bức vẽ đầy sức hút kỳ diệu ấy còn làm dấy lên lời đồn giúp người đi biển bình an.",
+        "th": "คัดตอนจากนิทานคลาสสิกเรื่อง \"เทียนสีแดงกับเงือกสาว\" ของโองาวะ มิเมอิ: เงือกสาวที่เติบโตขึ้นอย่างงดงามแต่ขี้อายใช้สีแดงวาดลวดลายท้องทะเลลงบนเทียนสีขาว ภาพวาดนั้นเปี่ยมด้วยมนต์เสน่ห์อันน่าอัศจรรย์ จนเกิดข่าวลือไปทั่วเมืองว่าช่วยคุ้มครองให้เดินเรืออย่างปลอดภัย",
+        "id": "Cuplikan dongeng klasik karya Mimei Ogawa \"Lilin Merah dan Putri Duyung\": Gadis duyung yang tumbuh jelita namun pemalu melukis motif laut dengan cat merah di atas lilin putih; lukisannya memancarkan pesona ajaib hingga beredar desas-desus di kota bahwa lilin itu melindungi pelaut dari bahaya."
       }
     },
     {
@@ -799,6 +1419,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/akai_rosoku_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N3 名著故事《红蜡烛与人鱼》第四章 · 南方来的江湖艺人",
+        "zh-Hant": "N3 名著故事《紅蠟燭與人魚》第四章 · 南方來的江湖藝人",
+        "en": "N3 Classic Story: The Red Candles and the Mermaid (Part 4) · The Showman from the South",
+        "ja": "赤いろうそくと人魚（四）南の国から来た香具師",
+        "ko": "N3 명작 동화 《붉은 양초와 인어》 제4장 · 남쪽 나라에서 온 약장수",
+        "vi": "N3 Truyện kinh điển: Cây nến đỏ và nàng tiên cá (Phần 4) · Gã lái buôn gánh xiếc từ phương Nam",
+        "th": "N3 นิทานคลาสสิก 'เทียนแดงกับเงือก' บทที่ 4 · พ่อค้าเร่ละครสัตว์จากแดนใต้",
+        "id": "N3 Cerita Klasik: Lilin Merah dan Putri Duyung (Bagian 4) · Pedagang Keliling dari Negeri Selatan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "小川未明经典童话《红蜡烛与人鱼》节选：南方来的江湖艺人识破了姑娘的人鱼身份，起初老夫妇不愿出卖神明赐予的孩子，却终究在“人鱼不吉”的蛊惑与重金诱惑下动摇了。",
+        "zh-Hant": "小川未明經典童話《紅蠟燭與人魚》節選：南方來的江湖藝人識破了姑娘的人魚身份，起初老夫婦不願出賣神明賜予的孩子，卻終究在「人魚不吉」的蠱惑與重金誘惑下動搖了。",
+        "en": "An excerpt from Mimei Ogawa's classic tale 'The Red Candles and the Mermaid': a traveling showman from the south discovers the girl is a mermaid. Though the elderly couple initially refuses to sell the child gifted by the gods, they eventually waver under his talk of bad omens and the lure of great wealth.",
+        "ja": "小川未明の名作童話『赤いろうそくと人魚』の一節です。南の国から来た香具師が娘の正体を見抜き、はじめは神さまからの授かりものを売るまいと断っていた老夫婦も、人魚は不吉だという話と大金に心を動かされてしまいます。",
+        "ko": "오가와 미메이의 명작 동화 《붉은 양초와 인어》 발췌편입니다. 남쪽 나라에서 온 약장수가 딸의 인어 정체를 알아채고, 처음에는 신이 내려 주신 아이를 팔 수 없다며 거절하던 노부부도 인어는 불길하다는 감언이설과 큰돈의 유혹에 흔들리고 맙니다.",
+        "vi": "Trích đoạn truyện cổ tích kinh điển 'Cây nến đỏ và nàng tiên cá' của Mimei Ogawa: một gã bán rong gánh xiếc từ phương Nam phát hiện ra thân phận tiên cá của cô gái. Ban đầu đôi vợ chồng già kiên quyết không bán đứa con do thần linh ban tặng, nhưng cuối cùng lại lung lay trước lời dọa dẫm 'tiên cá mang điềm gở' và món tiền lớn.",
+        "th": "ตอนหนึ่งจากนิทานคลาสสิก 'เทียนแดงกับเงือก' ของมิเมอิ โอกาวะ: พ่อค้าเร่จากแดนใต้ล่วงรู้ความจริงว่าหญิงสาวเป็นเงือก ตอนแรกสองตายายไม่ยอมขายลูกที่เทพเจ้าประทานให้ แต่สุดท้ายก็หวั่นไหวเพราะคำยุยงว่าเงือกเป็นลางร้ายและเงินก้อนโต",
+        "id": "Cuplikan dongeng klasik 'Lilin Merah dan Putri Duyung' karya Mimei Ogawa: seorang pedagang keliling dari selatan mengetahui jati diri gadis itu sebagai putri duyung. Awalnya pasangan tua itu menolak menjual anak pemberian dewa, namun akhirnya goyah oleh hasutan bahwa duyung membawa sial dan godaan uang besar."
       }
     },
     {
@@ -824,6 +1464,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 场景：身体健康、就医与康复",
+        "zh-Hant": "N2 場景：身體健康、就醫與康復",
+        "en": "N2 Scene: Health Concerns, Medical Care & Recovery",
+        "ja": "健康不安・通院治療から快復まで",
+        "ko": "N2 상황: 건강 불안, 병원 치료에서 회복까지",
+        "vi": "N2 Tình huống: Lo lắng sức khỏe, khám chữa bệnh và hồi phục",
+        "th": "N2 สถานการณ์: ความกังวลด้านสุขภาพ การรักษา และการฟื้นตัว",
+        "id": "N2 Situasi: Masalah Kesehatan, Pengobatan, hingga Pemulihan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "从缺乏运动查出高血脂、担心细菌感染赶紧就医、术后住院熬过低谷，到药效显现疼痛缓解、家人彻底康复。",
+        "zh-Hant": "從缺乏運動查出高血脂、擔心細菌感染趕緊就醫、術後住院熬過低谷，到藥效顯現疼痛緩解、家人徹底康復。",
+        "en": "From being diagnosed with hyperlipidemia due to lack of exercise, worrying about bacterial infection, and enduring post-surgery hospitalization, to feeling medicine take effect and celebrating a family member's full recovery.",
+        "ja": "運動不足による高脂血症の診断、細菌感染への不安と受診、術後の合併症による再入院から、薬が効いて痛みが和らぐ喜びや家族の完治までを扱う6文です。",
+        "ko": "운동 부족으로 고지혈증 진단을 받고, 세균 감염을 걱정해 병원에 가며, 수술 후 합병증으로 다시 입원하는 어려움부터 약효가 나타나 통증이 가라앉고 가족이 완치되는 기쁨까지 담은 6문장입니다.",
+        "vi": "Từ việc phát hiện mỡ máu cao do thiếu vận động, lo lắng nhiễm khuẩn nên vội đi khám, nằm viện vì biến chứng sau phẫu thuật, cho đến lúc thuốc phát huy tác dụng giảm đau và người thân hoàn toàn bình phục.",
+        "th": "ตั้งแต่การถูกวินิจฉัยว่าเป็นไขมันในเลือดสูงจากการขาดการออกกำลังกาย ความกังวลเรื่องติดเชื้อแบคทีเรีย การต้องกลับไปนอนโรงพยาบาลหลังผ่าตัด ไปจนถึงยามยาออกฤทธิ์ช่วยบรรเทาปวดและคนในครอบครัวหายดีเป็นปกติ",
+        "id": "Mulai dari didiagnosis hiperlipidemia akibat kurang olahraga, khawatir infeksi bakteri hingga bergegas ke dokter, rawat inap pascaoperasi karena komplikasi, sampai obat bekerja meredakan nyeri dan anggota keluarga sembuh total."
       }
     },
     {
@@ -849,6 +1509,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 场景：日本防灾避险与极端天气",
+        "zh-Hant": "N2 場景：日本防災避險與極端天氣",
+        "en": "N2 Scene: Emergency Evacuation Phrases for Earthquakes, Heavy Rain & Fires",
+        "ja": "地震・豪雨・火災の緊急避難フレーズ",
+        "ko": "N2 상황: 지진·호우·화재 시 긴급 대피 표현",
+        "vi": "N2 Tình huống: Câu nói sơ tán khẩn cấp khi động đất, mưa lớn và hỏa hoạn",
+        "th": "N2 สถานการณ์: วลีอพยพฉุกเฉินเมื่อเกิดแผ่นดินไหว ฝนตกหนัก และไฟไหม้",
+        "id": "N2 Situasi: Ungkapan Evakuasi Darurat Gempa Bumi, Hujan Deras & Kebakaran"
+      },
+      "summary_i18n": {
+        "zh-Hans": "旅日与在日生活必备防灾应急句：地震疏散、震后危楼警示、暴雨洪水避难、龙卷风、暴风雨与火灾逃生。",
+        "zh-Hant": "旅日與在日生活必備防災應急句：地震疏散、震後危樓警示、暴雨洪水避難、龍捲風、暴風雨與火災逃生。",
+        "en": "Essential disaster-preparedness expressions for living or traveling in Japan: earthquake evacuation, unstable post-quake buildings, flood warnings, tornadoes, severe storms, and fire escapes.",
+        "ja": "日本での生活や旅行で知っておきたい防災フレーズ集です。地震からの避難、危険な建物の注意、豪雨による洪水、竜巻、嵐、火災時の呼びかけを学びます。",
+        "ko": "일본 여행과 현지 생활에 꼭 필요한 방재 응급 표현: 지진 대피, 지진 후 위험 건물 경고, 폭우 홍수 대피, 토네이도, 폭풍우, 화재 탈출 표현을 익힙니다.",
+        "vi": "Những câu phòng chống thiên tai thiết yếu khi sống hoặc du lịch tại Nhật: sơ tán khi động đất, cảnh báo tòa nhà nguy hiểm sau động đất, lánh nạn lũ lụt, lốc xoáy, bão lớn và thoát hiểm hỏa hoạn.",
+        "th": "ประโยคเอาตัวรอดจากภัยพิบัติที่จำเป็นสำหรับการท่องเที่ยวและใช้ชีวิตในญี่ปุ่น ทั้งการอพยพจากแผ่นดินไหว เตือนอาคารไม่ปลอดภัยหลังแผ่นดินไหว น้ำท่วมฉับพลัน พายุทอร์นาโด พายุรุนแรง และการหนีไฟไหม้",
+        "id": "Kalimat darurat kebencanaan yang wajib dikuasai saat tinggal atau berwisata di Jepang: evakuasi gempa, peringatan gedung rawan pascagempa, banjir akibat hujan deras, tornado, badai, dan penyelamatan saat kebakaran."
       }
     },
     {
@@ -874,6 +1554,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 场景：影视、游戏与科技新品聊不停",
+        "zh-Hant": "N2 場景：影視、遊戲與科技新品聊不停",
+        "en": "N2 Everyday Scenes: Talking Movies, Anime, Games & New Apps",
+        "ja": "N2 シーン別：新作映画・アニメ・ゲームと最新アプリ",
+        "ko": "N2 일상 회화: 신작 영화·애니·게임과 최신 앱 수다",
+        "vi": "N2 Tình huống: Trò chuyện về phim ảnh, anime, game và ứng dụng mới",
+        "th": "N2 สถานการณ์จริง: คุยเรื่องหนังใหม่ อนิเมะ เกม และแอปพลิเคชันล่าสุด",
+        "id": "N2 Situasi Harian: Obrolan Film Baru, Anime, Game & Aplikasi Terbaru"
+      },
+      "summary_i18n": {
+        "zh-Hans": "聊新片豪华阵容与名家配乐、惊叹动画声优阵容、讨论游戏攻略，以及夸赞 App 极速更新与一键生成图表。",
+        "zh-Hant": "聊新片豪華陣容與名家配樂、驚歎動畫聲優陣容、討論遊戲攻略，以及誇讚 App 極速更新與一鍵生成圖表。",
+        "en": "Chatting about a star-studded upcoming film and its famed composer, reacting in surprise to an anime voice actor, discussing game walkthroughs, and praising an app's rapid updates and one-click chart generation.",
+        "ja": "豪華キャストの新作映画や名作曲家の音楽、アニメの声優への驚き、ゲームの攻略法、さらにアプリの素早い更新や自動グラフ生成機能など、エンタメとITの話題を練習します。",
+        "ko": "화려한 출연진의 신작 영화와 유명 작곡가의 음악, 애니메이션 성우에 대한 놀라움, 게임 공략법, 빠른 앱 업데이트와 원클릭 그래프 생성 기능까지 엔터테인먼트와 IT 화제를 연습합니다.",
+        "vi": "Trò chuyện về dàn diễn viên đình đám và nhạc phim của tác phẩm mới, trầm trồ trước diễn viên lồng tiếng anime, bàn về mẹo phá đảo game, cũng như khen ngợi ứng dụng cập nhật siêu tốc và tạo biểu đồ chỉ bằng một nút bấm.",
+        "th": "ฝึกพูดคุยเรื่องหนังใหม่ที่มีนักแสดงระดับแม่เหล็กและเพลงประกอบจากนักแต่งเพลงชื่อดัง ตื่นเต้นกับนักพากย์อนิเมะ คุยเรื่องวิธีผ่านด่านเกม รวมถึงชื่นชมแอปที่อัปเดตไวและสร้างกราฟสวยๆ ได้ในปุ่มเดียว",
+        "id": "Berlatih percakapan seputar film baru bertabur bintang dan komposer ternama, terkejut mengetahui pengisi suara anime, membahas panduan game, serta memuji pembaruan cepat aplikasi dan fitur pembuatan grafik otomatis."
       }
     },
     {
@@ -899,6 +1599,26 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://huggingface.co/datasets/litagin/jvnv_corpus_v1_no_nv",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 场景：邻里生活与公共礼仪吐槽",
+        "zh-Hant": "N2 場景：鄰里生活與公共禮儀吐槽",
+        "en": "N2 Scene: Noise Troubles, Crowds, and Public Manners",
+        "ja": "騒音トラブル・人ごみと公共マナー",
+        "ko": "N2 상황: 이웃 소음, 인파와 공공 매너 불만",
+        "vi": "N2 Tình huống: Rắc rối tiếng ồn, đám đông và phép lịch sự nơi công cộng",
+        "th": "N2 สถานการณ์: ปัญหาเสียงรบกวน ฝูงชน และมารยาทในที่สาธารณะ",
+        "id": "N2 Situasi: Gangguan Kebisingan, Keramaian, dan Etika Publik"
+      },
+      "summary_i18n": {
+        "zh-Hans": "邻居深夜开吵闹派对影响睡眠、音乐太吵难集中、拥挤人群寸步难行，以及维护公共礼仪与个人隐私边界。",
+        "zh-Hant": "鄰居深夜開吵鬧派對影響睡眠、音樂太吵難集中、擁擠人群寸步難行，以及維護公共禮儀與個人隱私邊界。",
+        "en": "Expressing frustration over noisy late-night neighbor parties, loud music that ruins focus, suffocating crowds, poor public manners, and invasions of personal privacy.",
+        "ja": "毎晩の隣人の騒音パーティー、うるさすぎる音楽、身動きが取れない人ごみへの不満や、公共マナー・プライバシーを守るための表現を学びます。",
+        "ko": "밤마다 시끄러운 파티를 여는 이웃, 집중을 방해하는 시끄러운 음악, 발 디딜 틈 없는 인파에 대한 불만과 공공 매너·사생활 보호 표현을 익힙니다.",
+        "vi": "Luyện cách bày tỏ bức xúc trước những bữa tiệc ồn ào ban đêm của hàng xóm, nhạc quá to gây mất tập trung, đám đông chen chúc nghẹt thở, cũng như việc bảo vệ phép lịch sự công cộng và quyền riêng tư.",
+        "th": "ฝึกสำนวนระบายความหงุดหงิดเรื่องเพื่อนบ้านจัดปาร์ตี้เสียงดังยามดึก เพลงดังจนไม่มีสมาธิ ฝูงชนแออัดจนขยับตัวไม่ได้ ตลอดจนการทวงถามมารยาทสาธารณะและความเป็นส่วนตัว",
+        "id": "Berlatih ungkapan kekesalan terhadap pesta berisik tetangga di malam hari, musik terlalu keras yang mengganggu konsentrasi, keramaian yang sesak, serta menjaga etika publik dan batas privasi."
       }
     },
     {
@@ -924,6 +1644,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 游记：巴塞罗那双语城市与地中海美食",
+        "zh-Hant": "N2 遊記：巴塞隆納雙語城市與地中海美食",
+        "en": "N2 Travel Notes: Bilingual Barcelona and Mediterranean Cuisine",
+        "ja": "N2 旅行ガイド：バルセロナの言語事情と地中海料理",
+        "ko": "N2 여행기: 바르셀로나의 이중 언어와 지중해 요리",
+        "vi": "N2 Du ký: Thành phố song ngữ Barcelona và ẩm thực Địa Trung Hải",
+        "th": "N2 บันทึกการเดินทาง: เมืองสองภาษาบาร์เซโลนาและอาหารเมดิเตอร์เรเนียน",
+        "id": "N2 Catatan Perjalanan: Kota Dwibahasa Barcelona dan Kuliner Mediterania"
+      },
+      "summary_i18n": {
+        "zh-Hans": "5 句同源西班牙游记：了解加泰罗尼亚语与西班牙语的双语招牌、地铁多语应急播报，以及马略卡岛橄榄油面包美食。",
+        "zh-Hant": "5 句同源西班牙遊記：了解加泰隆尼亞語與西班牙語的雙語招牌、地鐵多語應急播報，以及馬約卡島橄欖油麵包美食。",
+        "en": "5 travel-culture sentences from Spain exploring Catalan and Spanish in Barcelona, multilingual emergency metro announcements, and Mallorca's beloved olive-oil bread dish, pa amb oli.",
+        "ja": "カタルーニャ語とスペイン語が使われるバルセロナの標識や多言語の地下鉄アナウンス、さらにマヨルカ島の定番料理「パンボリ」までを紹介する5文です。",
+        "ko": "카탈루냐어와 스페인어가 공존하는 바르셀로나의 표지판과 다국어 지하철 안내 방송, 그리고 마요르카섬의 올리브 오일 빵 요리 '판볼리'를 소개하는 5개 문장입니다.",
+        "vi": "5 câu du ký Tây Ban Nha: tìm hiểu về biển báo tiếng Catalunya và tiếng Tây Ban Nha, thông báo đa ngôn ngữ khi tàu điện ngầm gặp sự cố, cùng món bánh mì dầu ô liu đặc trưng của đảo Mallorca.",
+        "th": "5 ประโยคสารคดีท่องเที่ยวสเปน: เรียนรู้การใช้ภาษากาตาลันและภาษาสเปนบนป้ายเมืองบาร์เซโลนา การประกาศหลายภาษาในรถไฟใต้ดินยามฉุกเฉิน และเมนูขนมปังน้ำมันมะกอกยอดนิยมของเกาะมายอร์กา",
+        "id": "5 kalimat perjalanan Spanyol: mengenal penggunaan bahasa Katalan dan Spanyol di Barcelona, pengumuman darurat multibahasa di metro, serta hidangan roti minyak zaitun khas Pulau Mallorca."
       }
     },
     {
@@ -949,6 +1689,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 游记：欧洲申根签证、邮轮与文化休克",
+        "zh-Hant": "N2 遊記：歐洲申根簽證、郵輪與文化衝擊",
+        "en": "N2 Travel Notes: Schengen Visa, European Cruises & Culture Shock",
+        "ja": "シェンゲンビザ・欧州クルーズと海外旅行の心得",
+        "ko": "N2 여행기: 유럽 솅겐 비자, 크루즈와 문화 충격",
+        "vi": "N2 Du ký: Thị thực Schengen, du thuyền châu Âu và cú sốc văn hóa",
+        "th": "N2 บันทึกการเดินทาง: วีซ่าเชงเก้น เรือสำราญยุโรป และอาการปรับตัวทางวัฒนธรรม",
+        "id": "N2 Catatan Perjalanan: Visa Schengen, Kapal Pesiar Eropa & Kejutan Budaya"
+      },
+      "summary_i18n": {
+        "zh-Hans": "6 句同源欧洲出行攻略：申根签证一签通行优势、圣彼得堡免签邮轮与柏林港口距离提醒，以及归国逆文化休克。",
+        "zh-Hant": "6 句同源歐洲出行攻略：申根簽證一簽通行優勢、聖彼得堡免簽郵輪與柏林港口距離提醒，以及歸國逆文化衝擊。",
+        "en": "Six practical European travel tips: the convenience of a single Schengen visa, visa-free St. Petersburg cruises, a reminder on Berlin's distance from the port, and reverse culture shock upon returning home.",
+        "ja": "ヨーロッパ旅行に役立つ6つの表現です。シェンゲンビザの利便性、サンクトペテルブルクのビザ免除クルーズ、ベルリン観光の注意点、帰国後の再入国ショックまでを学びます。",
+        "ko": "유럽 여행에 유용한 6문장 가이드입니다. 솅겐 비자 하나로 여러 나라를 오가는 장점, 상트페테르부르크 무비자 크루즈와 베를린 항구 거리 유의사항, 귀국 후 역문화 충격까지 다룹니다.",
+        "vi": "6 câu cẩm nang du lịch châu Âu: lợi ích đi lại với thị thực Schengen, du thuyền miễn thị thực đến St. Petersburg, lưu ý khoảng cách từ cảng đến Berlin và cú sốc văn hóa ngược khi về nước.",
+        "th": "6 ประโยคคู่มือท่องเที่ยวแถบยุโรป: ข้อดีของวีซ่าเชงเก้นที่ใช้เดินทางข้ามประเทศได้ เรือสำราญเข้าเซนต์ปีเตอร์สเบิร์กแบบไม่ต้องใช้วีซ่า ข้อควรระวังเรื่องระยะทางไปเบอร์ลิน และอาการคัลเจอร์ช็อกย้อนกลับเมื่อกลับประเทศ",
+        "id": "6 kalimat panduan perjalanan Eropa: keunggulan satu visa Schengen, kapal pesiar bebas visa ke St. Petersburg, pengingat jarak pelabuhan ke Berlin, serta kejutan budaya balik saat pulang ke tanah air."
       }
     },
     {
@@ -974,6 +1734,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《杜子春》第一章 · 洛阳西门遇奇人",
+        "zh-Hant": "N2 名著故事《杜子春》第一章・洛陽西門遇奇人",
+        "en": "N2 Classic Story: Toshishun (Ch. 1) — The West Gate of Luoyang and the Mysterious Old Man",
+        "ja": "杜子春（一）洛陽の西の門と不思議な老人",
+        "ko": "N2 명작 이야기 《두자춘》 제1장 · 낙양 서문에서 만난 기이한 노인",
+        "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" Chương 1 · Cửa Tây Lạc Dương và ông lão kỳ lạ",
+        "th": "N2 เรื่องสั้นคลาสสิก \"โทชิชุน\" บทที่ 1 · ประตูทิศตะวันตกแห่งลั่วหยางกับชายชราลึกลับ",
+        "id": "N2 Cerita Klasik \"Toshishun\" Bab 1 · Gerbang Barat Luoyang dan Kakek Misterius"
+      },
+      "summary_i18n": {
+        "zh-Hans": "芥川龙之介名篇《杜子春》开篇：暮春傍晚，散尽家财的青年杜子春倚在盛唐洛阳西门下仰望新月，偶遇一位神秘独眼老人。",
+        "zh-Hant": "芥川龍之介名篇《杜子春》開篇：暮春傍晚，散盡家財的青年杜子春倚在盛唐洛陽西門下仰望新月，偶遇一位神秘獨眼老人。",
+        "en": "Opening of Ryunosuke Akutagawa's classic \"Toshishun\": On a spring evening in the Tang capital of Luoyang, the penniless young Toshishun leans against the west gate gazing at the crescent moon when he encounters a mysterious squinting old man.",
+        "ja": "芥川龍之介の名作「杜子春」の冒頭です。ある春の夕方、財産を使い果たした青年・杜子春が唐の都・洛陽の西の門の下で空を見上げていると、不思議な老人に声をかけられます。",
+        "ko": "아쿠타가와 류노스케의 명작 《두자춘》의 서막입니다. 어느 봄날 저녁, 재산을 모두 탕진한 청년 두자춘이 당나라 수도 낙양의 서문 아래서 초승달을 바라보다가 신비로운 노인을 만나게 됩니다.",
+        "vi": "Phần mở đầu tác phẩm kinh điển \"Đỗ Tử Xuân\" của Akutagawa Ryunosuke: Vào một buổi chiều xuân nơi kinh thành Lạc Dương thời Đường, chàng thanh niên Đỗ Tử Xuân đã tiêu tán hết gia sản đứng tựa cổng Tây ngắm trăng non, tình cờ gặp một ông lão một mắt kỳ bí.",
+        "th": "บทเปิดเรื่อง \"โทชิชุน\" ผลงานชิ้นเอกของริวโนะสุเกะ อะคุตางาวะ ยามเย็นวันหนึ่งในฤดูใบไม้ผลิ ณ นครลั่วหยางสมัยราชวงศ์ถัง โทชิชุนชายหนุ่มผู้ผลาญทรัพย์สินจนหมดตัว ยืนพิงประตูเมืองทิศตะวันตกเหม่อมองจันทร์เสี้ยว และได้พบกับชายชราตาเหล่ผู้ลึกลับ",
+        "id": "Pembukaan karya klasik Ryunosuke Akutagawa \"Toshishun\": Pada suatu sore musim semi di ibu kota Dinasti Tang, Luoyang, pemuda bangkrut Toshishun bersandar di bawah gerbang barat menatap bulan sabit, lalu bertemu seorang kakek bermata juling yang misterius."
       }
     },
     {
@@ -999,6 +1779,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《杜子春》第二章 · 一夜暴富与世态炎凉",
+        "zh-Hant": "N2 名著故事《杜子春》第二章 · 一夜暴富與世態炎涼",
+        "en": "N2 Classic Story: Toshishun (Part 2) – Overnight Riches and Fickle Friends",
+        "ja": "杜子春（二）一夜の大金持と世の無常",
+        "ko": "N2 명작 이야기 《두자춘》 제2장 · 하루아침의 큰 부자와 세상의 무정함",
+        "vi": "N2 Truyện kinh điển: Đỗ Tử Xuân (Phần 2) · Giàu lên sau một đêm và thói đời bạc bẽo",
+        "th": "N2 นิทานคลาสสิก: โทชิชุน (ตอนที่ 2) · เศรษฐีชั่วข้ามคืนกับความไม่เที่ยงของโลก",
+        "id": "N2 Cerita Klasik: Toshishun (Bab 2) · Kaya Mendadak dan Sifat Fana Dunia"
+      },
+      "summary_i18n": {
+        "zh-Hans": "杜子春按老人指点挖出成山黄金，一夜成为洛阳首富；然而三年挥霍殆尽后，昔日高朋满座瞬间人走茶凉。",
+        "zh-Hant": "杜子春按老人指點挖出成山黃金，一夜成為洛陽首富；然而三年揮霍殆盡後，昔日高朋滿座瞬間人走茶涼。",
+        "en": "Following the old man's advice, Toshishun digs up a mountain of gold and becomes the richest man in Luoyang overnight; yet after squandering his fortune in three years, his fair-weather friends vanish in an instant.",
+        "ja": "老人の言葉どおりに山のほどの黄金を掘り当てた杜子春は、一夜にして洛陽一の大金持ちになります。しかし三年で財産を使い果たすと、かつて集まっていた友人たちはあっという間に去ってしまいます。",
+        "ko": "노인의 말대로 산더미 같은 황금을 파낸 두자춘은 하루아침에 낙양 제일의 큰 부자가 됩니다. 그러나 3년 만에 재산을 탕진하자, 한때 문전성시를 이루던 친구들은 순식간에 등을 돌리고 떠납니다.",
+        "vi": "Làm theo lời chỉ dẫn của ông lão, Đỗ Tử Xuân đào được cả núi vàng và trở thành người giàu nhất Lạc Dương chỉ sau một đêm; thế nhưng sau ba năm ăn chơi phung phí đến cạn kiệt, đám bạn bè xưa kia tụ tập đông đúc bỗng chốc quay lưng lạnh nhạt.",
+        "th": "โทชิชุนขุดพบทองคำกองโตตามคำแนะนำของชายชราจนกลายเป็นมหาเศรษฐีอันดับหนึ่งแห่งเมืองลั่วหยางชั่วข้ามคืน ทว่าหลังจากใช้จ่ายอย่างสุรุ่ยสุร่ายจนหมดตัวในสามปี เหล่าเพื่อนฝูงที่เคยห้อมล้อมต่างก็หายหน้าไปในพริบตา",
+        "id": "Mengikuti petunjuk lelaki tua itu, Toshishun menggali segunung emas dan menjadi orang terkaya di Luoyang dalam semalam; namun setelah menghambur-hamburkannya selama tiga tahun hingga habis, teman-teman yang dulu berkerumun langsung menjauh."
       }
     },
     {
@@ -1024,6 +1824,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 游记：北欧千湖泛舟与极地极光",
+        "zh-Hant": "N2 遊記：北歐千湖泛舟與極地極光",
+        "en": "N2 Travelogue: Finland's Lake District and Polar Night Auroras",
+        "ja": "フィンランドの湖水地方と極夜のオーロラ",
+        "ko": "N2 여행기: 핀란드 호수 지방 뱃놀이와 극야의 오로라",
+        "vi": "N2 Du ký: Chèo thuyền vùng hồ Phần Lan và cực quang đêm địa cực",
+        "th": "N2 บันทึกการเดินทาง: ล่องเรือดินแดนทะเลสาบฟินแลนด์และแสงเหนือในคืนขั้วโลก",
+        "id": "N2 Catatan Perjalanan: Berperahu di Danau Finlandia dan Aurora Malam Kutub"
+      },
+      "summary_i18n": {
+        "zh-Hans": "5 句同源北欧极地游记：千湖之国芬兰泛舟、冬季极夜 24 小时暗空赏极光，以及冬季破冰渡海船舱避噪贴士。",
+        "zh-Hant": "5 句同源北歐極地遊記：千湖之國芬蘭泛舟、冬季極夜 24 小時暗空賞極光，以及冬季破冰渡海船艙避噪貼士。",
+        "en": "Five connected Nordic travel passages covering boating in Finland, the \"Land of a Thousand Lakes,\" aurora viewing during the 24-hour darkness of the polar night, and cabin tips when crossing the icy northern Baltic Sea in winter.",
+        "ja": "北欧・極地旅行に関する5つの文章です。「千の湖の国」フィンランドでのボート遊び、冬に太陽が昇らない極夜のオーロラ鑑賞、そして冬の北バルト海横断で船室選びに気をつけるポイントを学びます。",
+        "ko": "북유럽과 극지 여행을 다룬 5개의 연관 지문입니다. '천 개의 호수의 나라' 핀란드에서의 뱃놀이, 겨울 극야의 24시간 어두운 하늘에서 즐기는 오로라 감상, 그리고 겨울 북발트해 횡단 시 선실 소음 주의 요령을 소개합니다.",
+        "vi": "5 câu du ký Bắc Âu và vùng cực: chèo thuyền ở Phần Lan \"xứ sở nghìn hồ\", ngắm cực quang trong bầu trời tối gần 24 giờ của đêm địa cực mùa đông, và mẹo chọn khoang tàu tránh tiếng ồn khi vượt biển Baltic phá băng.",
+        "th": "5 ประโยคต่อเนื่องว่าด้วยการท่องเที่ยวยุโรปเหนือและขั้วโลก: พายเรือในฟินแลนด์ดินแดนแห่งทะเลสาบนับพัน ชมแสงเหนือใต้ท้องฟ้ามืดเกือบ 24 ชั่วโมงในช่วงคืนขั้วโลก และเคล็ดลับเลือกห้องโดยสารเรือเพื่อเลี่ยงเสียงดังยามแล่นฝ่าน้ำแข็งในฤดูหนาว",
+        "id": "Lima kalimat perjalanan Nordik dan kutub: berperahu di Finlandia \"Negeri Seribu Danau\", menyaksikan aurora di langit gelap hampir 24 jam saat malam kutub, serta kiat memilih kabin kapal saat melintasi Laut Baltik utara yang membeku di musim dingin."
       }
     },
     {
@@ -1049,6 +1869,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 攻略：海外换汇、离岛支付与酒店贴士",
+        "zh-Hant": "N2 攻略：海外換匯、離島支付與飯店貼士",
+        "en": "N2 Guide: Currency Exchange, Remote Island Payments & Hotel Tips",
+        "ja": "海外の両替・免税とホテルの豆知識",
+        "ko": "N2 가이드: 해외 환전, 외딴섬 결제와 호텔 팁",
+        "vi": "N2 Cẩm nang: Đổi tiền nước ngoài, thanh toán ở đảo xa và mẹo khách sạn",
+        "th": "N2 คู่มือ: การแลกเงินต่างประเทศ การชำระเงินบนเกาะห่างไกล และเคล็ดลับโรงแรม",
+        "id": "N2 Panduan: Tukar Uang di Luar Negeri, Pembayaran di Pulau Terpencil & Tips Hotel"
+      },
+      "summary_i18n": {
+        "zh-Hans": "5 句实用海外旅行知识：福克兰货币与岛上银行换汇、离岛刷卡限制、高税国免税省钱，以及向酒店借熨斗烘干衣物。",
+        "zh-Hant": "5 句實用海外旅行知識：福克蘭貨幣與島上銀行換匯、離島刷卡限制、高稅國免稅省錢，以及向飯店借熨斗烘乾衣物。",
+        "en": "Five practical overseas travel tips: the Falkland Islands currency and local bank exchange, credit card limitations on outer islands, duty-free savings in high-tax countries, and borrowing an iron from hotels to dry damp clothes.",
+        "ja": "海外旅行で役立つ5つの豆知識です。フォークランド諸島の通貨や両替、離島での支払い方法の確認、高税率国での節約、ホテルでアイロンを借りるコツを学びます。",
+        "ko": "실용적인 해외여행 상식 5문장입니다. 포클랜드 통화와 섬 내 은행 환전, 외딴섬의 카드 결제 제한, 세금이 높은 나라에서의 면세 절약, 호텔에서 다리미를 빌려 젖은 옷을 말리는 요령을 다룹니다.",
+        "vi": "5 mẹo du lịch nước ngoài hữu ích: tiền tệ quần đảo Falkland và đổi tiền tại ngân hàng trên đảo, hạn chế dùng thẻ ở đảo xa, tiết kiệm miễn thuế ở nước thuế cao và mượn bàn ủi của khách sạn để làm khô quần áo ẩm.",
+        "th": "5 เกร็ดความรู้ท่องเที่ยวต่างประเทศที่ใช้ได้จริง: สกุลเงินและการแลกเงินที่หมู่เกาะฟอล์กแลนด์ ข้อจำกัดการใช้บัตรเครดิตบนเกาะห่างไกล การประหยัดเงินปลอดภาษีในประเทศที่ภาษีสูง และการขอยืมเตารีดโรงแรมช่วยทำให้ผ้าแห้ง",
+        "id": "5 tips praktis perjalanan luar negeri: mata uang Kepulauan Falkland dan penukaran di bank pulau, keterbatasan kartu kredit di pulau terpencil, penghematan bebas bea di negara berpajak tinggi, serta meminjam setrika hotel untuk mengeringkan pakaian lembap."
       }
     },
     {
@@ -1074,6 +1914,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 科普：非洲狮群与猛虎的狩猎习性",
+        "zh-Hant": "N2 科普：非洲獅群與猛虎的狩獵習性",
+        "en": "N2 Nature: Lion Prides and the Remarkable Athleticism of Tigers",
+        "ja": "N2 教養：ライオンの群れと虎の驚くべき運動能力",
+        "ko": "N2 교양: 사자 무리와 호랑이의 놀라운 운동 능력",
+        "vi": "N2 Kiến thức: Bầy sư tử và khả năng vận động đáng kinh ngạc của loài hổ",
+        "th": "N2 สาระน่ารู้: ฝูงสิงโตกับสมรรถภาพอันน่าทึ่งของเสือ",
+        "id": "N2 Pengetahuan: Kawanan Singa dan Kemampuan Fisik Harimau yang Luar Biasa"
+      },
+      "summary_i18n": {
+        "zh-Hans": "5 句同源大型猫科动物纪录片解说：剖析狮群（Pride）的社会结构与协作捕猎，对比老虎的攀爬力量与低沉威慑咆哮。",
+        "zh-Hant": "5 句同源大型貓科動物紀錄片解說：剖析獅群（Pride）的社會結構與協作捕獵，對比老虎的攀爬力量與低沉威懾咆哮。",
+        "en": "Five documentary narration sentences on big cats: examining the social structure and cooperative hunting of lion prides alongside the climbing strength and intimidating roar of tigers.",
+        "ja": "大型ネコ科動物についてのドキュメンタリー解説5文。ライオンの群れ（プライド）の社会構造や連携した狩り、虎の高い身体能力と威圧的な咆哮を対比して紹介します。",
+        "ko": "대형 고양잇과 동물에 관한 다큐멘터리 해설 5문장. 사자 무리(프라이드)의 사회 구조와 협동 사냥을 살펴보고, 호랑이의 뛰어난 신체 능력과 위협적인 포효를 비교합니다.",
+        "vi": "5 câu thuyết minh phim tài liệu về các loài mèo lớn: phân tích cấu trúc xã hội và tập tính săn mồi theo bầy của sư tử, đồng thời đối chiếu với sức mạnh vận động và tiếng gầm răn đe của loài hổ.",
+        "th": "บทบรรยายสารคดีสัตว์ตระกูลแมวขนาดใหญ่ 5 ประโยค เจาะลึกโครงสร้างสังคมและการล่าเป็นทีมของฝูงสิงโต เทียบกับพละกำลังการปีนป่ายและเสียงคำรามอันน่าเกรงขามของเสือ",
+        "id": "Lima kalimat narasi dokumenter kucing besar: mengulas struktur sosial dan perburuan berkelompok kawanan singa sekaligus membandingkannya dengan kekuatan fisik serta auman mengintimidasi dari harimau."
       }
     },
     {
@@ -1099,6 +1959,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 科普：植物光合作用与生态保护",
+        "zh-Hant": "N2 科普：植物光合作用與生態保護",
+        "en": "N2 Science: Plant Photosynthesis, Daily Life, and Environmental Protection",
+        "ja": "植物の光合成と私たちの暮らし・環境保護",
+        "ko": "N2 과학: 식물의 광합성과 우리의 삶·환경 보호",
+        "vi": "N2 Khoa học thường thức: Quang hợp của thực vật và bảo vệ môi trường",
+        "th": "N2 สาระน่ารู้: การสังเคราะห์ด้วยแสงของพืชกับการอนุรักษ์สิ่งแวดล้อม",
+        "id": "N2 Sains Populer: Fotosintesis Tumbuhan dan Pelestarian Lingkungan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "5 句同源自然生态短篇：植物如何通过光合作用供氧吸碳、支撑人类衣食住行，以及保护野生植物与低碳行动倡议。",
+        "zh-Hant": "5 句同源自然生態短篇：植物如何透過光合作用供氧吸碳、支撐人類衣食住行，以及保護野生植物與低碳行動倡議。",
+        "en": "A 5-sentence nature and ecology passage explaining how plants produce oxygen and absorb carbon dioxide via photosynthesis, sustain human food, clothing, and shelter, and why we should protect wild plants and adopt eco-friendly habits.",
+        "ja": "自然環境を学ぶ5文の短文。植物が光合成で酸素を作り二酸化炭素を吸収し、私たちの衣食住を支えている仕組みと、自然のままの植物を守る環境行動の大切さを紹介する。",
+        "ko": "식물이 광합성을 통해 산소를 만들고 이산화탄소를 흡수하며 인간의 의식주를 지탱하는 원리와, 야생 식물 보호 및 친환경 실천의 중요성을 담은 5문장의 생태 짧은 글.",
+        "vi": "Đoạn văn sinh thái 5 câu giới thiệu cách thực vật quang hợp tạo oxy và hấp thụ khí CO2, nâng đỡ đời sống ăn mặc ở của con người, đồng thời kêu gọi bảo vệ thực vật tự nhiên và sống xanh.",
+        "th": "บทความสั้นด้านนิเวศวิทยา 5 ประโยค อธิบายว่าพืชสร้างออกซิเจนและดูดซับคาร์บอนไดออกไซด์ผ่านการสังเคราะห์ด้วยแสงอย่างไร ช่วยหล่อเลี้ยงปัจจัยสี่ของมนุษย์ พร้อมชวนอนุรักษ์พืชพรรณธรรมชาติและใช้ชีวิตเป็นมิตรต่อสิ่งแวดล้อม",
+        "id": "Bacaan ekologi 5 kalimat tentang bagaimana tumbuhan menghasilkan oksigen dan menyerap karbon dioksida melalui fotosintesis, menopang sandang, pangan, dan papan manusia, serta ajakan melindungi tumbuhan liar dan hidup ramah lingkungan."
       }
     },
     {
@@ -1124,6 +2004,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 科普：极端天气与防灾气象常识",
+        "zh-Hant": "N2 科普：極端天氣與防災氣象常識",
+        "en": "N2 Science: Defining Severe Weather & Disaster Preparedness",
+        "ja": "悪天候の定義と激しい気象現象への備え",
+        "ko": "N2 과학 상식: 악천후의 정의와 격렬한 기상 현상 대비",
+        "vi": "N2 Khoa học: Định nghĩa thời tiết khắc nghiệt và phòng tránh thiên tai",
+        "th": "N2 ความรู้รอบตัว: นิยามของสภาพอากาศรุนแรงและการเตรียมพร้อมรับมือ",
+        "id": "N2 Sains: Definisi Cuaca Ekstrem dan Kesiapsiagaan Bencana"
+      },
+      "summary_i18n": {
+        "zh-Hans": "4 句同源气象科普：准确定义极端恶劣天气，列举暴风雪、冰雹、龙卷风与山火成因，并提醒出行关注气象风险。",
+        "zh-Hant": "4 句同源氣象科普：準確定義極端惡劣天氣，列舉暴風雪、冰雹、龍捲風與山火成因，並提醒出行關注氣象風險。",
+        "en": "A 4-sentence meteorology explainer defining severe weather, listing phenomena such as blizzards, hail, tornadoes, and wildfires, and reminding travelers to stay alert to weather risks.",
+        "ja": "気象に関する解説4文を収録。悪天候の正確な定義から、吹雪・ひょう・竜巻・山火事などの発生原因、旅行時に気をつけるべき気象リスクまで学べます。",
+        "ko": "기상 상식 4문장: 악천후의 정확한 정의를 알아보고 눈보라·우박·토네이도·산불 등의 원인을 살펴보며, 여행 시 기상 위험을 미리 파악할 것을 당부합니다.",
+        "vi": "4 câu phổ biến kiến thức khí tượng: định nghĩa chính xác về thời tiết khắc nghiệt, liệt kê nguyên nhân của bão tuyết, mưa đá, lốc xoáy và cháy rừng, đồng thời nhắc nhở du khách lưu ý rủi ro thời tiết.",
+        "th": "เกร็ดความรู้ด้านอุตุนิยมวิทยา 4 ประโยค อธิบายนิยามของสภาพอากาศรุนแรง ยกตัวอย่างสาเหตุของพายุหิมะ ลูกเห็บ พายุทอร์นาโด และไฟป่า พร้อมเตือนให้นักเดินทางตระหนักถึงความเสี่ยงด้านสภาพอากาศ",
+        "id": "4 kalimat sains meteorologi: mendefinisikan cuaca ekstrem secara tepat, menyebutkan penyebab badai salju, hujan es, tornado, dan kebakaran hutan, serta mengingatkan pelancong agar mewaspadai risiko cuaca."
       }
     },
     {
@@ -1149,6 +2049,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 科技：摄影画幅构图与 Wi-Fi 智能门铃",
+        "zh-Hant": "N2 科技：攝影畫幅構圖與 Wi-Fi 智慧門鈴",
+        "en": "N2 Tech: Photography Film Formats, Composition, and the Birth of Wi-Fi Doorbells",
+        "ja": "写真のフィルム形式・構図とWi-Fi機器の誕生",
+        "ko": "N2 기술: 사진 필름 규격·구도와 Wi-Fi 스마트 초인종의 탄생",
+        "vi": "N2 Công nghệ: Khổ phim, bố cục nhiếp ảnh và sự ra đời của chuông cửa Wi-Fi",
+        "th": "N2 เทคโนโลยี: ฟอร์แมตฟิล์ม การจัดองค์ประกอบภาพ และกำเนิดกริ่งประตู Wi-Fi",
+        "id": "N2 Teknologi: Format Film & Komposisi Foto serta Lahirnya Bel Pintu Wi-Fi"
+      },
+      "summary_i18n": {
+        "zh-Hans": "8 句实用科技知识：从 35mm 胶片、3:2 画幅与三分法构图，到 Wi-Fi 802.11n 双频兼容及 Ring 智能门铃的车库创业故事。",
+        "zh-Hant": "8 句實用科技知識：從 35mm 底片、3:2 畫幅與三分法構圖，到 Wi-Fi 802.11n 雙頻相容及 Ring 智慧門鈴的車庫創業故事。",
+        "en": "8 practical tech sentences covering 35mm film, the 3:2 aspect ratio and rule of thirds, dual-band Wi-Fi 802.11n backward compatibility, and the garage startup story behind the Ring smart doorbell.",
+        "ja": "35mmフィルムや3:2の比率・三分割構図から、Wi-Fi 802.11nのデュアルバンド互換性、Ringのスマートドアベル誕生秘話までを学ぶ実用的な科学技術フレーズ8文です。",
+        "ko": "35mm 필름과 3:2 화면비·삼분할 구도부터 Wi-Fi 802.11n 듀얼 밴드 하위 호환성, Ring 스마트 초인종의 차고 창업 이야기까지 담은 실용 기술 문장 8개입니다.",
+        "vi": "8 câu kiến thức công nghệ thực tế: từ phim 35mm, tỉ lệ khung hình 3:2 và bố cục một phần ba, đến Wi-Fi 802.11n băng tần kép tương thích ngược và câu chuyện khởi nghiệp chuông cửa thông minh Ring từ nhà để xe.",
+        "th": "8 ประโยคความรู้ด้านเทคโนโลยีที่ใช้ได้จริง ตั้งแต่ฟิล์ม 35 มม. อัตราส่วน 3:2 และกฎสามส่วน ไปจนถึงความเข้ากันได้ย้อนหลังของ Wi-Fi 802.11n แบบดูอัลแบนด์ และเรื่องราวการก่อตั้งกริ่งประตูอัจฉริยะ Ring ในโรงรถ",
+        "id": "8 kalimat pengetahuan teknologi praktis: mulai dari film 35mm, rasio 3:2, dan aturan sepertiga, hingga kompatibilitas mundur Wi-Fi 802.11n dual-band serta kisah startup garasi bel pintu pintar Ring."
       }
     },
     {
@@ -1174,6 +2094,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《杜子春》第三章 · 拒辞黄金与厌倦人间",
+        "zh-Hant": "N2 名著故事《杜子春》第三章 · 拒辭黃金與厭倦人間",
+        "en": "N2 Classic Story: Toshishun Ch. 3 — Refusing Gold and Growing Disillusioned with Humanity",
+        "ja": "N2 名作物語『杜子春』（三）黄金を断り人間に愛想を尽かす",
+        "ko": "N2 명작 이야기 『두자춘』 제3장 · 황금을 거절하고 인간 세상에 환멸을 느끼다",
+        "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" Chương 3 · Từ chối vàng bạc và chán ngán nhân gian",
+        "th": "N2 วรรณกรรมคลาสสิก \"โทชิชุน\" บทที่ 3 · ปฏิเสธทองคำและเบื่อหน่ายโลกมนุษย์",
+        "id": "N2 Cerita Klasik \"Toshishun\" Bab 3 · Menolak Emas dan Muak terhadap Manusia"
+      },
+      "summary_i18n": {
+        "zh-Hans": "二度散尽家财后，杜子春在洛阳西门下第三次遇见独眼老人；这一次他打断老人赠金的指点，直言已对虚伪的人间彻底寒心。",
+        "zh-Hant": "二度散盡家財後，杜子春在洛陽西門下第三次遇見獨眼老人；這一次他打斷老人贈金的指點，直言已對虛偽的人間徹底寒心。",
+        "en": "After squandering his fortune a second time, Toshishun meets the one-eyed old man for a third time beneath the West Gate of Luoyang; this time he cuts off the old man's offer of gold and declares he is completely disillusioned with hypocritical humanity.",
+        "ja": "二度目の財産も使い果たした杜子春は、洛陽の西門の下で片目の老人と三度目の再会をします。今回彼は大金を授けようとする老人の言葉を遮り、偽りに満ちた人間にすっかり愛想が尽きたと打ち明けます。",
+        "ko": "두 번째로 재산을 모두 탕진한 뒤, 두자춘은 낙양 서문 아래에서 애꾸눈 노인과 세 번째로 마주칩니다. 이번에는 황금을 주려는 노인의 말을 가로막고 위선적인 인간 세상에 완전히 정이 떨어졌다고 털어놓습니다.",
+        "vi": "Sau khi tiêu sạch gia tài lần thứ hai, Đỗ Tử Xuân gặp lại ông lão chột mắt lần thứ ba dưới cổng Tây Lạc Dương; lần này chàng ngắt lời chỉ dẫn tìm vàng của ông lão, thẳng thắn bày tỏ mình đã hoàn toàn thất vọng với nhân tình giả dối.",
+        "th": "หลังจากผลาญทรัพย์สมบัติจนหมดตัวเป็นครั้งที่สอง โทชิชุนได้พบชายชราตาบอดข้างเดียวเป็นครั้งที่สามใต้ประตูทิศตะวันตกเมืองลั่วหยาง ครั้งนี้เขาขัดจังหวะคำชี้แนะเรื่องขุมทองของชายชรา และกล่าวตรงๆ ว่าสิ้นหวังกับความเสแสร้งของมนุษย์อย่างถึงที่สุดแล้ว",
+        "id": "Setelah menghabiskan hartanya untuk kedua kalinya, Toshishun bertemu kembali dengan lelaki tua bermata satu untuk ketiga kalinya di bawah Gerbang Barat Luoyang; kali ini ia memotong petunjuk pemberian emas sang kakek dan mengaku telah sepenuhnya muak pada manusia yang munafik."
       }
     },
     {
@@ -1199,6 +2139,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《杜子春》第四章 · 峨眉绝壁的沉默试炼",
+        "zh-Hant": "N2 名著故事《杜子春》第四章・峨眉絕壁的沉默試煉",
+        "en": "N2 Classic Story: Toshishun (Ch. 4) – The Cliff of Mount Emei and the Trial of Silence",
+        "ja": "杜子春（四）峨眉山の絶壁と沈黙の試練",
+        "ko": "N2 명작 이야기 《두자춘》 제4장 · 아미산 절벽과 침묵의 시련",
+        "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" (Chương 4) – Vách đá núi Nga Mi và thử thách im lặng",
+        "th": "N2 วรรณกรรมคลาสสิก 'โทชิชุน' บทที่ 4 – หน้าผาเขาเอ๋อเหมยและบททดสอบแห่งความเงียบ",
+        "id": "N2 Kisah Klasik \"Toshishun\" Bab 4 – Tebing Gunung Emei dan Ujian Kesunyian"
+      },
+      "summary_i18n": {
+        "zh-Hans": "铁冠子携杜子春乘青竹飞临人迹罕至的峨眉绝顶，命他静坐磐石之上，无论妖魔如何作祟都绝不可出声，随即御杖赴天庭拜见西王母。",
+        "zh-Hant": "鐵冠子攜杜子春乘青竹飛臨人跡罕至的峨眉絕頂，命他靜坐磐石之上，無論妖魔如何作祟都絕不可出聲，隨即御杖赴天庭拜見西王母。",
+        "en": "Tekkanshi flies with Toshishun on a green bamboo stalk to the remote peak of Mount Emei, instructing him to sit quietly on a massive rock and never utter a sound no matter what demons appear, before riding his staff up to Heaven to visit the Queen Mother of the West.",
+        "ja": "鉄冠子は杜子春と青い竹に乗って人の来ない峨眉山の頂上へ降り立ちます。どんな魔物が現れても絶対に声を出さずに大きな岩の上で待つよう言い残し、西王母に会うため竹の杖で天上へと飛び去ります。",
+        "ko": "철관자는 두자춘과 함께 푸른 대나무를 타고 인적이 끊긴 아미산 정상에 내려, 어떤 마물이 나타나더라도 절대 소리를 내지 말고 큰 바위 위에 앉아 기다리라 당부한 뒤 서왕모를 뵈러 하늘로 날아갑니다.",
+        "vi": "Thiết Quán Tử đưa Đỗ Tử Xuân cưỡi trúc xanh bay tới đỉnh Nga Mi hoang vắng, dặn chàng ngồi yên trên tảng đá lớn, dù yêu ma quấy phá thế nào cũng tuyệt đối không được lên tiếng, rồi cưỡi gậy trúc lên thiên đình bái kiến Tây Vương Mẫu.",
+        "th": "เท็กคันชิพาโทชิชุนขี่ไม้ไผ่สีเขียวบินลงสู่ยอดเขาเอ๋อเหมยอันร้างผู้คน เขาสั่งให้โทชิชุนนั่งนิ่งๆ บนแผ่นหินใหญ่และห้ามส่งเสียงเด็ดขาดไม่ว่าภูตผีปีศาจใดจะปรากฏตัว จากนั้นก็ขี่ไม้เท้าบินขึ้นสวรรค์ไปเข้าเฝ้าเจ้าแม่ซีหวังหมู่",
+        "id": "Tekkanshi membawa Toshishun terbang dengan bambu hijau menuju puncak Gunung Emei yang sepi, menyuruhnya duduk tenang di atas batu besar dan pantang bersuara apa pun gangguan iblis yang muncul, lalu terbang dengan tongkatnya ke langit untuk menemui Xiwangmu."
       }
     },
     {
@@ -1224,6 +2184,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《杜子春》第五章 · 魂坠地狱森罗殿",
+        "zh-Hant": "N2 名著故事《杜子春》第五章・魂墜地獄森羅殿",
+        "en": "N2 Classic Story: Toshishun Ch. 5 — The Hall of Shinra and King Enma in Hell",
+        "ja": "杜子春（五）地獄の森羅殿と閻魔大王",
+        "ko": "N2 명작 이야기 《두자춘》 제5장 · 지옥의 삼라전과 염라대왕",
+        "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" Chương 5 · Điện Sâm La và Diêm Vương nơi địa ngục",
+        "th": "N2 วรรณกรรมคลาสสิก \"โทชิชุน\" บทที่ 5 · ตำหนักชินระและพญายมแห่งนรก",
+        "id": "N2 Cerita Klasik \"Toshishun\" Bab 5 · Istana Shinra dan Raja Enma di Neraka"
+      },
+      "summary_i18n": {
+        "zh-Hans": "杜子春的魂魄离体坠入地狱，经寒风呼啸的暗穴道被群鬼押至森罗殿阶前；面对阎魔大王雷霆般的怒喝与酷刑威胁，他紧守缄默之戒。",
+        "zh-Hant": "杜子春的魂魄離體墜入地獄，經寒風呼嘯的暗穴道被群鬼押至森羅殿階前；面對閻魔大王雷霆般的怒喝與酷刑威脅，他緊守緘默之戒。",
+        "en": "Toshishun's soul leaves his body and descends to Hell through the freezing, windswept Dark Cavern Road, where demons drag him before the Hall of Shinra; facing King Enma's thunderous interrogation and threats of torment, he strictly keeps his vow of silence.",
+        "ja": "杜子春の魂は体から離れて地獄へ下り、冷たい風の吹く闇穴道を通って鬼たちに森羅殿の階段前へ引き据えられる。雷のような声で脅す閻魔大王の前でも、彼は沈黙の戒めを守り抜く。",
+        "ko": "두자춘의 영혼은 몸에서 빠져나와 지옥으로 내려가고, 찬 바람이 몰아치는 암혈도를 지나 귀신들에게 끌려 삼라전 계단 앞에 꿇어앉는다. 천둥 같은 호통과 고문의 협박을 퍼붓는 염라대왕 앞에서도 그는 침묵의 계율을 굳게 지킨다.",
+        "vi": "Linh hồn Đỗ Tử Xuân rời khỏi thể xác rơi xuống địa ngục, băng qua con đường Ám Huyệt Đạo gió lạnh gào thét rồi bị bầy quỷ áp giải đến trước thềm điện Sâm La; trước tiếng quát như sấm và lời đe dọa cực hình của Diêm Vương, chàng vẫn giữ trọn lời răn im lặng.",
+        "th": "วิญญาณของโทชิชุนหลุดออกจากร่างดิ่งลงสู่นรก ผ่านเส้นทางมืดมิดที่ลมหนาวพัดกระหน่ำจนถูกเหล่าปีศาจคุมตัวไปยังหน้าบันไดตำหนักชินระ แม้ต้องเผชิญเสียงตวาดดั่งสายฟ้าและคำขู่ทรมานของพญายม เขาก็ยังคงยึดมั่นในคำสั่งห้ามปริปากอย่างเคร่งครัด",
+        "id": "Roh Toshishun keluar dari tubuhnya dan turun ke neraka melewati Jalan Gua Gelap yang berangin dingin, lalu diseret para iblis ke hadapan tangga Istana Shinra; menghadapi bentakan menggelegar dan ancaman siksaan Raja Enma, ia tetap teguh menjaga pantangan untuk tidak bersuara."
       }
     },
     {
@@ -1249,6 +2229,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/toshisyun_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《杜子春》第六章 · 重归人间与泰山桃花",
+        "zh-Hant": "N2 名著故事《杜子春》第六章・重歸人間與泰山桃花",
+        "en": "N2 Classic Story: Toshishun (Ch. 6) – Returning to Humanity and Taishan's Peach Blossoms",
+        "ja": "杜子春（六）人間らしい暮しと桃の花",
+        "ko": "N2 명작 이야기 《두자춘》 제6장 · 인간다운 삶과 태산의 복숭아꽃",
+        "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" (Chương 6) – Trở về nhân gian và hoa đào núi Thái Sơn",
+        "th": "N2 วรรณกรรมคลาสสิก 'โทชิชุน' บทที่ 6 – หวนคืนสู่โลกมนุษย์และดอกท้อแห่งเขาไท่ซาน",
+        "id": "N2 Kisah Klasik \"Toshishun\" Bab 6 – Kembali ke Kehidupan Manusia dan Bunga Persik Gunung Taishan"
+      },
+      "summary_i18n": {
+        "zh-Hans": "《杜子春》温暖收尾：呼唤母亲后梦醒回到洛阳西门，杜子春庆幸自己守住了人情、立志堂堂正正做人，铁冠子欣然赠他泰山脚下桃花掩映的小屋与田园。",
+        "zh-Hant": "《杜子春》溫暖收尾：呼喚母親後夢醒回到洛陽西門，杜子春慶幸自己守住了人情、立志堂堂正正做人，鐵冠子欣然贈他泰山腳下桃花掩映的小屋與田園。",
+        "en": "The heartwarming finale of Toshishun: awakening back at the West Gate of Luoyang after crying out for his mother, Toshishun is glad he kept his humanity and vows to live an honest life. Pleased, Tekkanshi gifts him a cottage and fields surrounded by peach blossoms at the foot of Mount Taishan.",
+        "ja": "『杜子春』の心温まる最終章です。母を呼んだ瞬間に夢から覚めて洛陽の西門へ戻った杜子春は、人間の心を失わずに済んだことを喜び、正直に生きていくと決意します。鉄冠子は喜び、泰山のふもとにある桃の花に囲まれた家と畑を彼に贈ります。",
+        "ko": "《두자춘》의 따뜻한 결말: 어머니를 부른 뒤 꿈에서 깨어 낙양 서문으로 돌아온 두자춘은 인간다운 마음을 지킨 것을 다행으로 여기며 정직하게 살겠다고 다짐하고, 철관자는 기쁜 마음으로 태산 기슭의 복숭아꽃이 만발한 집과 밭을 그에게 선물합니다.",
+        "vi": "Hồi kết ấm áp của \"Đỗ Tử Xuân\": sau khi gọi mẹ, chàng tỉnh mộng trở lại cửa tây thành Lạc Dương, mừng vì giữ được tình người và quyết tâm sống ngay thẳng; Thiết Quán Tử vui vẻ tặng chàng ngôi nhà cùng mảnh ruộng rợp bóng hoa đào dưới chân núi Thái Sơn.",
+        "th": "บทสรุปอันอบอุ่นของ 'โทชิชุน': หลังร้องเรียกแม่ เขาก็ตื่นจากฝันกลับมาอยู่ใต้ประตูทิศตะวันตกเมืองลั่วหยาง โทชิชุนดีใจที่ยังคงรักษาหัวใจความเป็นมนุษย์ไว้ได้และตั้งใจจะใช้ชีวิตอย่างซื่อสัตย์ เท็กคันชิจึงมอบบ้านพร้อมไร่นาท่ามกลางดอกท้อที่เชิงเขาไท่ซานให้ด้วยความยินดี",
+        "id": "Akhir yang hangat dari \"Toshishun\": terbangun kembali di Gerbang Barat Luoyang setelah memanggil ibunya, Toshishun bersyukur tetap menjaga rasa kemanusiaannya dan bertekad hidup jujur, lalu Tekkanshi dengan senang hati menghadiahinya rumah beserta ladang di kaki Gunung Taishan yang dikelilingi bunga persik."
       }
     },
     {
@@ -1274,6 +2274,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《グッド・バイ》第一章 · 早春雨中的同撑一伞",
+        "zh-Hant": "N2 名著故事《Good-Bye》第一章・早春雨中的同撐一傘",
+        "en": "N2 Classic Story: Good-Bye Ch. 1 — Early Spring Rain and Sharing an Umbrella",
+        "ja": "グッド・バイ（一）早春の雨と相合傘",
+        "ko": "N2 명작 이야기 《굿바이》 제1장 · 이른 봄비와 함께 쓴 우산",
+        "vi": "N2 Truyện kinh điển \"Good-Bye\" Chương 1 · Cơn mưa đầu xuân và chung một chiếc ô",
+        "th": "N2 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 1 · ฝนต้นฤดูใบไม้ผลิกับร่มคันเดียวกัน",
+        "id": "N2 Cerita Klasik \"Good-Bye\" Bab 1 · Hujan Awal Musim Semi dan Berbagi Payung"
+      },
+      "summary_i18n": {
+        "zh-Hans": "太宰治未完遗作《グッド・バイ》开篇：文坛老大家告别式散场时下起早春细雨，俊朗的年轻编辑田岛被迫钻进毒舌文士的蛇目伞下，被奚落风流债后坦言打算与所有情妇一刀两断。",
+        "zh-Hant": "太宰治未完遺作《Good-Bye》開篇：文壇老大家告別式散場時下起早春細雨，俊朗的年輕編輯田島被迫鑽進毒舌文士的蛇目傘下，被奚落風流債後坦言打算與所有情婦一刀兩斷。",
+        "en": "The opening of Osamu Dazai's unfinished work Good-Bye: as early spring rain begins at the end of a veteran author's funeral, handsome young editor Tajima has no choice but to share a traditional umbrella with a sharp-tongued writer, who teases him about his love affairs—prompting Tajima to confess he plans to break them all off.",
+        "ja": "太宰治の未完の遺作『グッド・バイ』の冒頭。文壇の老大家の告別式が終わる頃に早春の雨が降り出し、傘のない若い好男子の編集者・田島はやむなく口の悪い文士の蛇の目傘に入れてもらう。女性関係をからかわれた田島は、すべてやめるつもりだと打ち明ける。",
+        "ko": "다자이 오사무의 미완성 유작 《굿바이》의 도입부. 문단의 원로 대가 영결식이 끝날 무렵 이른 봄비가 내리기 시작하고, 잘생긴 젊은 편집자 다지마는 어쩔 수 없이 독설가 문사의 우산 속에 들어가게 된다. 여자 관계를 비아냥거림당한 그는 모든 연인들과 관계를 정리할 생각이라고 털어놓는다.",
+        "vi": "Phần mở đầu tác phẩm dang dở \"Good-Bye\" của Dazai Osamu: khi tang lễ một bậc lão thành văn đàn sắp tàn thì mưa đầu xuân rơi xuống, biên tập viên trẻ điển trai Tajima đành phải đi chung chiếc ô truyền thống với một nhà văn độc miệng và sau khi bị châm chọc chuyện tình ái đã thú nhận định cắt đứt với tất cả nhân tình.",
+        "th": "บทเปิดของ \"กู๊ดบาย\" ผลงานชิ้นสุดท้ายที่ยังเขียนไม่จบของดะไซ โอซามุ ขณะพิธีไว้อาลัยนักเขียนอาวุโสใกล้จบลง ฝนต้นฤดูใบไม้ผลิก็เริ่มโปรยปราย ทาจิมะ บรรณาธิการหนุ่มรูปหล่อจำต้องขออาศัยร่มคันเดียวกับนักเขียนปากจัด และเมื่อถูกเหน็บแนมเรื่องผู้หญิง เขาก็ยอมรับว่าตั้งใจจะตัดขาดกับทุกคนให้หมด",
+        "id": "Pembukaan karya belum rampung Osamu Dazai, \"Good-Bye\": saat hujan awal musim semi turun di akhir upacara pemakaman sastrawan senior, editor muda tampan Tajima terpaksa berbagi payung dengan seorang penulis bermulut tajam. Setelah disindir soal urusan asmaranya, ia mengaku berniat memutuskan semua hubungannya."
       }
     },
     {
@@ -1299,6 +2319,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N2 名著故事《グッド・バイ》第二章 · 哭丧着脸的风流才子",
+        "zh-Hant": "N2 名著故事《グッド・バイ》第二章 · 哭喪著臉的風流才子",
+        "en": "N2 Classic Story: Goodbye (Ch. 2) — The Tearful Ladies' Man",
+        "ja": "グッド・バイ（二）泣きべその色男",
+        "ko": "N2 명작 이야기 『굿바이』 제2장 · 울상이 된 바람둥이 미남",
+        "vi": "N2 Truyện kinh điển \"Goodbye\" (Chương 2) · Chàng đào hoa mếu máo",
+        "th": "N2 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 2 · หนุ่มเจ้าเสน่ห์หน้ามุ่ยน้ำตาคลอ",
+        "id": "N2 Cerita Klasik \"Goodbye\" (Bab 2) · Pria Tampan yang Hampir Menangis"
+      },
+      "summary_i18n": {
+        "zh-Hans": "太宰治《グッド・バイ》节选：田岛越想越觉得靠自己根本收拾不了四处招惹的情债，萌生了向不良文士求助的念头，却被对方一针见血地戳穿窘境，忍不住红了眼眶。",
+        "zh-Hant": "太宰治《グッド・バイ》節選：田島越想越覺得靠自己根本收拾不了四處招惹的情債，萌生了向不良文士求助的念頭，卻被對方一針見血地戳穿窘境，忍不住紅了眼眶。",
+        "en": "Excerpt from Osamu Dazai's \"Goodbye\": The more Tajima thinks about it, the more helpless he feels about settling his romantic entanglements alone. He considers asking a roguish writer for help, only to have his predicament bluntly exposed, bringing tears to his eyes.",
+        "ja": "太宰治『グッド・バイ』の抜粋です。田島は自分の力だけでは女性たちとの関係を整理できないと思い悩み、不良文士に相談しようとしますが、痛いところを突かれて思わず涙ぐんでしまいます。",
+        "ko": "다자이 오사무 『굿바이』 발췌: 다지마는 생각할수록 혼자 힘으로는 여러 여성과의 관계를 도저히 수습할 수 없다고 느껴 불량 문사에게 도움을 청하려 하지만, 상대에게 정곡을 찔려 눈시울을 붉히고 맙니다.",
+        "vi": "Trích đoạn \"Goodbye\" của Dazai Osamu: Càng nghĩ, Tajima càng thấy một mình không thể giải quyết nổi các mối tình rắc rối. Anh định nhờ nhà văn bất hảo giúp đỡ, nhưng lại bị ông ta vạch trần tình cảnh éo le đến mức rơm rớm nước mắt.",
+        "th": "คัดตอนจาก \"กู๊ดบาย\" ของดะไซ โอซามุ: ยิ่งคิด ทาจิมะก็ยิ่งรู้สึกว่าลำพังตัวเองไม่อาจสะสางปัญหาความรักที่ก่อไว้ได้ จึงคิดจะขอความช่วยเหลือจากนักเขียนเจ้าสำราญ แต่กลับถูกอีกฝ่ายพูดแทงใจดำจนกลั้นน้ำตาแทบไม่อยู่",
+        "id": "Cuplikan \"Goodbye\" karya Osamu Dazai: Semakin dipikirkan, Tajima semakin merasa tak sanggup membereskan urusan asmaranya sendirian. Ia terpikir meminta bantuan seorang penulis nakal, tetapi keadaannya malah dibongkar telak hingga matanya berkaca-kaca."
       }
     },
     {
@@ -1324,6 +2364,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 科学：恐龙羽毛与现代鸟类的演化",
+        "zh-Hant": "N1 科學：恐龍羽毛與現代鳥類的演化",
+        "en": "N1 Science: Discovery of Dinosaur Feathers and Evolution into Birds",
+        "ja": "N1 科学：恐竜の羽毛の発見と鳥類への進化",
+        "ko": "N1 과학: 공룡 깃털의 발견과 조류로의 진화",
+        "vi": "N1 Khoa học: Phát hiện lông vũ khủng long và quá trình tiến hóa thành loài chim",
+        "th": "N1 วิทยาศาสตร์: การค้นพบขนไดโนเสาร์และวิวัฒนาการสู่นก",
+        "id": "N1 Sains: Penemuan Bulu Dinosaurus dan Evolusi Menuju Burung"
+      },
+      "summary_i18n": {
+        "zh-Hans": "6 句同源古生物研究报道：从鸟类与恐龙的相似形态切入，解读琥珀/化石标本中的羽毛结构与羽轴演化历程。",
+        "zh-Hant": "6 句同源古生物研究報導：從鳥類與恐龍的相似形態切入，解讀琥珀/化石標本中的羽毛結構與羽軸演化歷程。",
+        "en": "Six paleontology report sentences exploring the physical similarities between birds and dinosaurs, analyzing feather structure and the evolution of the feather shaft in fossilized specimens.",
+        "ja": "鳥類と恐竜の見た目の共通点から入り、化石標本に残された羽毛の構造や羽軸の進化の過程を読み解く6文の古生物学レポートです。",
+        "ko": "조류와 공룡의 유사한 형태에서 출발해 화석 표본 속 깃털 구조와 깃대(우축)의 진화 과정을 분석하는 6문장의 고생물학 보도입니다.",
+        "vi": "6 câu bản tin nghiên cứu cổ sinh vật học: bắt đầu từ nét tương đồng về hình thái giữa chim và khủng long, giải mã cấu trúc lông vũ và quá trình tiến hóa của trục lông trong mẫu vật hóa thạch.",
+        "th": "รายงานวิจัยบรรพชีวินวิทยา 6 ประโยค เริ่มจากลักษณะที่คล้ายคลึงกันระหว่างนกกับไดโนเสาร์ สู่การวิเคราะห์โครงสร้างขนและวิวัฒนาการของแกนขนในตัวอย่างฟอสซิล",
+        "id": "Enam kalimat laporan paleontologi: diawali dari kemiripan fisik burung dan dinosaurus, mengupas struktur bulu serta evolusi batang bulu pada spesimen fosil."
       }
     },
     {
@@ -1349,6 +2409,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 科学：月球地壳构造与太空望远镜",
+        "zh-Hant": "N1 科學：月球地殼構造與太空望遠鏡",
+        "en": "N1 Science: Lunar Crust Structure & the Role of Space Telescopes",
+        "ja": "月の地殻構造と宇宙望遠鏡の役割",
+        "ko": "N1 과학: 달의 지각 구조와 우주 망원경의 역할",
+        "vi": "N1 Khoa học: Cấu trúc vỏ Mặt Trăng và kính viễn vọng không gian",
+        "th": "N1 วิทยาศาสตร์: โครงสร้างเปลือกดวงจันทร์และบทบาทของกล้องโทรทรรศน์อวกาศ",
+        "id": "N1 Sains: Struktur Kerak Bulan & Peran Teleskop Luar Angkasa"
+      },
+      "summary_i18n": {
+        "zh-Hans": "6 句同源天文学科普：揭示月球正背面地壳厚度之谜与月海形成原因，以及科学家将望远镜送入太空规避大气干扰的原理。",
+        "zh-Hant": "6 句同源天文學科普：揭示月球正背面地殼厚度之謎與月海形成原因，以及科學家將望遠鏡送入太空規避大氣干擾的原理。",
+        "en": "Six astronomy science sentences exploring the difference in thickness between the Moon's near-side and far-side crust, why lunar maria formed, and why scientists place telescopes in space or remote observatories to avoid atmospheric distortion.",
+        "ja": "月の表側と裏側の地殻の厚さの違いや「海」ができる理由、そして地球の大気による光のゆがみを避けて宇宙望遠鏡を使う仕組みを解説する天文学の短文です。",
+        "ko": "달의 앞면과 뒷면 지각 두께의 차이와 달의 바다가 형성된 원인, 그리고 지구 대기의 방해를 피해 우주에 망원경을 띄우는 원리를 설명하는 천문학 지문 6문장입니다.",
+        "vi": "6 câu khoa học thiên văn giải thích sự khác biệt độ dày lớp vỏ giữa mặt gần và mặt xa của Mặt Trăng, nguyên nhân hình thành các biển Mặt Trăng, cùng lý do các nhà khoa học đưa kính viễn vọng lên vũ trụ để tránh nhiễu khí quyển.",
+        "th": "6 ประโยคความรู้ดาราศาสตร์ที่อธิบายความหนาที่ต่างกันของเปลือกดวงจันทร์ด้านใกล้และด้านไกล สาเหตุการเกิดทะเลบนดวงจันทร์ และเหตุผลที่นักวิทยาศาสตร์ส่งกล้องโทรทรรศน์ขึ้นสู่อวกาศเพื่อเลี่ยงการบิดเบือนจากชั้นบรรยากาศ",
+        "id": "6 kalimat sains astronomi yang menjelaskan perbedaan ketebalan kerak sisi dekat dan sisi jauh Bulan, penyebab terbentuknya laut Bulan, serta alasan ilmuwan menempatkan teleskop di luar angkasa untuk menghindari distorsi atmosfer."
       }
     },
     {
@@ -1374,6 +2454,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 科技教育：人工智能与数字化校园学习",
+        "zh-Hant": "N1 科技教育：人工智慧與數位化校園學習",
+        "en": "N1 Tech & Education: AI Research, Virtual Field Trips, and Student Blogs",
+        "ja": "AI研究・仮想見学と学生ブログの学習効果",
+        "ko": "N1 과학기술·교육: 인공지능 연구, 가상 견학과 학생 블로그의 학습 효과",
+        "vi": "N1 Công nghệ & Giáo dục: Nghiên cứu AI, tham quan ảo và hiệu quả học tập từ blog sinh viên",
+        "th": "N1 เทคโนโลยีและการศึกษา: งานวิจัย AI การทัศนศึกษาเสมือนจริง และผลการเรียนรู้จากบล็อกนักเรียน",
+        "id": "N1 Teknologi & Pendidikan: Riset AI, Kunjungan Virtual, dan Efek Belajar Blog Siswa"
+      },
+      "summary_i18n": {
+        "zh-Hans": "7 句同源科技与教育论述：人工智能的学科定位、教室虚拟社会实践，以及学生写博客如何倒逼写作规范与批判性思维。",
+        "zh-Hant": "7 句同源科技與教育論述：人工智慧的學科定位、教室虛擬社會實踐，以及學生寫部落格如何促使寫作規範與批判性思維提升。",
+        "en": "Seven connected passages on technology and education: the academic scope of AI, virtual field trips from the classroom, and how student blogging improves writing standards and critical thinking.",
+        "ja": "科学技術と教育に関する7つの文章です。コンピュータサイエンスにおけるAIの位置づけ、教室から参加できる仮想社会科見学、そしてブログ執筆が学生の文章力や批判的思考をどう高めるかを学びます。",
+        "ko": "과학기술과 교육에 관한 7개의 연관 지문입니다. 컴퓨터 과학에서의 AI의 위상, 교실 속 가상 사회과 견학, 그리고 블로그 글쓰기가 학생들의 작문 능력과 비판적 사고를 어떻게 끌어올리는지 다룹니다.",
+        "vi": "7 đoạn văn cùng chủ đề về công nghệ và giáo dục: vị trí học thuật của trí tuệ nhân tạo, tham quan thực tế ảo ngay tại lớp học, và cách viết blog giúp học sinh rèn chuẩn mực viết lách cùng tư duy phản biện.",
+        "th": "7 ประโยคต่อเนื่องด้านเทคโนโลยีและการศึกษา: บทบาทของ AI ในวิทยาการคอมพิวเตอร์ การทัศนศึกษาเสมือนจริงจากในห้องเรียน และการเขียนบล็อกที่ช่วยพัฒนาทักษะการเขียนและการคิดเชิงวิพากษ์ของนักเรียน",
+        "id": "Tujuh kalimat serumpun tentang teknologi dan pendidikan: posisi AI dalam ilmu komputer, kunjungan lapangan virtual dari ruang kelas, serta bagaimana menulis blog mendorong kualitas tulisan dan berpikir kritis siswa."
       }
     },
     {
@@ -1399,6 +2499,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 历史：美国《独立宣言》与电影彩蛋揭秘",
+        "zh-Hant": "N1 歷史：美國《獨立宣言》與電影彩蛋揭秘",
+        "en": "N1 History: The Back of the U.S. Declaration of Independence & the Dunlap Broadside",
+        "ja": "アメリカ独立宣言書の裏面とダンラップ版",
+        "ko": "N1 역사: 미국 독립선언서 뒷면의 진실과 던랩 인쇄본",
+        "vi": "N1 Lịch sử: Mặt sau Bản Tuyên ngôn Độc lập Hoa Kỳ và ấn bản Dunlap",
+        "th": "N1 ประวัติศาสตร์: ด้านหลังคำประกาศอิสรภาพสหรัฐฯ และฉบับพิมพ์ดันแลป",
+        "id": "N1 Sejarah: Sisi Belakang Deklarasi Kemerdekaan AS dan Edisi Dunlap Broadside"
+      },
+      "summary_i18n": {
+        "zh-Hans": "4 句同源趣闻历史：揭秘电影《国家宝藏》里“独立宣言背面藏宝图”的真相，以及连夜赶印、如今仅存 25 份的邓拉普初版。",
+        "zh-Hant": "4 句同源趣聞歷史：揭秘電影《國家寶藏》裡「獨立宣言背面藏寶圖」的真相，以及連夜趕印、如今僅存 25 份的鄧拉普初版。",
+        "en": "4 engaging historical trivia sentences uncovering the truth behind the 'treasure map on the back of the Declaration of Independence' from the film National Treasure, and the overnight Dunlap Broadside prints of which only 25 copies survive today.",
+        "ja": "映画『ナショナル・トレジャー』で有名な「独立宣言書の裏の宝の地図」の真相と、一晩で印刷され現在25枚のみ残るダンラップ版の歴史をたどる4文です。",
+        "ko": "영화 《내셔널 트레저》 속 ‘독립선언서 뒷면 보물지도’의 진실과, 하룻밤 사이에 인쇄되어 현재 25장만 남아 있는 던랩 브로드사이드의 역사를 담은 4문장입니다.",
+        "vi": "4 câu chuyện lịch sử thú vị: hé lộ sự thật đằng sau \"bản đồ kho báu mặt sau Tuyên ngôn Độc lập\" trong phim Kho Báu Quốc Gia và những bản in Dunlap được in cấp tốc trong một đêm mà nay chỉ còn 25 bản tồn tại.",
+        "th": "4 ประโยคเกร็ดประวัติศาสตร์สุดน่าสนใจ เปิดเผยความจริงเรื่อง 'แผนที่สมบัติหลังคำประกาศอิสรภาพ' จากภาพยนตร์ National Treasure และฉบับพิมพ์ดันแลปที่เร่งพิมพ์ภายในคืนเดียวซึ่งปัจจุบันเหลืออยู่เพียง 25 ฉบับ",
+        "id": "4 kalimat trivia sejarah menarik: mengungkap kebenaran di balik 'peta harta karun di belakang Deklarasi Kemerdekaan' dalam film National Treasure, serta cetakan Dunlap Broadside yang dibuat dalam semalam dan kini hanya tersisa 25 lembar."
       }
     },
     {
@@ -1424,6 +2544,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 历史：法国大革命的转折与历史影响",
+        "zh-Hant": "N1 歷史：法國大革命的轉折與歷史影響",
+        "en": "N1 History: Turning Points and Social Impact of the French Revolution",
+        "ja": "N1 歴史：フランス革命の転換点と社会への影響",
+        "ko": "N1 역사: 프랑스 혁명의 전환점과 사회적 영향",
+        "vi": "N1 Lịch sử: Bước ngoặt và tác động xã hội của Cách mạng Pháp",
+        "th": "N1 ประวัติศาสตร์: จุดเปลี่ยนและผลกระทบทางสังคมของการปฏิวัติฝรั่งเศส",
+        "id": "N1 Sejarah: Titik Balik dan Dampak Sosial Revolusi Prancis"
+      },
+      "summary_i18n": {
+        "zh-Hans": "4 句同源近代史短篇：重温 1789 年路易十六一家被押回巴黎的瞬间，剖析公制普及、共和理念与职业公募制的历史变局。",
+        "zh-Hant": "4 句同源近代史短篇：重溫 1789 年路易十六一家被押回巴黎的瞬間，剖析公制普及、共和理念與職業公募制的歷史變局。",
+        "en": "4 modern-history sentences recounting the 1789 forced return of Louis XVI's family to Paris and examining the Revolution's legacy—from the metric system and republicanism to open-competition careers.",
+        "ja": "1789年にルイ16世一家がパリへ連れ戻された出来事と、メートル法の導入、共和主義への移行、職業の公募制などフランス革命が社会にもたらした影響をたどる4文です。",
+        "ko": "1789년 루이 16세 일가가 파리로 압송된 순간을 되돌아보고, 미터법 채택과 공화주의 이행, 직업 공모제 등 프랑스 혁명이 사회에 남긴 변혁을 짚어 보는 4개 문장입니다.",
+        "vi": "4 câu lịch sử cận đại: ôn lại khoảnh khắc gia đình vua Louis XVI bị áp giải về Paris năm 1789, đồng thời phân tích những biến chuyển lớn như áp dụng hệ mét, tư tưởng cộng hòa và chế độ tuyển dụng công khai.",
+        "th": "4 ประโยคประวัติศาสตร์สมัยใหม่: ย้อนรำลึกเหตุการณ์ปี 1789 ที่ครอบครัวพระเจ้าหลุยส์ที่ 16 ถูกคุมตัวกลับกรุงปารีส พร้อมวิเคราะห์ความเปลี่ยนแปลงครั้งใหญ่ทั้งการใช้ระบบเมตริก อุดมการณ์สาธารณรัฐ และการเปิดรับสมัครงานอย่างเสรี",
+        "id": "4 kalimat sejarah modern: mengenang momen tahun 1789 ketika keluarga Raja Louis XVI dipaksa kembali ke Paris, serta menelaah perubahan besar seperti penerapan sistem metrik, paham republik, dan sistem rekrutmen terbuka."
       }
     },
     {
@@ -1449,6 +2589,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 历史：从木轮到铁轨的铁路演化史",
+        "zh-Hant": "N1 歷史：從木輪到鐵軌的鐵路演化史",
+        "en": "N1 History: From Sleepers to Iron Rails — The Birth of Railway Transport",
+        "ja": "枕木から鉄製レールへ・鉄道交通の誕生",
+        "ko": "N1 역사: 침목에서 철제 레일까지 · 철도 교통의 탄생",
+        "vi": "N1 Lịch sử: Từ tà vẹt gỗ đến đường ray sắt · Sự ra đời của giao thông đường sắt",
+        "th": "N1 ประวัติศาสตร์: จากหมอนรองรางสู่รางเหล็ก · กำเนิดการคมนาคมทางรถไฟ",
+        "id": "N1 Sejarah: Dari Bantalan Kayu ke Rel Besi · Lahirnya Transportasi Kereta Api"
+      },
+      "summary_i18n": {
+        "zh-Hans": "4 句同源交通工业史：从早期铺设枕木固定轨道、铁条加剧木轮磨损，到 1767 年全铁车轮与铁轨问世并催生现代列车。",
+        "zh-Hant": "4 句同源交通工業史：從早期鋪設枕木固定軌道、鐵條加劇木輪磨損，到 1767 年全鐵車輪與鐵軌問世並催生現代列車。",
+        "en": "Four connected passages on transport history: from early railway sleepers and iron-topped tracks that wore down wooden wheels, to the introduction of all-iron wheels and rails in 1767 that sparked modern transport.",
+        "ja": "交通と産業の歴史に関する4つの文章です。線路を固定する枕木の導入や鉄による木製車輪の摩耗を経て、1767年に総鉄製レールが誕生し、現代の列車などへと発展した歩みをたどります。",
+        "ko": "교통 산업사를 다룬 4개의 연관 지문입니다. 선로를 고정하기 위한 침목 도입과 철제 부품으로 인한 나무 바퀴의 마모를 거쳐, 1767년 전면 철제 레일이 등장하고 현대 교통수단으로 이어진 과정을 살펴봅니다.",
+        "vi": "4 câu về lịch sử công nghiệp giao thông: từ việc sớm đặt tà vẹt cố định đường ray, thanh sắt làm bánh xe gỗ nhanh mòn, đến năm 1767 khi bánh xe và đường ray hoàn toàn bằng sắt ra đời, khai sinh tàu hỏa hiện đại.",
+        "th": "4 ประโยคต่อเนื่องด้านประวัติศาสตร์คมนาคมและอุตสาหกรรม: ตั้งแต่การนำหมอนรองรางมายึดแนวราง แถบเหล็กที่ทำให้ล้อไม้สึกหรอเร็วขึ้น จนถึงการถือกำเนิดของล้อและรางเหล็กทั้งชุดในปี 1767 ซึ่งนำไปสู่ระบบรถไฟสมัยใหม่",
+        "id": "Empat kalimat sejarah industri transportasi: dari penggunaan awal bantalan kayu untuk menahan jalur, lapisan besi yang mempercepat keausan roda kayu, hingga lahirnya roda dan rel besi penuh pada tahun 1767 yang melahirkan kereta modern."
       }
     },
     {
@@ -1474,6 +2634,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 文化：藏传佛教与瑜伽冥想体系",
+        "zh-Hant": "N1 文化：藏傳佛教與瑜珈冥想體系",
+        "en": "N1 Culture: Tibetan Buddhism, Kundalini Yoga & Meditation",
+        "ja": "チベット仏教とクンダリーニヨガ・瞑想",
+        "ko": "N1 문화: 티베트 불교와 쿤달리니 요가·명상",
+        "vi": "N1 Văn hóa: Phật giáo Tây Tạng và hệ thống Yoga – Thiền định",
+        "th": "N1 วัฒนธรรม: พุทธศาสนาทิเบต กุณฑาลินีโยคะ และการทำสมาธิ",
+        "id": "N1 Budaya: Buddhisme Tibet, Yoga Kundalini & Meditasi"
+      },
+      "summary_i18n": {
+        "zh-Hans": "4 句同源东方文化短篇：梳理藏传佛教融合大乘慈悲与印度瑜伽的思想脉络，以及昆达里尼瑜伽与观想冥想的核心修法。",
+        "zh-Hant": "4 句同源東方文化短篇：梳理藏傳佛教融合大乘慈悲與印度瑜珈的思想脈絡，以及昆達里尼瑜珈與觀想冥想的核心修法。",
+        "en": "Four concise passages on Eastern spirituality: outlining how Tibetan Buddhism integrates Mahayana compassion and Indian yogic techniques, along with the core practices of Kundalini yoga and deity visualization meditation.",
+        "ja": "東洋文化に関する4つの短文です。大乗仏教の慈悲とインドのヨガを取り入れたチベット仏教の成り立ち、クンダリーニヨガや瞑想の核となる実践法を解説します。",
+        "ko": "동양 문화에 관한 4문장 단편입니다. 대승불교의 자비와 인도 요가를 융합한 티베트 불교의 사상적 맥락과 쿤달리니 요가 및 관상 명상의 핵심 수행법을 정리합니다.",
+        "vi": "4 đoạn ngắn về văn hóa phương Đông: khái quát sự dung hợp giữa lòng từ bi của Phật giáo Đại thừa và kỹ thuật yoga Ấn Độ trong Phật giáo Tây Tạng, cùng cốt lõi của yoga Kundalini và thiền quán tưởng.",
+        "th": "4 ประโยคสั้นเกี่ยวกับวัฒนธรรมตะวันออก: อธิบายแนวคิดของพุทธศาสนาทิเบตที่ผสานความเมตตากรุณาแบบมหายานเข้ากับศาสตร์โยคะของอินเดีย รวมถึงหลักปฏิบัติของกุณฑาลินีโยคะและสมาธิแบบการน้อมจิตเห็นภาพ",
+        "id": "4 kalimat singkat tentang budaya Timur: menguraikan perpaduan welas asih Buddhisme Mahayana dan teknik yoga India dalam Buddhisme Tibet, serta inti praktik yoga Kundalini dan meditasi visualisasi."
       }
     },
     {
@@ -1499,6 +2679,26 @@
         "license": "CC BY 4.0",
         "sourceUrl": "https://huggingface.co/datasets/google/fleurs",
         "changes": "Filtered natural utterances, trimmed silence, normalized loudness (-17 dBFS), concatenated with 450ms pauses and encoded to 56kbps AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 人文：世界最小国梵蒂冈与宗教盛典",
+        "zh-Hant": "N1 人文：世界最小國梵蒂岡與宗教盛典",
+        "en": "N1 Culture: Vatican City, the World's Smallest Independent State, Its Languages and Ceremonies",
+        "ja": "N1 文化：世界最小の独立国バチカン市国と言語・儀式",
+        "ko": "N1 인문: 세계 최소 독립국 바티칸 시국과 언어·의식",
+        "vi": "N1 Văn hóa: Thành quốc Vatican — quốc gia độc lập nhỏ nhất thế giới, ngôn ngữ và nghi lễ",
+        "th": "N1 วัฒนธรรม: นครรัฐวาติกัน รัฐเอกราชที่เล็กที่สุดในโลก ภาษาและพิธีกรรม",
+        "id": "N1 Budaya: Kota Vatikan, Negara Merdeka Terkecil di Dunia, Bahasa dan Upacaranya"
+      },
+      "summary_i18n": {
+        "zh-Hans": "4 句同源欧洲人文短篇：走进人口约 800 人的世界最小独立国梵蒂冈，了解其日常意语与仪式拉丁语及圣彼得广场盛典。",
+        "zh-Hant": "4 句同源歐洲人文短篇：走進人口約 800 人的世界最小獨立國梵蒂岡，了解其日常義大利語與儀式拉丁語及聖彼得廣場盛典。",
+        "en": "Four European culture sentences introducing Vatican City, the world's smallest independent state with a population of around 800, its everyday Italian and liturgical Latin, and major ceremonies at St. Peter's Square.",
+        "ja": "人口約800人の世界最小の独立国バチカン市国を紹介する4文の文化レポート。日常のイタリア語や儀式でのラテン語、サンピエトロ広場での大規模な式典について学びます。",
+        "ko": "인구 약 800명의 세계 최소 독립국 바티칸 시국을 소개하는 4문장의 유럽 인문 단편으로, 일상어인 이탈리아어와 의식용 라틴어, 성 베드로 광장의 대규모 의식을 다룹니다.",
+        "vi": "4 câu văn hóa châu Âu giới thiệu Thành quốc Vatican — quốc gia độc lập nhỏ nhất thế giới với dân số khoảng 800 người, tiếng Ý trong đời sống thường nhật, tiếng Latinh trong nghi lễ và đại lễ tại Quảng trường Thánh Peter.",
+        "th": "บทความสั้นด้านวัฒนธรรมยุโรป 4 ประโยค พาไปรู้จักนครรัฐวาติกัน ประเทศเอกราชที่เล็กที่สุดในโลกซึ่งมีประชากรราว 800 คน การใช้ภาษาอิตาลีในชีวิตประจำวันและภาษาละตินในพิธีกรรม ตลอดจนพิธีใหญ่ ณ จัตุรัสเซนต์ปีเตอร์",
+        "id": "Empat kalimat budaya Eropa yang memperkenalkan Kota Vatikan, negara merdeka terkecil di dunia berpenduduk sekitar 800 jiwa, penggunaan bahasa Italia sehari-hari dan bahasa Latin dalam upacara, serta prosesi besar di Lapangan Santo Petrus."
       }
     },
     {
@@ -1524,6 +2724,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 名著故事《グッド・バイ》第三章 · 寻觅绝世美人",
+        "zh-Hant": "N1 名著故事《グッド・バイ》第三章 · 尋覓絕世美人",
+        "en": "N1 Classic Story: Goodbye Ch. 3 — Searching for a Breathtaking Beauty",
+        "ja": "N1 名作物語『グッド・バイ』（三）すごい美人を探して",
+        "ko": "N1 명작 이야기 『굿바이』 제3장 · 절세미인을 찾아서",
+        "vi": "N1 Truyện kinh điển \"Goodbye\" Chương 3 · Đi tìm tuyệt thế giai nhân",
+        "th": "N1 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 3 · ตามหาหญิงงามล่มเมือง",
+        "id": "N1 Cerita Klasik \"Goodbye\" Bab 3 · Mencari Wanita Cantik Luar Biasa"
+      },
+      "summary_i18n": {
+        "zh-Hans": "太宰治《グッド・バイ》节选：田岛虽觉得不良文士出的“找绝世美女假扮妻子去挨个分手”的主意荒唐，却苦无良策，决定姑且一试，把目光投向了舞厅。",
+        "zh-Hant": "太宰治《グッド・バイ》節選：田島雖覺得不良文士出的「找絕世美女假扮妻子去挨個分手」的主意荒唐，卻苦無良策，決定姑且一試，把目光投向了舞廳。",
+        "en": "An excerpt from Osamu Dazai's \"Goodbye\": Though Tajima finds the dissolute writer's scheme—hiring a stunning beauty to pose as his wife while breaking up with his mistresses—absurd, he has no better idea and decides to give it a try, setting his sights on a dance hall.",
+        "ja": "太宰治『グッド・バイ』からの抜粋。不良文士に授けられた「すごい美人に妻のふりをさせて愛人たちと別れる」という案をばかばかしいと思いながらも、ほかに名案が浮かばない田島は、試しにダンスホールへ目を向けます。",
+        "ko": "다자이 오사무의 『굿바이』 발췌: 불량 문사가 알려 준 '절세미인을 아내로 위장시켜 애인들과 차례로 헤어지라'는 꾀가 터무니없다고 생각하면서도 뾰족한 수가 없는 다지마는 일단 시도해 보기로 하고 댄스홀로 눈을 돌립니다.",
+        "vi": "Trích đoạn \"Goodbye\" của Dazai Osamu: Dù thấy kế sách của gã văn sĩ bất hảo—nhờ một tuyệt thế giai nhân đóng giả vợ để đi chia tay từng người tình—thật hoang đường, Tajima vẫn không nghĩ ra cách nào hay hơn nên quyết định thử một phen và hướng mắt về phía vũ trường.",
+        "th": "คัดตอนจากเรื่อง \"กู๊ดบาย\" ของดาไซ โอซามุ: แม้ทาจิมะจะคิดว่าแผนของนักเขียนเสเพลที่แนะให้หาหญิงงามล่มเมืองมาปลอมเป็นภรรยาเพื่อไล่บอกเลิกชู้รักทีละคนนั้นเหลวไหลสิ้นดี แต่เพราะคิดหาทางออกที่ดีกว่านี้ไม่ได้ เขาจึงตัดสินใจลองดูสักตั้งโดยเล็งเป้าไปที่ฟลอร์เต้นรำ",
+        "id": "Cuplikan \"Goodbye\" karya Osamu Dazai: Meski Tajima menganggap ide sastrawan nakal untuk menyewa wanita super cantik agar berpura-pura menjadi istrinya demi memutuskan para kekasihnya itu konyol, ia tak punya ide lain dan memutuskan untuk mencobanya dengan mengarahkan pandangan ke gedung dansa."
       }
     },
     {
@@ -1549,6 +2769,26 @@
         "license": "Public Domain (CC0)",
         "sourceUrl": "https://archive.org/details/good-bye_um_librivox",
         "changes": "Trimmed LibriVox intro/outro, aligned sentences to Aozora Bunko text, normalized loudness (-17 dBFS) and encoded to AAC M4A."
+      },
+      "title_i18n": {
+        "zh-Hans": "N1 名著故事《グッド・バイ》第四章 · 华丽变身的永井绢子",
+        "zh-Hant": "N1 名著故事《グッド・バイ》第四章 · 華麗變身的永井絹子",
+        "en": "N1 Classic Story: Goodbye Ch. 4 — Kinuko Nagai's Stunning Transformation",
+        "ja": "N1 名作物語『グッド・バイ』（四）見事に変身した永井キヌ子",
+        "ko": "N1 명작 이야기 『굿바이』 제4장 · 멋지게 변신한 나가이 기누코",
+        "vi": "N1 Truyện kinh điển \"Goodbye\" Chương 4 · Màn lột xác ngoạn mục của Nagai Kinuko",
+        "th": "N1 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 4 · การแปลงโฉมอันน่าทึ่งของนากาอิ คินุโกะ",
+        "id": "N1 Cerita Klasik \"Goodbye\" Bab 4 · Transformasi Memukau Kinuko Nagai"
+      },
+      "summary_i18n": {
+        "zh-Hans": "太宰治《グッド・バイ》节选：平时靠扛黑市货谋生的永井绢子一换上盛装竟判若天仙，令田岛叹为观止，可惜一开口那粗嘎的嗓音与市井言谈便瞬间打破了所有高贵幻象。",
+        "zh-Hant": "太宰治《グッド・バイ》節選：平時靠扛黑市貨謀生的永井絹子一換上盛裝竟判若天仙，令田島嘆為觀止，可惜一開口那粗嘎的嗓音與市井言談便瞬間打破了所有高貴幻象。",
+        "en": "An excerpt from Osamu Dazai's \"Goodbye\": Kinuko Nagai, who usually earns a living hauling black-market goods, looks breathtakingly refined once dressed up—leaving Tajima amazed, until her harsh voice and vulgar banter instantly shatter the noble illusion.",
+        "ja": "太宰治『グッド・バイ』からの抜粋。普段は闇物資を担いで暮らす永井キヌ子が、着飾った途端に別人のように美しく変身して田島を驚かせます。しかし、ひとたび口を開くと悪声と下品な言葉遣いで、高貴な印象は一瞬で吹き飛んでしまいます。",
+        "ko": "다자이 오사무의 『굿바이』 발췌: 평소 암시장 물건을 나르며 생계를 잇는 나가이 기누코가 화려하게 차려입자 딴사람처럼 변신해 다지마를 놀라게 하지만, 입을 여는 순간 거친 목소리와 천박한 말투가 모든 고귀한 환상을 단숨에 깨뜨립니다.",
+        "vi": "Trích đoạn \"Goodbye\" của Dazai Osamu: Nagai Kinuko, người thường ngày kiếm sống bằng nghề vác hàng chợ đen, khi diện đồ sang trọng lại hóa thành mỹ nhân khiến Tajima kinh ngạc; tiếc thay vừa mở miệng, giọng nói khó nghe cùng lời ăn tiếng nói thô tục đã phá tan mọi ảo tưởng cao quý.",
+        "th": "คัดตอนจากเรื่อง \"กู๊ดบาย\" ของดาไซ โอซามุ: นากาอิ คินุโกะ หญิงสาวที่ปกติหาเลี้ยงชีพด้วยการแบกสินค้าตลาดมืด พอแต่งตัวหรูหรากลับแปลงโฉมราวกับคนละคนจนทาจิมะตะลึง ทว่าทันทีที่เธอเอ่ยปาก เสียงแหบห้าวและคำพูดหยาบโลนก็ทำลายภาพลักษณ์สูงส่งจนหมดสิ้นในพริบตา",
+        "id": "Cuplikan \"Goodbye\" karya Osamu Dazai: Kinuko Nagai yang biasa menyambung hidup dengan memanggul barang pasar gelap tampil memukau bak bangsawan begitu berdandan rapi hingga membuat Tajima kagum, sayang begitu membuka mulut, suara serak dan ucapan kasarnya langsung membuyarkan semua kesan anggun."
       }
     }
   ]

@@ -31,7 +31,17 @@
       "endMs": 23020,
       "ja": "人魚は、南の方の海にばかり棲んでいるのではありません。",
       "rubyHtml": "<ruby>人魚<rt>にんぎょ</rt></ruby>は、<ruby>南<rt>みなみ</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>にばかり<ruby>棲<rt>す</rt></ruby>んでいるのではありません。",
-      "translation": "美人鱼并不只栖息在南方的海域里。"
+      "translation": "美人鱼并不只栖息在南方的海域里。",
+      "translations": {
+        "zh-Hans": "美人鱼并不只栖息在南方的海域里。",
+        "zh-Hant": "美人魚並不只棲息在南方的海域裡。",
+        "en": "Mermaids do not live only in the southern seas.",
+        "ja": "人魚は南の海だけに住んでいるわけではありません。",
+        "ko": "인어는 남쪽 바다에만 살고 있는 것이 아닙니다.",
+        "vi": "Nàng tiên cá không chỉ sống ở vùng biển phía nam.",
+        "th": "เงือกไม่ได้อาศัยอยู่แต่ในทะเลทางใต้เท่านั้น",
+        "id": "Putri duyung tidak hanya tinggal di laut selatan."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 25780,
       "ja": "北の海にも棲んでいたのであります。",
       "rubyHtml": "<ruby>北<rt>きた</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>にも<ruby>棲<rt>す</rt></ruby>んでいたのであります。",
-      "translation": "在北方的大海里，也曾住着美人鱼。"
+      "translation": "在北方的大海里，也曾住着美人鱼。",
+      "translations": {
+        "zh-Hans": "在北方的大海里，也曾住着美人鱼。",
+        "zh-Hant": "在北方的大海裡，也曾住著美人魚。",
+        "en": "They lived in the northern sea as well.",
+        "ja": "北の海にも住んでいました。",
+        "ko": "북쪽 바다에도 살고 있었습니다.",
+        "vi": "Ở vùng biển phía bắc cũng từng có nàng tiên cá sinh sống.",
+        "th": "ในทะเลทางเหนือก็เคยมีเงือกอาศัยอยู่เช่นกัน",
+        "id": "Di laut utara pun mereka pernah tinggal."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 29580,
       "ja": "北方の海の色は、青うございました。",
       "rubyHtml": "<ruby>北方<rt>ほっぽう</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>は、<ruby>青<rt>あお</rt></ruby>うございました。",
-      "translation": "北方大海的颜色，深邃湛蓝。"
+      "translation": "北方大海的颜色，深邃湛蓝。",
+      "translations": {
+        "zh-Hans": "北方大海的颜色，深邃湛蓝。",
+        "zh-Hant": "北方大海的顏色，深邃湛藍。",
+        "en": "The color of the northern sea was deep blue.",
+        "ja": "北の海の色は、とても青かったです。",
+        "ko": "북쪽 바다의 빛깔은 푸르렀습니다.",
+        "vi": "Sắc nước của biển phương bắc xanh thẳm.",
+        "th": "สีของทะเลทางเหนือนั้นเป็นสีน้ำเงินเข้มลึก",
+        "id": "Warna laut utara begitu biru pekat."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 36260,
       "ja": "あるとき、岩の上に、女の人魚があがって、あたりの景色をながめながら休んでいました。",
       "rubyHtml": "あるとき、<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に、<ruby>女<rt>おんな</rt></ruby>の<ruby>人魚<rt>にんぎょ</rt></ruby>があがって、あたりの<ruby>景色<rt>けしき</rt></ruby>をながめながら<ruby>休<rt>やす</rt></ruby>んでいました。",
-      "translation": "有一天，一条女人鱼爬上礁石，一边眺望四周海景，一边静静歇息。"
+      "translation": "有一天，一条女人鱼爬上礁石，一边眺望四周海景，一边静静歇息。",
+      "translations": {
+        "zh-Hans": "有一天，一条女人鱼爬上礁石，一边眺望四周海景，一边静静歇息。",
+        "zh-Hant": "有一天，一條女人魚爬上礁石，一邊眺望四周海景，一邊靜靜歇息。",
+        "en": "One day, a female mermaid climbed up onto a rock and rested while gazing at the surrounding scenery.",
+        "ja": "ある日、女の人魚が岩の上に上がって、まわりの景色を見ながら休んでいました。",
+        "ko": "어느 날, 여자 인어 한 마리가 바위 위로 올라가 주변 경치를 바라보며 쉬고 있었습니다.",
+        "vi": "Một hôm, một nàng tiên cá trèo lên mỏm đá, vừa ngắm cảnh vật xung quanh vừa nghỉ ngơi.",
+        "th": "วันหนึ่ง เงือกสาวตนหนึ่งปีนขึ้นมาบนโขดหิน นั่งพักผ่อนพลางทอดสายตามองทิวทัศน์รอบข้าง",
+        "id": "Suatu hari, seekor putri duyung naik ke atas batu karang dan beristirahat sambil memandangi pemandangan di sekelilingnya."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 41620,
       "ja": "雲間からもれた月の光がさびしく、波の上を照らしていました。",
       "rubyHtml": "<ruby>雲間<rt>くもま</rt></ruby>からもれた<ruby>月<rt>つき</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>がさびしく、<ruby>波<rt>なみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>照<rt>て</rt></ruby>らしていました。",
-      "translation": "云缝间漏出的清冷月光，孤寂地洒在海浪之上。"
+      "translation": "云缝间漏出的清冷月光，孤寂地洒在海浪之上。",
+      "translations": {
+        "zh-Hans": "云缝间漏出的清冷月光，孤寂地洒在海浪之上。",
+        "zh-Hant": "雲縫間漏出的清冷月光，孤寂地灑在海浪之上。",
+        "en": "Moonlight slipping through gaps in the clouds shone lonelily upon the waves.",
+        "ja": "雲の間から出た月の光が、さびしそうに波の上を照らしていました。",
+        "ko": "구름 사이로 새어 나온 달빛이 쓸쓸하게 파도 위를 비추고 있었습니다.",
+        "vi": "Ánh trăng lọt qua kẽ mây lặng lẽ chiếu rọi xuống mặt sóng.",
+        "th": "แสงจันทร์ที่ลอดผ่านช่องเมฆสาดส่องลงบนเกลียวคลื่นอย่างเดียวดาย",
+        "id": "Cahaya bulan yang menyelinap dari celah awan menyinari permukaan ombak dengan begitu sunyi."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 47340,
       "ja": "どちらを見ても限りない、ものすごい波が、うねうねと動いているのであります。",
       "rubyHtml": "どちらを<ruby>見<rt>み</rt></ruby>ても<ruby>限<rt>かぎ</rt></ruby>りない、ものすごい<ruby>波<rt>なみ</rt></ruby>が、うねうねと<ruby>動<rt>うご</rt></ruby>いているのであります。",
-      "translation": "放眼望去，无边无际的巨浪正翻涌起伏、绵延不绝。"
+      "translation": "放眼望去，无边无际的巨浪正翻涌起伏、绵延不绝。",
+      "translations": {
+        "zh-Hans": "放眼望去，无边无际的巨浪正翻涌起伏、绵延不绝。",
+        "zh-Hant": "放眼望去，無邊無際的巨浪正翻湧起伏、綿延不絕。",
+        "en": "No matter which way one looked, endless, tremendous waves rolled and surged on and on.",
+        "ja": "どの方向を見ても、終わりのない大きな波が、うねりながら動きつづけていました。",
+        "ko": "어느 쪽을 보아도 끝없이 거대한 파도가 굽이치며 움직이고 있었습니다.",
+        "vi": "Nhìn về phía nào cũng chỉ thấy những con sóng khổng lồ vô tận đang cuồn cuộn nhấp nhô.",
+        "th": "ไม่ว่าจะมองไปทางไหนก็มีแต่คลื่นยักษ์สุดลูกหูลูกตาที่ซัดสาดเป็นระลอกไม่ขาดสาย",
+        "id": "Ke arah mana pun memandang, ombak besar yang tak bertepi terus bergulung dan bergejolak tiada henti."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 51500,
       "ja": "なんという、さびしい景色だろうと、人魚は思いました。",
       "rubyHtml": "なんという、さびしい<ruby>景色<rt>けしき</rt></ruby>だろうと、<ruby>人魚<rt>にんぎょ</rt></ruby>は<ruby>思<rt>おも</rt></ruby>いました。",
-      "translation": "“多么凄清寂寞的景象啊。”人鱼暗自思忖。"
+      "translation": "“多么凄清寂寞的景象啊。”人鱼暗自思忖。",
+      "translations": {
+        "zh-Hans": "“多么凄清寂寞的景象啊。”人鱼暗自思忖。",
+        "zh-Hant": "「多麼淒清寂寞的景象啊。」人魚暗自思忖。",
+        "en": "\"What a lonely sight,\" the mermaid thought.",
+        "ja": "「なんてさびしい景色なんだろう」と人魚は思いました。",
+        "ko": "‘참으로 쓸쓸한 풍경이구나.’ 인어는 생각했습니다.",
+        "vi": "\"Cảnh tượng mới hiu quạnh làm sao,\" nàng tiên cá nghĩ thầm.",
+        "th": "“ช่างเป็นทิวทัศน์ที่เงียบเหงาอะไรอย่างนี้” นางเงือกคิดในใจ",
+        "id": "\"Betapa sepinya pemandangan ini,\" pikir sang putri duyung."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 55800,
       "ja": "自分たちは、人間とあまり姿は変わっていない。",
       "rubyHtml": "<ruby>自分<rt>じぶん</rt></ruby>たちは、<ruby>人間<rt>にんげん</rt></ruby>とあまり<ruby>姿<rt>すがた</rt></ruby>は<ruby>変<rt>か</rt></ruby>わっていない。",
-      "translation": "自己一族的模样与人类并无太大差别。"
+      "translation": "自己一族的模样与人类并无太大差别。",
+      "translations": {
+        "zh-Hans": "自己一族的模样与人类并无太大差别。",
+        "zh-Hant": "自己一族的模樣與人類並無太大差別。",
+        "en": "Her own kind did not look so very different from human beings.",
+        "ja": "自分たちの姿は、人間とあまり変わりません。",
+        "ko": "자신들의 모습은 인간과 그리 크게 다르지 않았다.",
+        "vi": "Dáng vẻ của giống loài mình đâu có khác con người là bao.",
+        "th": "รูปร่างหน้าตาของพวกตนนั้นไม่ได้ต่างไปจากมนุษย์สักเท่าไรเลย",
+        "id": "Wujud kaumnya sendiri tidaklah jauh berbeda dengan manusia."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 67460,
       "ja": "魚や、また底深い海の中に棲んでいる、気の荒い、いろいろな獣物などとくらべたら、どれほど人間のほうに、心も姿も似ているかしれない。",
       "rubyHtml": "<ruby>魚<rt>さかな</rt></ruby>や、また<ruby>底深<rt>そこぶか</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>棲<rt>す</rt></ruby>んでいる、<ruby>気<rt>き</rt></ruby>の<ruby>荒<rt>あら</rt></ruby>い、いろいろな<ruby>獣物<rt>けもの</rt></ruby>などとくらべたら、どれほど<ruby>人間<rt>にんげん</rt></ruby>のほうに、<ruby>心<rt>こころ</rt></ruby>も<ruby>姿<rt>すがた</rt></ruby>も<ruby>似<rt>に</rt></ruby>ているかしれない。",
-      "translation": "比起鱼类，或是栖身深海的那些性情暴戾的海兽，无论心灵还是容貌，自己都与人类相像得多。"
+      "translation": "比起鱼类，或是栖身深海的那些性情暴戾的海兽，无论心灵还是容貌，自己都与人类相像得多。",
+      "translations": {
+        "zh-Hans": "比起鱼类，或是栖身深海的那些性情暴戾的海兽，无论心灵还是容貌，自己都与人类相像得多。",
+        "zh-Hant": "比起魚類，或是棲身深海的那些性情暴戾的海獸，無論心靈還是容貌，自己都與人類相像得多。",
+        "en": "Compared with fish or the fierce sea beasts dwelling in the ocean depths, how much closer they were to humans in both heart and appearance!",
+        "ja": "魚や、深い海に住んでいる気性の荒い生き物と比べたら、心も姿もずっと人間に似ているのです。",
+        "ko": "물고기나 깊은 바닷속에 사는 사나운 바다 짐승들과 비교하면, 마음도 모습도 인간 쪽에 훨씬 더 닮아 있을 터였다.",
+        "vi": "So với loài cá hay những loài hải thú hung dữ sống nơi biển sâu, cả tâm hồn lẫn dung mạo của mình đều giống con người hơn biết chừng nào.",
+        "th": "เมื่อเทียบกับฝูงปลาหรือสัตว์ทะเลดุร้ายที่อาศัยอยู่ในก้นทะเลลึก ทั้งจิตใจและรูปลักษณ์ของพวกตนช่างคล้ายคลึงกับมนุษย์มากกว่าไม่รู้ตั้งเท่าไร",
+        "id": "Dibandingkan ikan atau berbagai binatang laut buas yang hidup di dasar samudra, betapa jauh lebih miripnya mereka dengan manusia, baik hati maupun rupanya."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 80120,
       "ja": "それだのに、自分たちは、やはり魚や、獣物などといっしょに、冷たい、暗い、気の滅入りそうな海の中に暮らさなければならないというのは、どうしたことだろうと思いました。",
       "rubyHtml": "それだのに、<ruby>自分<rt>じぶん</rt></ruby>たちは、やはり<ruby>魚<rt>さかな</rt></ruby>や、<ruby>獣物<rt>けもの</rt></ruby>などといっしょに、<ruby>冷<rt>つめ</rt></ruby>たい、<ruby>暗<rt>くら</rt></ruby>い、<ruby>気<rt>き</rt></ruby>の<ruby>滅入<rt>めい</rt></ruby>りそうな<ruby>海<rt>うみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>暮<rt>く</rt></ruby>らさなければならないというのは、どうしたことだろうと<ruby>思<rt>おも</rt></ruby>いました。",
-      "translation": "既然如此，为何自己偏偏还要与鱼群海兽为伍，生活在这冰冷幽暗、令人郁郁寡欢的大海里呢？她不禁这样想。"
+      "translation": "既然如此，为何自己偏偏还要与鱼群海兽为伍，生活在这冰冷幽暗、令人郁郁寡欢的大海里呢？她不禁这样想。",
+      "translations": {
+        "zh-Hans": "既然如此，为何自己偏偏还要与鱼群海兽为伍，生活在这冰冷幽暗、令人郁郁寡欢的大海里呢？她不禁这样想。",
+        "zh-Hant": "既然如此，為何自己偏偏還要與魚群海獸為伍，生活在這冰冷幽暗、令人鬱鬱寡歡的大海裡呢？她不禁這樣想。",
+        "en": "Even so, why did they still have to live alongside fish and sea beasts in this cold, dark, dismal sea? she wondered.",
+        "ja": "それなのに、どうして自分たちは魚や海の生き物と一緒に、冷たくて暗く、気持ちが沈むような海の中で暮らさなければならないのだろうと考えました。",
+        "ko": "그런데도 자신들은 여전히 물고기나 바다 짐승들과 함께 차갑고 어둡고 우울한 바닷속에서 살아야만 한다는 것이 어찌 된 일일까 하고 생각했습니다.",
+        "vi": "Thế mà tại sao mình vẫn phải sống chung với cá và hải thú trong lòng biển lạnh lẽo, tối tăm và u uất này chứ? Nàng không khỏi tự hỏi.",
+        "th": "ทั้งที่เป็นอย่างนั้น ทำไมพวกตนจึงยังต้องใช้ชีวิตอยู่ร่วมกับฝูงปลาและสัตว์ทะเลในท้องทะเลที่หนาวเย็น มืดมิด และชวนหดหู่เช่นนี้ด้วยนะ เธอครุ่นคิดอย่างไม่เข้าใจ",
+        "id": "Namun demikian, mengapa mereka tetap harus hidup bersama ikan dan binatang laut di lautan yang dingin, gelap, dan menyesakkan hati ini? pikirnya."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 91720,
       "ja": "長い年月の間、話をする相手もなく、いつも明るい海の面をあこがれて、暮らしてきたことを思いますと、人魚はたまらなかったのであります。",
       "rubyHtml": "<ruby>長<rt>なが</rt></ruby>い<ruby>年月<rt>としつき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>話<rt>はなし</rt></ruby>をする<ruby>相手<rt>あいて</rt></ruby>もなく、いつも<ruby>明<rt>あか</rt></ruby>るい<ruby>海<rt>うみ</rt></ruby>の<ruby>面<rt>おもて</rt></ruby>をあこがれて、<ruby>暮<rt>く</rt></ruby>らしてきたことを<ruby>思<rt>おも</rt></ruby>いますと、<ruby>人魚<rt>にんぎょ</rt></ruby>はたまらなかったのであります。",
-      "translation": "一想到漫长岁月里连个说话的伴也没有，终日只能憧憬着明亮的海面度日，人鱼便难过得难以自抑。"
+      "translation": "一想到漫长岁月里连个说话的伴也没有，终日只能憧憬着明亮的海面度日，人鱼便难过得难以自抑。",
+      "translations": {
+        "zh-Hans": "一想到漫长岁月里连个说话的伴也没有，终日只能憧憬着明亮的海面度日，人鱼便难过得难以自抑。",
+        "zh-Hant": "一想到漫長歲月裡連個說話的伴也沒有，終日只能憧憬著明亮的海面度日，人魚便難過得難以自抑。",
+        "en": "When she thought of how, through all the long years without anyone to talk to, she had lived always yearning for the bright surface of the sea, the mermaid could hardly bear it.",
+        "ja": "長い間、話す相手もいなくて、いつも明るい海の上にあこがれながら暮らしてきたことを思うと、人魚はつらくて仕方ありませんでした。",
+        "ko": "오랜 세월 동안 이야기 나눌 상대도 없이 늘 밝은 바다 위를 동경하며 살아온 것을 생각하면, 인어는 견딜 수 없을 만큼 괴로웠습니다.",
+        "vi": "Nghĩ đến bao năm tháng dài đằng đẵng không một ai trò chuyện, ngày nào cũng chỉ biết khao khát mặt biển tươi sáng mà sống qua ngày, nàng tiên cá thấy lòng đau thắt không sao chịu nổi.",
+        "th": "เมื่อนึกถึงวันเวลาอันยาวนานที่ไร้คู่สนทนา และต้องใช้ชีวิตอย่างโหยหาผิวน้ำอันสว่างไสวมาโดยตลอด นางเงือกก็รู้สึกเจ็บปวดใจจนแทบทนไม่ไหว",
+        "id": "Saat teringat betapa selama bertahun-tahun tanpa teman bicara ia hidup dengan selalu mendambakan permukaan laut yang terang, sang putri duyung merasa sedih tak tertahankan."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 101300,
       "ja": "そして、月の明るく照らす晩に、海の面に浮かんで、岩の上に休んで、いろいろな空想にふけるのが常でありました。",
       "rubyHtml": "そして、<ruby>月<rt>つき</rt></ruby>の<ruby>明<rt>あか</rt></ruby>るく<ruby>照<rt>て</rt></ruby>らす<ruby>晩<rt>ばん</rt></ruby>に、<ruby>海<rt>うみ</rt></ruby>の<ruby>面<rt>おもて</rt></ruby>に<ruby>浮<rt>う</rt></ruby>かんで、<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>休<rt>やす</rt></ruby>んで、いろいろな<ruby>空想<rt>くうそう</rt></ruby>にふけるのが<ruby>常<rt>つね</rt></ruby>でありました。",
-      "translation": "于是每逢月色皎洁的夜晚，她便常常浮出海面，倚在礁石上歇息，沉醉于种种遐想之中。"
+      "translation": "于是每逢月色皎洁的夜晚，她便常常浮出海面，倚在礁石上歇息，沉醉于种种遐想之中。",
+      "translations": {
+        "zh-Hans": "于是每逢月色皎洁的夜晚，她便常常浮出海面，倚在礁石上歇息，沉醉于种种遐想之中。",
+        "zh-Hant": "於是每逢月色皎潔的夜晚，她便常常浮出海面，倚在礁石上歇息，沉醉於種種遐想之中。",
+        "en": "And so, on nights when the moon shone brightly, it was her habit to rise to the surface, rest upon the rocks, and lose herself in all sorts of daydreams.",
+        "ja": "それで、月が明るく照らす夜には海の上に出てきて、岩の上で休みながら、いろいろなことを思い描くのが習慣になっていました。",
+        "ko": "그래서 달이 밝게 비추는 밤이면 바다 위로 떠올라 바위 위에서 쉬며 여러 가지 공상에 잠기는 것이 일상이었습니다.",
+        "vi": "Thế nên vào những đêm trăng sáng vằng vặc, nàng thường nổi lên mặt biển, nghỉ trên mỏm đá và chìm đắm trong đủ thứ mộng tưởng.",
+        "th": "ดังนั้น ในค่ำคืนที่แสงจันทร์ส่องสว่าง เธอจึงมักลอยตัวขึ้นสู่ผิวน้ำ นั่งพักบนโขดหิน และปล่อยใจจมดิ่งไปกับจินตนาการต่าง ๆ อยู่เสมอ",
+        "id": "Maka pada malam-malam ketika bulan bersinar terang, sudah menjadi kebiasaannya untuk naik ke permukaan laut, beristirahat di atas karang, dan larut dalam berbagai khayalan."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 105580,
       "ja": "「人間の住んでいる町は、美しいということだ。",
       "rubyHtml": "「<ruby>人間<rt>にんげん</rt></ruby>の<ruby>住<rt>す</rt></ruby>んでいる<ruby>町<rt>まち</rt></ruby>は、<ruby>美<rt>うつく</rt></ruby>しいということだ。",
-      "translation": "“听说人类居住的城镇十分美丽。"
+      "translation": "“听说人类居住的城镇十分美丽。",
+      "translations": {
+        "zh-Hans": "“听说人类居住的城镇十分美丽。",
+        "zh-Hant": "「聽說人類居住的城鎮十分美麗。",
+        "en": "\"They say the towns where humans live are beautiful.",
+        "ja": "「人間が住んでいる町はとてもきれいだと聞いた。",
+        "ko": "“인간이 사는 마을은 아름답다고 하더군.",
+        "vi": "\"Nghe nói thị trấn nơi loài người sinh sống đẹp lắm.",
+        "th": "“ได้ยินมาว่าเมืองที่มนุษย์อาศัยอยู่นั้นงดงามนัก",
+        "id": "\"Kudengar kota tempat tinggal manusia itu sangat indah."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 111400,
       "ja": "人間は、魚よりも、また獣物よりも、人情があってやさしいと聞いている。",
       "rubyHtml": "<ruby>人間<rt>にんげん</rt></ruby>は、<ruby>魚<rt>さかな</rt></ruby>よりも、また<ruby>獣物<rt>けもの</rt></ruby>よりも、<ruby>人情<rt>にんじょう</rt></ruby>があってやさしいと<ruby>聞<rt>き</rt></ruby>いている。",
-      "translation": "听说人类比鱼儿和海兽都更富有人情味，也更加温柔善良。"
+      "translation": "听说人类比鱼儿和海兽都更富有人情味，也更加温柔善良。",
+      "translations": {
+        "zh-Hans": "听说人类比鱼儿和海兽都更富有人情味，也更加温柔善良。",
+        "zh-Hant": "聽說人類比魚兒和海獸都更富有人情味，也更加溫柔善良。",
+        "en": "I've heard that humans are far warmer-hearted and gentler than fish or sea beasts.",
+        "ja": "人間は魚や海の生き物よりも、心が温かくてやさしいと聞いている。",
+        "ko": "인간은 물고기보다도, 바다 짐승보다도 인정이 많고 다정하다고 들었어.",
+        "vi": "Nghe nói con người giàu tình cảm và dịu dàng hơn hẳn loài cá lẫn loài hải thú.",
+        "th": "ได้ยินว่ามนุษย์มีน้ำใจและอ่อนโยนกว่าทั้งฝูงปลาและสัตว์ทะเลทั้งหลาย",
+        "id": "Kudengar manusia jauh lebih berperasaan hangat dan lembut dibandingkan ikan maupun binatang laut."
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "景色",
       "reading": "けしき",
       "meaning": "风景，景色",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "风景，景色",
+        "zh-Hant": "風景，景色",
+        "en": "scenery; landscape; view",
+        "ja": "目の前に広がる自然や町の眺め",
+        "ko": "경치, 풍경",
+        "vi": "phong cảnh, cảnh sắc",
+        "th": "ทิวทัศน์, วิว",
+        "id": "pemandangan"
+      }
     },
     {
       "word": "照らす",
       "reading": "てらす",
       "meaning": "照耀，照射",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "照耀，照射",
+        "zh-Hant": "照耀，照射",
+        "en": "to shine on; to illuminate",
+        "ja": "光を当てて明るくすること",
+        "ko": "비추다",
+        "vi": "chiếu sáng, soi rọi",
+        "th": "ส่องแสง, สาดส่อง",
+        "id": "menyinari; menerangi"
+      }
     },
     {
       "word": "姿",
       "reading": "すがた",
       "meaning": "身影，模样",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "身影，模样",
+        "zh-Hant": "身影，模樣",
+        "en": "figure; form; appearance",
+        "ja": "人や物の見た目、形",
+        "ko": "모습, 자태",
+        "vi": "dáng vẻ, hình bóng",
+        "th": "รูปร่าง, รูปลักษณ์, เงาร่าง",
+        "id": "sosok; wujud; penampilan"
+      }
     },
     {
       "word": "あこがれる",
       "reading": "あこがれる",
       "meaning": "憧憬，向往",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "憧憬，向往",
+        "zh-Hant": "憧憬，嚮往",
+        "en": "to long for; to yearn for; to admire",
+        "ja": "すてきだと思って強く望むこと",
+        "ko": "동경하다, 그리워하다",
+        "vi": "ao ước, khao khát, ngưỡng mộ",
+        "th": "ใฝ่ฝัน, หลงใหล, โหยหา",
+        "id": "mendambakan; mengagumi"
+      }
     },
     {
       "word": "空想",
       "reading": "くうそう",
       "meaning": "幻想，遐想",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "幻想，遐想",
+        "zh-Hant": "幻想，遐想",
+        "en": "daydream; fantasy; imagination",
+        "ja": "現実にはないことを頭の中で自由に思い浮かべること",
+        "ko": "공상, 상상",
+        "vi": "ảo tưởng, mộng tưởng",
+        "th": "จินตนาการ, ความเพ้อฝัน",
+        "id": "khayalan; angan-angan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N4 名著故事《红蜡烛与美人鱼》第一章 · 北海人鱼的向往",
+    "zh-Hant": "N4 名著故事《紅蠟燭與美人魚》第一章・北海人魚的嚮往",
+    "en": "N4 Classic Story: Red Candles and the Mermaid Ch. 1 — Longing for the Human Town",
+    "ja": "赤い蝋燭と人魚（一）北の海と人間の町へのあこがれ",
+    "ko": "N4 명작 이야기 《붉은 양초와 인어》 제1장 · 북쪽 바다와 인간 마을에 대한 동경",
+    "vi": "N4 Truyện kinh điển \"Ngọn nến đỏ và nàng tiên cá\" Chương 1 · Nỗi khao khát thị trấn loài người",
+    "th": "N4 วรรณกรรมคลาสสิก \"เทียนสีแดงกับเงือกน้อย\" บทที่ 1 · ทะเลทางเหนือและความใฝ่ฝันถึงเมืองมนุษย์",
+    "id": "N4 Cerita Klasik \"Lilin Merah dan Putri Duyung\" Bab 1 · Kerinduan akan Kota Manusia"
+  },
+  "summary_i18n": {
+    "zh-Hans": "小川未明经典童话《红蜡烛与美人鱼》开篇：栖居在幽暗寒冷北海中的人鱼每逢月夜浮出水面歇息于礁石，心怀孤独，憧憬着传说中美丽温柔的人间城镇。",
+    "zh-Hant": "小川未明經典童話《紅蠟燭與美人魚》開篇：棲居在幽暗寒冷北海中的人魚每逢月夜浮出水面歇息於礁石，心懷孤獨，憧憬著傳說中美麗溫柔的人間城鎮。",
+    "en": "The opening of Mimei Ogawa's classic fairy tale Red Candles and the Mermaid: a mermaid living in the dark, cold northern sea rises to rest on the rocks on moonlit nights, feeling deeply lonely and longing for the rumored beauty and kindness of human towns.",
+    "ja": "小川未明の有名な童話『赤い蝋燭と人魚』の始まり。暗くて冷たい北の海に住む人魚は、月の明るい夜に岩の上で休みながら孤独を感じ、美しくてやさしいと聞く人間の町にあこがれる。",
+    "ko": "오가와 미메이의 명작 동화 《붉은 양초와 인어》의 도입부. 어둡고 차가운 북쪽 바다에 사는 인어는 달 밝은 밤마다 수면 위로 올라와 바위에서 쉬며 고독을 느끼고, 아름답고 다정하다는 인간 마을을 동경한다.",
+    "vi": "Phần mở đầu truyện cổ tích kinh điển \"Ngọn nến đỏ và nàng tiên cá\" của Ogawa Mimei: nàng tiên cá sống nơi biển bắc tối tăm lạnh lẽo mỗi đêm trăng lại nổi lên nghỉ trên mỏm đá, mang nỗi cô đơn và khao khát thị trấn loài người được đồn là xinh đẹp, dịu dàng.",
+    "th": "บทเปิดของนิทานคลาสสิก \"เทียนสีแดงกับเงือกน้อย\" โดยโองาวะ มิเมอิ นางเงือกที่อาศัยอยู่ในทะเลทางเหนืออันหนาวเหน็บและมืดมิดมักโผล่ขึ้นมานั่งพักบนโขดหินในคืนจันทร์สว่างด้วยความอ้างว้าง พลางเฝ้าฝันถึงเมืองของมนุษย์ที่ร่ำลือว่างดงามและอ่อนโยน",
+    "id": "Pembukaan dongeng klasik \"Lilin Merah dan Putri Duyung\" karya Mimei Ogawa: seekor putri duyung yang tinggal di laut utara yang gelap dan dingin kerap naik ke atas karang di malam terang bulan, diliputi kesepian dan mendambakan kota manusia yang konon indah dan ramah."
+  }
 }

@@ -31,7 +31,17 @@
       "endMs": 10662,
       "ja": "最近運動不足と食生活の乱れで、医者から高脂血症と診断された。自分がこんなに健康を害しているのを思うと、悲しくなってしまう。",
       "rubyHtml": "<ruby>最近<rt>さいきん</rt></ruby><ruby>運動不足<rt>うんどうぶそく</rt></ruby>と<ruby>食生活<rt>しょくせいかつ</rt></ruby>の<ruby>乱<rt>みだ</rt></ruby>れで、<ruby>医者<rt>いしゃ</rt></ruby>から<ruby>高脂血症<rt>こうしけっしょう</rt></ruby>と<ruby>診断<rt>しんだん</rt></ruby>された。<ruby>自分<rt>じぶん</rt></ruby>がこんなに<ruby>健康<rt>けんこう</rt></ruby>を<ruby>害<rt>がい</rt></ruby>しているのを<ruby>思<rt>おも</rt></ruby>うと、<ruby>悲<rt>かな</rt></ruby>しくなってしまう。",
-      "translation": "最近因为缺乏运动、饮食不规律，被医生诊断出高脂血症。想到自己把身体糟蹋成这样，心里真难过。"
+      "translation": "最近因为缺乏运动、饮食不规律，被医生诊断出高脂血症。想到自己把身体糟蹋成这样，心里真难过。",
+      "translations": {
+        "zh-Hans": "最近因为缺乏运动、饮食不规律，被医生诊断出高脂血症。想到自己把身体糟蹋成这样，心里真难过。",
+        "zh-Hant": "最近因為缺乏運動、飲食不規律，被醫生診斷出高脂血症。想到自己把身體糟蹋成這樣，心裡真難過。",
+        "en": "Due to my recent lack of exercise and unhealthy eating habits, the doctor diagnosed me with hyperlipidemia. It makes me sad to think I've harmed my own health this much.",
+        "ja": "最近、運動不足と不規則な食事のせいで、お医者さんに高脂血症だと言われました。自分でこんなに体を悪くしてしまったと思うと悲しくなります。",
+        "ko": "최근 운동 부족과 불규칙한 식생활 때문에 의사에게 고지혈증 진단을 받았어. 내가 내 건강을 이렇게까지 해쳤다고 생각하니 슬퍼져.",
+        "vi": "Gần đây vì thiếu vận động và ăn uống thất thường nên tôi bị bác sĩ chẩn đoán mắc chứng mỡ máu cao. Nghĩ đến việc bản thân đã làm hại sức khỏe đến mức này, tôi thấy buồn quá.",
+        "th": "ช่วงนี้เพราะขาดการออกกำลังกายและกินอาหารไม่เป็นเวลา หมอเลยวินิจฉัยว่าเป็นไขมันในเลือดสูง พอนึกว่าตัวเองทำลายสุขภาพมาถึงขนาดนี้ก็รู้สึกเศร้าใจขึ้นมาเลย",
+        "id": "Belakangan ini karena kurang olahraga dan pola makan yang kacau, aku didiagnosis hiperlipidemia oleh dokter. Rasanya sedih memikirkan aku telah merusak kesehatanku sendiri sampai separah ini."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 17811,
       "ja": "ばい菌に感染してしまったら大変なことになる！早く医者に診てもらわなきゃ。",
       "rubyHtml": "ばい<ruby>菌<rt>きん</rt></ruby>に<ruby>感染<rt>かんせん</rt></ruby>してしまったら<ruby>大変<rt>たいへん</rt></ruby>なことになる！<ruby>早<rt>はや</rt></ruby>く<ruby>医者<rt>いしゃ</rt></ruby>に<ruby>診<rt>み</rt></ruby>てもらわなきゃ。",
-      "translation": "要是被细菌感染就麻烦了！得赶紧让医生看看。"
+      "translation": "要是被细菌感染就麻烦了！得赶紧让医生看看。",
+      "translations": {
+        "zh-Hans": "要是被细菌感染就麻烦了！得赶紧让医生看看。",
+        "zh-Hant": "要是被細菌感染就麻煩了！得趕緊讓醫生看看。",
+        "en": "It'll be serious if it gets infected with germs! I need to have a doctor look at it right away.",
+        "ja": "ばい菌が入って感染してしまったら大変です！早くお医者さんに見てもらわなければなりません。",
+        "ko": "세균에 감염되면 큰일이야! 얼른 의사에게 진찰을 받아야겠어.",
+        "vi": "Nếu bị nhiễm vi khuẩn thì nguy to mất! Phải đi bác sĩ khám ngay thôi.",
+        "th": "ถ้าติดเชื้อแบคทีเรียขึ้นมาจะแย่เอานะ! ต้องรีบไปให้หมอตรวจดูแล้วล่ะ",
+        "id": "Kalau sampai terinfeksi kuman bisa gawat! Aku harus segera memeriksakannya ke dokter."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 26286,
       "ja": "傷口から細菌が入って敗血症になったら、もう手遅れになってしまうかもしれない。早く病院に行かなければ。",
       "rubyHtml": "<ruby>傷口<rt>きずぐち</rt></ruby>から<ruby>細菌<rt>さいきん</rt></ruby>が<ruby>入<rt>はい</rt></ruby>って<ruby>敗血症<rt>はいけつしょう</rt></ruby>になったら、もう<ruby>手遅<rt>ておく</rt></ruby>れになってしまうかもしれない。<ruby>早<rt>はや</rt></ruby>く<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>かなければ。",
-      "translation": "万一细菌从伤口进入引发败血症，可能就来不及了。必须赶紧去医院。"
+      "translation": "万一细菌从伤口进入引发败血症，可能就来不及了。必须赶紧去医院。",
+      "translations": {
+        "zh-Hans": "万一细菌从伤口进入引发败血症，可能就来不及了。必须赶紧去医院。",
+        "zh-Hant": "萬一細菌從傷口進入引發敗血症，可能就來不及了。必須趕緊去醫院。",
+        "en": "If bacteria enter through the wound and cause sepsis, it might already be too late. I have to get to the hospital immediately.",
+        "ja": "けがの傷から細菌が入って敗血症という重い病気になったら、間に合わなくなるかもしれません。急いで病院へ行かないといけません。",
+        "ko": "상처로 세균이 들어가 패혈증이 생기면 이미 손을 쓸 수 없게 될지도 몰라. 서둘러 병원에 가야 해.",
+        "vi": "Nếu vi khuẩn xâm nhập qua vết thương gây nhiễm trùng huyết thì có khi sẽ quá muộn mất. Phải mau chóng đến bệnh viện thôi.",
+        "th": "หากแบคทีเรียเข้าทางบาดแผลจนเกิดภาวะติดเชื้อในกระแสเลือด อาจสายเกินแก้ก็ได้ ต้องรีบไปโรงพยาบาลเดี๋ยวนี้เลย",
+        "id": "Kalau bakteri masuk lewat luka dan menyebabkan sepsis, bisa-bisa sudah terlambat ditolong. Aku harus segera pergi ke rumah sakit."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 36831,
       "ja": "手術後に合併症が起きてしまって、また入院しなければならなくなった。こんなに長い間、病院で過ごすのは辛い。",
       "rubyHtml": "<ruby>手術後<rt>しゅじゅつご</rt></ruby>に<ruby>合併症<rt>がっぺいしょう</rt></ruby>が<ruby>起<rt>お</rt></ruby>きてしまって、また<ruby>入院<rt>にゅういん</rt></ruby>しなければならなくなった。こんなに<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごすのは<ruby>辛<rt>つら</rt></ruby>い。",
-      "translation": "手术后出现了并发症，不得不再次住院。要在医院里度过这么长时间，真的太煎熬了。"
+      "translation": "手术后出现了并发症，不得不再次住院。要在医院里度过这么长时间，真的太煎熬了。",
+      "translations": {
+        "zh-Hans": "手术后出现了并发症，不得不再次住院。要在医院里度过这么长时间，真的太煎熬了。",
+        "zh-Hant": "手術後出現了併發症，不得不再次住院。要在醫院裡度過這麼長時間，真的太煎熬了。",
+        "en": "Complications developed after the surgery, so I had to be hospitalized again. Spending such a long time in the hospital is really hard to bear.",
+        "ja": "手術のあとに別の病気が出てしまい、もう一度入院することになりました。こんなに長い間病院で暮らすのはつらいです。",
+        "ko": "수술 후에 합병증이 생겨서 다시 입원해야만 하게 되었어. 이렇게 오랜 시간 병원에서 지내는 건 정말 괴로워.",
+        "vi": "Sau ca phẫu thuật lại xuất hiện biến chứng khiến tôi buộc phải nhập viện lần nữa. Phải ở trong bệnh viện lâu đến thế này thật sự quá khổ sở.",
+        "th": "หลังผ่าตัดเกิดภาวะแทรกซ้อนขึ้นเลยต้องกลับมานอนโรงพยาบาลอีกครั้ง การต้องใช้เวลาอยู่ในโรงพยาบาลนานขนาดนี้ช่างทรมานจริงๆ",
+        "id": "Setelah operasi muncul komplikasi, sehingga aku terpaksa dirawat di rumah sakit lagi. Menghabiskan waktu selama ini di rumah sakit sungguh menyiksa."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 42960,
       "ja": "この薬が奏効して痛みが和らいだ！もう少しで快復できそうだ！",
       "rubyHtml": "この<ruby>薬<rt>くすり</rt></ruby>が<ruby>奏効<rt>そうこう</rt></ruby>して<ruby>痛<rt>いた</rt></ruby>みが<ruby>和<rt>やわ</rt></ruby>らいだ！もう<ruby>少<rt>すこ</rt></ruby>しで<ruby>快復<rt>かいふく</rt></ruby>できそうだ！",
-      "translation": "这药见效了，疼痛缓和了下来！看样子再过不久就能康复了！"
+      "translation": "这药见效了，疼痛缓和了下来！看样子再过不久就能康复了！",
+      "translations": {
+        "zh-Hans": "这药见效了，疼痛缓和了下来！看样子再过不久就能康复了！",
+        "zh-Hant": "這藥見效了，疼痛緩和了下來！看樣子再過不久就能康復了！",
+        "en": "This medicine worked and the pain has eased! It looks like I'll be recovered before long!",
+        "ja": "この薬がよく効いて、痛みが軽くなりました！もう少しで元気になれそうです！",
+        "ko": "이 약이 효과가 있어서 통증이 가라앉았어! 조금만 더 있으면 회복할 수 있을 것 같아!",
+        "vi": "Thuốc này đã phát huy tác dụng và cơn đau đã dịu xuống rồi! Có vẻ chẳng bao lâu nữa là sẽ bình phục thôi!",
+        "th": "ยาตัวนี้ได้ผลดี อาการปวดทุเลาลงแล้ว! ดูท่าอีกไม่นานคงจะหายดีแล้วล่ะ!",
+        "id": "Obat ini manjur dan rasa sakitnya mereda! Sepertinya sebentar lagi aku bisa pulih!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 51193,
       "ja": "私の祖母は手術を受けた後、ついに完全に治癒したんだ！元気いっぱいになって本当に良かった！",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>後<rt>あと</rt></ruby>、ついに<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>治癒<rt>ちゆ</rt></ruby>したんだ！<ruby>元気<rt>げんき</rt></ruby>いっぱいになって<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>良<rt>よ</rt></ruby>かった！",
-      "translation": "我奶奶做完手术后终于完全康复啦！看到她重新变得精神满满，真是太好了！"
+      "translation": "我奶奶做完手术后终于完全康复啦！看到她重新变得精神满满，真是太好了！",
+      "translations": {
+        "zh-Hans": "我奶奶做完手术后终于完全康复啦！看到她重新变得精神满满，真是太好了！",
+        "zh-Hant": "我奶奶做完手術後終於完全康復啦！看到她重新變得精神滿滿，真是太好了！",
+        "en": "My grandmother has finally made a full recovery after her surgery! I'm so relieved and happy to see her full of energy again!",
+        "ja": "私のおばあちゃんは手術を受けたあと、とうとうすっかり治りました！とても元気になって本当によかったです！",
+        "ko": "우리 할머니가 수술을 받으신 후 드디어 완전히 나으셨어! 활기가 넘치셔서 정말 다행이야!",
+        "vi": "Bà nội mình sau ca phẫu thuật cuối cùng cũng đã hoàn toàn bình phục rồi! Thấy bà khỏe khoắn tràn đầy sức sống trở lại thật mừng quá!",
+        "th": "คุณย่าของฉันหายดีเป็นปลิดทิ้งหลังจากผ่าตัดแล้วล่ะ! เห็นท่านกลับมาแข็งแรงสดใสอีกครั้งก็ดีใจจริงๆ!",
+        "id": "Nenekku akhirnya sembuh total setelah menjalani operasi! Senang sekali melihatnya kembali bugar dan penuh semangat!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "食生活",
       "reading": "しょくせいかつ",
       "meaning": "饮食生活",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "饮食生活",
+        "zh-Hant": "飲食生活",
+        "en": "dietary habits, eating lifestyle",
+        "ja": "毎日の食事のしかたや内容",
+        "ko": "식생활",
+        "vi": "chế độ ăn uống, thói quen ăn uống",
+        "th": "พฤติกรรมการกิน, การบริโภคอาหาร",
+        "id": "pola makan, kebiasaan makan"
+      }
     },
     {
       "word": "感染",
       "reading": "かんせん",
       "meaning": "感染",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "感染",
+        "zh-Hant": "感染",
+        "en": "infection, contagion",
+        "ja": "ウイルスや細菌が体に入って広がること",
+        "ko": "감염",
+        "vi": "lây nhiễm, nhiễm trùng",
+        "th": "การติดเชื้อ",
+        "id": "infeksi, penularan"
+      }
     },
     {
       "word": "合併症",
       "reading": "がっぺいしょう",
       "meaning": "并发症",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "并发症",
+        "zh-Hant": "併發症",
+        "en": "medical complication",
+        "ja": "ある病気や手術が原因で起きる別の病気",
+        "ko": "합병증",
+        "vi": "biến chứng",
+        "th": "ภาวะแทรกซ้อน",
+        "id": "komplikasi penyakit"
+      }
     },
     {
       "word": "和らぐ",
       "reading": "やわらぐ",
       "meaning": "缓和、减轻",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "缓和、减轻",
+        "zh-Hant": "緩和、減輕",
+        "en": "to ease, to subside, to soften",
+        "ja": "痛みや強さが少しずつ軽くなる",
+        "ko": "누그러지다, 완화되다",
+        "vi": "dịu đi, giảm nhẹ",
+        "th": "ทุเลาลง, บรรเทาลง",
+        "id": "mereda, berkurang"
+      }
     },
     {
       "word": "治癒",
       "reading": "ちゆ",
       "meaning": "痊愈、治愈",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "痊愈、治愈",
+        "zh-Hant": "痊癒、治癒",
+        "en": "complete healing, cure, recovery",
+        "ja": "病気やけががすっかり治ること",
+        "ko": "치유, 완치",
+        "vi": "chữa khỏi, bình phục hoàn toàn",
+        "th": "การหายขาด, การรักษาให้หายดี",
+        "id": "kesembuhan total, pulih sepenuhnya"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 场景：身体健康、就医与康复",
+    "zh-Hant": "N2 場景：身體健康、就醫與康復",
+    "en": "N2 Scene: Health Concerns, Medical Care & Recovery",
+    "ja": "健康不安・通院治療から快復まで",
+    "ko": "N2 상황: 건강 불안, 병원 치료에서 회복까지",
+    "vi": "N2 Tình huống: Lo lắng sức khỏe, khám chữa bệnh và hồi phục",
+    "th": "N2 สถานการณ์: ความกังวลด้านสุขภาพ การรักษา และการฟื้นตัว",
+    "id": "N2 Situasi: Masalah Kesehatan, Pengobatan, hingga Pemulihan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "从缺乏运动查出高血脂、担心细菌感染赶紧就医、术后住院熬过低谷，到药效显现疼痛缓解、家人彻底康复。",
+    "zh-Hant": "從缺乏運動查出高血脂、擔心細菌感染趕緊就醫、術後住院熬過低谷，到藥效顯現疼痛緩解、家人徹底康復。",
+    "en": "From being diagnosed with hyperlipidemia due to lack of exercise, worrying about bacterial infection, and enduring post-surgery hospitalization, to feeling medicine take effect and celebrating a family member's full recovery.",
+    "ja": "運動不足による高脂血症の診断、細菌感染への不安と受診、術後の合併症による再入院から、薬が効いて痛みが和らぐ喜びや家族の完治までを扱う6文です。",
+    "ko": "운동 부족으로 고지혈증 진단을 받고, 세균 감염을 걱정해 병원에 가며, 수술 후 합병증으로 다시 입원하는 어려움부터 약효가 나타나 통증이 가라앉고 가족이 완치되는 기쁨까지 담은 6문장입니다.",
+    "vi": "Từ việc phát hiện mỡ máu cao do thiếu vận động, lo lắng nhiễm khuẩn nên vội đi khám, nằm viện vì biến chứng sau phẫu thuật, cho đến lúc thuốc phát huy tác dụng giảm đau và người thân hoàn toàn bình phục.",
+    "th": "ตั้งแต่การถูกวินิจฉัยว่าเป็นไขมันในเลือดสูงจากการขาดการออกกำลังกาย ความกังวลเรื่องติดเชื้อแบคทีเรีย การต้องกลับไปนอนโรงพยาบาลหลังผ่าตัด ไปจนถึงยามยาออกฤทธิ์ช่วยบรรเทาปวดและคนในครอบครัวหายดีเป็นปกติ",
+    "id": "Mulai dari didiagnosis hiperlipidemia akibat kurang olahraga, khawatir infeksi bakteri hingga bergegas ke dokter, rawat inap pascaoperasi karena komplikasi, sampai obat bekerja meredakan nyeri dan anggota keluarga sembuh total."
+  }
 }

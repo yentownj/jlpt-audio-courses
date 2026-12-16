@@ -31,7 +31,17 @@
       "endMs": 13160,
       "ja": "悪天候とは、物理的被害、深刻な社会的混乱、人命に関わる被害につながりうる危険な気象現象の総称です。",
       "rubyHtml": "<ruby>悪天候<rt>あくてんこう</rt></ruby>とは、<ruby>物理的<rt>ぶつりてき</rt></ruby><ruby>被害<rt>ひがい</rt></ruby>、<ruby>深刻<rt>しんこく</rt></ruby>な<ruby>社会的<rt>しゃかいてき</rt></ruby><ruby>混乱<rt>こんらん</rt></ruby>、<ruby>人命<rt>じんめい</rt></ruby>に<ruby>関<rt>かか</rt></ruby>わる<ruby>被害<rt>ひがい</rt></ruby>につながりうる<ruby>危険<rt>きけん</rt></ruby>な<ruby>気象現象<rt>きしょうげんしょう</rt></ruby>の<ruby>総称<rt>そうしょう</rt></ruby>です。",
-      "translation": "极端恶劣天气是指可能造成财产损毁、严重社会秩序混乱乃至危及生命安全的危险气象现象总称。"
+      "translation": "极端恶劣天气是指可能造成财产损毁、严重社会秩序混乱乃至危及生命安全的危险气象现象总称。",
+      "translations": {
+        "zh-Hans": "极端恶劣天气是指可能造成财产损毁、严重社会秩序混乱乃至危及生命安全的危险气象现象总称。",
+        "zh-Hant": "極端惡劣天氣是指可能造成財產損毀、嚴重社會秩序混亂乃至危及生命安全的危險氣象現象總稱。",
+        "en": "Severe weather is a general term for dangerous meteorological phenomena that can lead to physical damage, serious social disruption, or loss of human life.",
+        "ja": "悪天候とは、建物などが壊れたり、社会の動きが大きく乱れたり、人の命に危険が及んだりするおそれがある激しい天気現象をまとめて呼ぶ言葉です。",
+        "ko": "악천후란 물리적 피해나 심각한 사회적 혼란, 인명 피해로 이어질 수 있는 위험한 기상 현상을 통틀어 이르는 말입니다.",
+        "vi": "Thời tiết khắc nghiệt là tên gọi chung cho các hiện tượng khí tượng nguy hiểm có thể dẫn đến thiệt hại vật chất, rối loạn xã hội nghiêm trọng và đe dọa tính mạng con người.",
+        "th": "สภาพอากาศรุนแรงเป็นคำเรียกรวมของปรากฏการณ์ทางอุตุนิยมวิทยาที่อันตราย ซึ่งอาจนำไปสู่ความเสียหายทางกายภาพ ความวุ่นวายทางสังคมอย่างรุนแรง หรืออันตรายต่อชีวิตมนุษย์",
+        "id": "Cuaca ekstrem adalah istilah umum bagi fenomena meteorologi berbahaya yang dapat mengakibatkan kerusakan fisik, gangguan sosial yang parah, hingga ancaman terhadap nyawa manusia."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 24210,
       "ja": "地域的・季節的な厳しい気象現象としては、吹雪、吹雪、暴氷、砂嵐などがあります。",
       "rubyHtml": "<ruby>地域的<rt>ちいきてき</rt></ruby>・<ruby>季節的<rt>きせつてき</rt></ruby>な<ruby>厳<rt>きび</rt></ruby>しい<ruby>気象現象<rt>きしょうげんしょう</rt></ruby>としては、<ruby>吹雪<rt>ふぶき</rt></ruby>、<ruby>吹雪<rt>ふぶき</rt></ruby>、<ruby>暴氷<rt>ぼうひょう</rt></ruby>、<ruby>砂嵐<rt>すなあらし</rt></ruby>などがあります。",
-      "translation": "区域性、季节性的恶劣气象现象包括暴风雪、冰暴和沙尘暴等。"
+      "translation": "区域性、季节性的恶劣气象现象包括暴风雪、冰暴和沙尘暴等。",
+      "translations": {
+        "zh-Hans": "区域性、季节性的恶劣气象现象包括暴风雪、冰暴和沙尘暴等。",
+        "zh-Hant": "區域性、季節性的惡劣氣象現象包括暴風雪、冰暴和沙塵暴等。",
+        "en": "Regional and seasonal severe weather phenomena include blizzards, ice storms, and dust storms.",
+        "ja": "地域や季節によって起こる厳しい天気には、吹雪や激しい氷の嵐、砂嵐などがあります。",
+        "ko": "지역적·계절적으로 발생하는 극심한 기상 현상으로는 눈보라, 얼음 폭풍, 모래폭풍 등이 있습니다.",
+        "vi": "Các hiện tượng thời tiết khắc nghiệt mang tính khu vực và theo mùa bao gồm bão tuyết, bão băng và bão cát.",
+        "th": "ปรากฏการณ์สภาพอากาศรุนแรงตามภูมิภาคและฤดูกาล ได้แก่ พายุหิมะ พายุน้ำแข็ง และพายุทราย เป็นต้น",
+        "id": "Fenomena cuaca ekstrem yang bersifat regional dan musiman meliputi badai salju, badai es, dan badai pasir."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 39050,
       "ja": "強風、ひょう、過度の降水量、および山火事は、雷雨、竜巻、水噴き、およびサイクロンなどの厳しい気象形態やその影響によるものです。",
       "rubyHtml": "<ruby>強風<rt>きょうふう</rt></ruby>、ひょう、<ruby>過度<rt>かど</rt></ruby>の<ruby>降水量<rt>こうすいりょう</rt></ruby>、および<ruby>山火事<rt>やまかじ</rt></ruby>は、<ruby>雷雨<rt>らいう</rt></ruby>、<ruby>竜巻<rt>たつまき</rt></ruby>、<ruby>水噴<rt>みずふ</rt></ruby>き、およびサイクロンなどの<ruby>厳<rt>きび</rt></ruby>しい<ruby>気象形態<rt>きしょうけいたい</rt></ruby>やその<ruby>影響<rt>えいきょう</rt></ruby>によるものです。",
-      "translation": "大风、冰雹、强降水及山火，均由雷暴、龙卷风、水龙卷和气旋等剧烈天气系统及其连锁影响所引发。"
+      "translation": "大风、冰雹、强降水及山火，均由雷暴、龙卷风、水龙卷和气旋等剧烈天气系统及其连锁影响所引发。",
+      "translations": {
+        "zh-Hans": "大风、冰雹、强降水及山火，均由雷暴、龙卷风、水龙卷和气旋等剧烈天气系统及其连锁影响所引发。",
+        "zh-Hant": "大風、冰雹、強降水及山火，均由雷暴、龍捲風、水龍捲和氣旋等劇烈天氣系統及其連鎖影響所引發。",
+        "en": "High winds, hail, excessive rainfall, and wildfires are caused by severe weather systems—such as thunderstorms, tornadoes, waterspouts, and cyclones—and their effects.",
+        "ja": "強い風やひょう、多すぎる雨、そして山火事などは、雷をともなう嵐や竜巻、海上の竜巻、サイクロンといった激しい天気とその影響によって起こります。",
+        "ko": "강풍, 우박, 과도한 강수량 및 산불은 뇌우, 토네이도, 용오름, 사이클론 같은 격렬한 기상 형태와 그 영향 때문에 발생합니다.",
+        "vi": "Gió mạnh, mưa đá, lượng mưa quá lớn và cháy rừng đều bắt nguồn từ các hình thái thời tiết dữ dội như dông bão, lốc xoáy, vòi rồng trên biển, xoáy thuận nhiệt đới và tác động của chúng.",
+        "th": "ลมกระโชกแรง ลูกเห็บ ปริมาณฝนที่ตกหนักเกินไป และไฟป่า ล้วนเกิดจากสภาพอากาศรุนแรง เช่น พายุฝนฟ้าคะนอง พายุทอร์นาโด นาคเล่นน้ำ และพายุไซโคลน รวมถึงผลกระทบที่ตามมา",
+        "id": "Angin kencang, hujan es, curah hujan berlebihan, dan kebakaran hutan disebabkan oleh sistem cuaca ekstrem seperti badai petir, tornado, puting beliung air, dan siklon beserta dampaknya."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 53770,
       "ja": "旅行計画に影響を及ぼすことがあるので、旅行者の方々には、旅先の地域に影響を及ぼしうる悪天候のリスクを認識することを強くお勧めします。",
       "rubyHtml": "<ruby>旅行計画<rt>りょこうけいかく</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>及<rt>およ</rt></ruby>ぼすことがあるので、<ruby>旅行者<rt>りょこうしゃ</rt></ruby>の<ruby>方々<rt>かたがた</rt></ruby>には、<ruby>旅先<rt>たびさき</rt></ruby>の<ruby>地域<rt>ちいき</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>及<rt>およ</rt></ruby>ぼしうる<ruby>悪天候<rt>あくてんこう</rt></ruby>のリスクを<ruby>認識<rt>にんしき</rt></ruby>することを<ruby>強<rt>つよ</rt></ruby>くお<ruby>勧<rt>すす</rt></ruby>めします。",
-      "translation": "由于恶劣天气可能打乱行程，强烈建议出行游客提前了解目的地可能面临的极端天气风险。"
+      "translation": "由于恶劣天气可能打乱行程，强烈建议出行游客提前了解目的地可能面临的极端天气风险。",
+      "translations": {
+        "zh-Hans": "由于恶劣天气可能打乱行程，强烈建议出行游客提前了解目的地可能面临的极端天气风险。",
+        "zh-Hant": "由於惡劣天氣可能打亂行程，強烈建議出行遊客提前了解目的地可能面臨的極端天氣風險。",
+        "en": "Because severe weather can disrupt travel plans, travelers are strongly advised to be aware of the severe weather risks that may affect their destination.",
+        "ja": "旅行の予定に影響が出ることがあるので、旅行する方には、行く先で起こりうる悪天候の危険を前もって知っておくことを強くおすすめします。",
+        "ko": "여행 계획에 차질을 줄 수 있으므로, 여행객 여러분께서는 목적지 지역에 영향을 미칠 수 있는 악천후 위험을 미리 파악하시길 강력히 권합니다.",
+        "vi": "Vì thời tiết xấu có thể ảnh hưởng đến lịch trình, chúng tôi đặc biệt khuyến nghị du khách tìm hiểu trước các rủi ro thời tiết khắc nghiệt có thể xảy ra tại điểm đến.",
+        "th": "เนื่องจากสภาพอากาศรุนแรงอาจส่งผลกระทบต่อแผนการเดินทาง จึงขอแนะนำอย่างยิ่งให้นักเดินทางตระหนักถึงความเสี่ยงของสภาพอากาศที่อาจเกิดขึ้นในพื้นที่ปลายทางล่วงหน้า",
+        "id": "Karena cuaca ekstrem dapat memengaruhi rencana perjalanan, para pelancong sangat disarankan untuk mengenali risiko cuaca buruk yang mungkin melanda wilayah tujuan mereka."
+      }
     }
   ],
   "vocab": [
@@ -63,25 +103,85 @@
       "word": "悪天候",
       "reading": "あくてんこう",
       "meaning": "恶劣天气",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "恶劣天气",
+        "zh-Hant": "惡劣天氣",
+        "en": "severe weather, bad weather",
+        "ja": "雨や風などが激しくて危険な悪い天気",
+        "ko": "악천후, 궂은 날씨",
+        "vi": "thời tiết xấu, thời tiết khắc nghiệt",
+        "th": "สภาพอากาศเลวร้าย, สภาพอากาศรุนแรง",
+        "id": "cuaca buruk, cuaca ekstrem"
+      }
     },
     {
       "word": "総称",
       "reading": "そうしょう",
       "meaning": "总称",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "总称",
+        "zh-Hant": "總稱",
+        "en": "general term, collective name",
+        "ja": "いくつものものをまとめて呼ぶ言い方",
+        "ko": "총칭",
+        "vi": "tên gọi chung",
+        "th": "คำเรียกรวม",
+        "id": "istilah umum, sebutan kolektif"
+      }
     },
     {
       "word": "降水量",
       "reading": "こうすいりょう",
       "meaning": "降水量",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "降水量",
+        "zh-Hant": "降水量",
+        "en": "amount of precipitation, rainfall",
+        "ja": "一定の時間内に降った雨や雪の量",
+        "ko": "강수량",
+        "vi": "lượng mưa, lượng giáng thủy",
+        "th": "ปริมาณน้ำฝน",
+        "id": "curah hujan, jumlah presipitasi"
+      }
     },
     {
       "word": "及ぼす",
       "reading": "およぼす",
       "meaning": "施加、带来（影响）",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "施加、带来（影响）",
+        "zh-Hant": "施加、帶來（影響）",
+        "en": "to exert, to bring about (an effect/influence)",
+        "ja": "ほかのものに変化や影響を与える",
+        "ko": "미치다, 주다(영향을)",
+        "vi": "gây ra, tác động đến",
+        "th": "ส่งผลกระทบ, ก่อให้เกิดผล",
+        "id": "menimbulkan, membawa (dampak)"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 科普：极端天气与防灾气象常识",
+    "zh-Hant": "N2 科普：極端天氣與防災氣象常識",
+    "en": "N2 Science: Defining Severe Weather & Disaster Preparedness",
+    "ja": "悪天候の定義と激しい気象現象への備え",
+    "ko": "N2 과학 상식: 악천후의 정의와 격렬한 기상 현상 대비",
+    "vi": "N2 Khoa học: Định nghĩa thời tiết khắc nghiệt và phòng tránh thiên tai",
+    "th": "N2 ความรู้รอบตัว: นิยามของสภาพอากาศรุนแรงและการเตรียมพร้อมรับมือ",
+    "id": "N2 Sains: Definisi Cuaca Ekstrem dan Kesiapsiagaan Bencana"
+  },
+  "summary_i18n": {
+    "zh-Hans": "4 句同源气象科普：准确定义极端恶劣天气，列举暴风雪、冰雹、龙卷风与山火成因，并提醒出行关注气象风险。",
+    "zh-Hant": "4 句同源氣象科普：準確定義極端惡劣天氣，列舉暴風雪、冰雹、龍捲風與山火成因，並提醒出行關注氣象風險。",
+    "en": "A 4-sentence meteorology explainer defining severe weather, listing phenomena such as blizzards, hail, tornadoes, and wildfires, and reminding travelers to stay alert to weather risks.",
+    "ja": "気象に関する解説4文を収録。悪天候の正確な定義から、吹雪・ひょう・竜巻・山火事などの発生原因、旅行時に気をつけるべき気象リスクまで学べます。",
+    "ko": "기상 상식 4문장: 악천후의 정확한 정의를 알아보고 눈보라·우박·토네이도·산불 등의 원인을 살펴보며, 여행 시 기상 위험을 미리 파악할 것을 당부합니다.",
+    "vi": "4 câu phổ biến kiến thức khí tượng: định nghĩa chính xác về thời tiết khắc nghiệt, liệt kê nguyên nhân của bão tuyết, mưa đá, lốc xoáy và cháy rừng, đồng thời nhắc nhở du khách lưu ý rủi ro thời tiết.",
+    "th": "เกร็ดความรู้ด้านอุตุนิยมวิทยา 4 ประโยค อธิบายนิยามของสภาพอากาศรุนแรง ยกตัวอย่างสาเหตุของพายุหิมะ ลูกเห็บ พายุทอร์นาโด และไฟป่า พร้อมเตือนให้นักเดินทางตระหนักถึงความเสี่ยงด้านสภาพอากาศ",
+    "id": "4 kalimat sains meteorologi: mendefinisikan cuaca ekstrem secara tepat, menyebutkan penyebab badai salju, hujan es, tornado, dan kebakaran hutan, serta mengingatkan pelancong agar mewaspadai risiko cuaca."
+  }
 }

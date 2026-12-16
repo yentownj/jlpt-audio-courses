@@ -31,7 +31,17 @@
       "endMs": 12360,
       "ja": "雪道や凍った道は摩擦が少なく、アスファルト道路を走るような運転はできません。",
       "rubyHtml": "<ruby>雪道<rt>ゆきみち</rt></ruby>や<ruby>凍<rt>こお</rt></ruby>った<ruby>道<rt>みち</rt></ruby>は<ruby>摩擦<rt>まさつ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なく、アスファルト<ruby>道路<rt>どうろ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>るような<ruby>運転<rt>うんてん</rt></ruby>はできません。",
-      "translation": "雪地和结冰路面摩擦力很小，无法像在柏油路上那样正常驾驶。"
+      "translation": "雪地和结冰路面摩擦力很小，无法像在柏油路上那样正常驾驶。",
+      "translations": {
+        "zh-Hans": "雪地和结冰路面摩擦力很小，无法像在柏油路上那样正常驾驶。",
+        "zh-Hant": "雪地和結冰路面摩擦力很小，無法像在柏油路上那樣正常駕駛。",
+        "en": "Snowy and icy roads have very little friction, so you cannot drive on them the same way you drive on asphalt roads.",
+        "ja": "雪が積もった道や凍った道は滑りやすいので、普通の舗装された道と同じようには運転できません。",
+        "ko": "눈길이나 빙판길은 마찰력이 적어서 아스팔트 도로를 달릴 때처럼 운전할 수 없습니다.",
+        "vi": "Đường tuyết và đường đóng băng có độ ma sát thấp nên không thể lái xe như khi chạy trên đường nhựa thông thường.",
+        "th": "ถนนที่มีหิมะหรือน้ำแข็งเกาะมีแรงเสียดทานน้อย จึงไม่สามารถขับขี่แบบเดียวกับบนถนนลาดยางได้",
+        "id": "Jalan bersalju atau membeku memiliki gaya gesek yang kecil, sehingga tidak bisa dikemudikan seperti saat melaju di jalan aspal."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 22690,
       "ja": "緯度の高い場所や峠を運転する人は、雪や氷、氷点下の可能性を考慮する必要があります。",
       "rubyHtml": "<ruby>緯度<rt>いど</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>や<ruby>峠<rt>とうげ</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>や<ruby>氷<rt>こおり</rt></ruby>、<ruby>氷点下<rt>ひょうてんか</rt></ruby>の<ruby>可能性<rt>かのうせい</rt></ruby>を<ruby>考慮<rt>こうりょ</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>があります。",
-      "translation": "在高纬度地区或山口路段驾车的人，必须考虑到降雪、结冰以及零下低温的可能。"
+      "translation": "在高纬度地区或山口路段驾车的人，必须考虑到降雪、结冰以及零下低温的可能。",
+      "translations": {
+        "zh-Hans": "在高纬度地区或山口路段驾车的人，必须考虑到降雪、结冰以及零下低温的可能。",
+        "zh-Hant": "在高緯度地區或山口路段駕車的人，必須考慮到降雪、結冰以及零下低溫的可能。",
+        "en": "Drivers traveling in high-latitude areas or mountain passes need to take into account the possibility of snow, ice, and sub-zero temperatures.",
+        "ja": "北の寒い地域や山の峠道を運転する人は、雪や氷、0度以下の寒さになる可能性を考えておく必要があります。",
+        "ko": "위도가 높은 지역이나 고갯길을 운전하는 사람은 눈과 얼음, 영하의 기온 가능성을 염두에 두어야 합니다.",
+        "vi": "Người lái xe ở những vùng có vĩ độ cao hoặc qua đèo núi cần tính đến khả năng có tuyết, băng và nhiệt độ dưới 0 độ C.",
+        "th": "ผู้ที่ขับรถในพื้นที่ละติจูดสูงหรือเส้นทางข้ามภูเขาจำเป็นต้องคำนึงถึงความเป็นไปได้ที่จะมีหิมะ น้ำแข็ง และอุณหภูมิติดลบ",
+        "id": "Pengemudi yang melintasi daerah lintang tinggi atau jalan pegunungan perlu memperhitungkan kemungkinan adanya salju, es, dan suhu di bawah nol derajat."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 32080,
       "ja": "一方、多くの国では氷雪の多い状況が普通ですが、交通は1年中ほぼ途切れることなく続いています。",
       "rubyHtml": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>多<rt>おお</rt></ruby>くの<ruby>国<rt>くに</rt></ruby>では<ruby>氷雪<rt>ひょうせつ</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>状況<rt>じょうきょう</rt></ruby>が<ruby>普通<rt>ふつう</rt></ruby>ですが、<ruby>交通<rt>こうつう</rt></ruby>は1<ruby>年中<rt>ねんじゅう</rt></ruby>ほぼ<ruby>途切<rt>とぎ</rt></ruby>れることなく<ruby>続<rt>つづ</rt></ruby>いています。",
-      "translation": "另一方面，尽管许多国家常年多冰雪是司空见惯的事，但当地交通全年几乎都畅通无阻。"
+      "translation": "另一方面，尽管许多国家常年多冰雪是司空见惯的事，但当地交通全年几乎都畅通无阻。",
+      "translations": {
+        "zh-Hans": "另一方面，尽管许多国家常年多冰雪是司空见惯的事，但当地交通全年几乎都畅通无阻。",
+        "zh-Hant": "另一方面，儘管許多國家常年多冰雪是司空見慣的事，但當地交通全年幾乎都暢通無阻。",
+        "en": "On the other hand, in many countries snowy and icy conditions are completely normal, yet traffic keeps moving almost uninterrupted all year round.",
+        "ja": "一方で、雪や氷が多いことが当たり前の国もたくさんありますが、そこでは1年中ほとんど止まることなく交通が動いています。",
+        "ko": "한편 많은 나라에서는 눈과 얼음이 많은 환경이 일상적이지만, 교통은 일 년 내내 거의 끊기지 않고 이어집니다.",
+        "vi": "Mặt khác, dù ở nhiều quốc gia tình trạng nhiều băng tuyết là chuyện bình thường, giao thông ở đó vẫn vận hành gần như thông suốt quanh năm.",
+        "th": "ในทางกลับกัน ในหลายประเทศสภาพถนนที่มีหิมะและน้ำแข็งเป็นเรื่องปกติ แต่การจราจรก็ยังคงดำเนินไปได้อย่างต่อเนื่องแทบไม่สะดุดตลอดทั้งปี",
+        "id": "Di sisi lain, di banyak negara kondisi bersalju dan beres adalah hal yang biasa, tetapi lalu lintas tetap berjalan hampir tanpa hambatan sepanjang tahun."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 41700,
       "ja": "田舎道の運転に慣れていない方は、急勾配、狭い車線、急カーブに注意し、気を抜かないでください。",
       "rubyHtml": "<ruby>田舎道<rt>いなかみち</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れていない<ruby>方<rt>かた</rt></ruby>は、<ruby>急勾配<rt>きゅうこうばい</rt></ruby>、<ruby>狭<rt>せま</rt></ruby>い<ruby>車線<rt>しゃせん</rt></ruby>、<ruby>急<rt>きゅう</rt></ruby>カーブに<ruby>注意<rt>ちゅうい</rt></ruby>し、<ruby>気<rt>き</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>かないでください。",
-      "translation": "不习惯在乡间道路驾车的人，请留意陡坡、狭窄车道和急转弯，切勿掉以轻心。"
+      "translation": "不习惯在乡间道路驾车的人，请留意陡坡、狭窄车道和急转弯，切勿掉以轻心。",
+      "translations": {
+        "zh-Hans": "不习惯在乡间道路驾车的人，请留意陡坡、狭窄车道和急转弯，切勿掉以轻心。",
+        "zh-Hant": "不習慣在鄉間道路駕車的人，請留意陡坡、狹窄車道和急轉彎，切勿掉以輕心。",
+        "en": "If you are not used to driving on country roads, watch out for steep slopes, narrow lanes, and sharp curves, and do not let your guard down.",
+        "ja": "田舎道の運転に慣れていない人は、急な坂や狭い車線、急なカーブに気をつけて油断しないでください。",
+        "ko": "시골길 운전에 익숙하지 않은 분은 급경사, 좁은 차선, 급커브에 주의하며 방심하지 마세요.",
+        "vi": "Những ai chưa quen lái xe trên đường nông thôn hãy chú ý dốc đứng, làn đường hẹp và khúc cua gấp, tuyệt đối đừng lơ là.",
+        "th": "ผู้ที่ไม่คุ้นเคยกับการขับรถบนถนนชนบท โปรดระมัดระวังทางลาดชัน ช่องทางที่แคบ และทางโค้งหักศอก และอย่าประมาทเป็นอันขาด",
+        "id": "Bagi yang belum terbiasa mengemudi di jalan pedesaan, berhati-hatilah terhadap tanjakan curam, lajur sempit, dan tikungan tajam, serta jangan lengah."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 51130,
       "ja": "それでも、当局からのアドバイスを受け、すべての標識を守り、安全上の警告に細心の注意を払いましょう。",
       "rubyHtml": "それでも、<ruby>当局<rt>とうきょく</rt></ruby>からのアドバイスを<ruby>受<rt>う</rt></ruby>け、すべての<ruby>標識<rt>ひょうしき</rt></ruby>を<ruby>守<rt>まも</rt></ruby>り、<ruby>安全上<rt>あんぜんじょう</rt></ruby>の<ruby>警告<rt>けいこく</rt></ruby>に<ruby>細心<rt>さいしん</rt></ruby>の<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>払<rt>はら</rt></ruby>いましょう。",
-      "translation": "即便如此，大家仍应听从有关部门的建议，遵守所有标识，并对安全警告保持高度警惕。"
+      "translation": "即便如此，大家仍应听从有关部门的建议，遵守所有标识，并对安全警告保持高度警惕。",
+      "translations": {
+        "zh-Hans": "即便如此，大家仍应听从有关部门的建议，遵守所有标识，并对安全警告保持高度警惕。",
+        "zh-Hant": "即便如此，大家仍應聽從有關部門的建議，遵守所有標誌，並對安全警告保持高度警惕。",
+        "en": "Even so, follow advice from the authorities, obey all road signs, and pay close attention to safety warnings.",
+        "ja": "それでも、担当機関からの助言を聞き、すべての道路標識を守って、安全の注意表示にしっかり気を配りましょう。",
+        "ko": "그럼에도 관계 당국의 조언을 따르고 모든 표지판을 준수하며 안전 경고에 각별히 주의를 기울이시기 바랍니다.",
+        "vi": "Dẫu vậy, hãy lắng nghe khuyến cáo từ cơ quan chức năng, tuân thủ mọi biển báo và đặc biệt chú ý đến các cảnh báo an toàn.",
+        "th": "ถึงกระนั้น ก็ควรปฏิบัติตามคำแนะนำของหน่วยงานที่เกี่ยวข้อง เคารพป้ายจราจรทั้งหมด และใส่ใจคำเตือนด้านความปลอดภัยอย่างใกล้ชิด",
+        "id": "Meski begitu, ikutilah saran dari pihak berwenang, patuhi semua rambu lalu lintas, dan perhatikan peringatan keselamatan dengan saksama."
+      }
     }
   ],
   "vocab": [
@@ -71,31 +121,101 @@
       "word": "摩擦",
       "reading": "まさつ",
       "meaning": "摩擦",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "摩擦",
+        "zh-Hant": "摩擦",
+        "en": "friction",
+        "ja": "二つの物がこすれ合うときに生じる抵抗力",
+        "ko": "마찰",
+        "vi": "ma sát",
+        "th": "แรงเสียดทาน, การเสียดสี",
+        "id": "gesekan, gaya gesek"
+      }
     },
     {
       "word": "氷点下",
       "reading": "ひょうてんか",
       "meaning": "零下温度",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "零下温度",
+        "zh-Hant": "零下溫度",
+        "en": "below freezing, sub-zero temperature",
+        "ja": "水が凍る0度より低い温度",
+        "ko": "영하, 빙점 이하",
+        "vi": "dưới 0 độ, nhiệt độ âm",
+        "th": "อุณหภูมิต่ำกว่าจุดเยือกแข็ง, ติดลบ",
+        "id": "di bawah titik beku, di bawah nol derajat"
+      }
     },
     {
       "word": "急勾配",
       "reading": "きゅうこうばい",
       "meaning": "陡坡",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "陡坡",
+        "zh-Hant": "陡坡",
+        "en": "steep slope, sharp incline",
+        "ja": "傾きがとても急な坂道",
+        "ko": "급경사, 가파른 비탈",
+        "vi": "độ dốc lớn, dốc đứng",
+        "th": "ทางลาดชันมาก",
+        "id": "tanjakan curam, lereng terjal"
+      }
     },
     {
       "word": "車線",
       "reading": "しゃせん",
       "meaning": "车道",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "车道",
+        "zh-Hant": "車道",
+        "en": "traffic lane",
+        "ja": "道路上で車が走るために区切られた帯状の道",
+        "ko": "차선",
+        "vi": "làn xe, làn đường",
+        "th": "ช่องจราจร, เลนถนน",
+        "id": "lajur kendaraan"
+      }
     },
     {
       "word": "標識",
       "reading": "ひょうしき",
       "meaning": "交通标志",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "交通标志",
+        "zh-Hant": "交通標誌",
+        "en": "road sign, traffic sign",
+        "ja": "道路のルールや注意を示す看板・マーク",
+        "ko": "표지판, 교통 표지",
+        "vi": "biển báo giao thông",
+        "th": "ป้ายจราจร, เครื่องหมายจราจร",
+        "id": "rambu lalu lintas"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 指南：冬季冰雪与乡村山路安全驾驶",
+    "zh-Hant": "N3 指南：冬季冰雪與鄉村山路安全駕駛",
+    "en": "N3 Guide: Safe Driving on Snowy Roads and Country Lanes",
+    "ja": "雪道と田舎道での安全運転ガイド",
+    "ko": "N3 가이드: 눈길과 시골길 안전 운전 안내",
+    "vi": "N3 Hướng dẫn: Lái xe an toàn trên đường tuyết và đường nông thôn",
+    "th": "N3 คู่มือ: การขับขี่อย่างปลอดภัยบนถนนหิมะและถนนชนบท",
+    "id": "N3 Panduan: Mengemudi Aman di Jalan Bersalju dan Jalan Pedesaan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "5 句实用自驾安全指南：冰雪路面防滑常识、高纬度山口行车准备，以及乡村陡坡窄道急弯的驾驶警示。",
+    "zh-Hant": "5 句實用自駕安全指南：冰雪路面防滑常識、高緯度山口行車準備，以及鄉村陡坡窄道急彎的駕駛警示。",
+    "en": "5 practical driving safety guidelines covering low-traction snowy and icy roads, preparing for high-latitude mountain passes, and staying alert for steep slopes, narrow lanes, and sharp curves on country roads.",
+    "ja": "雪道や凍結路面での注意点、高緯度地域や峠道での備え、急な坂や狭い車線・急カーブが多い田舎道での安全運転のコツをまとめた実用ガイド5文です。",
+    "ko": "눈길·빙판길 미끄럼 주의 상식, 고위도 지역과 고갯길 주행 대비, 그리고 시골길의 급경사·좁은 차선·급커브 운전 주의사항을 담은 실용 안전 운전 가이드 5문장입니다.",
+    "vi": "5 câu hướng dẫn lái xe an toàn thực tế: kiến thức chống trượt trên đường tuyết băng, chuẩn bị khi đi qua vùng vĩ độ cao hay đèo núi, và cảnh báo khi lái trên đường quê dốc đứng, hẹp, nhiều khúc cua gấp.",
+    "th": "5 ประโยคคู่มือขับขี่ปลอดภัยที่ใช้งานได้จริง ครอบคลุมความรู้เรื่องถนนหิมะและน้ำแข็งที่ลื่น การเตรียมตัวขับรถบนเส้นทางภูเขาหรือพื้นที่ละติจูดสูง และข้อควรระวังบนถนนชนบทที่ลาดชัน แคบ และโค้งหักศอก",
+    "id": "5 kalimat panduan praktis keselamatan berkendara: dasar berkendara di jalan bersalju dan licin, persiapan melewati daerah lintang tinggi dan celah gunung, serta kewaspadaan terhadap tanjakan curam, lajur sempit, dan tikungan tajam di jalan pedesaan."
+  }
 }

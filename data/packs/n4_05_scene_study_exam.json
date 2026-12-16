@@ -31,7 +31,17 @@
       "endMs": 5564,
       "ja": "今日は一日中勉強して、とても充実感がある！自分を褒めてあげたい。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、とても<ruby>充実感<rt>じゅうじつかん</rt></ruby>がある！<ruby>自分<rt>じぶん</rt></ruby>を<ruby>褒<rt>ほ</rt></ruby>めてあげたい。",
-      "translation": "今天学了一整天，特别有充实感！真想夸夸自己。"
+      "translation": "今天学了一整天，特别有充实感！真想夸夸自己。",
+      "translations": {
+        "zh-Hans": "今天学了一整天，特别有充实感！真想夸夸自己。",
+        "zh-Hant": "今天學了一整天，特別有充實感！真想誇誇自己。",
+        "en": "I studied all day today and feel so fulfilled! I want to pat myself on the back.",
+        "ja": "今日は一日ずっと勉強して、とても満足感があるよ！自分をほめてあげたいな。",
+        "ko": "오늘 하루 종일 공부해서 정말 뿌듯해! 나 자신을 칭찬해 주고 싶어.",
+        "vi": "Hôm nay mình học suốt cả ngày nên thấy thật trọn vẹn! Muốn tự khen bản thân một cái quá.",
+        "th": "วันนี้ตั้งใจเรียนมาทั้งวัน รู้สึกอิ่มเอมใจมากเลย! อยากชมตัวเองจัง",
+        "id": "Hari ini aku belajar seharian penuh dan merasa sangat puas! Rasanya ingin memuji diri sendiri."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 10175,
       "ja": "私は今日のテストで学力がアップしていることがわかったよ。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>のテストで<ruby>学力<rt>がくりょく</rt></ruby>がアップしていることがわかったよ。",
-      "translation": "我从今天的测验中发现自己的学业水平提升了。"
+      "translation": "我从今天的测验中发现自己的学业水平提升了。",
+      "translations": {
+        "zh-Hans": "我从今天的测验中发现自己的学业水平提升了。",
+        "zh-Hant": "我從今天的測驗中發現自己的學業水準提升了。",
+        "en": "From today's test, I realized that my academic ability has improved.",
+        "ja": "今日のテストを受けて、自分の勉強の力が伸びていることがわかったよ。",
+        "ko": "오늘 본 시험을 통해 내 학력이 올랐다는 걸 알게 되었어.",
+        "vi": "Qua bài kiểm tra hôm nay, mình nhận ra trình độ học tập của bản thân đã tiến bộ hơn rồi.",
+        "th": "จากการสอบวันนี้ ฉันรู้เลยว่าความสามารถด้านการเรียนของตัวเองพัฒนาขึ้นแล้ว",
+        "id": "Dari tes hari ini, aku tahu bahwa kemampuan belajarku sudah meningkat."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 17708,
       "ja": "私はついに英語の資格試験に合格して、認定されたよ！これで英語がもっと話せるようになるぞ。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>はついに<ruby>英語<rt>えいご</rt></ruby>の<ruby>資格試験<rt>しかくしけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>して、<ruby>認定<rt>にんてい</rt></ruby>されたよ！これで<ruby>英語<rt>えいご</rt></ruby>がもっと<ruby>話<rt>はな</rt></ruby>せるようになるぞ。",
-      "translation": "我终于通过了英语资格考试并拿到了认证！这下英语能说得更流利了。"
+      "translation": "我终于通过了英语资格考试并拿到了认证！这下英语能说得更流利了。",
+      "translations": {
+        "zh-Hans": "我终于通过了英语资格考试并拿到了认证！这下英语能说得更流利了。",
+        "zh-Hant": "我終於通過了英語資格考試並拿到了認證！這下英語能說得更流利了。",
+        "en": "I finally passed the English qualification exam and got certified! Now I'll be able to speak English even better.",
+        "ja": "やっと英語の資格試験に合格して認定をもらえたよ！これで英語がもっと上手に話せるようになるぞ。",
+        "ko": "드디어 영어 자격시험에 합격해서 인증을 받았어! 이제 영어를 더 잘 말할 수 있게 되겠지.",
+        "vi": "Cuối cùng mình cũng đỗ kỳ thi chứng chỉ tiếng Anh và được công nhận rồi! Từ giờ mình sẽ nói tiếng Anh trôi chảy hơn nữa.",
+        "th": "ในที่สุดฉันก็สอบผ่านการสอบใบรับรองภาษาอังกฤษและได้รับการรับรองแล้ว! ทีนี้ก็จะพูดภาษาอังกฤษได้เก่งขึ้นอีกแน่",
+        "id": "Aku akhirnya lulus ujian sertifikasi bahasa Inggris dan resmi tersertifikasi! Dengan ini aku akan bisa berbicara bahasa Inggris lebih lancar lagi."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 25165,
       "ja": "今、私は大学の合格通知をもらったんだ！歓喜のあまり飛び跳ねたくなるぐらいうれしい！",
       "rubyHtml": "<ruby>今<rt>いま</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>の<ruby>合格通知<rt>ごうかくつうち</rt></ruby>をもらったんだ！<ruby>歓喜<rt>かんき</rt></ruby>のあまり<ruby>飛<rt>と</rt></ruby>び<ruby>跳<rt>は</rt></ruby>ねたくなるぐらいうれしい！",
-      "translation": "我刚刚收到了大学录取通知书！高兴得简直想跳起来！"
+      "translation": "我刚刚收到了大学录取通知书！高兴得简直想跳起来！",
+      "translations": {
+        "zh-Hans": "我刚刚收到了大学录取通知书！高兴得简直想跳起来！",
+        "zh-Hant": "我剛剛收到了大學錄取通知書！高興得簡直想跳起來！",
+        "en": "I just got my university acceptance letter! I'm so overjoyed I feel like jumping up and down!",
+        "ja": "たった今、大学の合格通知を受け取ったんだ！うれしすぎて飛び上がりたいくらいだよ！",
+        "ko": "방금 대학 합격 통지서를 받았어! 너무 기뻐서 펄쩍 뛰고 싶을 정도야!",
+        "vi": "Mình vừa mới nhận được giấy báo trúng tuyển đại học rồi! Vui đến mức chỉ muốn nhảy cẫng lên thôi!",
+        "th": "ฉันเพิ่งได้รับใบแจ้งผลสอบผ่านเข้ามหาวิทยาลัยเมื่อกี้นี้เอง! ดีใจมากจนแทบอยากจะกระโดดโลดเต้นเลย!",
+        "id": "Baru saja aku menerima surat pengumuman lulus universitas! Saking senangnya rasanya ingin melompat kegirangan!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 34430,
       "ja": "彼女は一生懸命勉強して、ついに大学に合格したんだ！彼女の頑張りが報われて、とても嬉しいよ！",
       "rubyHtml": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>して、ついに<ruby>大学<rt>だいがく</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>したんだ！<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>頑張<rt>がんば</rt></ruby>りが<ruby>報<rt>むく</rt></ruby>われて、とても<ruby>嬉<rt>うれ</rt></ruby>しいよ！",
-      "translation": "她拼命学习，终于考上了大学！她的努力得到了回报，真替她高兴！"
+      "translation": "她拼命学习，终于考上了大学！她的努力得到了回报，真替她高兴！",
+      "translations": {
+        "zh-Hans": "她拼命学习，终于考上了大学！她的努力得到了回报，真替她高兴！",
+        "zh-Hant": "她拚命學習，終於考上了大學！她的努力得到了回報，真替她高興！",
+        "en": "She studied her heart out and finally got into university! I'm so happy that all her hard work paid off!",
+        "ja": "彼女は一生懸命勉強して、ついに大学に合格したんだ！努力が実って本当にうれしいよ！",
+        "ko": "그녀는 열심히 공부해서 마침내 대학에 합격했어! 그녀의 노력이 결실을 맺어서 정말 기뻐!",
+        "vi": "Cô ấy học hành hết sức chăm chỉ và cuối cùng cũng đỗ đại học rồi! Nỗ lực của cô ấy đã được đền đáp, mừng cho cô ấy quá!",
+        "th": "เธอตั้งใจเรียนอย่างสุดความสามารถจนในที่สุดก็สอบติดมหาวิทยาลัยแล้ว! ความพยายามของเธอส่งผลแล้ว ฉันดีใจด้วยจริงๆ!",
+        "id": "Dia belajar mati-matian dan akhirnya lulus masuk universitas! Kerja kerasnya terbayar lunas, aku ikut sangat senang!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 42571,
       "ja": "今回の試験の点数は絶望的に低くて、もう何もできないと思ってしまう。",
       "rubyHtml": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>の<ruby>点数<rt>てんすう</rt></ruby>は<ruby>絶望的<rt>ぜつぼうてき</rt></ruby>に<ruby>低<rt>ひく</rt></ruby>くて、もう<ruby>何<rt>なに</rt></ruby>もできないと<ruby>思<rt>おも</rt></ruby>ってしまう。",
-      "translation": "这次考试的分数低得令人绝望，总觉得自己什么都做不到了。"
+      "translation": "这次考试的分数低得令人绝望，总觉得自己什么都做不到了。",
+      "translations": {
+        "zh-Hans": "这次考试的分数低得令人绝望，总觉得自己什么都做不到了。",
+        "zh-Hant": "這次考試的分數低得令人絕望，總覺得自己什麼都做不到了。",
+        "en": "My score on this exam was hopelessly low, and it makes me feel like I can't do anything anymore.",
+        "ja": "今回のテストの点がすごく悪くて、もう自分には何もできないような気がしてしまう。",
+        "ko": "이번 시험 점수가 절망적으로 낮아서 이제 아무것도 못 할 것 같은 생각이 들어.",
+        "vi": "Điểm bài thi lần này thấp đến mức tuyệt vọng, khiến mình cứ cảm thấy bản thân chẳng làm nổi việc gì nữa.",
+        "th": "คะแนนสอบครั้งนี้ต่ำจนน่าสิ้นหวัง ทำให้รู้สึกเหมือนตัวเองทำอะไรไม่ได้อีกแล้ว",
+        "id": "Nilai ujianku kali ini sangat rendah sampai bikin putus asa, rasanya aku sudah tidak bisa melakukan apa-apa lagi."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "充実感",
       "reading": "じゅうじつかん",
       "meaning": "充实感",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "充实感",
+        "zh-Hant": "充實感",
+        "en": "sense of fulfillment, satisfaction",
+        "ja": "やりきったと感じる満ち足りた気持ち",
+        "ko": "충실감, 뿌듯함",
+        "vi": "cảm giác trọn vẹn, viên mãn",
+        "th": "ความรู้สึกอิ่มเอมใจ, ความเติมเต็ม",
+        "id": "rasa puas, perasaan penuh makna"
+      }
     },
     {
       "word": "学力",
       "reading": "がくりょく",
       "meaning": "学业水平",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "学业水平",
+        "zh-Hant": "學業水準",
+        "en": "academic ability, scholastic level",
+        "ja": "勉強によって身につけた知識や実力",
+        "ko": "학력, 학업 수준",
+        "vi": "học lực, trình độ học tập",
+        "th": "ความสามารถทางการเรียน, ระดับผลการเรียน",
+        "id": "kemampuan akademik"
+      }
     },
     {
       "word": "資格試験",
       "reading": "しかくしけん",
       "meaning": "资格考试",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "资格考试",
+        "zh-Hant": "資格考試",
+        "en": "qualification exam, certification test",
+        "ja": "特定の資格や免許を取るための試験",
+        "ko": "자격시험",
+        "vi": "kỳ thi chứng chỉ, thi lấy bằng chuyên môn",
+        "th": "การสอบใบรับรองคุณวุฒิ, การสอบใบอนุญาต",
+        "id": "ujian sertifikasi, ujian kualifikasi"
+      }
     },
     {
       "word": "合格通知",
       "reading": "ごうかくつうち",
       "meaning": "录取通知书",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "录取通知书",
+        "zh-Hant": "錄取通知書",
+        "en": "acceptance letter, notification of passing",
+        "ja": "試験に受かったことを知らせる文書",
+        "ko": "합격 통지서",
+        "vi": "giấy báo trúng tuyển, thông báo đỗ",
+        "th": "ใบแจ้งผลสอบผ่าน, หนังสือตอบรับเข้าเรียน",
+        "id": "surat pemberitahuan kelulusan, surat penerimaan"
+      }
     },
     {
       "word": "報われる",
       "reading": "むくわれる",
       "meaning": "得到回报",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "得到回报",
+        "zh-Hant": "得到回報",
+        "en": "to be rewarded, to pay off",
+        "ja": "努力や苦労に対して良い結果が得られること",
+        "ko": "보답받다, 결실을 맺다",
+        "vi": "được đền đáp",
+        "th": "ได้รับผลตอบแทน, สมกับความพยายาม",
+        "id": "terbayar, membuahkan hasil"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N4 场景：校园备考、考证与升学",
+    "zh-Hant": "N4 場景：校園備考、考證與升學",
+    "en": "N4 Scene: Studying for Exams, Certifications, and Getting Accepted",
+    "ja": "受験勉強と合格通知の瞬間",
+    "ko": "N4 상황: 수험 공부, 자격증 취득과 합격 통지의 순간",
+    "vi": "N4 Tình huống: Ôn thi, thi chứng chỉ và khoảnh khắc nhận giấy báo đỗ",
+    "th": "N4 สถานการณ์: อ่านหนังสือสอบ สอบใบรับรอง และวินาทีที่ได้รับผลสอบผ่าน",
+    "id": "N4 Situasi: Belajar Ujian, Sertifikasi, dan Momen Diterima Kuliah"
+  },
+  "summary_i18n": {
+    "zh-Hans": "埋头学习一整天的充实感、测验进步、英语资格合格、收到大学录取通知书的狂喜，以及考砸后的焦虑心声。",
+    "zh-Hant": "埋頭學習一整天的充實感、測驗進步、英語資格合格、收到大學錄取通知書的狂喜，以及考砸後的焦慮心聲。",
+    "en": "Follow the emotional highs and lows of exam preparation: the fulfillment of studying all day, improving test scores, earning an English certification, jumping for joy at a university acceptance letter, and the despair of a low score.",
+    "ja": "一日中勉強した充実感やテストでの成長、英語の資格合格、大学合格通知を受け取った喜び、そして試験の点数が悪くて落ち込む気持ちまで表現する学習シーンの会話集です。",
+    "ko": "하루 종일 공부한 뿌듯함, 시험 성적 향상, 영어 자격시험 합격, 대학 합격 통지서를 받았을 때의 기쁨, 그리고 시험을 망쳤을 때의 절망감까지 담은 수험 표현 모음입니다.",
+    "vi": "Trọn vẹn cung bậc cảm xúc mùa thi: cảm giác trọn vẹn sau một ngày học hết mình, tiến bộ qua bài kiểm tra, đỗ chứng chỉ tiếng Anh, niềm vui vỡ òa khi nhận giấy báo trúng tuyển đại học và nỗi lo âu khi điểm thi thấp.",
+    "th": "ถ่ายทอดความรู้สึกหลากหลายของวัยเรียน ตั้งแต่ความอิ่มเอมใจหลังอ่านหนังสือทั้งวัน ผลการสอบที่ดีขึ้น การสอบผ่านใบรับรองภาษาอังกฤษ ความดีใจสุดขีดเมื่อได้รับใบตอบรับเข้ามหาวิทยาลัย ไปจนถึงความท้อใจเมื่อได้คะแนนต่ำ",
+    "id": "Rangkaian ungkapan dunia belajar: rasa puas setelah belajar seharian, peningkatan hasil tes, lulus ujian sertifikasi bahasa Inggris, luapan kegembiraan menerima surat kelulusan universitas, hingga rasa putus asa saat nilai ujian rendah."
+  }
 }

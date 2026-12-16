@@ -31,7 +31,17 @@
       "endMs": 11160,
       "ja": "杜子春の体は岩の上へ、仰向けに倒れていましたが、杜子春の魂は、静に体から抜け出して、地獄の底へ下りて行きました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>体<rt>からだ</rt></ruby>は<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>へ、<ruby>仰向<rt>あおむ</rt></ruby>けに<ruby>倒<rt>たお</rt></ruby>れていましたが、<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>魂<rt>たましい</rt></ruby>は、<ruby>静<rt>しずか</rt></ruby>に<ruby>体<rt>からだ</rt></ruby>から<ruby>抜<rt>ぬ</rt></ruby>け<ruby>出<rt>だ</rt></ruby>して、<ruby>地獄<rt>じごく</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>へ<ruby>下<rt>お</rt></ruby>りて<ruby>行<rt>い</rt></ruby>きました。",
-      "translation": "杜子春的身躯仰倒在磐石之上，而他的魂魄却悄然离体，飘然坠往地狱深处。"
+      "translation": "杜子春的身躯仰倒在磐石之上，而他的魂魄却悄然离体，飘然坠往地狱深处。",
+      "translations": {
+        "zh-Hans": "杜子春的身躯仰倒在磐石之上，而他的魂魄却悄然离体，飘然坠往地狱深处。",
+        "zh-Hant": "杜子春的身軀仰倒在磐石之上，而他的魂魄卻悄然離體，飄然墜往地獄深處。",
+        "en": "Toshishun's body lay flat on its back upon the rock, while his soul quietly slipped out of his body and descended to the depths of Hell.",
+        "ja": "杜子春の体は岩の上にあおむけに倒れていましたが、魂は静かに体から離れて地獄の底へ下りていきました。",
+        "ko": "두자춘의 몸은 바위 위에 반듯이 누워 있었지만, 그의 영혼은 조용히 몸에서 빠져나와 지옥 밑바닥으로 내려갔습니다.",
+        "vi": "Thân xác Đỗ Tử Xuân nằm ngửa trên tảng đá, còn linh hồn chàng lặng lẽ thoát ra khỏi cơ thể, rơi xuống tận đáy địa ngục.",
+        "th": "ร่างของโทชิชุนนอนหงายอยู่บนโขดหิน ทว่าวิญญาณของเขากลับหลุดลอยออกจากร่างอย่างเงียบเชียบและดิ่งลงสู่ก้นบึ้งของนรก",
+        "id": "Tubuh Toshishun terbaring telentang di atas batu karang, sementara rohnya diam-diam keluar dari tubuh dan turun menuju dasar neraka."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 21220,
       "ja": "この世と地獄との間には、闇穴道という道があって、そこは年中暗い空に、氷のような冷たい風がぴゅうぴゅう吹き荒んでいるのです。",
       "rubyHtml": "この<ruby>世<rt>よ</rt></ruby>と<ruby>地獄<rt>じごく</rt></ruby>との<ruby>間<rt>あいだ</rt></ruby>には、<ruby>闇穴道<rt>あんけつどう</rt></ruby>という<ruby>道<rt>みち</rt></ruby>があって、そこは<ruby>年中<rt>ねんじゅう</rt></ruby><ruby>暗<rt>くら</rt></ruby>い<ruby>空<rt>そら</rt></ruby>に、<ruby>氷<rt>こおり</rt></ruby>のような<ruby>冷<rt>つめ</rt></ruby>たい<ruby>風<rt>かぜ</rt></ruby>がぴゅうぴゅう<ruby>吹<rt>ふ</rt></ruby>き<ruby>荒<rt>すさ</rt></ruby>んでいるのです。",
-      "translation": "人世与地狱之间有一条名叫“暗穴道”的通道，终年天色晦暗，刺骨寒风呼啸肆虐。"
+      "translation": "人世与地狱之间有一条名叫“暗穴道”的通道，终年天色晦暗，刺骨寒风呼啸肆虐。",
+      "translations": {
+        "zh-Hans": "人世与地狱之间有一条名叫“暗穴道”的通道，终年天色晦暗，刺骨寒风呼啸肆虐。",
+        "zh-Hant": "人世與地獄之間有一條名叫「暗穴道」的通道，終年天色晦暗，刺骨寒風呼嘯肆虐。",
+        "en": "Between this world and Hell lies a path called the Dark Cavern Road, where an ice-cold wind howls fiercely all year round beneath a dark sky.",
+        "ja": "この世と地獄の間には闇穴道という道があり、そこでは一年中暗い空の下、氷のように冷たい風が強く吹き続けています。",
+        "ko": "이승과 지옥 사이에는 암혈도라는 길이 있는데, 그곳은 일 년 내내 어두운 하늘 아래 얼음처럼 차가운 바람이 쌩쌩 몰아치고 있습니다.",
+        "vi": "Giữa trần gian và địa ngục có một lối đi gọi là Ám Huyệt Đạo, nơi quanh năm bầu trời âm u và gió lạnh buốt như băng gào thét dữ dội.",
+        "th": "ระหว่างโลกมนุษย์กับนรกมีเส้นทางที่เรียกว่า “ทางอุโมงค์มืด” ซึ่งท้องฟ้ามืดสลัวตลอดทั้งปีและมีลมหนาวเยือกเย็นดุจน้ำแข็งพัดกรรโชกอย่างรุนแรง",
+        "id": "Di antara dunia ini dan neraka terdapat sebuah jalur bernama Jalan Gua Gelap, tempat langit selalu gelap sepanjang tahun dan angin sedingin es bertiup kencang menderu."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 32160,
       "ja": "杜子春はその風に吹かれながら、暫くは唯木の葉のように、空を漂って行きましたが、やがて森羅殿という額の懸った立派な御殿の前へ出ました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>はその<ruby>風<rt>かぜ</rt></ruby>に<ruby>吹<rt>ふ</rt></ruby>かれながら、<ruby>暫<rt>しばら</rt></ruby>くは<ruby>唯<rt>ただ</rt></ruby><ruby>木<rt>こ</rt></ruby>の<ruby>葉<rt>は</rt></ruby>のように、<ruby>空<rt>そら</rt></ruby>を<ruby>漂<rt>ただよ</rt></ruby>って<ruby>行<rt>い</rt></ruby>きましたが、やがて<ruby>森羅殿<rt>しんらでん</rt></ruby>という<ruby>額<rt>がく</rt></ruby>の<ruby>懸<rt>かか</rt></ruby>った<ruby>立派<rt>りっぱ</rt></ruby>な<ruby>御殿<rt>ごてん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>出<rt>で</rt></ruby>ました。",
-      "translation": "杜子春任凭狂风裹挟，如一叶孤萍在半空飘荡了片刻，不久便来到一座高悬“森罗殿”匾额的宏伟宫殿前。"
+      "translation": "杜子春任凭狂风裹挟，如一叶孤萍在半空飘荡了片刻，不久便来到一座高悬“森罗殿”匾额的宏伟宫殿前。",
+      "translations": {
+        "zh-Hans": "杜子春任凭狂风裹挟，如一叶孤萍在半空飘荡了片刻，不久便来到一座高悬“森罗殿”匾额的宏伟宫殿前。",
+        "zh-Hant": "杜子春任憑狂風裹挾，如一葉孤萍在半空飄蕩了片刻，不久便來到一座高懸「森羅殿」匾額的宏偉宮殿前。",
+        "en": "Blown along by that wind, Toshishun drifted through the air for a while like a fallen leaf, until at last he arrived before a grand palace bearing a plaque inscribed \"Hall of Shinra.\"",
+        "ja": "杜子春はその風に吹かれて、しばらく木の葉のように空を漂っていましたが、やがて「森羅殿」という看板のかかった立派な宮殿の前に着きました。",
+        "ko": "두자춘은 그 바람에 휩쓸려 잠시 나뭇잎처럼 허공을 떠다니다가, 이윽고 ‘삼라전’이라는 현판이 걸린 웅장한 궁전 앞에 이르렀습니다.",
+        "vi": "Bị cơn gió ấy cuốn đi, Đỗ Tử Xuân lơ lửng giữa không trung một lúc như chiếc lá rụng, rồi chẳng bao lâu hiện ra trước một tòa cung điện nguy nga có treo tấm biển \"Sâm La Điện\".",
+        "th": "โทชิชุนถูกสายลมนั้นพัดพาล่องลอยไปในอากาศราวกับใบไม้อยู่ครู่หนึ่ง ไม่นานนักเขาก็มาถึงหน้าพระราชวังอันโอ่อ่าที่มีป้ายแขวนไว้ว่า “ตำหนักชินระ”",
+        "id": "Tertiup angin itu, Toshishun sempat melayang di udara bagaikan sehelai daun, hingga tak lama kemudian ia tiba di hadapan sebuah istana megah bertuliskan papan nama \"Istana Shinra\"."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 41120,
       "ja": "御殿の前にいた大勢の鬼は、杜子春の姿を見るや否や、すぐにそのまわりを取り捲いて、階の前へ引き据えました。",
       "rubyHtml": "<ruby>御殿<rt>ごてん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にいた<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>鬼<rt>おに</rt></ruby>は、<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>姿<rt>すがた</rt></ruby>を<ruby>見<rt>み</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、すぐにそのまわりを<ruby>取<rt>と</rt></ruby>り<ruby>捲<rt>ま</rt></ruby>いて、<ruby>階<rt>きざはし</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>へ<ruby>引<rt>ひ</rt></ruby>き<ruby>据<rt>す</rt></ruby>えました。",
-      "translation": "殿前众多恶鬼一见杜子春现身，立刻一拥而上团团围住，将他押至丹墀石阶之前按跪在地。"
+      "translation": "殿前众多恶鬼一见杜子春现身，立刻一拥而上团团围住，将他押至丹墀石阶之前按跪在地。",
+      "translations": {
+        "zh-Hans": "殿前众多恶鬼一见杜子春现身，立刻一拥而上团团围住，将他押至丹墀石阶之前按跪在地。",
+        "zh-Hant": "殿前眾多惡鬼一見杜子春現身，立刻一擁而上團團圍住，將他押至丹墀石階之前按跪在地。",
+        "en": "The moment the crowd of demons in front of the palace caught sight of Toshishun, they immediately swarmed around him and forced him down before the steps.",
+        "ja": "宮殿の前にいたたくさんの鬼は、杜子春を見つけるとすぐに取り囲んで、階段の前へ無理やり連れていって座らせました。",
+        "ko": "궁전 앞에 있던 수많은 귀신들은 두자춘의 모습을 보자마자 곧바로 그를 에워싸고 계단 앞으로 끌어다 꿇어앉혔습니다.",
+        "vi": "Đám quỷ đông đảo đứng trước cung điện vừa trông thấy bóng dáng Đỗ Tử Xuân liền lập tức ùa tới vây kín, áp giải chàng ấn quỳ xuống trước bậc thềm.",
+        "th": "เหล่าปีศาจจำนวนมากที่อยู่หน้าตำหนักพอเห็นร่างของโทชิชุนก็กรูเข้ามาล้อมไว้ทันที แล้วลากตัวเขาไปกดให้นั่งลงหน้าขั้นบันได",
+        "id": "Begitu melihat sosok Toshishun, sekumpulan iblis di depan istana langsung mengepungnya dan menyeretnya lalu menekannya duduk di hadapan tangga."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 48560,
       "ja": "階の上には一人の王様が、まっ黒な袍に金の冠をかぶって、いかめしくあたりを睨んでいます。",
       "rubyHtml": "<ruby>階<rt>きざはし</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>には<ruby>一人<rt>ひとり</rt></ruby>の<ruby>王様<rt>おうさま</rt></ruby>が、まっ<ruby>黒<rt>くろ</rt></ruby>な<ruby>袍<rt>きもの</rt></ruby>に<ruby>金<rt>きん</rt></ruby>の<ruby>冠<rt>かんむり</rt></ruby>をかぶって、いかめしくあたりを<ruby>睨<rt>にら</rt></ruby>んでいます。",
-      "translation": "高阶之上端坐一位王者，身披玄黑长袍、头戴金冠，正威严森冷地睥睨四方。"
+      "translation": "高阶之上端坐一位王者，身披玄黑长袍、头戴金冠，正威严森冷地睥睨四方。",
+      "translations": {
+        "zh-Hans": "高阶之上端坐一位王者，身披玄黑长袍、头戴金冠，正威严森冷地睥睨四方。",
+        "zh-Hant": "高階之上端坐一位王者，身披玄黑長袍、頭戴金冠，正威嚴森冷地睥睨四方。",
+        "en": "At the top of the steps sat a king wearing a pitch-black robe and a golden crown, glaring sternly all around him.",
+        "ja": "階段の上には、真っ黒な長い服に金の冠をつけた王様がいて、こわい顔でまわりをにらんでいます。",
+        "ko": "계단 위에는 새까만 도포에 금관을 쓴 왕이 근엄하게 사방을 노려보고 있었습니다.",
+        "vi": "Trên bậc cao có một vị vua khoác trường bào đen tuyền, đầu đội vương miện vàng, đang đưa mắt nghiêm nghị quét nhìn xung quanh.",
+        "th": "บนขั้นบันไดมีราชาผู้หนึ่งสวมชุดคลุมสีดำสนิทและมงกุฎทองคำ กำลังจ้องมองไปรอบ ๆ ด้วยสายตาอันน่าเกรงขาม",
+        "id": "Di atas tangga duduk seorang raja berjubah hitam legam dan bermahkota emas, menatap tajam sekelilingnya dengan penuh wibawa."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 52560,
       "ja": "これは兼ねて噂に聞いた、閻魔大王に違いありません。",
       "rubyHtml": "これは<ruby>兼<rt>か</rt></ruby>ねて<ruby>噂<rt>うわさ</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いた、<ruby>閻魔<rt>えんま</rt></ruby><ruby>大王<rt>だいおう</rt></ruby>に<ruby>違<rt>ちが</rt></ruby>いありません。",
-      "translation": "这定是素有耳闻的阎魔大王无疑。"
+      "translation": "这定是素有耳闻的阎魔大王无疑。",
+      "translations": {
+        "zh-Hans": "这定是素有耳闻的阎魔大王无疑。",
+        "zh-Hant": "這定是素有耳聞的閻魔大王無疑。",
+        "en": "This could be none other than the famed King Enma himself.",
+        "ja": "これは以前からうわさに聞いていた閻魔大王にちがいありません。",
+        "ko": "이는 예전부터 소문으로 듣던 염라대왕이 틀림없었습니다.",
+        "vi": "Đây hẳn không ai khác chính là Diêm Vương mà chàng vẫn thường nghe đồn.",
+        "th": "นี่ต้องเป็นพญายมที่เคยได้ยินคำร่ำลือมาก่อนอย่างแน่นอน",
+        "id": "Ini pastilah Raja Enma yang selama ini sering ia dengar kabarnya."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 57860,
       "ja": "杜子春はどうなることかと思いながら、恐る恐るそこへ跪いていました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>はどうなることかと<ruby>思<rt>おも</rt></ruby>いながら、<ruby>恐<rt>おそ</rt></ruby>る<ruby>恐<rt>おそ</rt></ruby>るそこへ<ruby>跪<rt>ひざまず</rt></ruby>いていました。",
-      "translation": "杜子春暗自忐忑不知将遭何劫，战战兢兢地跪伏在阶下。"
+      "translation": "杜子春暗自忐忑不知将遭何劫，战战兢兢地跪伏在阶下。",
+      "translations": {
+        "zh-Hans": "杜子春暗自忐忑不知将遭何劫，战战兢兢地跪伏在阶下。",
+        "zh-Hant": "杜子春暗自忐忑不知將遭何劫，戰戰兢兢地跪伏在階下。",
+        "en": "Wondering anxiously what would become of him, Toshishun knelt there in fear and trembling.",
+        "ja": "杜子春はこれからどうなるのだろうと不安になりながら、こわごわそこにひざまずいていました。",
+        "ko": "두자춘은 앞으로 어떻게 될지 걱정하며 두려움에 떨면서 그곳에 무릎을 꿇고 있었습니다.",
+        "vi": "Đỗ Tử Xuân trong lòng thấp thỏm không biết điều gì sắp xảy đến, run rẩy quỳ mọp ở đó.",
+        "th": "โทชิชุนนึกหวั่นใจว่าตนจะพบชะตากรรมเช่นไร พลางคุกเข่าลงตรงนั้นอย่างกล้า ๆ กลัว ๆ",
+        "id": "Sambil cemas memikirkan apa yang akan terjadi padanya, Toshishun berlutut di sana dengan penuh rasa takut."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 62160,
       "ja": "「こら、その方は何の為に、峨眉山の上へ坐っていた？」",
       "rubyHtml": "「こら、その<ruby>方<rt>ほう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>の<ruby>為<rt>ため</rt></ruby>に、<ruby>峨眉山<rt>がびさん</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>へ<ruby>坐<rt>すわ</rt></ruby>っていた？」",
-      "translation": "“大胆！尔等为何端坐峨眉山顶？”"
+      "translation": "“大胆！尔等为何端坐峨眉山顶？”",
+      "translations": {
+        "zh-Hans": "“大胆！尔等为何端坐峨眉山顶？”",
+        "zh-Hant": "「大膽！爾等為何端坐峨眉山頂？」",
+        "en": "\"Hey! For what purpose were you sitting atop Mount Emei?\"",
+        "ja": "「こら、お前は何のために峨眉山の上に座っていたのだ？」",
+        "ko": "“이놈, 너는 무엇 때문에 아미산 꼭대기에 앉아 있었느냐?”",
+        "vi": "\"Hỗn xược! Ngươi ngồi trên đỉnh núi Nga Mi vì mục đích gì?\"",
+        "th": "“บังอาจ! เจ้าขึ้นไปนั่งอยู่บนยอดเขาเอ๋อเหมยเพื่อเหตุใด”",
+        "id": "\"Hei, untuk apa kau duduk di puncak Gunung Emei?\""
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 66200,
       "ja": "閻魔大王の声は雷のように、階の上から響きました。",
       "rubyHtml": "<ruby>閻魔<rt>えんま</rt></ruby><ruby>大王<rt>だいおう</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>は<ruby>雷<rt>らい</rt></ruby>のように、<ruby>階<rt>きざはし</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>から<ruby>響<rt>ひび</rt></ruby>きました。",
-      "translation": "阎魔大王的声音如惊雷般从高阶之上轰然炸响。"
+      "translation": "阎魔大王的声音如惊雷般从高阶之上轰然炸响。",
+      "translations": {
+        "zh-Hans": "阎魔大王的声音如惊雷般从高阶之上轰然炸响。",
+        "zh-Hant": "閻魔大王的聲音如驚雷般從高階之上轟然炸響。",
+        "en": "King Enma's voice boomed down from the top of the steps like thunder.",
+        "ja": "閻魔大王の声は雷のように、階段の上から大きく響きました。",
+        "ko": "염라대왕의 목소리가 천둥처럼 계단 위에서 울려 퍼졌습니다.",
+        "vi": "Giọng nói của Diêm Vương từ trên bậc cao vang dội xuống như tiếng sấm rền.",
+        "th": "สุรเสียงของพญายมดังกึกก้องราวสายฟ้าฟาดลงมาจากบนขั้นบันได",
+        "id": "Suara Raja Enma menggelegar bagaikan halilintar dari atas tangga."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 75320,
       "ja": "杜子春は早速その問に答えようとしましたが、ふと又思い出したのは、「決して口を利くな」という鉄冠子の戒めの言葉です。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>早速<rt>さっそく</rt></ruby>その<ruby>問<rt>とい</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えようとしましたが、ふと<ruby>又<rt>また</rt></ruby><ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>したのは、「<ruby>決<rt>けっ</rt></ruby>して<ruby>口<rt>くち</rt></ruby>を<ruby>利<rt>き</rt></ruby>くな」という<ruby>鉄冠子<rt>てっかんし</rt></ruby>の<ruby>戒<rt>いまし</rt></ruby>めの<ruby>言葉<rt>ことば</rt></ruby>です。",
-      "translation": "杜子春正欲立刻应答，猛然间又想起了铁冠子“绝不可开口”的严厉告诫。"
+      "translation": "杜子春正欲立刻应答，猛然间又想起了铁冠子“绝不可开口”的严厉告诫。",
+      "translations": {
+        "zh-Hans": "杜子春正欲立刻应答，猛然间又想起了铁冠子“绝不可开口”的严厉告诫。",
+        "zh-Hant": "杜子春正欲立刻應答，猛然間又想起了鐵冠子「絕不可開口」的嚴厲告誡。",
+        "en": "Toshishun was about to answer at once, when he suddenly remembered Tekkanshi's stern warning: \"Never utter a single word.\"",
+        "ja": "杜子春はすぐその質問に答えようとしましたが、「絶対にしゃべってはいけない」という鉄冠子の注意の言葉をふと思い出しました。",
+        "ko": "두자춘은 곧장 그 물음에 대답하려 했지만, 문득 ‘결코 입을 열지 마라’는 철관자의 당부가 떠올랐습니다.",
+        "vi": "Đỗ Tử Xuân định lập tức trả lời câu hỏi ấy, nhưng chợt nhớ lại lời răn của Thiết Quan Tử: \"Tuyệt đối không được mở miệng.\"",
+        "th": "โทชิชุนเกือบจะตอบคำถามนั้นทันที แต่แล้วก็พลันนึกถึงคำเตือนของเท็กคันชิที่ว่า “ห้ามเอ่ยปากพูดเป็นอันขาด”",
+        "id": "Toshishun hendak segera menjawab pertanyaan itu, namun tiba-tiba ia teringat kembali pesan peringatan Tekkanshi: \"Jangan sekali-kali berbicara.\""
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 79460,
       "ja": "そこで唯頭を垂れたまま、唖のように黙っていました。",
       "rubyHtml": "そこで<ruby>唯<rt>ただ</rt></ruby><ruby>頭<rt>かしら</rt></ruby>を<ruby>垂<rt>た</rt></ruby>れたまま、<ruby>唖<rt>おし</rt></ruby>のように<ruby>黙<rt>だま</rt></ruby>っていました。",
-      "translation": "于是他只低垂着头，宛如哑巴一般沉默不语。"
+      "translation": "于是他只低垂着头，宛如哑巴一般沉默不语。",
+      "translations": {
+        "zh-Hans": "于是他只低垂着头，宛如哑巴一般沉默不语。",
+        "zh-Hant": "於是他只低垂著頭，宛如啞巴一般沉默不語。",
+        "en": "So he simply kept his head bowed and remained completely silent, as though mute.",
+        "ja": "そこで、ただ下を向いたまま、一言もしゃべらずに黙っていました。",
+        "ko": "그래서 그저 고개를 숙인 채 벙어리처럼 입을 다물고 있었습니다.",
+        "vi": "Thế là chàng chỉ cúi gằm đầu xuống, im bặt như người câm.",
+        "th": "เขาจึงได้แต่ก้มหน้านิ่งและปิดปากเงียบสนิทราวกับคนใบ้",
+        "id": "Maka ia hanya menundukkan kepala dan terus diam seribu bahasa bagaikan orang bisu."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 88300,
       "ja": "すると閻魔大王は、持っていた鉄の笏を挙げて、顔中の鬚を逆立てながら、「その方はここをどこだと思う？",
       "rubyHtml": "すると<ruby>閻魔<rt>えんま</rt></ruby><ruby>大王<rt>だいおう</rt></ruby>は、<ruby>持<rt>も</rt></ruby>っていた<ruby>鉄<rt>てつ</rt></ruby>の<ruby>笏<rt>しゃく</rt></ruby>を<ruby>挙<rt>あ</rt></ruby>げて、<ruby>顔中<rt>かおじゅう</rt></ruby>の<ruby>鬚<rt>ひげ</rt></ruby>を<ruby>逆立<rt>さかだ</rt></ruby>てながら、「その<ruby>方<rt>ほう</rt></ruby>はここをどこだと<ruby>思<rt>おも</rt></ruby>う？",
-      "translation": "见此情形，阎魔大王高举手中铁笏，满脸须髯怒张，喝道：“你以为此地是何处？"
+      "translation": "见此情形，阎魔大王高举手中铁笏，满脸须髯怒张，喝道：“你以为此地是何处？",
+      "translations": {
+        "zh-Hans": "见此情形，阎魔大王高举手中铁笏，满脸须髯怒张，喝道：“你以为此地是何处？",
+        "zh-Hant": "見此情形，閻魔大王高舉手中鐵笏，滿臉鬚髯怒張，喝道：「你以為此地是何處？",
+        "en": "At that, King Enma raised the iron scepter in his hand, his beard bristling with fury, and roared: \"Where do you think you are?",
+        "ja": "すると閻魔大王は手に持っていた鉄の棒を振り上げ、顔のひげを怒りで逆立てながら、「お前はここをどこだと思っている？",
+        "ko": "그러자 염라대왕은 들고 있던 쇠 홀을 치켜들고 온 얼굴의 수염을 곤두세우며, “네놈은 이곳을 어디라고 생각하느냐?",
+        "vi": "Thấy vậy, Diêm Vương giơ cao thanh hốt bằng sắt trong tay, râu ria trên mặt dựng ngược lên, quát lớn: \"Ngươi tưởng đây là nơi nào?",
+        "th": "พญายมเห็นดังนั้นจึงชูแผ่นป้ายเหล็กในมือขึ้น หนวดเคราบนใบหน้าชี้ตั้งด้วยความพิโรธแล้วตวาดว่า “เจ้าคิดว่าที่นี่คือที่ใด",
+        "id": "Melihat itu, Raja Enma mengangkat tongkat besi di tangannya sambil janggut di wajahnya berdiri tegak penuh amarah, lalu membentak: \"Kau kira tempat apa ini?"
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 96240,
       "ja": "速に返答をすれば好し、さもなければ時を移さず、地獄の呵責に遇わせてくれるぞ」と、威丈高に罵りました。",
       "rubyHtml": "<ruby>速<rt>すみやか</rt></ruby>に<ruby>返答<rt>へんとう</rt></ruby>をすれば<ruby>好<rt>よ</rt></ruby>し、さもなければ<ruby>時<rt>とき</rt></ruby>を<ruby>移<rt>うつ</rt></ruby>さず、<ruby>地獄<rt>じごく</rt></ruby>の<ruby>呵責<rt>かしゃく</rt></ruby>に<ruby>遇<rt>あ</rt></ruby>わせてくれるぞ」と、<ruby>威丈高<rt>いたけだか</rt></ruby>に<ruby>罵<rt>ののし</rt></ruby>りました。",
-      "translation": "从实招来便罢，否则立刻叫你尝遍地狱酷刑！”他居高临下地厉声斥骂。"
+      "translation": "从实招来便罢，否则立刻叫你尝遍地狱酷刑！”他居高临下地厉声斥骂。",
+      "translations": {
+        "zh-Hans": "从实招来便罢，否则立刻叫你尝遍地狱酷刑！”他居高临下地厉声斥骂。",
+        "zh-Hant": "從實招來便罷，否則立刻叫你嘗遍地獄酷刑！」他居高臨下地厲聲斥罵。",
+        "en": "Answer promptly and all will be well; otherwise I shall subject you to the torments of Hell without a moment's delay!\" he thundered imperiously.",
+        "ja": "すぐに返事をすれば許すが、そうしなければ今すぐ地獄の厳しい罰を受けさせてやるぞ」と偉そうにどなりつけました。",
+        "ko": "당장 대답하면 좋으련만, 그렇지 않으면 지체 없이 지옥의 혹독한 형벌을 맛보게 해 주겠다!”라며 위압적으로 호통쳤습니다.",
+        "vi": "Mau trả lời ngay thì thôi, bằng không ta sẽ lập tức cho ngươi nếm trải cực hình địa ngục!\" ông lớn tiếng quát mắng đầy uy hiếp.",
+        "th": "จงรีบตอบมาเสียแต่โดยดี มิฉะนั้นข้าจะให้เจ้าลิ้มรสทัณฑ์ทรมานแห่งนรกเดี๋ยวนี้!” พระองค์ตวาดด่าอย่างเกรี้ยวกราดและน่าเกรงขาม",
+        "id": "Jika segera menjawab maka baiklah, bila tidak aku akan langsung membuatmu merasakan siksaan neraka tanpa menunda lagi!\" bentaknya dengan angkuh."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 100760,
       "ja": "が、杜子春は相変らず唇一つ動かしません。",
       "rubyHtml": "が、<ruby>杜子春<rt>とししゅん</rt></ruby>は<ruby>相変<rt>あいかわ</rt></ruby>らず<ruby>唇<rt>くちびる</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ<ruby>動<rt>うご</rt></ruby>かしません。",
-      "translation": "然而杜子春依然双唇紧抿，一动也不动。"
+      "translation": "然而杜子春依然双唇紧抿，一动也不动。",
+      "translations": {
+        "zh-Hans": "然而杜子春依然双唇紧抿，一动也不动。",
+        "zh-Hant": "然而杜子春依然雙唇緊抿，一動也不動。",
+        "en": "Yet Toshishun still did not move his lips by so much as a twitch.",
+        "ja": "しかし、杜子春は変わらず唇を少しも動かしませんでした。",
+        "ko": "하지만 두자춘은 여전히 입술 하나 까딱하지 않았습니다.",
+        "vi": "Thế nhưng Đỗ Tử Xuân vẫn giữ chặt môi, không hề nhúc nhích.",
+        "th": "ทว่าโทชิชุนก็ยังคงเม้มริมฝีปากสนิท ไม่ขยับเขยื้อนแม้แต่น้อย",
+        "id": "Namun Toshishun tetap tidak menggerakkan bibirnya sedikit pun."
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "漂う",
       "reading": "ただよう",
       "meaning": "飘荡，漂浮",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "飘荡，漂浮",
+        "zh-Hant": "飄盪，漂浮",
+        "en": "to drift; to float",
+        "ja": "空中や水上をゆらゆら動くこと",
+        "ko": "떠다니다, 표류하다",
+        "vi": "trôi nổi, lơ lửng",
+        "th": "ล่องลอย, ลอยเคว้งคว้าง",
+        "id": "melayang; mengapung; hanyut"
+      }
     },
     {
       "word": "跪く",
       "reading": "ひざまずく",
       "meaning": "跪下",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "跪下",
+        "zh-Hant": "跪下",
+        "en": "to kneel down",
+        "ja": "両ひざを地面につけて座ること",
+        "ko": "무릎을 꿇다",
+        "vi": "quỳ xuống",
+        "th": "คุกเข่า",
+        "id": "berlutut"
+      }
     },
     {
       "word": "戒め",
       "reading": "いましめ",
       "meaning": "告诫，戒律",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "告诫，戒律",
+        "zh-Hant": "告誡，戒律",
+        "en": "admonition; warning; precept",
+        "ja": "悪いことをしないようにする注意や約束",
+        "ko": "경계, 훈계, 계율",
+        "vi": "lời răn, giới luật",
+        "th": "คำตักเตือน, ข้อห้าม, ศีล",
+        "id": "peringatan; nasihat; pantangan"
+      }
     },
     {
       "word": "罵る",
       "reading": "ののしる",
       "meaning": "痛骂，斥骂",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "痛骂，斥骂",
+        "zh-Hant": "痛罵，斥罵",
+        "en": "to revile; to shout abuse at; to scold fiercely",
+        "ja": "激しい言葉で相手を悪く言ったり怒鳴ったりすること",
+        "ko": "욕하다, 꾸짖다, 호통치다",
+        "vi": "mắng nhiếc, quát mắng",
+        "th": "ด่าทอ, ตวาดด่า",
+        "id": "memaki; menghardik"
+      }
     },
     {
       "word": "相変らず",
       "reading": "あいかわらず",
       "meaning": "依然如故，照旧",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "依然如故，照旧",
+        "zh-Hant": "依然如故，照舊",
+        "en": "as ever; as usual; still the same",
+        "ja": "前と同じ様子で変わらないこと",
+        "ko": "여전히, 변함없이",
+        "vi": "vẫn như cũ, vẫn không đổi",
+        "th": "ยังคงเหมือนเดิม, เช่นเคย",
+        "id": "tetap sama seperti biasanya; masih tetap"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《杜子春》第五章 · 魂坠地狱森罗殿",
+    "zh-Hant": "N2 名著故事《杜子春》第五章・魂墜地獄森羅殿",
+    "en": "N2 Classic Story: Toshishun Ch. 5 — The Hall of Shinra and King Enma in Hell",
+    "ja": "杜子春（五）地獄の森羅殿と閻魔大王",
+    "ko": "N2 명작 이야기 《두자춘》 제5장 · 지옥의 삼라전과 염라대왕",
+    "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" Chương 5 · Điện Sâm La và Diêm Vương nơi địa ngục",
+    "th": "N2 วรรณกรรมคลาสสิก \"โทชิชุน\" บทที่ 5 · ตำหนักชินระและพญายมแห่งนรก",
+    "id": "N2 Cerita Klasik \"Toshishun\" Bab 5 · Istana Shinra dan Raja Enma di Neraka"
+  },
+  "summary_i18n": {
+    "zh-Hans": "杜子春的魂魄离体坠入地狱，经寒风呼啸的暗穴道被群鬼押至森罗殿阶前；面对阎魔大王雷霆般的怒喝与酷刑威胁，他紧守缄默之戒。",
+    "zh-Hant": "杜子春的魂魄離體墜入地獄，經寒風呼嘯的暗穴道被群鬼押至森羅殿階前；面對閻魔大王雷霆般的怒喝與酷刑威脅，他緊守緘默之戒。",
+    "en": "Toshishun's soul leaves his body and descends to Hell through the freezing, windswept Dark Cavern Road, where demons drag him before the Hall of Shinra; facing King Enma's thunderous interrogation and threats of torment, he strictly keeps his vow of silence.",
+    "ja": "杜子春の魂は体から離れて地獄へ下り、冷たい風の吹く闇穴道を通って鬼たちに森羅殿の階段前へ引き据えられる。雷のような声で脅す閻魔大王の前でも、彼は沈黙の戒めを守り抜く。",
+    "ko": "두자춘의 영혼은 몸에서 빠져나와 지옥으로 내려가고, 찬 바람이 몰아치는 암혈도를 지나 귀신들에게 끌려 삼라전 계단 앞에 꿇어앉는다. 천둥 같은 호통과 고문의 협박을 퍼붓는 염라대왕 앞에서도 그는 침묵의 계율을 굳게 지킨다.",
+    "vi": "Linh hồn Đỗ Tử Xuân rời khỏi thể xác rơi xuống địa ngục, băng qua con đường Ám Huyệt Đạo gió lạnh gào thét rồi bị bầy quỷ áp giải đến trước thềm điện Sâm La; trước tiếng quát như sấm và lời đe dọa cực hình của Diêm Vương, chàng vẫn giữ trọn lời răn im lặng.",
+    "th": "วิญญาณของโทชิชุนหลุดออกจากร่างดิ่งลงสู่นรก ผ่านเส้นทางมืดมิดที่ลมหนาวพัดกระหน่ำจนถูกเหล่าปีศาจคุมตัวไปยังหน้าบันไดตำหนักชินระ แม้ต้องเผชิญเสียงตวาดดั่งสายฟ้าและคำขู่ทรมานของพญายม เขาก็ยังคงยึดมั่นในคำสั่งห้ามปริปากอย่างเคร่งครัด",
+    "id": "Roh Toshishun keluar dari tubuhnya dan turun ke neraka melewati Jalan Gua Gelap yang berangin dingin, lalu diseret para iblis ke hadapan tangga Istana Shinra; menghadapi bentakan menggelegar dan ancaman siksaan Raja Enma, ia tetap teguh menjaga pantangan untuk tidak bersuara."
+  }
 }

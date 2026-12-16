@@ -31,7 +31,17 @@
       "endMs": 10800,
       "ja": "AI研究には、知能を必要とする行動が求められるタスクを自動化する機械の製作が関わってきます。",
       "rubyHtml": "AI<ruby>研究<rt>けんきゅう</rt></ruby>には、<ruby>知能<rt>ちのう</rt></ruby>を<ruby>必要<rt>ひつよう</rt></ruby>とする<ruby>行動<rt>こうどう</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められるタスクを<ruby>自動化<rt>じどうか</rt></ruby>する<ruby>機械<rt>きかい</rt></ruby>の<ruby>製作<rt>せいさく</rt></ruby>が<ruby>関<rt>かか</rt></ruby>わってきます。",
-      "translation": "人工智能研究涉及制造能够自动化执行需要智能行为的任务的机器。"
+      "translation": "人工智能研究涉及制造能够自动化执行需要智能行为的任务的机器。",
+      "translations": {
+        "zh-Hans": "人工智能研究涉及制造能够自动化执行需要智能行为的任务的机器。",
+        "zh-Hant": "人工智慧研究涉及製造能夠自動化執行需要智慧行為的任務的機器。",
+        "en": "AI research involves building machines that automate tasks requiring intelligent behavior.",
+        "ja": "AIの研究では、人の知能が必要な仕事を自動で行う機械を作ることが関係しています。",
+        "ko": "AI 연구에는 지능이 필요한 행동이 요구되는 작업을 자동화하는 기계를 제작하는 일이 포함됩니다.",
+        "vi": "Nghiên cứu AI liên quan đến việc chế tạo những cỗ máy tự động hóa các tác vụ đòi hỏi hành vi có trí tuệ.",
+        "th": "งานวิจัยด้าน AI เกี่ยวข้องกับการสร้างเครื่องจักรที่ทำหน้าที่อัตโนมัติในงานซึ่งต้องอาศัยพฤติกรรมอันชาญฉลาด",
+        "id": "Penelitian AI melibatkan pembuatan mesin yang mengotomatiskan tugas-tugas yang membutuhkan perilaku cerdas."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 26480,
       "ja": "AIはSF的な意味合いが強いものの、コンピュータサイエンスにおける非常に重要な分野を形成しており、行動、学習、知的適応を機械で処理します。",
       "rubyHtml": "AIはSF<ruby>的<rt>てき</rt></ruby>な<ruby>意味合<rt>いみあ</rt></ruby>いが<ruby>強<rt>つよ</rt></ruby>いものの、コンピュータサイエンスにおける<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>分野<rt>ぶんや</rt></ruby>を<ruby>形成<rt>けいせい</rt></ruby>しており、<ruby>行動<rt>こうどう</rt></ruby>、<ruby>学習<rt>がくしゅう</rt></ruby>、<ruby>知的適応<rt>ちてきてきおう</rt></ruby>を<ruby>機械<rt>きかい</rt></ruby>で<ruby>処理<rt>しょり</rt></ruby>します。",
-      "translation": "人工智能听起来虽充满科幻色彩，却已成为计算机科学中极其核心的领域，致力于用机器实现行动、学习与智能适应。"
+      "translation": "人工智能听起来虽充满科幻色彩，却已成为计算机科学中极其核心的领域，致力于用机器实现行动、学习与智能适应。",
+      "translations": {
+        "zh-Hans": "人工智能听起来虽充满科幻色彩，却已成为计算机科学中极其核心的领域，致力于用机器实现行动、学习与智能适应。",
+        "zh-Hant": "人工智慧聽起來雖充滿科幻色彩，卻已成為電腦科學中極其核心的領域，致力於用機器實現行動、學習與智慧適應。",
+        "en": "Although AI carries strong science-fiction overtones, it forms a vital branch of computer science that handles action, learning, and intelligent adaptation through machines.",
+        "ja": "AIはSFのようなイメージが強いですが、コンピュータ科学の中でとても重要な分野になっており、機械による行動や学習、環境への賢い適応を扱っています。",
+        "ko": "AI는 SF적인 느낌이 강하지만 컴퓨터 과학에서 매우 중요한 분야를 이루고 있으며, 행동과 학습, 지적 적응을 기계로 처리합니다.",
+        "vi": "Dù AI mang đậm màu sắc khoa học viễn tưởng, nó vẫn hình thành một lĩnh vực vô cùng quan trọng trong khoa học máy tính, xử lý hành động, học hỏi và khả năng thích ứng thông minh bằng máy móc.",
+        "th": "แม้ AI จะฟังดูมีกลิ่นอายนิยายวิทยาศาสตร์อยู่มาก แต่ก็ได้กลายเป็นสาขาที่สำคัญอย่างยิ่งในวิทยาการคอมพิวเตอร์ ซึ่งใช้เครื่องจักรประมวลผลการกระทำ การเรียนรู้ และการปรับตัวอย่างชาญฉลาด",
+        "id": "Meskipun AI bernuansa fiksi ilmiah yang kuat, bidang ini menjadi cabang sangat penting dalam ilmu komputer yang memproses tindakan, pembelajaran, dan adaptasi cerdas dengan mesin."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 45220,
       "ja": "技術は、仮想社会科見学による学習方法を提供します。生徒たちは、教室に居ながらにして、博物館の工芸品を見たり、水族館を訪れたり、美しい芸術を鑑賞したりできます。",
       "rubyHtml": "<ruby>技術<rt>ぎじゅつ</rt></ruby>は、<ruby>仮想<rt>かそう</rt></ruby><ruby>社会科見学<rt>しゃかいかけんがく</rt></ruby>による<ruby>学習方法<rt>がくしゅうほうほう</rt></ruby>を<ruby>提供<rt>ていきょう</rt></ruby>します。<ruby>生徒<rt>せいと</rt></ruby>たちは、<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>居<rt>い</rt></ruby>ながらにして、<ruby>博物館<rt>はくぶつかん</rt></ruby>の<ruby>工芸品<rt>こうげいひん</rt></ruby>を<ruby>見<rt>み</rt></ruby>たり、<ruby>水族館<rt>すいぞくかん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れたり、<ruby>美<rt>うつく</rt></ruby>しい<ruby>芸術<rt>げいじゅつ</rt></ruby>を<ruby>鑑賞<rt>かんしょう</rt></ruby>したりできます。",
-      "translation": "现代科技带来了“虚拟社会实践”的新学习方式。学生们足不出教室，就能参观博物馆藏品、游览水族馆并欣赏精美艺术。"
+      "translation": "现代科技带来了“虚拟社会实践”的新学习方式。学生们足不出教室，就能参观博物馆藏品、游览水族馆并欣赏精美艺术。",
+      "translations": {
+        "zh-Hans": "现代科技带来了“虚拟社会实践”的新学习方式。学生们足不出教室，就能参观博物馆藏品、游览水族馆并欣赏精美艺术。",
+        "zh-Hant": "現代科技帶來了「虛擬社會實踐」的新學習方式。學生們足不出教室，就能參觀博物館藏品、遊覽水族館並欣賞精美藝術。",
+        "en": "Technology offers a way to learn through virtual field trips. Without ever leaving the classroom, students can view museum artifacts, visit aquariums, and appreciate fine art.",
+        "ja": "デジタル技術を使うと、オンラインでの仮想見学という学び方ができます。生徒は教室にいながら、博物館の展示品を見たり、水族館へ行ったり、美しい芸術を楽しんだりできます。",
+        "ko": "기술은 가상 사회과 견학을 통한 학습 방법을 제공합니다. 학생들은 교실에 있으면서도 박물관의 공예품을 보거나 수족관을 방문하고 아름다운 예술을 감상할 수 있습니다.",
+        "vi": "Công nghệ mang lại phương pháp học tập thông qua các chuyến tham quan thực tế ảo. Ngay tại lớp học, học sinh vẫn có thể ngắm hiện vật bảo tàng, tham quan thủy cung và thưởng thức những tác phẩm nghệ thuật tuyệt đẹp.",
+        "th": "เทคโนโลยีมอบวิธีการเรียนรู้ผ่านการทัศนศึกษาเสมือนจริง นักเรียนสามารถชมโบราณวัตถุในพิพิธภัณฑ์ เยี่ยมชมพิพิธภัณฑ์สัตว์น้ำ และชื่นชมงานศิลปะอันงดงามได้โดยไม่ต้องออกจากห้องเรียน",
+        "id": "Teknologi menyediakan metode belajar melalui kunjungan lapangan virtual. Tanpa meninggalkan ruang kelas, siswa dapat melihat artefak museum, mengunjungi akuarium, dan menikmati karya seni yang indah."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 57300,
       "ja": "また、校外学習を仮想的に共有することは、旅行を振り返るとともに、今後の授業で経験を共有するうえですばらしい方法です。",
       "rubyHtml": "また、<ruby>校外学習<rt>こうがいがくしゅう</rt></ruby>を<ruby>仮想的<rt>かそうてき</rt></ruby>に<ruby>共有<rt>きょうゆう</rt></ruby>することは、<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>振<rt>ふ</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>るとともに、<ruby>今後<rt>こんご</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>で<ruby>経験<rt>けいけん</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>するうえですばらしい<ruby>方法<rt>ほうほう</rt></ruby>です。",
-      "translation": "此外，通过线上虚拟方式分享校外实践经历，既能复盘旅程收获，也是今后课堂共享见闻的绝佳途径。"
+      "translation": "此外，通过线上虚拟方式分享校外实践经历，既能复盘旅程收获，也是今后课堂共享见闻的绝佳途径。",
+      "translations": {
+        "zh-Hans": "此外，通过线上虚拟方式分享校外实践经历，既能复盘旅程收获，也是今后课堂共享见闻的绝佳途径。",
+        "zh-Hant": "此外，透過線上虛擬方式分享校外實踐經歷，既能復盤旅程收穫，也是今後課堂共享見聞的絕佳途徑。",
+        "en": "Furthermore, sharing field trips virtually is a wonderful way to reflect on the journey and pass those experiences on in future classes.",
+        "ja": "また、校外学習の体験をオンラインで共有することは、旅行を振り返るためにも、これからの授業で経験を分かち合うためにもとても良い方法です。",
+        "ko": "또한 교외 학습을 가상으로 공유하는 것은 여행을 되돌아보는 동시에 앞으로의 수업에서 경험을 나누는 훌륭한 방법입니다.",
+        "vi": "Ngoài ra, việc chia sẻ trực tuyến các chuyến học tập ngoại khóa là một cách tuyệt vời để nhìn lại hành trình cũng như chia sẻ trải nghiệm trong các tiết học sau này.",
+        "th": "นอกจากนี้ การแบ่งปันประสบการณ์การเรียนรู้นอกห้องเรียนในรูปแบบเสมือนจริงยังเป็นวิธีที่ยอดเยี่ยมในการทบทวนการเดินทางและถ่ายทอดประสบการณ์สู่ชั้นเรียนในอนาคต",
+        "id": "Selain itu, berbagi pengalaman studi lapangan secara virtual merupakan cara yang luar biasa untuk merefleksikan perjalanan sekaligus membagikan pengalaman tersebut di kelas-kelas mendatang."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 74640,
       "ja": "ブログは生徒の文章力を向上させるのにも役立ちます。ブログを書き始めたばかりの学生は文法もつづりもいい加減になりがちですが、読み手がいることでそこに変化が生まれます。",
       "rubyHtml": "ブログは<ruby>生徒<rt>せいと</rt></ruby>の<ruby>文章力<rt>ぶんしょうりょく</rt></ruby>を<ruby>向上<rt>こうじょう</rt></ruby>させるのにも<ruby>役立<rt>やくだ</rt></ruby>ちます。ブログを<ruby>書<rt>か</rt></ruby>き<ruby>始<rt>はじ</rt></ruby>めたばかりの<ruby>学生<rt>がくせい</rt></ruby>は<ruby>文法<rt>ぶんぽう</rt></ruby>もつづりもいい<ruby>加減<rt>かげん</rt></ruby>になりがちですが、<ruby>読<rt>よ</rt></ruby>み<ruby>手<rt>て</rt></ruby>がいることでそこに<ruby>変化<rt>へんか</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれます。",
-      "translation": "写博客也有助于提升学生的写作能力。刚开始写博客的学生常常疏忽语法和拼写，但一旦有了真实读者，这种习惯就会明显改善。"
+      "translation": "写博客也有助于提升学生的写作能力。刚开始写博客的学生常常疏忽语法和拼写，但一旦有了真实读者，这种习惯就会明显改善。",
+      "translations": {
+        "zh-Hans": "写博客也有助于提升学生的写作能力。刚开始写博客的学生常常疏忽语法和拼写，但一旦有了真实读者，这种习惯就会明显改善。",
+        "zh-Hant": "寫部落格也有助於提升學生的寫作能力。剛開始寫部落格的學生常常疏忽語法和拼寫，但一旦有了真實讀者，這種習慣就會明顯改善。",
+        "en": "Blogs also help improve students' writing skills. Students who have just started blogging tend to be careless with grammar and spelling, but having real readers brings about a change.",
+        "ja": "ブログは生徒の文章力を高めるのにも役に立ちます。書き始めたばかりの学生は文法や言葉のつづりが雑になりがちですが、読む人がいると意識が変わってきます。",
+        "ko": "블로그는 학생들의 작문 능력을 향상하는 데도 도움이 됩니다. 블로그를 막 쓰기 시작한 학생들은 문법과 철자에 소홀하기 쉽지만, 독자가 생기면 변화가 일어납니다.",
+        "vi": "Viết blog cũng giúp nâng cao kỹ năng viết của học sinh. Những bạn mới bắt đầu viết blog thường dễ cẩu thả về ngữ pháp và chính tả, nhưng khi có người đọc thật sự, thói quen đó sẽ thay đổi.",
+        "th": "การเขียนบล็อกยังช่วยพัฒนาทักษะการเขียนของนักเรียนได้อีกด้วย นักเรียนที่เพิ่งเริ่มเขียนบล็อกมักจะละเลยไวยากรณ์และการสะกดคำ แต่เมื่อมีผู้อ่านจริง สิ่งเหล่านั้นจะเริ่มเปลี่ยนแปลงไปในทางที่ดีขึ้น",
+        "id": "Blog juga membantu meningkatkan kemampuan menulis siswa. Siswa yang baru mulai menulis blog cenderung ceroboh dalam tata bahasa dan ejaan, tetapi keberadaan pembaca membuat kebiasaan itu berubah."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 89130,
       "ja": "学生は最も批判的な読み手であることが多いので、ブログの書き手は批判を避けるために文章を改善しようとする努力を始めます。",
       "rubyHtml": "<ruby>学生<rt>がくせい</rt></ruby>は<ruby>最<rt>もっと</rt></ruby>も<ruby>批判的<rt>ひはんてき</rt></ruby>な<ruby>読<rt>よ</rt></ruby>み<ruby>手<rt>て</rt></ruby>であることが<ruby>多<rt>おお</rt></ruby>いので、ブログの<ruby>書<rt>か</rt></ruby>き<ruby>手<rt>て</rt></ruby>は<ruby>批判<rt>ひはん</rt></ruby>を<ruby>避<rt>さ</rt></ruby>けるために<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>しようとする<ruby>努力<rt>どりょく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。",
-      "translation": "由于学生往往是最具批判性的读者，博客作者为了避免批评，会开始努力改进自己的文章。"
+      "translation": "由于学生往往是最具批判性的读者，博客作者为了避免批评，会开始努力改进自己的文章。",
+      "translations": {
+        "zh-Hans": "由于学生往往是最具批判性的读者，博客作者为了避免批评，会开始努力改进自己的文章。",
+        "zh-Hant": "由於學生往往是最具批判性的讀者，部落格作者為了避免批評，會開始努力改進自己的文章。",
+        "en": "Because students are often the most critical readers, blog writers begin making an effort to polish their writing in order to avoid criticism.",
+        "ja": "学生は一番厳しく文章を読むことが多いので、ブログを書く人は批判されないように、より良い文章を書こうと努力するようになります。",
+        "ko": "학생들은 가장 비판적인 독자인 경우가 많기 때문에, 블로그 작성자는 비판을 피하기 위해 글을 개선하려는 노력을 기울이기 시작합니다.",
+        "vi": "Vì học sinh thường là những độc giả hay phê bình nhất, người viết blog sẽ bắt đầu nỗ lực trau chuốt bài viết của mình để tránh bị chỉ trích.",
+        "th": "เนื่องจากนักเรียนมักเป็นผู้อ่านที่วิพากษ์วิจารณ์เก่งที่สุด ผู้เขียนบล็อกจึงเริ่มพยายามปรับปรุงงานเขียนของตนเพื่อหลีกเลี่ยงคำวิจารณ์",
+        "id": "Karena siswa sering kali menjadi pembaca yang paling kritis, penulis blog mulai berusaha memperbaiki tulisannya demi menghindari kritik."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 112570,
       "ja": "ブログを適切に使用することで、「学生たちの分析力や批判力が向上する。インターネット素材に積極的に対応することで、学生たちは他者が書いた文脈で自己の立場を定義し、具体的な問題について自己の見解を示すことができる」（Oravec,2002）。",
       "rubyHtml": "ブログを<ruby>適切<rt>てきせつ</rt></ruby>に<ruby>使用<rt>しよう</rt></ruby>することで、「<ruby>学生<rt>がくせい</rt></ruby>たちの<ruby>分析力<rt>ぶんせきりょく</rt></ruby>や<ruby>批判力<rt>ひはんりょく</rt></ruby>が<ruby>向上<rt>こうじょう</rt></ruby>する。インターネット<ruby>素材<rt>そざい</rt></ruby>に<ruby>積極的<rt>せっきょくてき</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>することで、<ruby>学生<rt>がくせい</rt></ruby>たちは<ruby>他者<rt>たしゃ</rt></ruby>が<ruby>書<rt>か</rt></ruby>いた<ruby>文脈<rt>ぶんみゃく</rt></ruby>で<ruby>自己<rt>じこ</rt></ruby>の<ruby>立場<rt>たちば</rt></ruby>を<ruby>定義<rt>ていぎ</rt></ruby>し、<ruby>具体的<rt>ぐたいてき</rt></ruby>な<ruby>問題<rt>もんだい</rt></ruby>について<ruby>自己<rt>じこ</rt></ruby>の<ruby>見解<rt>けんかい</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>すことができる」（Oravec,2002）。",
-      "translation": "善用博客能提升学生的分析与批判能力：积极接触网络资料能帮助他们在他人论述的语境中确立立场，并针对具体议题表达独立见解（Oravec, 2002）。"
+      "translation": "善用博客能提升学生的分析与批判能力：积极接触网络资料能帮助他们在他人论述的语境中确立立场，并针对具体议题表达独立见解（Oravec, 2002）。",
+      "translations": {
+        "zh-Hans": "善用博客能提升学生的分析与批判能力：积极接触网络资料能帮助他们在他人论述的语境中确立立场，并针对具体议题表达独立见解（Oravec, 2002）。",
+        "zh-Hant": "善用部落格能提升學生的分析與批判能力：積極接觸網路資料能幫助他們在他人論述的語境中確立立場，並針對具體議題表達獨立見解（Oravec, 2002）。",
+        "en": "Used properly, blogs \"enhance students' analytical and critical thinking skills. By actively engaging with internet materials, students can define their own stance within the context of others' writing and express their views on specific issues\" (Oravec, 2002).",
+        "ja": "ブログを上手に活用すると、「学生の分析する力や批判的に考える力が高まります。インターネット上の情報に積極的に関わることで、ほかの人の意見を踏まえて自分の立場を決め、具体的な問題について自分の考えを示せるようになります」（Oravec, 2002）。",
+        "ko": "블로그를 적절히 활용하면 \"학생들의 분석력과 비판력이 향상됩니다. 인터넷 자료에 적극적으로 대응함으로써 학생들은 타인이 쓴 문맥 속에서 자신의 입장을 정립하고 구체적인 문제에 대해 자기 견해를 제시할 수 있습니다\"(Oravec, 2002).",
+        "vi": "Sử dụng blog đúng cách sẽ giúp \"nâng cao năng lực phân tích và tư duy phản biện của học sinh. Khi chủ động tương tác với tư liệu trên internet, học sinh có thể xác định lập trường của bản thân trong bối cảnh bài viết của người khác và trình bày quan điểm riêng về những vấn đề cụ thể\" (Oravec, 2002).",
+        "th": "การใช้บล็อกอย่างเหมาะสมจะช่วย \"ยกระดับทักษะการวิเคราะห์และการคิดเชิงวิพากษ์ของนักเรียน การมีปฏิสัมพันธ์เชิงรุกกับข้อมูลบนอินเทอร์เน็ตช่วยให้นักเรียนกำหนดจุดยืนของตนเองภายในบริบทงานเขียนของผู้อื่น และแสดงความคิดเห็นต่อประเด็นเฉพาะได้\" (Oravec, 2002)",
+        "id": "Dengan memanfaatkan blog secara tepat, \"kemampuan analisis dan berpikir kritis siswa akan meningkat. Melalui keterlibatan aktif dengan materi internet, siswa dapat menetapkan sikap mereka sendiri dalam konteks tulisan orang lain dan mengemukakan pandangan terhadap isu-isu konkret\" (Oravec, 2002)."
+      }
     }
   ],
   "vocab": [
@@ -87,31 +157,101 @@
       "word": "自動化",
       "reading": "じどうか",
       "meaning": "自动化",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "自动化",
+        "zh-Hant": "自動化",
+        "en": "automation",
+        "ja": "人の手を借りずに機械などが自動で動くようにすること",
+        "ko": "자동화",
+        "vi": "tự động hóa",
+        "th": "ระบบอัตโนมัติ, การทำให้เป็นอัตโนมัติ",
+        "id": "otomatisasi"
+      }
     },
     {
       "word": "知的適応",
       "reading": "ちてきてきおう",
       "meaning": "智能适应",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "智能适应",
+        "zh-Hant": "智慧適應",
+        "en": "intelligent adaptation",
+        "ja": "状況に合わせて知能を使い柔軟に対応すること",
+        "ko": "지적 적응",
+        "vi": "thích ứng thông minh",
+        "th": "การปรับตัวอย่างชาญฉลาด",
+        "id": "adaptasi cerdas"
+      }
     },
     {
       "word": "仮想",
       "reading": "かそう",
       "meaning": "虚拟的",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "虚拟的",
+        "zh-Hant": "虛擬的",
+        "en": "virtual, hypothetical",
+        "ja": "実際にはないものをコンピュータなどで作り出すこと",
+        "ko": "가상",
+        "vi": "ảo, giả lập",
+        "th": "เสมือนจริง, สมมติ",
+        "id": "virtual, maya"
+      }
     },
     {
       "word": "批判的",
       "reading": "ひはんてき",
       "meaning": "批判性的",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "批判性的",
+        "zh-Hant": "批判性的",
+        "en": "critical (analytical or fault-finding)",
+        "ja": "物事の良い点・悪い点をよく考えて評価する様子",
+        "ko": "비판적",
+        "vi": "mang tính phê phán, phản biện",
+        "th": "เชิงวิพากษ์, เชิงวิจารณ์",
+        "id": "kritis"
+      }
     },
     {
       "word": "文脈",
       "reading": "ぶんみゃく",
       "meaning": "语境、上下文",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "语境、上下文",
+        "zh-Hant": "語境、上下文",
+        "en": "context",
+        "ja": "文章の前後のつながりや背景",
+        "ko": "문맥, 맥락",
+        "vi": "ngữ cảnh, văn cảnh",
+        "th": "บริบท",
+        "id": "konteks"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 科技教育：人工智能与数字化校园学习",
+    "zh-Hant": "N1 科技教育：人工智慧與數位化校園學習",
+    "en": "N1 Tech & Education: AI Research, Virtual Field Trips, and Student Blogs",
+    "ja": "AI研究・仮想見学と学生ブログの学習効果",
+    "ko": "N1 과학기술·교육: 인공지능 연구, 가상 견학과 학생 블로그의 학습 효과",
+    "vi": "N1 Công nghệ & Giáo dục: Nghiên cứu AI, tham quan ảo và hiệu quả học tập từ blog sinh viên",
+    "th": "N1 เทคโนโลยีและการศึกษา: งานวิจัย AI การทัศนศึกษาเสมือนจริง และผลการเรียนรู้จากบล็อกนักเรียน",
+    "id": "N1 Teknologi & Pendidikan: Riset AI, Kunjungan Virtual, dan Efek Belajar Blog Siswa"
+  },
+  "summary_i18n": {
+    "zh-Hans": "7 句同源科技与教育论述：人工智能的学科定位、教室虚拟社会实践，以及学生写博客如何倒逼写作规范与批判性思维。",
+    "zh-Hant": "7 句同源科技與教育論述：人工智慧的學科定位、教室虛擬社會實踐，以及學生寫部落格如何促使寫作規範與批判性思維提升。",
+    "en": "Seven connected passages on technology and education: the academic scope of AI, virtual field trips from the classroom, and how student blogging improves writing standards and critical thinking.",
+    "ja": "科学技術と教育に関する7つの文章です。コンピュータサイエンスにおけるAIの位置づけ、教室から参加できる仮想社会科見学、そしてブログ執筆が学生の文章力や批判的思考をどう高めるかを学びます。",
+    "ko": "과학기술과 교육에 관한 7개의 연관 지문입니다. 컴퓨터 과학에서의 AI의 위상, 교실 속 가상 사회과 견학, 그리고 블로그 글쓰기가 학생들의 작문 능력과 비판적 사고를 어떻게 끌어올리는지 다룹니다.",
+    "vi": "7 đoạn văn cùng chủ đề về công nghệ và giáo dục: vị trí học thuật của trí tuệ nhân tạo, tham quan thực tế ảo ngay tại lớp học, và cách viết blog giúp học sinh rèn chuẩn mực viết lách cùng tư duy phản biện.",
+    "th": "7 ประโยคต่อเนื่องด้านเทคโนโลยีและการศึกษา: บทบาทของ AI ในวิทยาการคอมพิวเตอร์ การทัศนศึกษาเสมือนจริงจากในห้องเรียน และการเขียนบล็อกที่ช่วยพัฒนาทักษะการเขียนและการคิดเชิงวิพากษ์ของนักเรียน",
+    "id": "Tujuh kalimat serumpun tentang teknologi dan pendidikan: posisi AI dalam ilmu komputer, kunjungan lapangan virtual dari ruang kelas, serta bagaimana menulis blog mendorong kualitas tulisan dan berpikir kritis siswa."
+  }
 }

@@ -31,7 +31,17 @@
       "endMs": 8210,
       "ja": "しかし、シェンゲン圏は、この点では一国のように機能します。",
       "rubyHtml": "しかし、シェンゲン<ruby>圏<rt>けん</rt></ruby>は、この<ruby>点<rt>てん</rt></ruby>では<ruby>一国<rt>いっこく</rt></ruby>のように<ruby>機能<rt>きのう</rt></ruby>します。",
-      "translation": "不过，申根区在这一点上如同一个国家般运作。"
+      "translation": "不过，申根区在这一点上如同一个国家般运作。",
+      "translations": {
+        "zh-Hans": "不过，申根区在这一点上如同一个国家般运作。",
+        "zh-Hant": "不過，申根區在這一點上如同一個國家般運作。",
+        "en": "However, in this respect, the Schengen Area functions just like a single country.",
+        "ja": "しかし、シェンゲン圏は、この点については一つの国と同じように働いています。",
+        "ko": "하지만 솅겐 지역은 이 점에 있어서 마치 하나의 국가처럼 기능합니다.",
+        "vi": "Tuy nhiên, về mặt này thì khu vực Schengen hoạt động giống như một quốc gia duy nhất.",
+        "th": "อย่างไรก็ตาม ในแง่นี้เขตเชงเก้นทำหน้าที่เสมือนเป็นประเทศเดียวกัน",
+        "id": "Namun, dalam hal ini, kawasan Schengen berfungsi layaknya satu negara."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 20420,
       "ja": "同じように、シェンゲンビザさえ取得すれば、シェンゲン加盟国のビザを個別に申請する必要がなくなり、時間、費用、事務処理の手間が相当に省けます。",
       "rubyHtml": "<ruby>同<rt>おな</rt></ruby>じように、シェンゲンビザさえ<ruby>取得<rt>しゅとく</rt></ruby>すれば、シェンゲン<ruby>加盟国<rt>かめいこく</rt></ruby>のビザを<ruby>個別<rt>こべつ</rt></ruby>に<ruby>申請<rt>しんせい</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>がなくなり、<ruby>時間<rt>じかん</rt></ruby>、<ruby>費用<rt>ひよう</rt></ruby>、<ruby>事務処理<rt>じむしょり</rt></ruby>の<ruby>手間<rt>てま</rt></ruby>が<ruby>相当<rt>そうとう</rt></ruby>に<ruby>省<rt>はぶ</rt></ruby>けます。",
-      "translation": "同样，只要办好申根签证，就无需逐个申请各申根成员国签证，能省下大量时间、费用和手续。"
+      "translation": "同样，只要办好申根签证，就无需逐个申请各申根成员国签证，能省下大量时间、费用和手续。",
+      "translations": {
+        "zh-Hans": "同样，只要办好申根签证，就无需逐个申请各申根成员国签证，能省下大量时间、费用和手续。",
+        "zh-Hant": "同樣，只要辦好申根簽證，就無需逐個申請各申根成員國簽證，能省下大量時間、費用和手續。",
+        "en": "Similarly, once you obtain a Schengen visa, you no longer need to apply separately for visas to each Schengen member state, saving considerable time, money, and paperwork.",
+        "ja": "同じように、シェンゲンビザを取っておけば、それぞれの国のビザを別々に申し込む必要がなくなり、時間やお金、手続きの手間を大きく減らせます。",
+        "ko": "마찬가지로 솅겐 비자만 발급받으면 각 솅겐 가입국의 비자를 따로 신청할 필요가 없어져 시간, 비용, 서류 처리의 번거로움을 크게 줄일 수 있습니다.",
+        "vi": "Tương tự, chỉ cần xin được thị thực Schengen thì bạn không cần xin thị thực riêng lẻ cho từng nước thành viên nữa, giúp tiết kiệm đáng kể thời gian, chi phí và thủ tục giấy tờ.",
+        "th": "เช่นเดียวกัน เพียงแค่ได้รับวีซ่าเชงเก้น ก็ไม่จำเป็นต้องยื่นขอวีซ่าของแต่ละประเทศสมาชิกแยกกัน ช่วยประหยัดทั้งเวลา ค่าใช้จ่าย และความยุ่งยากด้านเอกสารได้มาก",
+        "id": "Demikian pula, cukup dengan mendapatkan visa Schengen, Anda tidak perlu lagi mengajukan visa untuk tiap negara anggota Schengen secara terpisah, sehingga sangat menghemat waktu, biaya, dan urusan administrasi."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 40310,
       "ja": "サンクトペテルブルクのクルーズには街での滞在時間が含まれています。クルーズの乗客はビザが免除されます（条件を確認してください）。",
       "rubyHtml": "サンクトペテルブルクのクルーズには<ruby>街<rt>まち</rt></ruby>での<ruby>滞在時間<rt>たいざいじかん</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれています。クルーズの<ruby>乗客<rt>じょうきゃく</rt></ruby>はビザが<ruby>免除<rt>めんじょ</rt></ruby>されます（<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください）。",
-      "translation": "圣彼得堡邮轮行程包含市区停留时间。邮轮乘客可享受免签入境（请提前确认适用条件）。"
+      "translation": "圣彼得堡邮轮行程包含市区停留时间。邮轮乘客可享受免签入境（请提前确认适用条件）。",
+      "translations": {
+        "zh-Hans": "圣彼得堡邮轮行程包含市区停留时间。邮轮乘客可享受免签入境（请提前确认适用条件）。",
+        "zh-Hant": "聖彼得堡郵輪行程包含市區停留時間。郵輪乘客可享受免簽入境（請提前確認適用條件）。",
+        "en": "Cruises to St. Petersburg include time to stay in the city. Cruise passengers are exempt from needing a visa (please check the eligibility conditions).",
+        "ja": "サンクトペテルブルクのクルーズ旅行には、街で過ごす時間も含まれています。船の乗客はビザが不要になりますが、事前に条件を確認してください。",
+        "ko": "상트페테르부르크 크루즈에는 시내 체류 시간이 포함되어 있습니다. 크루즈 승객은 비자가 면제됩니다(적용 조건을 미리 확인하세요).",
+        "vi": "Hành trình du thuyền đến St. Petersburg có bao gồm thời gian lưu lại trong thành phố. Hành khách đi du thuyền được miễn thị thực (vui lòng kiểm tra trước các điều kiện áp dụng).",
+        "th": "ทริปเรือสำราญไปเซนต์ปีเตอร์สเบิร์กรวมเวลาแวะเที่ยวในเมืองไว้ด้วย ผู้โดยสารเรือสำราญจะได้รับการยกเว้นวีซ่า (กรุณาตรวจสอบเงื่อนไขให้เรียบร้อย)",
+        "id": "Perjalanan kapal pesiar ke St. Petersburg sudah mencakup waktu singgah di dalam kota. Penumpang kapal pesiar dibebaskan dari visa (silakan periksa syarat dan ketentuannya terlebih dahulu)."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 57780,
       "ja": "クルーズによっては案内書にドイツのベルリンが載っています。上の地図からおわかりのように、ベルリンは海から離れており、市街観光はクルーズ料金とは別になります。",
       "rubyHtml": "クルーズによっては<ruby>案内書<rt>あんないしょ</rt></ruby>にドイツのベルリンが<ruby>載<rt>の</rt></ruby>っています。<ruby>上<rt>うえ</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>からおわかりのように、ベルリンは<ruby>海<rt>うみ</rt></ruby>から<ruby>離<rt>はな</rt></ruby>れており、<ruby>市街観光<rt>しがいかんこう</rt></ruby>はクルーズ<ruby>料金<rt>りょうきん</rt></ruby>とは<ruby>別<rt>べつ</rt></ruby>になります。",
-      "translation": "部分邮轮手册里会写到德国柏林。但从上方地图可以看出，柏林离海很远，市区观光费用通常不包含在船票内。"
+      "translation": "部分邮轮手册里会写到德国柏林。但从上方地图可以看出，柏林离海很远，市区观光费用通常不包含在船票内。",
+      "translations": {
+        "zh-Hans": "部分邮轮手册里会写到德国柏林。但从上方地图可以看出，柏林离海很远，市区观光费用通常不包含在船票内。",
+        "zh-Hant": "部分郵輪手冊裡會寫到德國柏林。但從上方地圖可以看出，柏林離海很遠，市區觀光費用通常不包含在船票內。",
+        "en": "Some cruise brochures list Berlin, Germany. As you can see from the map above, Berlin is far from the sea, so city sightseeing is charged separately from the cruise fare.",
+        "ja": "クルーズによってはパンフレットにドイツのベルリンが載っています。上の地図を見ればわかるように、ベルリンは海から遠いので、街の観光代はクルーズ料金とは別にかかります。",
+        "ko": "일부 크루즈 안내서에는 독일 베를린이 실려 있습니다. 위 지도에서 알 수 있듯이 베를린은 바다에서 떨어져 있어 시내 관광은 크루즈 요금과 별도입니다.",
+        "vi": "Một số tài liệu giới thiệu du thuyền có ghi điểm đến là Berlin của Đức. Như bạn thấy trên bản đồ phía trên, Berlin nằm xa biển nên chi phí tham quan nội thành sẽ tính riêng ngoài giá vé du thuyền.",
+        "th": "โบรชัวร์เรือสำราญบางแห่งอาจมีชื่อกรุงเบอร์ลินของเยอรมนีระบุไว้ ดังที่เห็นจากแผนที่ด้านบน เบอร์ลินอยู่ห่างจากทะเลมาก ค่าเที่ยวชมเมืองจึงแยกต่างหากจากค่าตั๋วเรือสำราญ",
+        "id": "Beberapa brosur kapal pesiar mencantumkan Berlin, Jerman. Seperti yang terlihat pada peta di atas, Berlin jauh dari laut sehingga biaya wisata kota terpisah dari tarif kapal pesiar."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 71820,
       "ja": "初めての海外旅行なら、おそらく周囲の人たちは辛抱強く、理解しようとする気持ちで対応してくれるでしょう。旅行者に慣れが必要だと知っているからです。",
       "rubyHtml": "<ruby>初<rt>はじ</rt></ruby>めての<ruby>海外旅行<rt>かいがいりょこう</rt></ruby>なら、おそらく<ruby>周囲<rt>しゅうい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは<ruby>辛抱強<rt>しんぼうづよ</rt></ruby>く、<ruby>理解<rt>りかい</rt></ruby>しようとする<ruby>気持<rt>きも</rt></ruby>ちで<ruby>対応<rt>たいおう</rt></ruby>してくれるでしょう。<ruby>旅行者<rt>りょこうしゃ</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れが<ruby>必要<rt>ひつよう</rt></ruby>だと<ruby>知<rt>し</rt></ruby>っているからです。",
-      "translation": "如果是第一次出国旅行，周围的人大概都会耐心地、带着理解的心态对待你，因为他们知道旅行者需要时间适应。"
+      "translation": "如果是第一次出国旅行，周围的人大概都会耐心地、带着理解的心态对待你，因为他们知道旅行者需要时间适应。",
+      "translations": {
+        "zh-Hans": "如果是第一次出国旅行，周围的人大概都会耐心地、带着理解的心态对待你，因为他们知道旅行者需要时间适应。",
+        "zh-Hant": "如果是第一次出國旅行，周圍的人大概都會耐心地、帶著理解的心態對待你，因為他們知道旅行者需要時間適應。",
+        "en": "If it is your first trip abroad, the people around you will probably treat you with patience and understanding, because they know travelers need time to adjust.",
+        "ja": "初めての海外旅行なら、きっと周りの人は我慢強く、理解しようとしながら接してくれるでしょう。旅行者が慣れるのに時間が必要だとわかっているからです。",
+        "ko": "첫 해외여행이라면 아마 주변 사람들이 인내심을 가지고 이해하려는 태도로 대해 줄 것입니다. 여행자에게 적응할 시간이 필요하다는 것을 알고 있기 때문입니다.",
+        "vi": "Nếu đây là lần đầu tiên bạn đi du lịch nước ngoài, có lẽ những người xung quanh sẽ đối xử với bạn một cách kiên nhẫn và cảm thông, vì họ biết du khách cần thời gian để làm quen.",
+        "th": "หากเป็นการเดินทางไปต่างประเทศครั้งแรก คนรอบข้างคงจะปฏิบัติต่อคุณด้วยความอดทนและพยายามเข้าใจ เพราะพวกเขารู้ดีว่านักเดินทางต้องใช้เวลาในการปรับตัว",
+        "id": "Jika ini pertama kalinya Anda bepergian ke luar negeri, orang-orang di sekitar kemungkinan akan bersikap sabar dan penuh pengertian, karena mereka tahu pelancong butuh waktu untuk beradaptasi."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 85130,
       "ja": "再入国ショックは（新婚旅行の時期が少ない）カルチャーショックよりも早く訪れ、長引き、より症状が悪化することがあります。",
       "rubyHtml": "<ruby>再入国<rt>さいにゅうこく</rt></ruby>ショックは（<ruby>新婚旅行<rt>しんこんりょこう</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない）カルチャーショックよりも<ruby>早<rt>はや</rt></ruby>く<ruby>訪<rt>おとず</rt></ruby>れ、<ruby>長引<rt>ながび</rt></ruby>き、より<ruby>症状<rt>しょうじょう</rt></ruby>が<ruby>悪化<rt>あっか</rt></ruby>することがあります。",
-      "translation": "归国后的“逆文化冲击”往往比出国时的文化冲击来得更快（蜜月期很短）、持续更久，且不适感可能更强烈。"
+      "translation": "归国后的“逆文化冲击”往往比出国时的文化冲击来得更快（蜜月期很短）、持续更久，且不适感可能更强烈。",
+      "translations": {
+        "zh-Hans": "归国后的“逆文化冲击”往往比出国时的文化冲击来得更快（蜜月期很短）、持续更久，且不适感可能更强烈。",
+        "zh-Hant": "歸國後的「逆文化衝擊」往往比出國時的文化衝擊來得更快（蜜月期很短）、持續更久，且不適感可能更強烈。",
+        "en": "Reverse culture shock upon returning home (with a much shorter honeymoon phase) can hit sooner, last longer, and feel more intense than regular culture shock.",
+        "ja": "帰国したあとのカルチャーショックは、最初の新鮮な時期が短いため、外国へ行ったときよりも早く始まり、長く続いて、つらさが強くなることがあります。",
+        "ko": "귀국 후 겪는 역문화 충격은 (신혼기 같은 설렘의 시기가 짧아) 일반 문화 충격보다 더 빨리 찾아오고, 더 오래 지속되며, 증상이 더 심해질 수 있습니다.",
+        "vi": "Cú sốc văn hóa ngược khi trở về nước (với giai đoạn trăng mật rất ngắn) thường ập đến nhanh hơn, kéo dài lâu hơn và có thể gây khó chịu nặng nề hơn cả cú sốc văn hóa khi mới ra nước ngoài.",
+        "th": "อาการคัลเจอร์ช็อกย้อนกลับเมื่อกลับประเทศ (ซึ่งมีช่วงฮันนีมูนสั้นกว่า) อาจเกิดขึ้นเร็วกว่า อยู่ได้นานกว่า และมีอาการรุนแรงกว่าคัลเจอร์ช็อกตอนไปต่างประเทศเสียอีก",
+        "id": "Kejutan budaya balik saat pulang ke negara asal (yang masa bulan madunya lebih singkat) dapat datang lebih cepat, berlangsung lebih lama, dan terasa lebih berat dibandingkan kejutan budaya biasa."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "加盟国",
       "reading": "かめいこく",
       "meaning": "成员国",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "成员国",
+        "zh-Hant": "成員國",
+        "en": "member state, member country",
+        "ja": "ある条約や国際組織に参加している国",
+        "ko": "가입국, 회원국",
+        "vi": "nước thành viên",
+        "th": "ประเทศสมาชิก",
+        "id": "negara anggota"
+      }
     },
     {
       "word": "手間",
       "reading": "てま",
       "meaning": "工夫、手续麻烦",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "工夫、手续麻烦",
+        "zh-Hant": "工夫、手續麻煩",
+        "en": "time and effort, trouble, hassle",
+        "ja": "作業や手続きにかかる時間と労力",
+        "ko": "수고, 품, 번거로움",
+        "vi": "công sức, sự phiền phức về thủ tục",
+        "th": "ความยุ่งยาก, เวลาและแรงงานที่ต้องใช้",
+        "id": "kerepotan, waktu dan tenaga"
+      }
     },
     {
       "word": "免除",
       "reading": "めんじょ",
       "meaning": "免除、豁免",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "免除、豁免",
+        "zh-Hant": "免除、豁免",
+        "en": "exemption, waiver",
+        "ja": "義務や料金などをしなくてもよくすること",
+        "ko": "면제",
+        "vi": "miễn trừ, miễn giảm",
+        "th": "การยกเว้น",
+        "id": "pembebasan, pengecualian"
+      }
     },
     {
       "word": "辛抱強い",
       "reading": "しんぼうづよい",
       "meaning": "有耐心的",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "有耐心的",
+        "zh-Hant": "有耐心的",
+        "en": "patient, persevering",
+        "ja": "つらいことや時間がかかることでもよく我慢できる",
+        "ko": "인내심이 강한, 참을성 있는",
+        "vi": "kiên nhẫn, nhẫn nại",
+        "th": "มีความอดทนสูง",
+        "id": "sabar, tekun"
+      }
     },
     {
       "word": "長引く",
       "reading": "ながびく",
       "meaning": "拖延、持续很久",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "拖延、持续很久",
+        "zh-Hant": "拖延、持續很久",
+        "en": "to drag on, to be prolonged",
+        "ja": "予想より長い時間続いて終わらない",
+        "ko": "길어지다, 오래 끌다",
+        "vi": "kéo dài, dây dưa",
+        "th": "ยืดเยื้อ, คงอยู่นาน",
+        "id": "berlarut-larut, berlangsung lama"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 游记：欧洲申根签证、邮轮与文化休克",
+    "zh-Hant": "N2 遊記：歐洲申根簽證、郵輪與文化衝擊",
+    "en": "N2 Travel Notes: Schengen Visa, European Cruises & Culture Shock",
+    "ja": "シェンゲンビザ・欧州クルーズと海外旅行の心得",
+    "ko": "N2 여행기: 유럽 솅겐 비자, 크루즈와 문화 충격",
+    "vi": "N2 Du ký: Thị thực Schengen, du thuyền châu Âu và cú sốc văn hóa",
+    "th": "N2 บันทึกการเดินทาง: วีซ่าเชงเก้น เรือสำราญยุโรป และอาการปรับตัวทางวัฒนธรรม",
+    "id": "N2 Catatan Perjalanan: Visa Schengen, Kapal Pesiar Eropa & Kejutan Budaya"
+  },
+  "summary_i18n": {
+    "zh-Hans": "6 句同源欧洲出行攻略：申根签证一签通行优势、圣彼得堡免签邮轮与柏林港口距离提醒，以及归国逆文化休克。",
+    "zh-Hant": "6 句同源歐洲出行攻略：申根簽證一簽通行優勢、聖彼得堡免簽郵輪與柏林港口距離提醒，以及歸國逆文化衝擊。",
+    "en": "Six practical European travel tips: the convenience of a single Schengen visa, visa-free St. Petersburg cruises, a reminder on Berlin's distance from the port, and reverse culture shock upon returning home.",
+    "ja": "ヨーロッパ旅行に役立つ6つの表現です。シェンゲンビザの利便性、サンクトペテルブルクのビザ免除クルーズ、ベルリン観光の注意点、帰国後の再入国ショックまでを学びます。",
+    "ko": "유럽 여행에 유용한 6문장 가이드입니다. 솅겐 비자 하나로 여러 나라를 오가는 장점, 상트페테르부르크 무비자 크루즈와 베를린 항구 거리 유의사항, 귀국 후 역문화 충격까지 다룹니다.",
+    "vi": "6 câu cẩm nang du lịch châu Âu: lợi ích đi lại với thị thực Schengen, du thuyền miễn thị thực đến St. Petersburg, lưu ý khoảng cách từ cảng đến Berlin và cú sốc văn hóa ngược khi về nước.",
+    "th": "6 ประโยคคู่มือท่องเที่ยวแถบยุโรป: ข้อดีของวีซ่าเชงเก้นที่ใช้เดินทางข้ามประเทศได้ เรือสำราญเข้าเซนต์ปีเตอร์สเบิร์กแบบไม่ต้องใช้วีซ่า ข้อควรระวังเรื่องระยะทางไปเบอร์ลิน และอาการคัลเจอร์ช็อกย้อนกลับเมื่อกลับประเทศ",
+    "id": "6 kalimat panduan perjalanan Eropa: keunggulan satu visa Schengen, kapal pesiar bebas visa ke St. Petersburg, pengingat jarak pelabuhan ke Berlin, serta kejutan budaya balik saat pulang ke tanah air."
+  }
 }

@@ -31,7 +31,17 @@
       "endMs": 3760,
       "ja": "二人を乗せた青竹は、間もなく峨眉山へ舞い下りました。",
       "rubyHtml": "<ruby>二人<rt>ふたり</rt></ruby>を<ruby>乗<rt>の</rt></ruby>せた<ruby>青竹<rt>あおだけ</rt></ruby>は、<ruby>間<rt>ま</rt></ruby>もなく<ruby>峨眉山<rt>がびさん</rt></ruby>へ<ruby>舞<rt>ま</rt></ruby>い<ruby>下<rt>さが</rt></ruby>りました。",
-      "translation": "载着两人的青竹不久便飘然降落在峨眉山巅。"
+      "translation": "载着两人的青竹不久便飘然降落在峨眉山巅。",
+      "translations": {
+        "zh-Hans": "载着两人的青竹不久便飘然降落在峨眉山巅。",
+        "zh-Hant": "載著兩人的青竹不久便飄然降落在峨眉山巔。",
+        "en": "Before long, the green bamboo carrying the two of them glided down onto Mount Emei.",
+        "ja": "二人を乗せた青い竹は、まもなく峨眉山に降り立ちました。",
+        "ko": "두 사람을 태운 푸른 대나무는 이윽고 아미산으로 사뿐히 내려앉았습니다.",
+        "vi": "Cành trúc xanh chở hai người chẳng mấy chốc đã nhẹ nhàng đáp xuống núi Nga Mi.",
+        "th": "ไม่นานนัก ไม้ไผ่สีเขียวที่พาทั้งสองมาก็ร่อนลงสู่ภูเขาเอ๋อเหมย",
+        "id": "Tak lama kemudian, bambu hijau yang membawa mereka berdua melayang turun ke Gunung Emei."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 15860,
       "ja": "そこは深い谷に臨んだ、幅の広い一枚岩の上でしたが、よくよく高い所だと見えて、中空に垂れた北斗の星が、茶碗程の大きさに光っていました。",
       "rubyHtml": "そこは<ruby>深<rt>ふか</rt></ruby>い<ruby>谷<rt>たに</rt></ruby>に<ruby>臨<rt>のぞ</rt></ruby>んだ、<ruby>幅<rt>はば</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>い<ruby>一枚岩<rt>いちまいいわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>でしたが、よくよく<ruby>高<rt>たか</rt></ruby>い<ruby>所<rt>ところ</rt></ruby>だと<ruby>見<rt>み</rt></ruby>えて、<ruby>中空<rt>なかぞら</rt></ruby>に<ruby>垂<rt>た</rt></ruby>れた<ruby>北斗<rt>ほくと</rt></ruby>の<ruby>星<rt>ほし</rt></ruby>が、<ruby>茶碗<rt>ちゃわん</rt></ruby><ruby>程<rt>ほど</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさに<ruby>光<rt>ひか</rt></ruby>っていました。",
-      "translation": "那是一块俯瞰深谷的宽阔磐石，地势高绝，连低垂半空的北斗星都亮得有如茶碗般硕大。"
+      "translation": "那是一块俯瞰深谷的宽阔磐石，地势高绝，连低垂半空的北斗星都亮得有如茶碗般硕大。",
+      "translations": {
+        "zh-Hans": "那是一块俯瞰深谷的宽阔磐石，地势高绝，连低垂半空的北斗星都亮得有如茶碗般硕大。",
+        "zh-Hant": "那是一塊俯瞰深谷的寬闊磐石，地勢高絕，連低垂半空的北斗星都亮得有如茶碗般碩大。",
+        "en": "It was a broad, flat slab of rock overlooking a deep ravine, so extraordinarily high up that the stars of the Big Dipper hanging in midair shone as large as teacups.",
+        "ja": "そこは深い谷を見下ろす広い一枚岩の上で、とても高い場所なので、空に浮かぶ北斗の星がお茶碗ほどの大きさで光っていました。",
+        "ko": "그곳은 깊은 골짜기를 내려다보는 널찍한 너럭바위 위였는데, 어찌나 높은 곳인지 중천에 드리운 북두칠성이 찻잔만 한 크기로 빛나고 있었습니다.",
+        "vi": "Đó là một tảng đá phẳng rộng nhìn xuống vực sâu; nơi đây cao vời vợi đến mức chòm sao Bắc Đẩu lơ lửng giữa không trung trông sáng rực và to như chiếc chén trà.",
+        "th": "ที่นั่นเป็นแผ่นหินกว้างที่มองลงไปยังหุบเหวลึก และคงอยู่สูงเสียดฟ้ามากจนดวงดาวกลุ่มดาวจระเข้ที่ลอยต่ำอยู่กลางนภาส่องแสงสว่างไสวดวงใหญ่ราวกับถ้วยชา",
+        "id": "Tempat itu berupa sebongkah batu datar luas yang menghadap ke jurang yang dalam; saking tingginya, bintang-bintang Biduk yang menggantung di langit bersinar sebesar mangkuk teh."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 29760,
       "ja": "元より人跡の絶えた山ですから、あたりはしんと静まり返って、やっと耳にはいるものは、後の絶壁に生えている、曲りくねった一株の松が、こうこうと夜風に鳴る音だけです。",
       "rubyHtml": "<ruby>元<rt>もと</rt></ruby>より<ruby>人跡<rt>じんせき</rt></ruby>の<ruby>絶<rt>た</rt></ruby>えた<ruby>山<rt>やま</rt></ruby>ですから、あたりはしんと<ruby>静<rt>しず</rt></ruby>まり<ruby>返<rt>かえ</rt></ruby>って、やっと<ruby>耳<rt>みみ</rt></ruby>にはいるものは、<ruby>後<rt>うしろ</rt></ruby>の<ruby>絶壁<rt>ぜっぺき</rt></ruby>に<ruby>生<rt>は</rt></ruby>えている、<ruby>曲<rt>まが</rt></ruby>りくねった<ruby>一株<rt>ひとかぶ</rt></ruby>の<ruby>松<rt>まつ</rt></ruby>が、こうこうと<ruby>夜風<rt>よかぜ</rt></ruby>に<ruby>鳴<rt>な</rt></ruby>る<ruby>音<rt>おと</rt></ruby>だけです。",
-      "translation": "本就是人迹罕至的高山，四周万籁俱寂，隐约入耳的，唯有身后绝壁上那株盘曲老松在夜风中呼啸的松涛声。"
+      "translation": "本就是人迹罕至的高山，四周万籁俱寂，隐约入耳的，唯有身后绝壁上那株盘曲老松在夜风中呼啸的松涛声。",
+      "translations": {
+        "zh-Hans": "本就是人迹罕至的高山，四周万籁俱寂，隐约入耳的，唯有身后绝壁上那株盘曲老松在夜风中呼啸的松涛声。",
+        "zh-Hant": "本就是人跡罕至的高山，四周萬籟俱寂，隱約入耳的，唯有身後絕壁上那株盤曲老松在夜風中呼嘯的松濤聲。",
+        "en": "Being a mountain completely untouched by human footsteps, the surroundings were dead silent; the only sound that faintly reached their ears was the night wind whistling through a gnarled pine growing on the cliff behind them.",
+        "ja": "もともと人の来ない山なので、あたりはしんと静まり返っています。聞こえるのは、後ろの崖に生えた曲がりくねった松が夜風に吹かれる音だけです。",
+        "ko": "원래 사람의 발길이 끊긴 산이라 주변은 쥐 죽은 듯 고요했고, 간신히 들려오는 소리라곤 뒤편 절벽에 자란 구불구불한 소나무 한 그루가 밤바람에 울리는 소리뿐이었습니다.",
+        "vi": "Vốn là ngọn núi không bóng người qua lại nên bốn bề lặng ngắt như tờ; âm thanh duy nhất thoảng qua tai chỉ là tiếng gió đêm rít qua tán cây thông cổ thụ uốn lượn mọc trên vách đá phía sau.",
+        "th": "เนื่องจากเป็นภูเขาที่ไร้รอยเท้าผู้คน รอบด้านจึงเงียบสงัดจนได้ยินเพียงเสียงลมกลางคืนที่พัดหวีดหวิวผ่านต้นสนคดเคี้ยวต้นหนึ่งซึ่งขึ้นอยู่บนหน้าผาด้านหลังเท่านั้น",
+        "id": "Karena gunung ini memang tak terjamah manusia, sekelilingnya begitu sunyi senyap; satu-satunya suara yang samar terdengar hanyalah desau angin malam pada sebatang pinus berliku yang tumbuh di tebing belakang."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 44380,
       "ja": "二人がこの岩の上に来ると、鉄冠子は杜子春を絶壁の下に坐らせて、「おれはこれから天上へ行って、西王母に御眼にかかって来るから、お前はその間ここに坐って、おれの帰るのを待っているが好い。",
       "rubyHtml": "<ruby>二人<rt>ふたり</rt></ruby>がこの<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>来<rt>く</rt></ruby>ると、<ruby>鉄冠子<rt>てっかんし</rt></ruby>は<ruby>杜子春<rt>とししゅん</rt></ruby>を<ruby>絶壁<rt>ぜっぺき</rt></ruby>の<ruby>下<rt>した</rt></ruby>に<ruby>坐<rt>すわ</rt></ruby>らせて、「おれはこれから<ruby>天上<rt>てんじょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>西王母<rt>せいおうぼ</rt></ruby>に<ruby>御眼<rt>おめ</rt></ruby>にかかって<ruby>来<rt>く</rt></ruby>るから、お<ruby>前<rt>まえ</rt></ruby>はその<ruby>間<rt>あいだ</rt></ruby>ここに<ruby>坐<rt>すわ</rt></ruby>って、おれの<ruby>帰<rt>かえ</rt></ruby>るのを<ruby>待<rt>ま</rt></ruby>っているが<ruby>好<rt>い</rt></ruby>い。",
-      "translation": "两人落定巨岩之上，铁冠子让杜子春在绝壁下盘坐，叮嘱道：“我这便上天去拜见西王母，你且在此静坐候我归来。"
+      "translation": "两人落定巨岩之上，铁冠子让杜子春在绝壁下盘坐，叮嘱道：“我这便上天去拜见西王母，你且在此静坐候我归来。",
+      "translations": {
+        "zh-Hans": "两人落定巨岩之上，铁冠子让杜子春在绝壁下盘坐，叮嘱道：“我这便上天去拜见西王母，你且在此静坐候我归来。",
+        "zh-Hant": "兩人落定巨岩之上，鐵冠子讓杜子春在絕壁下盤坐，叮囑道：「我這便上天去拜見西王母，你且在此靜坐候我歸來。",
+        "en": "Once they arrived on the rock, Tekkanshi had Toshishun sit beneath the cliff and said, \"I am going up to Heaven now to pay my respects to the Queen Mother of the West, so sit right here and wait for my return.",
+        "ja": "二人が岩の上に着くと、鉄冠子は杜子春を崖の下に座らせて言いました。「私はこれから天上へ行って西王母にお会いしてくるから、その間ここに座って帰りを待っていなさい。",
+        "ko": "두 사람이 이 바위 위에 다다르자, 철관자는 두자춘을 절벽 아래에 앉히며 말했습니다. “나는 이제 하늘로 올라가 서왕모를 뵙고 올 터이니, 너는 그사이 여기에 앉아 내가 돌아오기를 기다리고 있거라.",
+        "vi": "Khi hai người đã lên tới tảng đá, Thiết Quán Tử bảo Đỗ Tử Xuân ngồi xuống dưới chân vách đá rồi dặn: \"Ta sắp lên trời bái kiến Tây Vương Mẫu, trong lúc đó ngươi cứ ngồi yên ở đây chờ ta trở về.",
+        "th": "เมื่อทั้งสองขึ้นมาบนแผ่นหินนี้ เท็กคันชิก็ให้โทชิชุนนั่งลงใต้หน้าผาแล้วกล่าวว่า \"ข้ากำลังจะขึ้นสวรรค์ไปเข้าเฝ้าเจ้าแม่ซีหวังหมู่ ระหว่างนั้นเจ้าจงนั่งรอข้ากลับมาอยู่ที่นี่",
+        "id": "Setibanya mereka berdua di atas batu itu, Tekkanshi menyuruh Toshishun duduk di bawah tebing dan berkata, \"Aku akan naik ke langit untuk menemui Xiwangmu, jadi selama itu duduklah di sini menunggu kepulanganku."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 55240,
       "ja": "多分おれがいなくなると、いろいろな魔性が現れて、お前をたぶらかそうとするだろうが、たといどんなことが起ろうとも、決して声を出すのではないぞ。",
       "rubyHtml": "<ruby>多分<rt>たぶん</rt></ruby>おれがいなくなると、いろいろな<ruby>魔性<rt>ましょう</rt></ruby>が<ruby>現<rt>あらわ</rt></ruby>れて、お<ruby>前<rt>まえ</rt></ruby>をたぶらかそうとするだろうが、たといどんなことが<ruby>起<rt>おこ</rt></ruby>ろうとも、<ruby>決<rt>けっ</rt></ruby>して<ruby>声<rt>こえ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>すのではないぞ。",
-      "translation": "想必我走后会有各路妖魔现身蛊惑于你，但无论发生何事，切记万万不可发出半点声响。"
+      "translation": "想必我走后会有各路妖魔现身蛊惑于你，但无论发生何事，切记万万不可发出半点声响。",
+      "translations": {
+        "zh-Hans": "想必我走后会有各路妖魔现身蛊惑于你，但无论发生何事，切记万万不可发出半点声响。",
+        "zh-Hant": "想必我走後會有各路妖魔現身蠱惑於你，但無論發生何事，切記萬萬不可發出半點聲響。",
+        "en": "Once I am gone, all sorts of evil spirits will likely appear and try to deceive you, yet no matter what happens, you must never utter a single sound.",
+        "ja": "私がいなくなると、いろいろな魔物が現れてお前をだまそうとするだろうが、どんなことが起きても、絶対に声を出してはいけないぞ。",
+        "ko": "아마 내가 자리를 비우면 온갖 마물이 나타나 너를 홀리려 들겠지만, 설령 무슨 일이 벌어지더라도 결코 소리를 내서는 안 된다.",
+        "vi": "Có lẽ khi ta đi vắng sẽ có đủ loại yêu ma hiện ra mê hoặc ngươi, nhưng dù xảy ra chuyện gì đi nữa, tuyệt đối không được phát ra một tiếng động nào.",
+        "th": "พอข้าไม่อยู่ คงจะมีภูตผีปีศาจต่างๆ ปรากฏตัวมาหลอกล่อเจ้า แต่ไม่ว่าจะเกิดอะไรขึ้นก็ตาม ห้ามส่งเสียงออกมาเด็ดขาดนะ",
+        "id": "Begitu aku pergi, mungkin berbagai makhluk jahat akan muncul untuk memperdayamu, tetapi apa pun yang terjadi, kau sekali-kali tidak boleh mengeluarkan suara."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 61580,
       "ja": "もし一言でも口を利いたら、お前は到底仙人にはなれないものだと覚悟をしろ。",
       "rubyHtml": "もし<ruby>一言<rt>ひとこと</rt></ruby>でも<ruby>口<rt>くち</rt></ruby>を<ruby>利<rt>き</rt></ruby>いたら、お<ruby>前<rt>まえ</rt></ruby>は<ruby>到底<rt>とうてい</rt></ruby><ruby>仙人<rt>せんにん</rt></ruby>にはなれないものだと<ruby>覚悟<rt>かくご</rt></ruby>をしろ。",
-      "translation": "倘若吐露半个字，你便休想成仙，心里要有这个觉悟。"
+      "translation": "倘若吐露半个字，你便休想成仙，心里要有这个觉悟。",
+      "translations": {
+        "zh-Hans": "倘若吐露半个字，你便休想成仙，心里要有这个觉悟。",
+        "zh-Hant": "倘若吐露半個字，你便休想成仙，心裡要有這個覺悟。",
+        "en": "Be warned: if you speak even a single word, you will never be able to become an immortal.",
+        "ja": "もしひと言でも話してしまったら、お前は絶対に仙人になれないと心に決めておきなさい。",
+        "ko": "만약 한마디라도 입을 연다면 너는 도저히 신선이 될 수 없다고 각오하거라.",
+        "vi": "Hãy chuẩn bị tinh thần rằng nếu thốt ra dù chỉ một lời, ngươi sẽ vĩnh viễn không thể thành tiên được đâu.",
+        "th": "จงเตรียมใจไว้เลยว่า หากหลุดปากพูดออกมาแม้แต่คำเดียว เจ้าจะไม่มีทางได้เป็นเซียนอย่างแน่นอน",
+        "id": "Bersiaplah bahwa jika kau mengucap sepatah kata pun, kau sama sekali tidak akan pernah bisa menjadi makhluk abadi."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 62420,
       "ja": "好いか。",
       "rubyHtml": "<ruby>好<rt>い</rt></ruby>いか。",
-      "translation": "记住了吗？"
+      "translation": "记住了吗？",
+      "translations": {
+        "zh-Hans": "记住了吗？",
+        "zh-Hant": "記住了嗎？",
+        "en": "Understand?",
+        "ja": "いいか。",
+        "ko": "알겠느냐?",
+        "vi": "Nhớ rõ chưa?",
+        "th": "เข้าใจไหม",
+        "id": "Mengerti?"
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 65940,
       "ja": "天地が裂けても、黙っているのだぞ」と言いました。",
       "rubyHtml": "<ruby>天地<rt>てんち</rt></ruby>が<ruby>裂<rt>さ</rt></ruby>けても、<ruby>黙<rt>だま</rt></ruby>っているのだぞ」と<ruby>言<rt>い</rt></ruby>いました。",
-      "translation": "就算天崩地裂，也要默不作声！”"
+      "translation": "就算天崩地裂，也要默不作声！”",
+      "translations": {
+        "zh-Hans": "就算天崩地裂，也要默不作声！”",
+        "zh-Hant": "就算天崩地裂，也要默不作聲！」",
+        "en": "Even if heaven and earth tear apart, stay silent!\"",
+        "ja": "天と地が裂けるようなことが起きても、黙っているのだぞ。」と言いました。",
+        "ko": "하늘과 땅이 갈라져도 입을 다물고 있어야 한다!”라고 말했습니다.",
+        "vi": "Dù trời long đất lở cũng phải giữ im lặng đấy!\" ông nói.",
+        "th": "ต่อให้ฟ้าถล่มดินทลาย ก็ต้องเงียบไว้นะ!\" เขากล่าวกำชับ",
+        "id": "Sekalipun langit dan bumi terbelah, tetaplah diam!\" katanya."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 69620,
       "ja": "「大丈夫です。決して声なぞは出しません。",
       "rubyHtml": "「<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。<ruby>決<rt>けっ</rt></ruby>して<ruby>声<rt>こえ</rt></ruby>なぞは<ruby>出<rt>だ</rt></ruby>しません。",
-      "translation": "“您放心，我绝不会吭一声。"
+      "translation": "“您放心，我绝不会吭一声。",
+      "translations": {
+        "zh-Hans": "“您放心，我绝不会吭一声。",
+        "zh-Hant": "「您放心，我絕不會吭一聲。",
+        "en": "\"Don't worry. I will never make a sound.",
+        "ja": "「大丈夫です。絶対に声は出しません。",
+        "ko": "“괜찮습니다. 결코 소리 따위는 내지 않겠습니다.",
+        "vi": "\"Xin thầy yên tâm. Con tuyệt đối sẽ không phát ra tiếng nào đâu.",
+        "th": "\"ไม่เป็นไรครับ ผมจะไม่ส่งเสียงออกมาเด็ดขาด",
+        "id": "\"Tenang saja. Saya sama sekali tidak akan mengeluarkan suara."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 71920,
       "ja": "命がなくなっても、黙っています」",
       "rubyHtml": "<ruby>命<rt>いのち</rt></ruby>がなくなっても、<ruby>黙<rt>だま</rt></ruby>っています」",
-      "translation": "哪怕丢了性命，我也绝不开口。”"
+      "translation": "哪怕丢了性命，我也绝不开口。”",
+      "translations": {
+        "zh-Hans": "哪怕丢了性命，我也绝不开口。”",
+        "zh-Hant": "哪怕丟了性命，我也絕不開口。」",
+        "en": "Even if it costs me my life, I will stay silent.\"",
+        "ja": "命を落とすことになっても、黙っています。」",
+        "ko": "목숨을 잃더라도 입을 다물고 있겠습니다.”",
+        "vi": "Dù có mất mạng con cũng sẽ giữ im lặng.\"",
+        "th": "ต่อให้ต้องเสียชีวิต ผมก็จะเงียบไว้ครับ\"",
+        "id": "Sekalipun nyawa saya melayang, saya akan tetap diam.\""
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 74980,
       "ja": "「そうか。それを聞いて、おれも安心した。",
       "rubyHtml": "「そうか。それを<ruby>聞<rt>き</rt></ruby>いて、おれも<ruby>安心<rt>あんしん</rt></ruby>した。",
-      "translation": "“好，听你这么说，我也放心了。"
+      "translation": "“好，听你这么说，我也放心了。",
+      "translations": {
+        "zh-Hans": "“好，听你这么说，我也放心了。",
+        "zh-Hant": "「好，聽你這麼說，我也放心了。",
+        "en": "\"Is that so? Hearing that puts my mind at ease.",
+        "ja": "「そうか。それを聞いて安心したよ。",
+        "ko": "“그래? 그 말을 들으니 나도 안심이 되는구나.",
+        "vi": "\"Vậy à? Nghe ngươi nói thế ta cũng yên tâm rồi.",
+        "th": "\"งั้นรึ ได้ยินแบบนั้นข้าก็วางใจแล้ว",
+        "id": "\"Begitukah? Mendengar itu aku pun merasa lega."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 76820,
       "ja": "ではおれは行って来るから」",
       "rubyHtml": "ではおれは<ruby>行<rt>い</rt></ruby>って<ruby>来<rt>く</rt></ruby>るから」",
-      "translation": "那我去去就回。”"
+      "translation": "那我去去就回。”",
+      "translations": {
+        "zh-Hans": "那我去去就回。”",
+        "zh-Hant": "那我去去就回。」",
+        "en": "Well then, I shall be off now.\"",
+        "ja": "では、行ってくるからな。」",
+        "ko": "그럼 나는 다녀오마.”",
+        "vi": "Vậy ta đi rồi sẽ về.\"",
+        "th": "ถ้าอย่างนั้นข้าไปก่อนนะ\"",
+        "id": "Kalau begitu aku pergi dulu.\""
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 87040,
       "ja": "老人は杜子春に別れを告げると、又あの竹杖に跨って、夜目にも削ったような山々の空へ、一文字に消えてしまいました。",
       "rubyHtml": "<ruby>老人<rt>ろうじん</rt></ruby>は<ruby>杜子春<rt>とししゅん</rt></ruby>に<ruby>別<rt>わか</rt></ruby>れを<ruby>告<rt>つ</rt></ruby>げると、<ruby>又<rt>また</rt></ruby>あの<ruby>竹杖<rt>たけづえ</rt></ruby>に<ruby>跨<rt>またが</rt></ruby>って、<ruby>夜目<rt>よめ</rt></ruby>にも<ruby>削<rt>けず</rt></ruby>ったような<ruby>山々<rt>やまやま</rt></ruby>の<ruby>空<rt>そら</rt></ruby>へ、<ruby>一文字<rt>いちもんじ</rt></ruby>に<ruby>消<rt>き</rt></ruby>えてしまいました。",
-      "translation": "老人话别杜子春，再次跨上竹杖，笔直飞入夜色中如刀削般的群峰长空，瞬间不见了踪影。"
+      "translation": "老人话别杜子春，再次跨上竹杖，笔直飞入夜色中如刀削般的群峰长空，瞬间不见了踪影。",
+      "translations": {
+        "zh-Hans": "老人话别杜子春，再次跨上竹杖，笔直飞入夜色中如刀削般的群峰长空，瞬间不见了踪影。",
+        "zh-Hant": "老人話別杜子春，再次跨上竹杖，筆直飛入夜色中如刀削般的群峰長空，瞬間不見了蹤影。",
+        "en": "Bidding farewell to Toshishun, the old man straddled his bamboo staff once more and vanished straight into the night sky above the sheer, knife-carved mountain peaks.",
+        "ja": "老人は杜子春に別れを告げると、また竹の杖にまたがり、夜空にそびえる鋭い山々の上へまっすぐ飛んで消えてしまいました。",
+        "ko": "노인은 두자춘에게 작별을 고한 뒤 다시 그 대나무 지팡이에 올라타, 밤눈에도 칼로 깎은 듯한 산들 너머 하늘로 일직선으로 날아가 사라졌습니다.",
+        "vi": "Ông lão từ biệt Đỗ Tử Xuân rồi lại cưỡi lên cây gậy trúc, bay thẳng tắp vào bầu trời đêm trên những dãy núi sắc như dao gọt và biến mất trong chớp mắt.",
+        "th": "เมื่อกล่าวลาโทชิชุนแล้ว ชายชราก็ขึ้นขี่ไม้เท้าไผ่อีกครั้ง ก่อนจะพุ่งตรงหายลับไปบนท้องฟ้ายามราตรีเหนือขุนเขาที่คมราวถูกมีดฟัน",
+        "id": "Setelah berpamitan kepada Toshishun, pria tua itu kembali menaiki tongkat bambunya lalu melesat lurus menghilang ke langit malam di atas puncak-puncak gunung yang curam bak dipahat pisau."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 92460,
       "ja": "杜子春はたった一人、岩の上に坐ったまま、静に星を眺めていました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>はたった<ruby>一人<rt>ひとり</rt></ruby>、<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>坐<rt>すわ</rt></ruby>ったまま、<ruby>静<rt>しずか</rt></ruby>に<ruby>星<rt>ほし</rt></ruby>を<ruby>眺<rt>なが</rt></ruby>めていました。",
-      "translation": "杜子春孤身一人静坐磐石，默然仰望着漫天星斗。"
+      "translation": "杜子春孤身一人静坐磐石，默然仰望着漫天星斗。",
+      "translations": {
+        "zh-Hans": "杜子春孤身一人静坐磐石，默然仰望着漫天星斗。",
+        "zh-Hant": "杜子春孤身一人靜坐磐石，默然仰望著漫天星斗。",
+        "en": "Left all alone sitting on the rock, Toshishun quietly gazed up at the stars.",
+        "ja": "杜子春はたった一人で岩の上に座ったまま、静かに星を見上げていました。",
+        "ko": "두자춘은 홀로 바위 위에 앉은 채 조용히 별을 바라보고 있었습니다.",
+        "vi": "Đỗ Tử Xuân ngồi một mình trên tảng đá, lặng lẽ ngước nhìn bầu trời sao.",
+        "th": "โทชิชุนนั่งอยู่บนแผ่นหินเพียงลำพัง พลางเหม่อมองดวงดาวอย่างเงียบงัน",
+        "id": "Toshishun duduk seorang diri di atas batu sambil memandangi bintang-bintang dengan tenang."
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "臨む",
       "reading": "のぞむ",
       "meaning": "面临，俯瞰",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "面临，俯瞰",
+        "zh-Hant": "面臨、俯瞰",
+        "en": "to face, to overlook, to look out on",
+        "ja": "すぐそばに面する、見下ろす",
+        "ko": "면하다, 내려다보다, 임하다",
+        "vi": "đối diện, nhìn xuống, hướng ra",
+        "th": "หันหน้าเข้าหา, มองลงไปยัง, เผชิญหน้า",
+        "id": "menghadap, memandang ke arah"
+      }
     },
     {
       "word": "絶壁",
       "reading": "ぜっぺき",
       "meaning": "悬崖绝壁",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "悬崖绝壁",
+        "zh-Hant": "懸崖絕壁",
+        "en": "sheer cliff, precipice",
+        "ja": "切り立った非常に険しい崖",
+        "ko": "절벽, 깎아지른 벼랑",
+        "vi": "vách đá dựng đứng, vực thẳm",
+        "th": "หน้าผาสูงชัน, ผาตัด",
+        "id": "tebing curam, jurang terjal"
+      }
     },
     {
       "word": "口を利く",
       "reading": "くちをきく",
       "meaning": "开口说话",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "开口说话",
+        "zh-Hant": "開口說話",
+        "en": "to speak, to say a word",
+        "ja": "言葉を話す、声を出す",
+        "ko": "입을 열다, 말을 하다",
+        "vi": "lên tiếng, mở miệng nói",
+        "th": "เอ่ยปากพูด, ส่งเสียงพูด",
+        "id": "berbicara, membuka mulut"
+      }
     },
     {
       "word": "覚悟",
       "reading": "かくご",
       "meaning": "思想准备，觉悟",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "思想准备，觉悟",
+        "zh-Hant": "思想準備、覺悟",
+        "en": "resolve, preparedness, readiness",
+        "ja": "どんな結果も受け入れる心の準備",
+        "ko": "각오, 마음의 준비",
+        "vi": "sự chuẩn bị tinh thần, giác ngộ, quyết tâm",
+        "th": "การเตรียมใจ, ความแน่วแน่",
+        "id": "kesiapan mental, tekad, kebulatan hati"
+      }
     },
     {
       "word": "跨る",
       "reading": "またがる",
       "meaning": "跨骑，横跨",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "跨骑，横跨",
+        "zh-Hant": "跨騎、橫跨",
+        "en": "to straddle, to mount, to span across",
+        "ja": "両足で挟むように乗る、またぐ",
+        "ko": "걸터앉다, 올라타다, 걸치다",
+        "vi": "cưỡi lên, bước qua, bắc ngang",
+        "th": "คร่อม, ขึ้นขี่, พาดผ่าน",
+        "id": "menaiki dengan mengangkang, melintasi"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《杜子春》第四章 · 峨眉绝壁的沉默试炼",
+    "zh-Hant": "N2 名著故事《杜子春》第四章・峨眉絕壁的沉默試煉",
+    "en": "N2 Classic Story: Toshishun (Ch. 4) – The Cliff of Mount Emei and the Trial of Silence",
+    "ja": "杜子春（四）峨眉山の絶壁と沈黙の試練",
+    "ko": "N2 명작 이야기 《두자춘》 제4장 · 아미산 절벽과 침묵의 시련",
+    "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" (Chương 4) – Vách đá núi Nga Mi và thử thách im lặng",
+    "th": "N2 วรรณกรรมคลาสสิก 'โทชิชุน' บทที่ 4 – หน้าผาเขาเอ๋อเหมยและบททดสอบแห่งความเงียบ",
+    "id": "N2 Kisah Klasik \"Toshishun\" Bab 4 – Tebing Gunung Emei dan Ujian Kesunyian"
+  },
+  "summary_i18n": {
+    "zh-Hans": "铁冠子携杜子春乘青竹飞临人迹罕至的峨眉绝顶，命他静坐磐石之上，无论妖魔如何作祟都绝不可出声，随即御杖赴天庭拜见西王母。",
+    "zh-Hant": "鐵冠子攜杜子春乘青竹飛臨人跡罕至的峨眉絕頂，命他靜坐磐石之上，無論妖魔如何作祟都絕不可出聲，隨即御杖赴天庭拜見西王母。",
+    "en": "Tekkanshi flies with Toshishun on a green bamboo stalk to the remote peak of Mount Emei, instructing him to sit quietly on a massive rock and never utter a sound no matter what demons appear, before riding his staff up to Heaven to visit the Queen Mother of the West.",
+    "ja": "鉄冠子は杜子春と青い竹に乗って人の来ない峨眉山の頂上へ降り立ちます。どんな魔物が現れても絶対に声を出さずに大きな岩の上で待つよう言い残し、西王母に会うため竹の杖で天上へと飛び去ります。",
+    "ko": "철관자는 두자춘과 함께 푸른 대나무를 타고 인적이 끊긴 아미산 정상에 내려, 어떤 마물이 나타나더라도 절대 소리를 내지 말고 큰 바위 위에 앉아 기다리라 당부한 뒤 서왕모를 뵈러 하늘로 날아갑니다.",
+    "vi": "Thiết Quán Tử đưa Đỗ Tử Xuân cưỡi trúc xanh bay tới đỉnh Nga Mi hoang vắng, dặn chàng ngồi yên trên tảng đá lớn, dù yêu ma quấy phá thế nào cũng tuyệt đối không được lên tiếng, rồi cưỡi gậy trúc lên thiên đình bái kiến Tây Vương Mẫu.",
+    "th": "เท็กคันชิพาโทชิชุนขี่ไม้ไผ่สีเขียวบินลงสู่ยอดเขาเอ๋อเหมยอันร้างผู้คน เขาสั่งให้โทชิชุนนั่งนิ่งๆ บนแผ่นหินใหญ่และห้ามส่งเสียงเด็ดขาดไม่ว่าภูตผีปีศาจใดจะปรากฏตัว จากนั้นก็ขี่ไม้เท้าบินขึ้นสวรรค์ไปเข้าเฝ้าเจ้าแม่ซีหวังหมู่",
+    "id": "Tekkanshi membawa Toshishun terbang dengan bambu hijau menuju puncak Gunung Emei yang sepi, menyuruhnya duduk tenang di atas batu besar dan pantang bersuara apa pun gangguan iblis yang muncul, lalu terbang dengan tongkatnya ke langit untuk menemui Xiwangmu."
+  }
 }

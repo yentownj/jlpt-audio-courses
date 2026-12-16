@@ -31,7 +31,17 @@
       "endMs": 3880,
       "ja": "ごんは、おねんぶつがすむまで、井戸のそばにしゃがんでいました。",
       "rubyHtml": "ごんは、おねんぶつがすむまで、<ruby>井戸<rt>いど</rt></ruby>のそばにしゃがんでいました。",
-      "translation": "权一直蹲在井边，直到念经结束。"
+      "translation": "权一直蹲在井边，直到念经结束。",
+      "translations": {
+        "zh-Hans": "权一直蹲在井边，直到念经结束。",
+        "zh-Hant": "權一直蹲在井邊，直到唸經結束。",
+        "en": "Gon crouched beside the well until the Buddhist chanting was over.",
+        "ja": "ごんは、お経が終わるまで井戸の近くにしゃがんで待っていました。",
+        "ko": "곤은 염불이 끝날 때까지 우물가에 쭈그리고 앉아 있었습니다.",
+        "vi": "Gon cứ ngồi xổm bên cạnh giếng cho đến khi buổi tụng kinh kết thúc.",
+        "th": "กอนนั่งยองๆ อยู่ข้างบ่อน้ำจนกระทั่งการสวดมนต์จบลง",
+        "id": "Gon terus berjongkok di dekat sumur sampai pembacaan doa selesai."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 7600,
       "ja": "兵十と加助は、また一しょにかえっていきます。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>と<ruby>加助<rt>かすけ</rt></ruby>は、また<ruby>一<rt>いっ</rt></ruby>しょにかえっていきます。",
-      "translation": "兵十和加助又结伴往回走去。"
+      "translation": "兵十和加助又结伴往回走去。",
+      "translations": {
+        "zh-Hans": "兵十和加助又结伴往回走去。",
+        "zh-Hant": "兵十和加助又結伴往回走去。",
+        "en": "Hyoju and Kasuke headed back home together again.",
+        "ja": "兵十と加助は、また一緒に家へ帰っていきます。",
+        "ko": "효주와 가즈케는 다시 함께 돌아갑니다.",
+        "vi": "Hyoju và Kasuke lại cùng nhau đi về.",
+        "th": "เฮียวจูกับคาสุเกะพากันเดินกลับไปด้วยกันอีกครั้ง",
+        "id": "Hyoju dan Kasuke kembali berjalan pulang bersama."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 12040,
       "ja": "ごんは、二人の話をきこうと思って、ついていきました。",
       "rubyHtml": "ごんは、<ruby>二人<rt>ふたり</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>をきこうと<ruby>思<rt>おも</rt></ruby>って、ついていきました。",
-      "translation": "权想听听两人说些什么，便跟了上去。"
+      "translation": "权想听听两人说些什么，便跟了上去。",
+      "translations": {
+        "zh-Hans": "权想听听两人说些什么，便跟了上去。",
+        "zh-Hant": "權想聽聽兩人說些什麼，便跟了上去。",
+        "en": "Wanting to hear what the two of them were talking about, Gon followed after them.",
+        "ja": "ごんは二人の話を聞こうと思って、後ろからついていきました。",
+        "ko": "곤은 두 사람의 이야기를 들으려고 뒤따라갔습니다.",
+        "vi": "Gon muốn nghe xem hai người nói gì nên đã lén đi theo.",
+        "th": "กอนอยากฟังว่าทั้งสองคนคุยอะไรกัน จึงเดินตามไป",
+        "id": "Karena ingin mendengar pembicaraan mereka berdua, Gon pun mengikuti mereka."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 16020,
       "ja": "兵十の影法師をふみふみいきました。",
       "rubyHtml": "<ruby>兵十<rt>ひょうじゅう</rt></ruby>の<ruby>影法師<rt>かげぼうし</rt></ruby>をふみふみいきました。",
-      "translation": "它一路踩着兵十的影子往前走。"
+      "translation": "它一路踩着兵十的影子往前走。",
+      "translations": {
+        "zh-Hans": "它一路踩着兵十的影子往前走。",
+        "zh-Hant": "牠一路踩著兵十的影子往前走。",
+        "en": "He walked along, stepping on Hyoju's shadow again and again.",
+        "ja": "兵十の影を何度も踏みながら歩いていきました。",
+        "ko": "효주의 그림자를 밟아 가며 따라갔습니다.",
+        "vi": "Nó vừa đi vừa giẫm lên cái bóng của Hyoju.",
+        "th": "มันเดินเหยียบเงาของเฮียวจูตามไปเรื่อยๆ",
+        "id": "Ia berjalan mengikuti sambil menginjak-injak bayangan Hyoju."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 19900,
       "ja": "お城の前まで来たとき、加助が言い出しました。",
       "rubyHtml": "お<ruby>城<rt>しろ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>まで<ruby>来<rt>き</rt></ruby>たとき、<ruby>加助<rt>かすけ</rt></ruby>が<ruby>言<rt>い</rt></ruby>い<ruby>出<rt>だ</rt></ruby>しました。",
-      "translation": "走到城堡前面时，加助开口说道："
+      "translation": "走到城堡前面时，加助开口说道：",
+      "translations": {
+        "zh-Hans": "走到城堡前面时，加助开口说道：",
+        "zh-Hant": "走到城堡前面時，加助開口說道：",
+        "en": "When they reached the front of the castle, Kasuke spoke up.",
+        "ja": "お城の前まで来たとき、加助が話し始めました。",
+        "ko": "성 앞까지 왔을 때, 가즈케가 입을 열었습니다.",
+        "vi": "Khi đi đến trước tòa thành, Kasuke cất tiếng nói:",
+        "th": "เมื่อเดินมาถึงหน้าปราสาท คาสุเกะก็เอ่ยปากขึ้นว่า",
+        "id": "Ketika tiba di depan kastel, Kasuke mulai berbicara."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 24800,
       "ja": "「さっきの話は、きっと、そりゃあ、神さまのしわざだぞ」",
       "rubyHtml": "「さっきの<ruby>話<rt>はなし</rt></ruby>は、きっと、そりゃあ、<ruby>神<rt>かみ</rt></ruby>さまのしわざだぞ」",
-      "translation": "“刚才说的那件事，准是神明显灵干的！”"
+      "translation": "“刚才说的那件事，准是神明显灵干的！”",
+      "translations": {
+        "zh-Hans": "“刚才说的那件事，准是神明显灵干的！”",
+        "zh-Hant": "「剛才說的那件事，準是神明顯靈幹的！」",
+        "en": "\"What we were talking about earlier—that must surely be the work of the gods!\"",
+        "ja": "「さっき話していたことは、きっと神様がしてくれたことだよ。」",
+        "ko": "“아까 했던 그 이야기 말이야, 그건 틀림없이 신님의 소행이야.”",
+        "vi": "“Chuyện lúc nãy nói ấy, chắc chắn là do thần linh làm đấy!”",
+        "th": "“เรื่องที่คุยกันเมื่อกี้นี้ ต้องเป็นฝีมือของเทพเจ้าแน่ๆ เลยนะ”",
+        "id": "\"Soal yang kita bicarakan tadi, itu pasti perbuatan dewa!\""
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 29080,
       "ja": "「えっ？」と、兵十はびっくりして、加助の顔を見ました。",
       "rubyHtml": "「えっ？」と、<ruby>兵十<rt>ひょうじゅう</rt></ruby>はびっくりして、<ruby>加助<rt>かすけ</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。",
-      "translation": "“诶？”兵十吃了一惊，看向加助的脸。"
+      "translation": "“诶？”兵十吃了一惊，看向加助的脸。",
+      "translations": {
+        "zh-Hans": "“诶？”兵十吃了一惊，看向加助的脸。",
+        "zh-Hant": "「誒？」兵十吃了一驚，看向加助的臉。",
+        "en": "\"Huh?\" Hyoju looked at Kasuke's face in surprise.",
+        "ja": "「えっ？」と兵十は驚いて、加助の顔を見ました。",
+        "ko": "“응?” 하고 효주는 깜짝 놀라 가즈케의 얼굴을 쳐다보았습니다.",
+        "vi": "“Hả?” Hyoju giật mình nhìn vào mặt Kasuke.",
+        "th": "“เอ๊ะ?” เฮียวจูตกใจแล้วหันไปมองหน้าคาสุเกะ",
+        "id": "\"Hah?\" Hyoju terkejut dan menatap wajah Kasuke."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 43300,
       "ja": "「おれは、あれからずっと考えていたが、どうも、そりゃ、人間じゃない、神さまだ、神さまが、お前がたった一人になったのをあわれに思わっしゃって、いろんなものをめぐんで下さるんだよ」",
       "rubyHtml": "「おれは、あれからずっと<ruby>考<rt>かんが</rt></ruby>えていたが、どうも、そりゃ、<ruby>人間<rt>にんげん</rt></ruby>じゃない、<ruby>神<rt>かみ</rt></ruby>さまだ、<ruby>神<rt>かみ</rt></ruby>さまが、お<ruby>前<rt>まえ</rt></ruby>がたった<ruby>一人<rt>ひとり</rt></ruby>になったのをあわれに<ruby>思<rt>おも</rt></ruby>わっしゃって、いろんなものをめぐんで<ruby>下<rt>くだ</rt></ruby>さるんだよ」",
-      "translation": "“我从刚才起就一直在想，怎么看都不是人干的，是神明啊。神明怜悯你孤苦伶仃一个人，才赐给你这么多东西的。”"
+      "translation": "“我从刚才起就一直在想，怎么看都不是人干的，是神明啊。神明怜悯你孤苦伶仃一个人，才赐给你这么多东西的。”",
+      "translations": {
+        "zh-Hans": "“我从刚才起就一直在想，怎么看都不是人干的，是神明啊。神明怜悯你孤苦伶仃一个人，才赐给你这么多东西的。”",
+        "zh-Hant": "「我從剛才起就一直在想，怎麼看都不是人幹的，是神明啊。神明憐憫你孤苦伶仃一個人，才賜給你這麼多東西的。」",
+        "en": "\"I've been thinking about it ever since, and it just doesn't seem like something a person would do—it's a god. The god took pity on you being all alone and has been bestowing all these gifts on you.\"",
+        "ja": "「あれからずっと考えていたけれど、どうしても人間のしたこととは思えない。神様が、ひとりぼっちになった君をかわいそうに思って、いろいろな物をくださっているんだよ。」",
+        "ko": "“내가 아까부터 쭉 생각해 봤는데 아무래도 사람이 한 게 아니라 신님이야. 신님이 네가 홀로 남게 된 것을 불쌍히 여기셔서 여러 가지를 베풀어 주시는 거라고.”",
+        "vi": "“Từ lúc nãy tới giờ tôi cứ nghĩ mãi, xem ra chẳng phải do người làm đâu, mà là thần linh đấy. Thần linh thương cậu chỉ còn trơ trọi một mình nên mới ban cho đủ thứ như vậy.”",
+        "th": "“ข้าคิดมาตลอดตั้งแต่เมื่อกี้แล้ว ดูยังไงก็ไม่ใช่ฝีมือคนหรอก เป็นเทพเจ้าต่างหาก เทพเจ้าสงสารที่เอ็งเหลือตัวคนเดียว จึงประทานสิ่งของต่างๆ มาให้ยังไงล่ะ”",
+        "id": "\"Sejak tadi aku terus memikirkannya, rasanya itu bukan perbuatan manusia, melainkan dewa. Dewa merasa kasihan melihatmu tinggal seorang diri, jadi Dia memberimu bermacam-macam barang.\""
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 44420,
       "ja": "「そうかなあ」",
       "rubyHtml": "「そうかなあ」",
-      "translation": "“是这样吗……”"
+      "translation": "“是这样吗……”",
+      "translations": {
+        "zh-Hans": "“是这样吗……”",
+        "zh-Hant": "「是這樣嗎……」",
+        "en": "\"Is that really so...\"",
+        "ja": "「そうなのでしょうかね。」",
+        "ko": "“그런 걸까…”",
+        "vi": "“Vậy sao...”",
+        "th": "“อย่างนั้นเหรอ…”",
+        "id": "\"Benarkah begitu...\""
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 49000,
       "ja": "「そうだとも。だから、まいにち神さまにお礼を言うがいいよ」",
       "rubyHtml": "「そうだとも。だから、まいにち<ruby>神<rt>かみ</rt></ruby>さまにお<ruby>礼<rt>れい</rt></ruby>を<ruby>言<rt>い</rt></ruby>うがいいよ」",
-      "translation": "“可不是嘛。所以你每天都该向神明道谢才好啊。”"
+      "translation": "“可不是嘛。所以你每天都该向神明道谢才好啊。”",
+      "translations": {
+        "zh-Hans": "“可不是嘛。所以你每天都该向神明道谢才好啊。”",
+        "zh-Hant": "「可不是嘛。所以你每天都該向神明道謝才好啊。」",
+        "en": "\"Of course it is. That's why you should thank the gods every single day.\"",
+        "ja": "「そうだよ。だから毎日、神様にお礼を言ったほうがいいよ。」",
+        "ko": "“그렇고말고. 그러니까 매일 신님께 감사 인사를 드리는 게 좋아.”",
+        "vi": "“Đúng thế chứ còn gì nữa. Vậy nên ngày nào cậu cũng nên cảm tạ thần linh đi nhé.”",
+        "th": "“ใช่สิ เพราะฉะนั้นเอ็งควรขอบคุณเทพเจ้าทุกวันนะ”",
+        "id": "\"Tentu saja. Makanya, sebaiknya kau berterima kasih kepada dewa setiap hari.\""
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 49840,
       "ja": "「うん」",
       "rubyHtml": "「うん」",
-      "translation": "“嗯。”"
+      "translation": "“嗯。”",
+      "translations": {
+        "zh-Hans": "“嗯。”",
+        "zh-Hant": "「嗯。」",
+        "en": "\"Yeah.\"",
+        "ja": "「うん、わかった。」",
+        "ko": "“응.”",
+        "vi": "“Ừ.”",
+        "th": "“อืม”",
+        "id": "\"Iya.\""
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 54660,
       "ja": "ごんは、へえ、こいつはつまらないなと思いました。",
       "rubyHtml": "ごんは、へえ、こいつはつまらないなと<ruby>思<rt>おも</rt></ruby>いました。",
-      "translation": "权心想：唉，这可真是太没劲了。"
+      "translation": "权心想：唉，这可真是太没劲了。",
+      "translations": {
+        "zh-Hans": "权心想：唉，这可真是太没劲了。",
+        "zh-Hant": "權心想：唉，這可真是太沒勁了。",
+        "en": "Well, this is no fun at all, Gon thought.",
+        "ja": "ごんは、「ふうん、これでは面白くないな」と思いました。",
+        "ko": "곤은 ‘흥, 이건 영 재미없네.’라고 생각했습니다.",
+        "vi": "Gon nghĩ thầm: Chà, thế này thì chán quá đi mất.",
+        "th": "กอนคิดในใจว่า โธ่ แบบนี้ไม่สนุกเลยแฮะ",
+        "id": "Gon berpikir, wah, kalau begini sih tidak asyik sama sekali."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 64680,
       "ja": "おれが、栗や松たけを持っていってやるのに、そのおれにはお礼をいわないで、神さまにお礼をいうんじゃア、おれは、引き合わないなあ。",
       "rubyHtml": "おれが、<ruby>栗<rt>くり</rt></ruby>や<ruby>松<rt>まつ</rt></ruby>たけを<ruby>持<rt>も</rt></ruby>っていってやるのに、そのおれにはお<ruby>礼<rt>れい</rt></ruby>をいわないで、<ruby>神<rt>かみ</rt></ruby>さまにお<ruby>礼<rt>れい</rt></ruby>をいうんじゃア、おれは、<ruby>引<rt>ひ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>わないなあ。",
-      "translation": "明明是我送去栗子和松茸的，结果不谢我反倒去谢神明，我这也太划不来了吧。"
+      "translation": "明明是我送去栗子和松茸的，结果不谢我反倒去谢神明，我这也太划不来了吧。",
+      "translations": {
+        "zh-Hans": "明明是我送去栗子和松茸的，结果不谢我反倒去谢神明，我这也太划不来了吧。",
+        "zh-Hant": "明明是我送去栗子和松茸的，結果不謝我反倒去謝神明，我這也太划不來了吧。",
+        "en": "I'm the one bringing him chestnuts and matsutake mushrooms, yet instead of thanking me he's thanking the gods—what a raw deal for me!",
+        "ja": "自分が栗や松たけを持っていってあげているのに、自分ではなく神様にお礼を言うなんて、割に合わないなあと思いました。",
+        "ko": "내가 밤이랑 송이버섯을 갖다 주는 건데, 나한테는 고맙다고 안 하고 신님께 감사를 드리다니, 이거 너무 손해잖아.",
+        "vi": "Rõ ràng là mình mang hạt dẻ và nấm matsutake đến cho anh ta, thế mà anh ta chẳng cảm ơn mình lại đi cảm ơn thần linh, mình thật quá thiệt thòi rồi.",
+        "th": "ทั้งๆ ที่ข้าเป็นคนเอาลูกเกาลัดกับเห็ดมัตสึทาเกะไปให้แท้ๆ แต่ไม่ขอบคุณข้ากลับไปขอบคุณเทพเจ้า แบบนี้ข้าขาดทุนแย่เลย",
+        "id": "Padahal akulah yang membawakan buah kastanya dan jamur matsutake, eh malah berterima kasih kepada dewa dan bukan kepadaku—rugi sekali aku!"
+      }
     }
   ],
   "vocab": [
@@ -135,31 +265,101 @@
       "word": "しゃがむ",
       "reading": "しゃがむ",
       "meaning": "蹲下",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "蹲下",
+        "zh-Hant": "蹲下",
+        "en": "to crouch; to squat down",
+        "ja": "ひざを曲げて腰を低く下ろすこと。",
+        "ko": "쭈그리고 앉다",
+        "vi": "ngồi xổm, cúi thấp người xuống",
+        "th": "นั่งยองๆ",
+        "id": "berjongkok"
+      }
     },
     {
       "word": "影法師",
       "reading": "かげぼうし",
       "meaning": "人影，影子",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "人影，影子",
+        "zh-Hant": "人影，影子",
+        "en": "shadow; silhouette of a person",
+        "ja": "光に照らされて地面などに映る人の影。",
+        "ko": "그림자, 사람 그림자",
+        "vi": "cái bóng, bóng người",
+        "th": "เงา, เงาคน",
+        "id": "bayangan, bayangan orang"
+      }
     },
     {
       "word": "しわざ",
       "reading": "しわざ",
       "meaning": "所作所为，干的事",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "所作所为，干的事",
+        "zh-Hant": "所作所為，幹的事",
+        "en": "doing; deed; act; work (of someone)",
+        "ja": "だれかがした行為や行動。",
+        "ko": "소행, 한 짓, 행위",
+        "vi": "việc làm, hành động (do ai đó gây ra)",
+        "th": "การกระทำ, ฝีมือ",
+        "id": "perbuatan, ulah, tindakan"
+      }
     },
     {
       "word": "恵む",
       "reading": "めぐむ",
       "meaning": "恩赐，施舍",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "恩赐，施舍",
+        "zh-Hant": "恩賜，施捨",
+        "en": "to bestow; to bless with; to give out of charity",
+        "ja": "かわいそうに思って、物やお金を与えること。",
+        "ko": "베풀다, 은혜를 내리다",
+        "vi": "ban cho, bố thí, ban ân huệ",
+        "th": "ประทานให้, ให้ทาน, เมตตามอบให้",
+        "id": "menganugerahkan, memberi dengan belas kasihan"
+      }
     },
     {
       "word": "引き合わない",
       "reading": "ひきあわない",
       "meaning": "不划算，划不来",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "不划算，划不来",
+        "zh-Hant": "不划算，划不來",
+        "en": "not worth it; unprofitable; not paying off",
+        "ja": "努力や苦労に対して見合う結果が得られないこと。",
+        "ko": "수지가 맞지 않다, 손해다",
+        "vi": "không đáng, thiệt thòi, không bõ công",
+        "th": "ไม่คุ้ม, ขาดทุน",
+        "id": "tidak sepadan, rugi"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《权狐》第五章 · 神明的恩赐",
+    "zh-Hant": "N3 名著故事《權狐》第五章 · 神明的恩賜",
+    "en": "N3 Classic Story: Gon the Little Fox (Ch. 5) — The Work of the Gods",
+    "ja": "ごん狐（五）神さまのしわざ",
+    "ko": "N3 명작 이야기 『곤 여우』 제5장 · 신님의 소행",
+    "vi": "N3 Truyện kinh điển \"Chú cáo Gon\" (Chương 5) · Ơn ban của thần linh",
+    "th": "N3 วรรณกรรมคลาสสิก \"กอน จิ้งจอกน้อย\" บทที่ 5 · ฝีมือของเทพเจ้า",
+    "id": "N3 Cerita Klasik \"Rubah Gon\" (Bab 5) · Perbuatan Dewa"
+  },
+  "summary_i18n": {
+    "zh-Hans": "《权狐》第五章完整精听：权踩着兵十的影子一路尾随，却听到加助把栗子和松茸归功于神明，小狐狸心里又委屈又好笑。",
+    "zh-Hant": "《權狐》第五章完整精聽：權踩著兵十的影子一路尾隨，卻聽到加助把栗子和松茸歸功於神明，小狐狸心裡又委屈又好笑。",
+    "en": "Full Chapter 5 listening practice of \"Gon the Little Fox\": Gon follows behind Hyoju stepping on his shadow, only to overhear Kasuke credit the chestnuts and matsutake mushrooms to the gods, leaving the little fox feeling both slighted and amused.",
+    "ja": "『ごん狐』第五章の精聴です。ごんは兵十の影を踏みながら後をつけていきますが、栗や松たけを神様のおかげだと言う加助の話を聞き、少し不満で拍子抜けした気持ちになります。",
+    "ko": "『곤 여우』 제5장 집중 듣기: 곤은 효주의 그림자를 밟으며 뒤를 따라가다가, 가즈케가 밤과 송이버섯을 신님의 은덕으로 돌리는 말을 듣고 억울하면서도 어이없는 기분이 듭니다.",
+    "vi": "Luyện nghe trọn vẹn Chương 5 \"Chú cáo Gon\": Gon giẫm lên bóng của Hyoju đi theo sau, nhưng lại nghe Kasuke cho rằng hạt dẻ và nấm matsutake là do thần linh ban tặng, khiến chú cáo nhỏ vừa ấm ức vừa buồn cười.",
+    "th": "ฝึกฟังฉบับเต็มบทที่ 5 ของ \"กอน จิ้งจอกน้อย\": กอนเดินเหยียบเงาตามเฮียวจูไปเรื่อยๆ แต่กลับได้ยินคาสุเกะยกความดีเรื่องลูกเกาลัดและเห็ดมัตสึทาเกะให้เทพเจ้า ทำเอาเจ้าจิ้งจอกน้อยรู้สึกทั้งน้อยใจและเซ็งขึ้นมา",
+    "id": "Latihan menyimak lengkap Bab 5 \"Rubah Gon\": Gon membuntuti Hyoju sambil menginjak bayangannya, tetapi mendengar Kasuke menganggap buah kastanya dan jamur matsutake sebagai pemberian dewa, membuat rubah kecil itu merasa kesal sekaligus geli."
+  }
 }

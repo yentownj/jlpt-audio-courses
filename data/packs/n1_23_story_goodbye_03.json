@@ -31,7 +31,17 @@
       "endMs": 2020,
       "ja": "田島は、やってみる気になった。",
       "rubyHtml": "<ruby>田島<rt>たじま</rt></ruby>は、やってみる<ruby>気<rt>き</rt></ruby>になった。",
-      "translation": "田岛终究还是动了试一试的念头。"
+      "translation": "田岛终究还是动了试一试的念头。",
+      "translations": {
+        "zh-Hans": "田岛终究还是动了试一试的念头。",
+        "zh-Hant": "田島終究還是動了試一試的念頭。",
+        "en": "Tajima decided he might as well give it a try.",
+        "ja": "田島は、とにかく試してみる気になった。",
+        "ko": "다지마는 한번 해 볼 마음을 먹었다.",
+        "vi": "Cuối cùng Tajima cũng nảy ra ý định thử làm xem sao.",
+        "th": "ในที่สุดทาจิมะก็เกิดความรู้สึกอยากลองทำดูสักตั้ง",
+        "id": "Tajima pun akhirnya terdorong untuk mencobanya."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 4600,
       "ja": "しかし、ここにも難関がある。",
       "rubyHtml": "しかし、ここにも<ruby>難関<rt>なんかん</rt></ruby>がある。",
-      "translation": "然而，这里又横亘着一道难关。"
+      "translation": "然而，这里又横亘着一道难关。",
+      "translations": {
+        "zh-Hans": "然而，这里又横亘着一道难关。",
+        "zh-Hant": "然而，這裡又橫亙著一道難關。",
+        "en": "However, there was a hurdle here as well.",
+        "ja": "けれども、ここにも大きな問題がある。",
+        "ko": "하지만 여기에도 난관이 하나 있다.",
+        "vi": "Thế nhưng, ở đây lại có một trở ngại lớn.",
+        "th": "ทว่า ตรงนี้ก็ยังมีอุปสรรคด่านใหญ่ขวางอยู่",
+        "id": "Namun, di sini pun ada rintangan besar."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 6040,
       "ja": "すごい美人。",
       "rubyHtml": "すごい<ruby>美人<rt>びじん</rt></ruby>。",
-      "translation": "绝世美人。"
+      "translation": "绝世美人。",
+      "translations": {
+        "zh-Hans": "绝世美人。",
+        "zh-Hant": "絕世美人。",
+        "en": "A breathtaking beauty.",
+        "ja": "驚くほどの美人である。",
+        "ko": "엄청난 미인.",
+        "vi": "Một tuyệt thế giai nhân.",
+        "th": "หญิงงามระดับล่มเมือง",
+        "id": "Wanita cantik yang luar biasa."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 19640,
       "ja": "醜くてすごい女なら、電車の停留場の一区間を歩く度毎に、三十人くらいは発見できるが、すごいほど美しい、という女は、伝説以外に存在しているものかどうか、疑わしい。",
       "rubyHtml": "<ruby>醜<rt>みにく</rt></ruby>くてすごい<ruby>女<rt>おんな</rt></ruby>なら、<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>停留場<rt>ていりゅうじょう</rt></ruby>の<ruby>一区間<rt>いっくかん</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>く<ruby>度毎<rt>たびごと</rt></ruby>に、<ruby>三十人<rt>さんじゅうにん</rt></ruby>くらいは<ruby>発見<rt>はっけん</rt></ruby>できるが、すごいほど<ruby>美<rt>うつく</rt></ruby>しい、という<ruby>女<rt>おんな</rt></ruby>は、<ruby>伝説<rt>でんせつ</rt></ruby><ruby>以外<rt>いがい</rt></ruby>に<ruby>存在<rt>そんざい</rt></ruby>しているものかどうか、<ruby>疑<rt>うたが</rt></ruby>わしい。",
-      "translation": "丑得惊人的女人，电车站每走过一站路都能碰上三十来个；可美得惊人的女人，除了传说之外世上到底存不存在，都很值得怀疑。"
+      "translation": "丑得惊人的女人，电车站每走过一站路都能碰上三十来个；可美得惊人的女人，除了传说之外世上到底存不存在，都很值得怀疑。",
+      "translations": {
+        "zh-Hans": "丑得惊人的女人，电车站每走过一站路都能碰上三十来个；可美得惊人的女人，除了传说之外世上到底存不存在，都很值得怀疑。",
+        "zh-Hant": "醜得驚人的女人，電車站每走過一站路都能碰上三十來個；可美得驚人的女人，除了傳說之外世上到底存不存在，都很值得懷疑。",
+        "en": "Hideously ugly women can be spotted thirty at a time on every single block between tram stops, but whether a breathtakingly beautiful woman even exists outside of legends is open to doubt.",
+        "ja": "驚くほど醜い女性なら電車の一区間を歩くたびに三十人くらいは見つけられるが、驚くほど美しい女性が伝説の世界以外に本当にいるのかどうかは疑わしい。",
+        "ko": "깜짝 놀랄 만큼 못생긴 여자라면 전차 정류장 한 구간을 걸을 때마다 서른 명쯤은 찾을 수 있지만, 깜짝 놀랄 만큼 아름다운 여자가 전설 말고 현실에 과연 존재할지는 의심스럽다.",
+        "vi": "Phụ nữ xấu đến giật mình thì cứ đi hết một đoạn giữa hai trạm tàu điện là bắt gặp chừng ba mươi người, nhưng phụ nữ đẹp đến kinh ngạc thì ngoài truyền thuyết ra, không biết trên đời có thật sự tồn tại hay không.",
+        "th": "ถ้าเป็นผู้หญิงที่ขี้เหร่จนน่าตกใจ แค่เดินระยะหนึ่งป้ายรถรางก็คงเจอสักสามสิบคนได้ แต่ผู้หญิงที่สวยจนน่าตะลึงนั้น นอกเหนือจากในตำนานแล้วจะมีตัวตนอยู่จริงบนโลกนี้หรือไม่ก็ยังน่าสงสัย",
+        "id": "Wanita yang luar biasa jelek bisa ditemukan sekitar tiga puluh orang setiap kali berjalan satu halte trem, tetapi apakah wanita yang luar biasa cantik benar-benar ada di luar legenda masih sangat diragukan."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 39140,
       "ja": "もともと田島は器量自慢、おしゃれで虚栄心が強いので、不美人と一緒に歩くと、にわかに腹痛を覚えると称してこれを避け、かれの現在のいわゆる愛人たちも、それぞれかなりの美人ばかりではあったが、しかし、すごいほどの美人、というほどのものは無いようであった。",
       "rubyHtml": "もともと<ruby>田島<rt>たじま</rt></ruby>は<ruby>器量自慢<rt>きりょうじまん</rt></ruby>、おしゃれで<ruby>虚栄心<rt>きょえいしん</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>いので、<ruby>不美人<rt>ふびじん</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>歩<rt>ある</rt></ruby>くと、にわかに<ruby>腹痛<rt>ふくつう</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えると<ruby>称<rt>しょう</rt></ruby>してこれを<ruby>避<rt>さ</rt></ruby>け、かれの<ruby>現在<rt>げんざい</rt></ruby>のいわゆる<ruby>愛人<rt>あいじん</rt></ruby>たちも、それぞれかなりの<ruby>美人<rt>びじん</rt></ruby>ばかりではあったが、しかし、すごいほどの<ruby>美人<rt>びじん</rt></ruby>、というほどのものは<ruby>無<rt>な</rt></ruby>いようであった。",
-      "translation": "田岛向来对自己的相貌颇为自负，又讲究打扮、虚荣心极强，只要和不漂亮的女人同行，便声称自己突发腹痛而避之不及；他如今那些所谓的情人个个也算颇有姿色，可要说美得惊人，似乎还称不上。"
+      "translation": "田岛向来对自己的相貌颇为自负，又讲究打扮、虚荣心极强，只要和不漂亮的女人同行，便声称自己突发腹痛而避之不及；他如今那些所谓的情人个个也算颇有姿色，可要说美得惊人，似乎还称不上。",
+      "translations": {
+        "zh-Hans": "田岛向来对自己的相貌颇为自负，又讲究打扮、虚荣心极强，只要和不漂亮的女人同行，便声称自己突发腹痛而避之不及；他如今那些所谓的情人个个也算颇有姿色，可要说美得惊人，似乎还称不上。",
+        "zh-Hant": "田島向來對自己的相貌頗為自負，又講究打扮、虛榮心極強，只要和不漂亮的女人同行，便聲稱自己突發腹痛而避之不及；他如今那些所謂的情人個個也算頗有姿色，可要說美得驚人，似乎還稱不上。",
+        "en": "Tajima had always been proud of his looks, fashionable, and exceedingly vain—whenever he had to walk with a plain woman, he would claim a sudden stomachache to avoid her; and while his current so-called mistresses were all quite attractive in their own right, none of them seemed to qualify as truly breathtaking.",
+        "ja": "もともと田島は自分の顔に自信があり、おしゃれで見栄っ張りなので、美人ではない女性と歩くと急にお腹が痛くなったと言って避けていた。今の愛人たちもそれぞれかなりの美人だったが、驚くほどの美人と呼べるほどではなかった。",
+        "ko": "원래 다지마는 자기 외모에 자부심이 크고 멋을 부리며 허영심이 강해서, 못생긴 여자와 함께 걸으면 갑자기 배가 아프다는 핑계로 피하곤 했다. 지금 만나는 이른바 애인들도 저마다 꽤 미인이긴 했지만, 엄청난 미인이라 할 만한 사람은 없는 듯했다.",
+        "vi": "Vốn dĩ Tajima rất tự phụ về ngoại hình của mình, lại chưng diện và háo danh, hễ đi cùng phụ nữ kém sắc là liền viện cớ đau bụng đột ngột để tránh mặt; những người gọi là tình nhân hiện tại của hắn tuy mỗi người đều khá xinh đẹp, nhưng bảo là đẹp đến kinh ngạc thì dường như chẳng ai đạt tới.",
+        "th": "เดิมทีทาจิมะเป็นคนหลงตัวเองเรื่องหน้าตา ชอบแต่งตัว และรักหน้าตามาก หากต้องเดินกับผู้หญิงไม่สวยก็จะอ้างว่าปวดท้องกะทันหันแล้วหลบเลี่ยงไป เหล่าชู้รักในปัจจุบันของเขาแม้แต่ละคนจะจัดว่าสวยไม่เบา แต่ถ้าจะเรียกว่าสวยจนน่าตะลึงก็ดูจะยังไม่ถึงขั้นนั้น",
+        "id": "Sejak semula Tajima sangat membanggakan ketampanannya, gemar bergaya, dan tinggi hati; setiap kali berjalan bersama wanita yang kurang cantik ia berpura-pura mendadak sakit perut untuk menghindar, dan para kekasihnya saat ini memang cukup rupawan, namun tampaknya belum ada yang bisa disebut cantik luar biasa."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 52880,
       "ja": "あの雨の日に、初老の不良文士の口から出まかせの「秘訣」をさずけられ、何のばからしいと内心一応は反撥してみたものの、しかし、自分にも、ちっとも名案らしいものは浮ばない。",
       "rubyHtml": "あの<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に、<ruby>初老<rt>しょろう</rt></ruby>の<ruby>不良文士<rt>ふりょうぶんし</rt></ruby>の<ruby>口<rt>くち</rt></ruby>から<ruby>出<rt>で</rt></ruby>まかせの「<ruby>秘訣<rt>ひけつ</rt></ruby>」をさずけられ、<ruby>何<rt>なん</rt></ruby>のばからしいと<ruby>内心<rt>ないしん</rt></ruby><ruby>一応<rt>いちおう</rt></ruby>は<ruby>反撥<rt>はんぱつ</rt></ruby>してみたものの、しかし、<ruby>自分<rt>じぶん</rt></ruby>にも、ちっとも<ruby>名案<rt>めいあん</rt></ruby>らしいものは<ruby>浮<rt>うか</rt></ruby>ばない。",
-      "translation": "那个雨天，半百不良文人随口胡诌着传授给他那条“秘诀”时，他心里起初也觉得荒唐透顶而颇为抵触，可自己绞尽脑汁，却也半点好主意都想不出来。"
+      "translation": "那个雨天，半百不良文人随口胡诌着传授给他那条“秘诀”时，他心里起初也觉得荒唐透顶而颇为抵触，可自己绞尽脑汁，却也半点好主意都想不出来。",
+      "translations": {
+        "zh-Hans": "那个雨天，半百不良文人随口胡诌着传授给他那条“秘诀”时，他心里起初也觉得荒唐透顶而颇为抵触，可自己绞尽脑汁，却也半点好主意都想不出来。",
+        "zh-Hant": "那個雨天，半百不良文人隨口胡謅著傳授給他那條「秘訣」時，他心裡起初也覺得荒唐透頂而頗為抵觸，可自己絞盡腦汁，卻也半點好主意都想不出來。",
+        "en": "When that aging dissolute writer had casually rattled off his \"secret trick\" on that rainy day, Tajima had initially bristled inside at how ridiculous it sounded; yet for all his thinking, he could not come up with a single decent plan of his own.",
+        "ja": "あの雨の日、初老の不良作家から適当な思いつきの「秘訣」を教えられたとき、くだらないと心の中で反発したものの、自分でもよいアイデアがまったく浮かばないのだ。",
+        "ko": "그 비 오던 날, 초로의 불량 문사에게서 아무렇게나 지어낸 '비결'을 전수받았을 때 속으로는 어이없다며 일단 반발해 보았지만, 정작 자신에게도 그럴듯한 묘안은 전혀 떠오르지 않았다.",
+        "vi": "Ngày mưa hôm ấy, khi được gã văn sĩ bất hảo đứng tuổi buột miệng truyền cho \"bí quyết\" bịa đặt kia, trong lòng hắn ban đầu cũng phản bác vì thấy thật nực cười, nhưng bản thân hắn lại chẳng nghĩ ra nổi chút diệu kế nào.",
+        "th": "ในวันฝนตกวันนั้น ตอนที่นักเขียนเสเพลวัยกลางคนค่อนแก่แนะ \"เคล็ดลับ\" แบบพูดส่งเดชให้ แม้ในใจเขาจะต่อต้านว่าช่างเหลวไหลสิ้นดี แต่ตัวเขาเองก็คิดแผนดีๆ อะไรไม่ออกเลยสักนิด",
+        "id": "Pada hari hujan itu, ketika sastrawan nakal paruh baya tersebut memberinya \"kiat rahasia\" asal-asalan, dalam hati ia sempat menolaknya karena terdengar konyol, namun ia sendiri sama sekali tidak menemukan ide cemerlang apa pun."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 54560,
       "ja": "まず、試みよ。",
       "rubyHtml": "まず、<ruby>試<rt>こころ</rt></ruby>みよ。",
-      "translation": "先试试再说。"
+      "translation": "先试试再说。",
+      "translations": {
+        "zh-Hans": "先试试再说。",
+        "zh-Hant": "先試試再說。",
+        "en": "First, give it a try.",
+        "ja": "まずは試してみよう。",
+        "ko": "우선 시도해 보자.",
+        "vi": "Trước hết cứ thử xem sao.",
+        "th": "ลองดูก่อนก็แล้วกัน",
+        "id": "Coba saja dulu."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 60220,
       "ja": "ひょっとしたらどこかの人生の片すみに、そんなすごい美人がころがっているかも知れない。",
       "rubyHtml": "ひょっとしたらどこかの<ruby>人生<rt>じんせい</rt></ruby>の<ruby>片<rt>かた</rt></ruby>すみに、そんなすごい<ruby>美人<rt>びじん</rt></ruby>がころがっているかも<ruby>知<rt>し</rt></ruby>れない。",
-      "translation": "说不定在人生的某个角落里，正躺着那样一位绝世美人呢。"
+      "translation": "说不定在人生的某个角落里，正躺着那样一位绝世美人呢。",
+      "translations": {
+        "zh-Hans": "说不定在人生的某个角落里，正躺着那样一位绝世美人呢。",
+        "zh-Hant": "說不定在人生的某個角落裡，正躺著那樣一位絕世美人呢。",
+        "en": "Who knows—in some forgotten corner of life, just such a breathtaking beauty might be lying around waiting to be found.",
+        "ja": "もしかしたら人生のどこかの隅っこに、そんな驚くほどの美人がひっそりいるかもしれない。",
+        "ko": "어쩌면 인생의 어느 한구석에 그토록 엄청난 미인이 굴러다니고 있을지도 모른다.",
+        "vi": "Biết đâu ở một góc khuất nào đó của cuộc đời lại đang có một tuyệt thế giai nhân như vậy chờ sẵn.",
+        "th": "ไม่แน่ว่าตามซอกมุมหนึ่งของชีวิต อาจจะมีหญิงงามระดับนั้นซ่อนตัวอยู่ก็เป็นได้",
+        "id": "Siapa tahu di suatu sudut kehidupan, ada wanita cantik luar biasa seperti itu yang tersembunyi."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 65000,
       "ja": "眼鏡の奥のかれの眼は、にわかにキョロキョロいやらしく動きはじめる。",
       "rubyHtml": "<ruby>眼鏡<rt>めがね</rt></ruby>の<ruby>奥<rt>おく</rt></ruby>のかれの<ruby>眼<rt>め</rt></ruby>は、にわかにキョロキョロいやらしく<ruby>動<rt>うご</rt></ruby>きはじめる。",
-      "translation": "镜片后他那双眼睛，顿时滴溜溜地色眯眯转动起来。"
+      "translation": "镜片后他那双眼睛，顿时滴溜溜地色眯眯转动起来。",
+      "translations": {
+        "zh-Hans": "镜片后他那双眼睛，顿时滴溜溜地色眯眯转动起来。",
+        "zh-Hant": "鏡片後他那雙眼睛，頓時滴溜溜地色瞇瞇轉動起來。",
+        "en": "Behind his glasses, his eyes suddenly begin darting around with a lecherous gleam.",
+        "ja": "眼鏡の奥にある彼の目は、急にきょろきょろといやらしく動き始める。",
+        "ko": "안경 너머 그의 눈이 갑자기 음흉하게 두리번거리기 시작한다.",
+        "vi": "Đôi mắt hắn sau cặp kính bỗng đảo đi đảo lại một cách đầy dâm đãng.",
+        "th": "ดวงตาหลังกรอบแว่นของเขาพลันกรอกไปมาอย่างหื่นกระหายในทันที",
+        "id": "Di balik kacamatanya, matanya tiba-tiba mulai melirik ke sana kemari dengan tatapan genit."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 66720,
       "ja": "ダンス・ホール。",
       "rubyHtml": "ダンス・ホール。",
-      "translation": "舞厅。"
+      "translation": "舞厅。",
+      "translations": {
+        "zh-Hans": "舞厅。",
+        "zh-Hant": "舞廳。",
+        "en": "A dance hall.",
+        "ja": "ダンスホールだ。",
+        "ko": "댄스홀.",
+        "vi": "Vũ trường.",
+        "th": "ฟลอร์เต้นรำ",
+        "id": "Gedung dansa."
+      }
     }
   ],
   "vocab": [
@@ -111,31 +211,101 @@
       "word": "難関",
       "reading": "なんかん",
       "meaning": "难关，障碍",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "难关，障碍",
+        "zh-Hant": "難關，障礙",
+        "en": "hurdle, obstacle, major difficulty",
+        "ja": "乗り越えるのが難しい問題や壁",
+        "ko": "난관, 어려운 고비",
+        "vi": "cửa ải khó khăn, trở ngại",
+        "th": "อุปสรรค, ด่านยาก",
+        "id": "rintangan berat, hambatan"
+      }
     },
     {
       "word": "虚栄心",
       "reading": "きょえいしん",
       "meaning": "虚荣心",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "虚荣心",
+        "zh-Hant": "虛榮心",
+        "en": "vanity",
+        "ja": "実際以上に自分を立派に見せたいという気持ち",
+        "ko": "허영심",
+        "vi": "tính háo danh, lòng hư vinh",
+        "th": "ความรักหน้าตา, ความโอ้อวด",
+        "id": "sifat sombong, gila pujian"
+      }
     },
     {
       "word": "口から出まかせ",
       "reading": "くちからでまかせ",
       "meaning": "信口胡诌，随口瞎说",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "信口胡诌，随口瞎说",
+        "zh-Hant": "信口胡謅，隨口瞎說",
+        "en": "talking off the top of one's head, speaking nonsense carelessly",
+        "ja": "よく考えず、その場の思いつきで適当なことを言うこと",
+        "ko": "입에서 나오는 대로 지껄임, 아무 말이나 함",
+        "vi": "nói bừa, bịa đặt tùy tiện",
+        "th": "พูดส่งเดช, พูดเรื่อยเปื่อย",
+        "id": "asal bicara, mengarang bebas"
+      }
     },
     {
       "word": "秘訣",
       "reading": "ひけつ",
       "meaning": "秘诀，诀窍",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "秘诀，诀窍",
+        "zh-Hant": "秘訣，訣竅",
+        "en": "secret, key, knack",
+        "ja": "物事をうまく進めるための特別なこつ",
+        "ko": "비결, 요령",
+        "vi": "bí quyết, mẹo hay",
+        "th": "เคล็ดลับ",
+        "id": "kiat rahasia, trik jitu"
+      }
     },
     {
       "word": "反撥",
       "reading": "はんぱつ",
       "meaning": "反感，抵触，排斥",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "反感，抵触，排斥",
+        "zh-Hant": "反感，抵觸，排斥",
+        "en": "repulsion, resistance, pushback",
+        "ja": "相手の意見や態度を受け入れず反抗すること",
+        "ko": "반발, 거부감",
+        "vi": "phản bác, chống đối, ác cảm",
+        "th": "การต่อต้าน, ความไม่พอใจ",
+        "id": "penolakan, rasa tidak suka"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 名著故事《グッド・バイ》第三章 · 寻觅绝世美人",
+    "zh-Hant": "N1 名著故事《グッド・バイ》第三章 · 尋覓絕世美人",
+    "en": "N1 Classic Story: Goodbye Ch. 3 — Searching for a Breathtaking Beauty",
+    "ja": "N1 名作物語『グッド・バイ』（三）すごい美人を探して",
+    "ko": "N1 명작 이야기 『굿바이』 제3장 · 절세미인을 찾아서",
+    "vi": "N1 Truyện kinh điển \"Goodbye\" Chương 3 · Đi tìm tuyệt thế giai nhân",
+    "th": "N1 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 3 · ตามหาหญิงงามล่มเมือง",
+    "id": "N1 Cerita Klasik \"Goodbye\" Bab 3 · Mencari Wanita Cantik Luar Biasa"
+  },
+  "summary_i18n": {
+    "zh-Hans": "太宰治《グッド・バイ》节选：田岛虽觉得不良文士出的“找绝世美女假扮妻子去挨个分手”的主意荒唐，却苦无良策，决定姑且一试，把目光投向了舞厅。",
+    "zh-Hant": "太宰治《グッド・バイ》節選：田島雖覺得不良文士出的「找絕世美女假扮妻子去挨個分手」的主意荒唐，卻苦無良策，決定姑且一試，把目光投向了舞廳。",
+    "en": "An excerpt from Osamu Dazai's \"Goodbye\": Though Tajima finds the dissolute writer's scheme—hiring a stunning beauty to pose as his wife while breaking up with his mistresses—absurd, he has no better idea and decides to give it a try, setting his sights on a dance hall.",
+    "ja": "太宰治『グッド・バイ』からの抜粋。不良文士に授けられた「すごい美人に妻のふりをさせて愛人たちと別れる」という案をばかばかしいと思いながらも、ほかに名案が浮かばない田島は、試しにダンスホールへ目を向けます。",
+    "ko": "다자이 오사무의 『굿바이』 발췌: 불량 문사가 알려 준 '절세미인을 아내로 위장시켜 애인들과 차례로 헤어지라'는 꾀가 터무니없다고 생각하면서도 뾰족한 수가 없는 다지마는 일단 시도해 보기로 하고 댄스홀로 눈을 돌립니다.",
+    "vi": "Trích đoạn \"Goodbye\" của Dazai Osamu: Dù thấy kế sách của gã văn sĩ bất hảo—nhờ một tuyệt thế giai nhân đóng giả vợ để đi chia tay từng người tình—thật hoang đường, Tajima vẫn không nghĩ ra cách nào hay hơn nên quyết định thử một phen và hướng mắt về phía vũ trường.",
+    "th": "คัดตอนจากเรื่อง \"กู๊ดบาย\" ของดาไซ โอซามุ: แม้ทาจิมะจะคิดว่าแผนของนักเขียนเสเพลที่แนะให้หาหญิงงามล่มเมืองมาปลอมเป็นภรรยาเพื่อไล่บอกเลิกชู้รักทีละคนนั้นเหลวไหลสิ้นดี แต่เพราะคิดหาทางออกที่ดีกว่านี้ไม่ได้ เขาจึงตัดสินใจลองดูสักตั้งโดยเล็งเป้าไปที่ฟลอร์เต้นรำ",
+    "id": "Cuplikan \"Goodbye\" karya Osamu Dazai: Meski Tajima menganggap ide sastrawan nakal untuk menyewa wanita super cantik agar berpura-pura menjadi istrinya demi memutuskan para kekasihnya itu konyol, ia tak punya ide lain dan memutuskan untuk mencobanya dengan mengarahkan pandangan ke gedung dansa."
+  }
 }

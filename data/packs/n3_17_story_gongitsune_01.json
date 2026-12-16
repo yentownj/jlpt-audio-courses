@@ -31,7 +31,17 @@
       "endMs": 5580,
       "ja": "これは、私が小さいときに、村の茂平というおじいさんからきいたお話です。",
       "rubyHtml": "これは、<ruby>私<rt>わたし</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さいときに、<ruby>村<rt>むら</rt></ruby>の<ruby>茂平<rt>もへい</rt></ruby>というおじいさんからきいたお<ruby>話<rt>はなし</rt></ruby>です。",
-      "translation": "这是我小时候从村里一位名叫茂平的老爷爷那儿听来的故事。"
+      "translation": "这是我小时候从村里一位名叫茂平的老爷爷那儿听来的故事。",
+      "translations": {
+        "zh-Hans": "这是我小时候从村里一位名叫茂平的老爷爷那儿听来的故事。",
+        "zh-Hant": "這是我小時候從村裡一位名叫茂平的老爺爺那兒聽來的故事。",
+        "en": "This is a story I heard when I was little from an old man in our village named Mohei.",
+        "ja": "これは、わたしが子どものころに、村の茂平というおじいさんから聞いたお話です。",
+        "ko": "이것은 내가 어렸을 때 마을의 모헤이라는 할아버지에게 들은 이야기입니다.",
+        "vi": "Đây là câu chuyện tôi nghe được hồi còn nhỏ từ ông lão tên Mohei ở trong làng.",
+        "th": "นี่เป็นเรื่องราวที่ฉันได้ฟังจากคุณตาในหมู่บ้านที่ชื่อโมเฮอิเมื่อตอนยังเด็ก",
+        "id": "Ini adalah cerita yang kudengar saat aku masih kecil dari seorang kakek di desa bernama Mohei."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 16480,
       "ja": "むかしは、私たちの村のちかくの、中山というところに小さなお城があって、中山さまというおとのさまが、おられたそうです。",
       "rubyHtml": "むかしは、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>村<rt>むら</rt></ruby>のちかくの、<ruby>中山<rt>なかやま</rt></ruby>というところに<ruby>小<rt>ちい</rt></ruby>さなお<ruby>城<rt>しろ</rt></ruby>があって、<ruby>中山<rt>なかやま</rt></ruby>さまというおとのさまが、おられたそうです。",
-      "translation": "据说从前在我们村附近一个叫中山的地方，有一座小城堡，里头住着一位名叫中山大人的领主。"
+      "translation": "据说从前在我们村附近一个叫中山的地方，有一座小城堡，里头住着一位名叫中山大人的领主。",
+      "translations": {
+        "zh-Hans": "据说从前在我们村附近一个叫中山的地方，有一座小城堡，里头住着一位名叫中山大人的领主。",
+        "zh-Hant": "據說從前在我們村附近一個叫中山的地方，有一座小城堡，裡頭住著一位名叫中山大人的領主。",
+        "en": "Long ago, in a place called Nakayama near our village, there was a small castle where a feudal lord known as Lord Nakayama lived, or so I was told.",
+        "ja": "昔、わたしたちの村の近くにある中山という場所に小さなお城があって、中山さまというお殿様が住んでいたそうです。",
+        "ko": "옛날에는 우리 마을 근처 나카야마라는 곳에 작은 성이 있었고, 나카야마 님이라는 영주님이 살고 계셨다고 합니다.",
+        "vi": "Nghe nói ngày xưa ở nơi tên là Nakayama gần làng chúng tôi có một tòa thành nhỏ, nơi vị lãnh chúa tên là ngài Nakayama sinh sống.",
+        "th": "เล่ากันว่าสมัยก่อน ที่หมู่บ้านใกล้ๆ ชื่อว่านากายามะ มีปราสาทหลังเล็กตั้งอยู่ และมีเจ้าเมืองที่เรียกกันว่าท่านนากายามะอาศัยอยู่",
+        "id": "Konon dahulu kala, di tempat bernama Nakayama dekat desa kami ada sebuah kastel kecil tempat tinggal seorang tuan tanah bernama Tuan Nakayama."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 23740,
       "ja": "その中山から、少しはなれた山の中に、「ごん狐」という狐がいました。",
       "rubyHtml": "その<ruby>中山<rt>なかやま</rt></ruby>から、<ruby>少<rt>すこ</rt></ruby>しはなれた<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、「ごん<ruby>狐<rt>ぎつね</rt></ruby>」という<ruby>狐<rt>きつね</rt></ruby>がいました。",
-      "translation": "在离中山稍远一点的山林里，住着一只名叫“权狐”的狐狸。"
+      "translation": "在离中山稍远一点的山林里，住着一只名叫“权狐”的狐狸。",
+      "translations": {
+        "zh-Hans": "在离中山稍远一点的山林里，住着一只名叫“权狐”的狐狸。",
+        "zh-Hant": "在離中山稍遠一點的山林裡，住著一隻名叫「權狐」的狐狸。",
+        "en": "In the hills a little way off from Nakayama, there lived a fox called 'Gon the Fox.'",
+        "ja": "その中山から少し離れた山の中に、「ごん狐」というきつねが住んでいました。",
+        "ko": "그 나카야마에서 조금 떨어진 산속에 '곤 여우'라는 여우가 살고 있었습니다.",
+        "vi": "Ở trong ngọn núi cách Nakayama một quãng không xa, có một con cáo tên là 'Cáo Gon'.",
+        "th": "ในภูเขาที่ห่างจากนากายามะออกไปเล็กน้อย มีสุนัขจิ้งจอกตัวหนึ่งชื่อว่า 'จิ้งจอกกอน' อาศัยอยู่",
+        "id": "Di pegunungan yang agak jauh dari Nakayama, tinggallah seekor rubah yang disebut 'Rubah Gon'."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 31700,
       "ja": "ごんは、一人ぼっちの小狐で、しだの一ぱいしげった森の中に穴をほって住んでいました。",
       "rubyHtml": "ごんは、<ruby>一人<rt>ひとり</rt></ruby>ぼっちの<ruby>小狐<rt>こぎつね</rt></ruby>で、しだの<ruby>一<rt>いっ</rt></ruby>ぱいしげった<ruby>森<rt>もり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>穴<rt>あな</rt></ruby>をほって<ruby>住<rt>す</rt></ruby>んでいました。",
-      "translation": "权是一只孤零零的小狐狸，在长满羊齿草的密林里刨了个洞住着。"
+      "translation": "权是一只孤零零的小狐狸，在长满羊齿草的密林里刨了个洞住着。",
+      "translations": {
+        "zh-Hans": "权是一只孤零零的小狐狸，在长满羊齿草的密林里刨了个洞住着。",
+        "zh-Hant": "權是一隻孤零零的小狐狸，在長滿羊齒草的密林裡刨了個洞住著。",
+        "en": "Gon was a lonely little fox who dug a burrow and lived in a forest thick with ferns.",
+        "ja": "ごんはひとりぼっちの子ぎつねで、しだの草がたくさん生えている森に穴を掘って住んでいました。",
+        "ko": "곤은 외톨이 아기 여우로, 고사리가 무성하게 자란 숲속에 굴을 파고 살고 있었습니다.",
+        "vi": "Gon là một chú cáo nhỏ cô đơn, đào hang sống trong khu rừng rậm rạp đầy dương xỉ.",
+        "th": "กอนเป็นจิ้งจอกน้อยตัวเดียวโดดเดี่ยว มันขุดโพรงอาศัยอยู่ในป่าทึบที่เต็มไปด้วยต้นเฟิร์น",
+        "id": "Gon adalah rubah kecil yang hidup sebatang kara, menggali liang dan tinggal di tengah hutan yang rimbun oleh pakis."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 38620,
       "ja": "そして、夜でも昼でも、あたりの村へ出てきて、いたずらばかりしました。",
       "rubyHtml": "そして、<ruby>夜<rt>よる</rt></ruby>でも<ruby>昼<rt>ひる</rt></ruby>でも、あたりの<ruby>村<rt>むら</rt></ruby>へ<ruby>出<rt>で</rt></ruby>てきて、いたずらばかりしました。",
-      "translation": "不论白天还是黑夜，它总跑到附近的村子里专干些恶作剧。"
+      "translation": "不论白天还是黑夜，它总跑到附近的村子里专干些恶作剧。",
+      "translations": {
+        "zh-Hans": "不论白天还是黑夜，它总跑到附近的村子里专干些恶作剧。",
+        "zh-Hant": "不論白天還是黑夜，牠總跑到附近的村子裡專幹些惡作劇。",
+        "en": "Day and night alike, he would come out to the nearby villages and do nothing but play pranks.",
+        "ja": "そして、昼も夜も近くの村へ出てきて、悪いいたずらばかりしていました。",
+        "ko": "그리고 밤이든 낮이든 주변 마을에 내려와 장난만 치고 다녔습니다.",
+        "vi": "Và bất kể ngày hay đêm, chú cứ chạy ra các ngôi làng xung quanh để bày đủ trò nghịch ngợm.",
+        "th": "แล้วไม่ว่าจะกลางวันหรือกลางคืน มันก็มักจะออกไปที่หมู่บ้านแถวนั้นเพื่อก่อกวนแกล้งคนไปทั่ว",
+        "id": "Baik siang maupun malam, ia selalu keluar menuju desa-desa sekitar dan hanya berbuat usil."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 52320,
       "ja": "はたけへ入って芋をほりちらしたり、菜種がらの、ほしてあるのへ火をつけたり、百姓家の裏手につるしてあるとんがらしをむしりとって、いったり、いろんなことをしました。",
       "rubyHtml": "はたけへ<ruby>入<rt>はい</rt></ruby>って<ruby>芋<rt>いも</rt></ruby>をほりちらしたり、<ruby>菜種<rt>なたね</rt></ruby>がらの、ほしてあるのへ<ruby>火<rt>ひ</rt></ruby>をつけたり、<ruby>百姓家<rt>ひゃくしょうや</rt></ruby>の<ruby>裏手<rt>うらて</rt></ruby>につるしてあるとんがらしをむしりとって、いったり、いろんなことをしました。",
-      "translation": "溜进田里把地瓜刨得乱七八糟，给晾晒着的油菜秆点上火，扯走农家后院挂着的辣椒，净做些五花八门的淘气事。"
+      "translation": "溜进田里把地瓜刨得乱七八糟，给晾晒着的油菜秆点上火，扯走农家后院挂着的辣椒，净做些五花八门的淘气事。",
+      "translations": {
+        "zh-Hans": "溜进田里把地瓜刨得乱七八糟，给晾晒着的油菜秆点上火，扯走农家后院挂着的辣椒，净做些五花八门的淘气事。",
+        "zh-Hant": "溜進田裡把地瓜刨得亂七八糟，給晾曬著的油菜稈點上火，扯走農家後院掛著的辣椒，淨做些五花八門的淘氣事。",
+        "en": "He crept into fields to dig up and scatter sweet potatoes, set fire to drying rapeseed stalks, tore off and ran away with red peppers hanging behind farmhouses, and got up to all sorts of mischief.",
+        "ja": "畑に入って芋を掘り散らしたり、干してある菜種の茎に火をつけたり、農家の裏に吊るしてある唐辛子を取って逃げたり、いろいろな悪さをしました。",
+        "ko": "밭에 들어가 고구마를 파헤쳐 놓거나, 말려 둔 유채 줄기에 불을 붙이거나, 농가 뒤편에 매달아 둔 고추를 뜯어 달아나는 등 온갖 말썽을 부렸습니다.",
+        "vi": "Nào là lẻn vào ruộng đào bới khoai lang tung tóe, châm lửa đốt mấy bó thân cải dầu đang phơi, giật lấy ớt treo sau nhà nông dân rồi chạy mất, đủ mọi trò quậy phá.",
+        "th": "ทั้งแอบเข้าไปขุดมันเทศในไร่จนกระจัดกระจาย จุดไฟเผาต้นเรพซีดที่ตากไว้ ดึงพริกที่แขวนอยู่หลังบ้านชาวนาหนีไป ทำเรื่องซุกซนสารพัดอย่าง",
+        "id": "Ia menyelinap ke ladang untuk menggali dan menghamburkan ubi, membakar batang tanaman sawi yang sedang dijemur, mencabut cabai yang digantung di belakang rumah petani lalu lari, dan melakukan berbagai kenakalan lainnya."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 55600,
       "ja": "或秋のことでした。",
       "rubyHtml": "<ruby>或<rt>ある</rt></ruby><ruby>秋<rt>あき</rt></ruby>のことでした。",
-      "translation": "那是一个秋天里的事。"
+      "translation": "那是一个秋天里的事。",
+      "translations": {
+        "zh-Hans": "那是一个秋天里的事。",
+        "zh-Hant": "那是一個秋天裡的事。",
+        "en": "It happened one autumn.",
+        "ja": "ある秋の日のことでした。",
+        "ko": "어느 가을날의 일이었습니다.",
+        "vi": "Đó là chuyện xảy ra vào một mùa thu nọ.",
+        "th": "เหตุการณ์เกิดขึ้นในฤดูใบไม้ร่วงปีหนึ่ง",
+        "id": "Itu terjadi pada suatu musim gugur."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 63560,
       "ja": "二、三日雨がふりつづいたその間、ごんは、外へも出られなくて穴の中にしゃがんでいました。",
       "rubyHtml": "<ruby>二<rt>に</rt></ruby>、<ruby>三日<rt>さんにち</rt></ruby><ruby>雨<rt>あめ</rt></ruby>がふりつづいたその<ruby>間<rt>あいだ</rt></ruby>、ごんは、<ruby>外<rt>そと</rt></ruby>へも<ruby>出<rt>で</rt></ruby>られなくて<ruby>穴<rt>あな</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にしゃがんでいました。",
-      "translation": "连着两三天下雨不停，这期间权连门也出不去，只好蜷在洞里。"
+      "translation": "连着两三天下雨不停，这期间权连门也出不去，只好蜷在洞里。",
+      "translations": {
+        "zh-Hans": "连着两三天下雨不停，这期间权连门也出不去，只好蜷在洞里。",
+        "zh-Hant": "連著兩三天下雨不停，這期間權連門也出不去，只好蜷在洞裡。",
+        "en": "It rained continuously for two or three days, and during that time Gon could not go outside and stayed crouched inside his burrow.",
+        "ja": "二日か三日のあいだ雨が降り続いたので、ごんは外へ出られず、穴の中で小さく丸くなっていました。",
+        "ko": "이삼일 동안 비가 계속 내리는 사이, 곤은 밖에도 나가지 못하고 굴속에 웅크리고 있었습니다.",
+        "vi": "Suốt hai, ba ngày trời mưa không ngớt, trong lúc đó Gon chẳng thể ra ngoài nên đành ngồi thu mình trong hang.",
+        "th": "ฝนตกลงมาติดต่อกันสองสามวัน ระหว่างนั้นกอนออกไปข้างนอกไม่ได้ จึงได้แต่นั่งขดตัวอยู่ในโพรง",
+        "id": "Selama dua atau tiga hari hujan turun terus-menerus, dan selama itu Gon tidak bisa keluar sehingga hanya meringkuk di dalam liangnya."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 69000,
       "ja": "雨があがると、ごんは、ほっとして穴からはい出ました。",
       "rubyHtml": "<ruby>雨<rt>あめ</rt></ruby>があがると、ごんは、ほっとして<ruby>穴<rt>あな</rt></ruby>からはい<ruby>出<rt>で</rt></ruby>ました。",
-      "translation": "雨一停，权长舒了一口气，从洞穴里钻了出来。"
+      "translation": "雨一停，权长舒了一口气，从洞穴里钻了出来。",
+      "translations": {
+        "zh-Hans": "雨一停，权长舒了一口气，从洞穴里钻了出来。",
+        "zh-Hant": "雨一停，權長舒了一口氣，從洞穴裡鑽了出來。",
+        "en": "When the rain stopped, Gon breathed a sigh of relief and crawled out of his burrow.",
+        "ja": "雨がやむと、ごんは安心して穴から外へ這い出しました。",
+        "ko": "비가 그치자 곤은 안도하며 굴 밖으로 기어 나왔습니다.",
+        "vi": "Khi mưa tạnh, Gon thở phào nhẹ nhõm rồi chui ra khỏi hang.",
+        "th": "พอฝนหยุดตก กอนก็ถอนหายใจอย่างโล่งอกแล้วคลานออกมาจากโพรง",
+        "id": "Begitu hujan reda, Gon menghela napas lega lalu merangkak keluar dari liangnya."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 75540,
       "ja": "空はからっと晴れていて、百舌鳥の声がきんきん、ひびいていました。",
       "rubyHtml": "<ruby>空<rt>そら</rt></ruby>はからっと<ruby>晴<rt>は</rt></ruby>れていて、<ruby>百舌鳥<rt>もず</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>がきんきん、ひびいていました。",
-      "translation": "天空澄澈放晴，伯劳鸟清脆的啼叫在空中回荡。"
+      "translation": "天空澄澈放晴，伯劳鸟清脆的啼叫在空中回荡。",
+      "translations": {
+        "zh-Hans": "天空澄澈放晴，伯劳鸟清脆的啼叫在空中回荡。",
+        "zh-Hant": "天空澄澈放晴，伯勞鳥清脆的啼叫在空中迴盪。",
+        "en": "The sky was crisp and clear, and the sharp calls of shrikes echoed through the air.",
+        "ja": "空はすっきり晴れていて、もずという鳥の鋭い鳴き声がよく響いていました。",
+        "ko": "하늘은 쾌청하게 개어 있었고, 때까치의 맑고 날카로운 울음소리가 울려 퍼지고 있었습니다.",
+        "vi": "Bầu trời quang đãng trong xanh, tiếng chim bách thanh kêu lanh lảnh vang vọng khắp không trung.",
+        "th": "ท้องฟ้าแจ่มใสปลอดโปร่ง เสียงร้องแหลมใสของนกอีเสือดังก้องไปทั่ว",
+        "id": "Langit cerah sekali, dan kicauan nyaring burung bentet bergema di udara."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 80500,
       "ja": "ごんは、村の小川の堤まで出て来ました。",
       "rubyHtml": "ごんは、<ruby>村<rt>むら</rt></ruby>の<ruby>小川<rt>おがわ</rt></ruby>の<ruby>堤<rt>つつみ</rt></ruby>まで<ruby>出<rt>で</rt></ruby>て<ruby>来<rt>き</rt></ruby>ました。",
-      "translation": "权一路来到村里的小溪堤岸边。"
+      "translation": "权一路来到村里的小溪堤岸边。",
+      "translations": {
+        "zh-Hans": "权一路来到村里的小溪堤岸边。",
+        "zh-Hant": "權一路來到村裡的小溪堤岸邊。",
+        "en": "Gon made his way out to the embankment of the village stream.",
+        "ja": "ごんは村の小川の堤防まで歩いて出てきました。",
+        "ko": "곤은 마을 개울의 둑까지 나왔습니다.",
+        "vi": "Gon đi ra tận bờ đê của con suối nhỏ trong làng.",
+        "th": "กอนเดินออกมาจนถึงคันดินริมลำธารของหมู่บ้าน",
+        "id": "Gon berjalan keluar hingga ke tanggul sungai kecil di desa."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 85860,
       "ja": "あたりの、すすきの穂には、まだ雨のしずくが光っていました。",
       "rubyHtml": "あたりの、すすきの<ruby>穂<rt>ほ</rt></ruby>には、まだ<ruby>雨<rt>あめ</rt></ruby>のしずくが<ruby>光<rt>ひか</rt></ruby>っていました。",
-      "translation": "四周芒草的穗子上，还闪烁着晶莹的雨珠。"
+      "translation": "四周芒草的穗子上，还闪烁着晶莹的雨珠。",
+      "translations": {
+        "zh-Hans": "四周芒草的穗子上，还闪烁着晶莹的雨珠。",
+        "zh-Hant": "四周芒草的穗子上，還閃爍著晶瑩的雨珠。",
+        "en": "Drops of rain were still glistening on the plumes of the silver grass all around.",
+        "ja": "周りのすすきの穂には、まだ雨のしずくがついてきらきら光っていました。",
+        "ko": "주변 억새 이삭에는 아직 빗방울이 반짝이고 있었습니다.",
+        "vi": "Trên những bông cỏ lau xung quanh, giọt nước mưa vẫn còn đọng lại lấp lánh.",
+        "th": "ตามยอดช่อหญ้าแฝกรอบๆ ยังมีหยดน้ำฝนเกาะส่องประกายแวววาวอยู่",
+        "id": "Di pucuk-pucuk ilalang di sekitarnya, tetesan air hujan masih berkilauan."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 93140,
       "ja": "川は、いつもは水が少いのですが、三日もの雨で、水が、どっとましていました。",
       "rubyHtml": "<ruby>川<rt>かわ</rt></ruby>は、いつもは<ruby>水<rt>みず</rt></ruby>が<ruby>少<rt>すくな</rt></ruby>いのですが、<ruby>三日<rt>みっか</rt></ruby>もの<ruby>雨<rt>あめ</rt></ruby>で、<ruby>水<rt>みず</rt></ruby>が、どっとましていました。",
-      "translation": "小溪平日里水量不多，可连下三天大雨，溪水陡然暴涨起来。"
+      "translation": "小溪平日里水量不多，可连下三天大雨，溪水陡然暴涨起来。",
+      "translations": {
+        "zh-Hans": "小溪平日里水量不多，可连下三天大雨，溪水陡然暴涨起来。",
+        "zh-Hant": "小溪平日裡水量不多，可連下三天大雨，溪水陡然暴漲起來。",
+        "en": "Usually there was very little water in the stream, but after three days of rain, the water had surged up dramatically.",
+        "ja": "その川はふだんはあまり水が多くありませんが、三日間の雨で水がいっきに増えていました。",
+        "ko": "개울은 평소에는 물이 적었지만, 사흘이나 내린 비로 물이 확 불어나 있었습니다.",
+        "vi": "Con suối ngày thường vốn ít nước, nhưng sau ba ngày mưa tầm tã, nước đã dâng lên cuồn cuộn.",
+        "th": "ปกติแล้วลำธารสายนี้มีน้ำไม่มากนัก แต่เพราะฝนตกติดต่อกันถึงสามวัน น้ำจึงเพิ่มสูงขึ้นอย่างรวดเร็ว",
+        "id": "Sungai itu biasanya hanya berair sedikit, tetapi karena hujan selama tiga hari, airnya meluap deras."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 103240,
       "ja": "ただのときは水につかることのない、川べりのすすきや、萩の株が、黄いろくにごった水に横だおしになって、もまれています。",
       "rubyHtml": "ただのときは<ruby>水<rt>みず</rt></ruby>につかることのない、<ruby>川<rt>かわ</rt></ruby>べりのすすきや、<ruby>萩<rt>はぎ</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>が、<ruby>黄<rt>き</rt></ruby>いろくにごった<ruby>水<rt>みず</rt></ruby>に<ruby>横<rt>よこ</rt></ruby>だおしになって、もまれています。",
-      "translation": "平日里沾不到水的溪畔芒草和胡枝子丛，此刻全被浑黄的溪水冲得东倒西歪，在激流中摇曳翻滚。"
+      "translation": "平日里沾不到水的溪畔芒草和胡枝子丛，此刻全被浑黄的溪水冲得东倒西歪，在激流中摇曳翻滚。",
+      "translations": {
+        "zh-Hans": "平日里沾不到水的溪畔芒草和胡枝子丛，此刻全被浑黄的溪水冲得东倒西歪，在激流中摇曳翻滚。",
+        "zh-Hant": "平日裡沾不到水的溪畔芒草和胡枝子叢，此刻全被渾黃的溪水沖得東倒西歪，在激流中搖曳翻滾。",
+        "en": "The clumps of silver grass and bush clover along the bank, which normally stayed dry, were now knocked sideways and tossed about by the muddy yellow water.",
+        "ja": "ふだんは水に濡れない川辺のすすきや萩の草が、黄色く濁った強い流れに倒されて揺れていました。",
+        "ko": "평소에는 물에 잠기지 않는 강가의 억새와 싸리나무 덤불이 누렇게 흐려진 물살에 옆으로 쓰러져 이리저리 흔들리고 있었습니다.",
+        "vi": "Những bụi cỏ lau và cỏ hồ chi bên bờ vốn ngày thường chẳng hề chạm nước, nay đều bị dòng nước vàng đục xô ngã rạp, dập dềnh trong dòng chảy xiết.",
+        "th": "กอหญ้าแฝกและพุ่มไม้ฮางิริมน้ำที่ปกติไม่เคยโดนน้ำ ต่างก็ถูกกระแสน้ำสีเหลืองขุ่นซัดจนเอนราบและแกว่งไกวไปมา",
+        "id": "Rumpun ilalang dan semak hagi di tepi sungai yang biasanya tidak terkena air kini rebah ke samping dan terombang-ambing diterjang air kuning keruh."
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 108440,
       "ja": "ごんは川下の方へと、ぬかるみみちを歩いていきました。",
       "rubyHtml": "ごんは<ruby>川下<rt>かわしも</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>へと、ぬかるみみちを<ruby>歩<rt>ある</rt></ruby>いていきました。",
-      "translation": "权顺着泥泞的小路往下游走去。"
+      "translation": "权顺着泥泞的小路往下游走去。",
+      "translations": {
+        "zh-Hans": "权顺着泥泞的小路往下游走去。",
+        "zh-Hant": "權順著泥濘的小路往下游走去。",
+        "en": "Gon walked downstream along the muddy path.",
+        "ja": "ごんは川の下流のほうへ、泥でぬかるんだ道を歩いていきました。",
+        "ko": "곤은 강 아래쪽을 향해 질척한 진흙길을 걸어갔습니다.",
+        "vi": "Gon men theo con đường lầy lội đi về phía hạ lưu.",
+        "th": "กอนเดินไปตามทางดินโคลนเฉอะแฉะมุ่งหน้าสู่ปลายน้ำ",
+        "id": "Gon berjalan menyusuri jalan berlumpur menuju ke arah hilir."
+      }
     },
     {
       "index": 15,
@@ -151,7 +301,17 @@
       "endMs": 113820,
       "ja": "ふと見ると、川の中に人がいて、何かやっています。",
       "rubyHtml": "ふと<ruby>見<rt>み</rt></ruby>ると、<ruby>川<rt>かわ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>がいて、<ruby>何<rt>なに</rt></ruby>かやっています。",
-      "translation": "忽然抬头一看，只见溪水里站着一个人，正忙活着什么。"
+      "translation": "忽然抬头一看，只见溪水里站着一个人，正忙活着什么。",
+      "translations": {
+        "zh-Hans": "忽然抬头一看，只见溪水里站着一个人，正忙活着什么。",
+        "zh-Hant": "忽然抬頭一看，只見溪水裡站著一個人，正忙活著什麼。",
+        "en": "Glancing up suddenly, he saw someone standing in the stream, busy doing something.",
+        "ja": "ふと前を見ると、川の中に人が立っていて、何かをしていました。",
+        "ko": "문득 보니 강물 속에 사람이 서서 무언가를 하고 있었습니다.",
+        "vi": "Chợt nhìn lên, chú thấy có một người đang đứng dưới suối, làm gì đó rất chăm chú.",
+        "th": "พอมองออกไปโดยบังเอิญ ก็เห็นคนยืนอยู่ในลำธารกำลังทำอะไรบางอย่างอยู่",
+        "id": "Saat menoleh sekilas, terlihat seseorang berdiri di dalam sungai sedang melakukan sesuatu."
+      }
     }
   ],
   "vocab": [
@@ -159,31 +319,101 @@
       "word": "いたずら",
       "reading": "いたずら",
       "meaning": "恶作剧，淘气",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "恶作剧，淘气",
+        "zh-Hant": "惡作劇，淘氣",
+        "en": "mischief, prank",
+        "ja": "人を困らせる悪い遊びや悪さ",
+        "ko": "장난, 말썽",
+        "vi": "trò nghịch ngợm, trêu chọc",
+        "th": "การแกล้ง, ความซุกซน",
+        "id": "keusilan, kenakalan"
+      }
     },
     {
       "word": "しゃがむ",
       "reading": "しゃがむ",
       "meaning": "蹲下",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "蹲下",
+        "zh-Hant": "蹲下",
+        "en": "to crouch, to squat",
+        "ja": "ひざを曲げて低く座る",
+        "ko": "쪼그려 앉다, 웅크리다",
+        "vi": "ngồi xổm, thu mình lại",
+        "th": "นั่งยองๆ, ขดตัว",
+        "id": "berjongkok, meringkuk"
+      }
     },
     {
       "word": "響く",
       "reading": "ひびく",
       "meaning": "回响，响彻",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "回响，响彻",
+        "zh-Hant": "迴響，響徹",
+        "en": "to echo, to resound",
+        "ja": "音や声が遠くまで広がる",
+        "ko": "울려 퍼지다, 메아리치다",
+        "vi": "vang vọng, ngân vang",
+        "th": "ดังก้อง, สะท้อน",
+        "id": "bergema, berkumandang"
+      }
     },
     {
       "word": "増す",
       "reading": "ます",
       "meaning": "增加，上涨",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "增加，上涨",
+        "zh-Hant": "增加，上漲",
+        "en": "to increase, to rise",
+        "ja": "量や数がだんだん増える",
+        "ko": "늘어나다, 불어나다",
+        "vi": "tăng lên, dâng lên",
+        "th": "เพิ่มขึ้น, เอ่อสูงขึ้น",
+        "id": "bertambah, meningkat"
+      }
     },
     {
       "word": "ふと",
       "reading": "ふと",
       "meaning": "忽然，无意间",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "忽然，无意间",
+        "zh-Hant": "忽然，無意間",
+        "en": "suddenly, casually, by chance",
+        "ja": "特に意識せず急に、たまたま",
+        "ko": "문득, 불현듯",
+        "vi": "chợt, bất chợt, vô tình",
+        "th": "ทันใดนั้น, โดยบังเอิญ",
+        "id": "tiba-tiba, tak sengaja"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《权狐》第一章 · 孤单小狐与雨后溪畔",
+    "zh-Hant": "N3 名著故事《權狐》第一章 · 孤單小狐與雨後溪畔",
+    "en": "N3 Classic Story: Gon, the Little Fox (Part 1) · The Lonely Little Fox by the Stream After Rain",
+    "ja": "ごん狐（一）ひとりぼっちの小狐と雨あがりの川",
+    "ko": "N3 명작 동화 《곤 여우》 제1장 · 외로운 아기 여우와 비 갠 뒤 개울가",
+    "vi": "N3 Truyện kinh điển: Cáo Gon (Phần 1) · Chú cáo nhỏ cô đơn và dòng suối sau cơn mưa",
+    "th": "N3 นิทานคลาสสิก 'จิ้งจอกน้อยกอน' บทที่ 1 · จิ้งจอกน้อยผู้โดดเดี่ยวกับลำธารหลังฝนตก",
+    "id": "N3 Cerita Klasik: Rubah Kecil Gon (Bagian 1) · Rubah Kecil yang Kesepian di Sungai Usai Hujan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "新美南吉经典童话《权狐》开篇：孤单调皮的小狐狸权住在中山附近的森林洞穴里，秋雨放晴后漫步至涨水的小溪边，发现了溪中的人影。",
+    "zh-Hant": "新美南吉經典童話《權狐》開篇：孤單調皮的小狐狸權住在中山附近的森林洞穴裡，秋雨放晴後漫步至漲水的小溪邊，發現了溪中的人影。",
+    "en": "The opening of Nankichi Niimi's classic tale 'Gon, the Little Fox': lonely and mischievous little fox Gon lives in a forest burrow near Nakayama. After autumn rains clear, he strolls to the swollen stream and spots a figure in the water.",
+    "ja": "新美南吉の名作童話『ごん狐』の始まりです。中山の近くの森にひとりで住むいたずら好きな子ぎつねのごんが、秋雨がやんだあと水が増えた小川へ出かけ、川の中にいる人を見つけます。",
+    "ko": "니이미 난키치의 명작 동화 《곤 여우》의 첫 부분입니다. 나카야마 근처 숲속 굴에 혼자 사는 장난꾸러기 아기 여우 곤이 가을비가 갠 뒤 물이 불어난 개울가로 나갔다가 물속의 인영을 발견합니다.",
+    "vi": "Phần mở đầu truyện cổ tích kinh điển 'Cáo Gon' của Nankichi Niimi: chú cáo nhỏ cô đơn và nghịch ngợm tên Gon sống trong hang giữa khu rừng gần Nakayama. Sau cơn mưa thu tạnh ráo, chú đi dạo ra con suối nước dâng cao và phát hiện bóng người dưới suối.",
+    "th": "ตอนเปิดเรื่องของนิทานคลาสสิก 'จิ้งจอกน้อยกอน' โดยนันคิจิ นิอิมิ: กอน จิ้งจอกน้อยจอมซนผู้โดดเดี่ยวอาศัยอยู่ในโพรงป่าใกล้นากายามะ หลังฝนฤดูใบไม้ร่วงหยุดตก มันเดินเล่นไปยังลำธารที่น้ำเอ่อล้นและพบเงาคนอยู่ในน้ำ",
+    "id": "Pembukaan dongeng klasik 'Rubah Kecil Gon' karya Nankichi Niimi: Gon, rubah kecil yang kesepian dan usil, tinggal di liang hutan dekat Nakayama. Setelah hujan musim gugur reda, ia berjalan ke tepi sungai yang meluap dan melihat sosok orang di dalam air."
+  }
 }

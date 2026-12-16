@@ -31,7 +31,17 @@
       "endMs": 4176,
       "ja": "今日も寝坊してしまって、会社に遅刻しちゃった。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>も<ruby>寝坊<rt>ねぼう</rt></ruby>してしまって、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>しちゃった。",
-      "translation": "今天又睡过头了，上班迟到了。"
+      "translation": "今天又睡过头了，上班迟到了。",
+      "translations": {
+        "zh-Hans": "今天又睡过头了，上班迟到了。",
+        "zh-Hant": "今天又睡過頭了，上班遲到了。",
+        "en": "I overslept again today and was late for work.",
+        "ja": "今日も朝起きるのが遅くなって、会社に遅刻してしまいました。",
+        "ko": "오늘도 늦잠을 자서 회사에 지각해 버렸어.",
+        "vi": "Hôm nay tôi lại ngủ quên nên đi làm muộn mất rồi.",
+        "th": "วันนี้ก็ตื่นสายอีกแล้ว เลยมาทำงานสายจนได้",
+        "id": "Hari ini aku kesiangan lagi dan terlambat masuk kantor."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 13391,
       "ja": "毎日残業が続いて疲れるばかりで、家族と過ごす時間も減ってしまって、悲しい気持ちでいっぱいです。",
       "rubyHtml": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>残業<rt>ざんぎょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いて<ruby>疲<rt>つか</rt></ruby>れるばかりで、<ruby>家族<rt>かぞく</rt></ruby>と<ruby>過<rt>す</rt></ruby>ごす<ruby>時間<rt>じかん</rt></ruby>も<ruby>減<rt>へ</rt></ruby>ってしまって、<ruby>悲<rt>かな</rt></ruby>しい<ruby>気持<rt>きも</rt></ruby>ちでいっぱいです。",
-      "translation": "每天连续加班，只觉得筋疲力尽，陪家人的时间也变少了，心里满是难过。"
+      "translation": "每天连续加班，只觉得筋疲力尽，陪家人的时间也变少了，心里满是难过。",
+      "translations": {
+        "zh-Hans": "每天连续加班，只觉得筋疲力尽，陪家人的时间也变少了，心里满是难过。",
+        "zh-Hant": "每天連續加班，只覺得筋疲力盡，陪家人的時間也變少了，心裡滿是難過。",
+        "en": "Working overtime day after day only leaves me exhausted, and with less time to spend with my family, I feel overwhelmed with sadness.",
+        "ja": "毎日続けて残業をして疲れるばかりですし、家族と過ごす時間も少なくなってしまい、とても悲しい気持ちです。",
+        "ko": "매일 야근이 이어져 피곤하기만 하고 가족과 보내는 시간도 줄어들어서 슬픈 마음으로 가득합니다.",
+        "vi": "Ngày nào cũng tăng ca liên tục khiến tôi chỉ thấy kiệt sức, thời gian ở bên gia đình cũng ít dần, lòng đầy nỗi buồn.",
+        "th": "ต้องทำโอทีติดต่อกันทุกวันจนมีแต่ความเหนื่อยล้า เวลาอยู่กับครอบครัวก็น้อยลง ทำให้ในใจเต็มไปด้วยความเศร้า",
+        "id": "Lembur terus setiap hari hanya membuat lelah, dan waktu bersama keluarga pun berkurang sehingga hati saya dipenuhi rasa sedih."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 18280,
       "ja": "上司には逆らえなくて、自分の意見さえいえない。",
       "rubyHtml": "<ruby>上司<rt>じょうし</rt></ruby>には<ruby>逆<rt>さか</rt></ruby>らえなくて、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>さえいえない。",
-      "translation": "不敢违抗上司，连自己的意见都说不出口。"
+      "translation": "不敢违抗上司，连自己的意见都说不出口。",
+      "translations": {
+        "zh-Hans": "不敢违抗上司，连自己的意见都说不出口。",
+        "zh-Hant": "不敢違抗上司，連自己的意見都說不出口。",
+        "en": "I can't go against my boss, so I can't even voice my own opinion.",
+        "ja": "上司の言うことに反対できなくて、自分の考えさえ口に出せません。",
+        "ko": "상사에게 거역할 수 없어서 내 의견조차 말하지 못해.",
+        "vi": "Không dám làm trái ý sếp, đến ý kiến của bản thân tôi cũng chẳng nói ra nổi.",
+        "th": "ไม่กล้าขัดคำสั่งหัวหน้า แม้แต่ความเห็นของตัวเองก็ยังพูดออกไปไม่ได้",
+        "id": "Tidak berani membantah atasan, bahkan pendapat sendiri pun tidak bisa kusampaikan."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 28179,
       "ja": "あの専横な上司には本当に辟易としてしまいます。仕事ができるとは言え、人間性が欠如していると思います。",
       "rubyHtml": "あの<ruby>専横<rt>せんおう</rt></ruby>な<ruby>上司<rt>じょうし</rt></ruby>には<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>辟易<rt>へきえき</rt></ruby>としてしまいます。<ruby>仕事<rt>しごと</rt></ruby>ができるとは<ruby>言<rt>い</rt></ruby>え、<ruby>人間性<rt>にんげんせい</rt></ruby>が<ruby>欠如<rt>けつじょ</rt></ruby>していると<ruby>思<rt>おも</rt></ruby>います。",
-      "translation": "对那位专横独断的上司我真是受够了。虽然业务能力强，但我觉得他缺乏基本的人情味。"
+      "translation": "对那位专横独断的上司我真是受够了。虽然业务能力强，但我觉得他缺乏基本的人情味。",
+      "translations": {
+        "zh-Hans": "对那位专横独断的上司我真是受够了。虽然业务能力强，但我觉得他缺乏基本的人情味。",
+        "zh-Hant": "對那位專橫獨斷的上司我真是受夠了。雖然業務能力強，但我覺得他缺乏基本的人情味。",
+        "en": "I am completely fed up with that domineering boss. Even though he's capable at work, I think he lacks basic humanity.",
+        "ja": "あの自分勝手で威張る上司には本当にうんざりしてしまいます。仕事はできても、人としての思いやりが足りないと思います。",
+        "ko": "저 독단적인 상사에게는 정말 질려 버렸습니다. 일은 잘한다고 해도 인간미가 결여되어 있다고 생각합니다.",
+        "vi": "Tôi thật sự quá ngán ngẩm với vị sếp độc đoán kia rồi. Dù năng lực làm việc tốt nhưng tôi thấy ông ấy thiếu nhân tính cơ bản.",
+        "th": "ฉันเอือมระอากับหัวหน้าที่เอาแต่ใจและเผด็จการคนนั้นจริงๆ ถึงจะทำงานเก่ง แต่ฉันคิดว่าเขาขาดความเป็นมนุษย์",
+        "id": "Saya benar-benar muak dengan atasan yang otoriter itu. Meskipun kompeten dalam bekerja, menurut saya ia tidak memiliki sisi kemanusiaan."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 34181,
       "ja": "私たちの提案が却下されたって本当ですか？もっと真剣に検討してくださいよ。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちの<ruby>提案<rt>ていあん</rt></ruby>が<ruby>却下<rt>きゃっか</rt></ruby>されたって<ruby>本当<rt>ほんとう</rt></ruby>ですか？もっと<ruby>真剣<rt>しんけん</rt></ruby>に<ruby>検討<rt>けんとう</rt></ruby>してくださいよ。",
-      "translation": "我们的提案被驳回了吗，真的假的？请再认真考虑一下吧！"
+      "translation": "我们的提案被驳回了吗，真的假的？请再认真考虑一下吧！",
+      "translations": {
+        "zh-Hans": "我们的提案被驳回了吗，真的假的？请再认真考虑一下吧！",
+        "zh-Hant": "我們的提案被駁回了嗎，真的假的？請再認真考慮一下吧！",
+        "en": "Is it really true that our proposal was rejected? Please give it more serious consideration!",
+        "ja": "私たちの提案が認められなかったというのは本当ですか。もっとよく考えてほしいです。",
+        "ko": "우리 제안이 기각됐다는 게 정말입니까? 좀 더 진지하게 검토해 주세요.",
+        "vi": "Có thật là đề xuất của chúng tôi bị bác bỏ không? Xin hãy xem xét nghiêm túc hơn đi chứ!",
+        "th": "จริงหรือครับที่ข้อเสนอของเราถูกตีตกไป ช่วยพิจารณาให้จริงจังกว่านี้หน่อยเถอะครับ",
+        "id": "Benarkah usulan kami ditolak? Tolong pertimbangkan lagi dengan lebih serius!"
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 45484,
       "ja": "今日のプロジェクトでヘマをしてしまい、大切なデータを消してしまった。修復する方法がないと思うと、悲しくてたまらない。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のプロジェクトでヘマをしてしまい、<ruby>大切<rt>たいせつ</rt></ruby>なデータを<ruby>消<rt>け</rt></ruby>してしまった。<ruby>修復<rt>しゅうふく</rt></ruby>する<ruby>方法<rt>ほうほう</rt></ruby>がないと<ruby>思<rt>おも</rt></ruby>うと、<ruby>悲<rt>かな</rt></ruby>しくてたまらない。",
-      "translation": "今天在项目里出了大纰漏，把重要数据删掉了。想到没法恢复，难过得不行。"
+      "translation": "今天在项目里出了大纰漏，把重要数据删掉了。想到没法恢复，难过得不行。",
+      "translations": {
+        "zh-Hans": "今天在项目里出了大纰漏，把重要数据删掉了。想到没法恢复，难过得不行。",
+        "zh-Hant": "今天在專案裡出了大紕漏，把重要數據刪掉了。想到沒法恢復，難過得不行。",
+        "en": "I messed up badly on today's project and deleted important data. Thinking there's no way to recover it makes me unbearably sad.",
+        "ja": "今日のプロジェクトで大きな失敗をして、大切なデータを消してしまいました。元に戻す方法がないと思うと、たまらなく悲しいです。",
+        "ko": "오늘 프로젝트에서 큰 실수를 저질러 중요한 데이터를 지워 버렸다. 복구할 방법이 없다고 생각하니 너무 슬퍼서 견딜 수가 없다.",
+        "vi": "Hôm nay tôi mắc sai lầm lớn trong dự án, lỡ xóa mất dữ liệu quan trọng. Nghĩ đến việc không có cách nào khôi phục lại mà buồn không chịu nổi.",
+        "th": "วันนี้ทำพลาดครั้งใหญ่ในโปรเจกต์ เผลอลบข้อมูลสำคัญทิ้งไป พอนึกว่าไม่มีทางกู้คืนได้แล้วก็เศร้าจนแทบทนไม่ไหว",
+        "id": "Hari ini aku membuat kesalahan fatal di proyek dan menghapus data penting. Membayangkan tidak ada cara untuk memulihkannya membuatku sedih tak tertahankan."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "寝坊",
       "reading": "ねぼう",
       "meaning": "睡过头",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "睡过头",
+        "zh-Hant": "睡過頭",
+        "en": "oversleeping",
+        "ja": "朝、予定の時間より遅くまで寝てしまうこと",
+        "ko": "늦잠",
+        "vi": "ngủ quên, dậy muộn",
+        "th": "ตื่นสาย, นอนเพลิน",
+        "id": "bangun kesiangan"
+      }
     },
     {
       "word": "残業",
       "reading": "ざんぎょう",
       "meaning": "加班",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "加班",
+        "zh-Hant": "加班",
+        "en": "overtime work",
+        "ja": "決められた時間のあとも残って仕事をすること",
+        "ko": "잔업, 야근",
+        "vi": "tăng ca, làm thêm giờ",
+        "th": "ทำงานล่วงเวลา, ทำโอที",
+        "id": "kerja lembur"
+      }
     },
     {
       "word": "逆らう",
       "reading": "さからう",
       "meaning": "违抗、顶撞",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "违抗、顶撞",
+        "zh-Hant": "違抗、頂撞",
+        "en": "to disobey, to go against, to defy",
+        "ja": "相手の命令や意見に従わず反対すること",
+        "ko": "거역하다, 맞서다",
+        "vi": "làm trái, chống đối",
+        "th": "ขัดขืน, ต่อต้าน",
+        "id": "membantah, melawan"
+      }
     },
     {
       "word": "却下",
       "reading": "きゃっか",
       "meaning": "驳回、否决",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "驳回、否决",
+        "zh-Hant": "駁回、否決",
+        "en": "rejection, dismissal",
+        "ja": "出された願いや提案を受け入れず断ること",
+        "ko": "기각, 반려",
+        "vi": "bác bỏ, từ chối",
+        "th": "การตีตก, การปฏิเสธ",
+        "id": "penolakan"
+      }
     },
     {
       "word": "修復",
       "reading": "しゅうふく",
       "meaning": "修复、恢复",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "修复、恢复",
+        "zh-Hant": "修復、恢復",
+        "en": "restoration, repair, recovery",
+        "ja": "壊れたり消えたりしたものを元の状態に直すこと",
+        "ko": "복구, 수복",
+        "vi": "khôi phục, sửa chữa",
+        "th": "การกู้คืน, การซ่อมแซม",
+        "id": "pemulihan, perbaikan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 场景：职场高压、加班与失误崩盘",
+    "zh-Hant": "N3 場景：職場高壓、加班與失誤崩盤",
+    "en": "N3 Scene: Tardiness, Overtime, Clashes with the Boss, and Mistakes",
+    "ja": "N3 シーン：遅刻・残業・上司とのすれ違いとミス",
+    "ko": "N3 상황: 지각·야근·상사와의 갈등 그리고 실수",
+    "vi": "N3 Tình huống: Đi muộn, tăng ca, mâu thuẫn với sếp và sai sót công việc",
+    "th": "N3 สถานการณ์: มาสาย ทำโอที ขัดแย้งกับหัวหน้า และความผิดพลาดในงาน",
+    "id": "N3 Situasi: Terlambat, Lembur, Konflik dengan Atasan, dan Kesalahan Kerja"
+  },
+  "summary_i18n": {
+    "zh-Hans": "从早上睡过头迟到、天天加班难陪家人、面对专横上司不敢发声、提案被驳回，到误删关键数据的职场高压写照。",
+    "zh-Hant": "從早上睡過頭遲到、天天加班難陪家人、面對專橫上司不敢發聲、提案被駁回，到誤刪關鍵數據的職場高壓寫照。",
+    "en": "A candid portrait of workplace stress: oversleeping and arriving late, endless overtime cutting into family time, enduring a domineering boss, having proposals rejected, and accidentally deleting critical data.",
+    "ja": "朝の寝坊による遅刻、家族と過ごせないほどの毎日の残業、厳しい上司への不満や提案の却下、大切なデータの削除ミスまで、職場のストレスを描く表現集です。",
+    "ko": "아침 늦잠으로 인한 지각, 가족과 함께할 시간조차 없는 매일의 야근, 독단적인 상사 앞에서의 침묵, 제안 기각, 중요 데이터 삭제 실수까지 직장 스트레스를 담은 표현 모음입니다.",
+    "vi": "Bức tranh chân thực về áp lực công sở: ngủ quên đi làm muộn, tăng ca triền miên không có thời gian cho gia đình, không dám lên tiếng trước người sếp độc đoán, đề xuất bị bác bỏ và lỡ tay xóa mất dữ liệu quan trọng.",
+    "th": "ภาพสะท้อนความกดดันในที่ทำงาน ตั้งแต่ตื่นสายจนมาทำงานสาย ทำโอทีทุกวันจนแทบไม่ได้อยู่กับครอบครัว ไม่กล้าเถียงหัวหน้าที่เอาแต่ใจ ข้อเสนอถูกตีตก ไปจนถึงเผลอลบข้อมูลสำคัญ",
+    "id": "Potret tekanan dunia kerja mulai dari bangun kesiangan dan terlambat, lembur setiap hari hingga jarang bersama keluarga, tak berani membantah atasan yang otoriter, proposal ditolak, hingga tak sengaja menghapus data penting."
+  }
 }

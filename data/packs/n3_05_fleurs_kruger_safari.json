@@ -31,7 +31,17 @@
       "endMs": 12000,
       "ja": "サファリはおそらくアフリカで最高の観光名所であり、多くの観光客にとって観光の目玉です。",
       "rubyHtml": "サファリはおそらくアフリカで<ruby>最高<rt>さいこう</rt></ruby>の<ruby>観光名所<rt>かんこうめいしょ</rt></ruby>であり、<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>にとって<ruby>観光<rt>かんこう</rt></ruby>の<ruby>目玉<rt>めだま</rt></ruby>です。",
-      "translation": "野生动物园游览或许是非洲最顶级的旅游名胜，对许多游客而言都是行程的重头戏。"
+      "translation": "野生动物园游览或许是非洲最顶级的旅游名胜，对许多游客而言都是行程的重头戏。",
+      "translations": {
+        "zh-Hans": "野生动物园游览或许是非洲最顶级的旅游名胜，对许多游客而言都是行程的重头戏。",
+        "zh-Hant": "野生動物園遊覽或許是非洲最頂級的旅遊名勝，對許多遊客而言都是行程的重頭戲。",
+        "en": "Safaris are arguably Africa's greatest tourist attraction and the highlight of the trip for many visitors.",
+        "ja": "サファリはおそらくアフリカで一番すばらしい観光スポットで、多くの旅行者にとって一番の楽しみです。",
+        "ko": "사파리는 아마도 아프리카 최고의 관광 명소이며, 많은 관광객에게 여행의 하이라이트입니다.",
+        "vi": "Safari có lẽ là điểm tham quan du lịch tuyệt vời nhất ở châu Phi và là điểm nhấn chính đối với nhiều du khách.",
+        "th": "ซาฟารีอาจเป็นสถานที่ท่องเที่ยวที่ดีที่สุดในแอฟริกา และเป็นไฮไลต์สำคัญของทริปสำหรับนักท่องเที่ยวจำนวนมาก",
+        "id": "Safari mungkin merupakan daya tarik wisata terbaik di Afrika dan menjadi sorotan utama bagi banyak wisatawan."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 22730,
       "ja": "サファリとは、アフリカの野生動物、特にサバンナにいる野生動物の観察を目的とした陸路での旅行を指します。",
       "rubyHtml": "サファリとは、アフリカの<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>、<ruby>特<rt>とく</rt></ruby>にサバンナにいる<ruby>野生動物<rt>やせいどうぶつ</rt></ruby>の<ruby>観察<rt>かんさつ</rt></ruby>を<ruby>目的<rt>もくてき</rt></ruby>とした<ruby>陸路<rt>りくろ</rt></ruby>での<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>指<rt>さ</rt></ruby>します。",
-      "translation": "所谓“萨法里”，是指以观察非洲野生动物——尤其是热带草原野生动物——为目的的陆路旅行。"
+      "translation": "所谓“萨法里”，是指以观察非洲野生动物——尤其是热带草原野生动物——为目的的陆路旅行。",
+      "translations": {
+        "zh-Hans": "所谓“萨法里”，是指以观察非洲野生动物——尤其是热带草原野生动物——为目的的陆路旅行。",
+        "zh-Hant": "所謂「薩法里」，是指以觀察非洲野生動物——尤其是熱帶草原野生動物——為目的的陸路旅行。",
+        "en": "A safari refers to an overland journey undertaken to observe African wildlife, especially animals living on the savanna.",
+        "ja": "サファリというのは、アフリカの野生の動物、とくにサバンナにすむ動物を見るための陸の旅のことです。",
+        "ko": "사파리란 아프리카의 야생동물, 특히 사바나에 사는 야생동물을 관찰하기 위한 육로 여행을 말합니다.",
+        "vi": "Safari là chuyến du lịch đường bộ nhằm mục đích quan sát động vật hoang dã châu Phi, đặc biệt là các loài sống trên thảo nguyên.",
+        "th": "ซาฟารีหมายถึงการเดินทางทางบกที่มีจุดประสงค์เพื่อสังเกตสัตว์ป่าในแอฟริกา โดยเฉพาะสัตว์ป่าที่อาศัยอยู่ในทุ่งหญ้าสะวันนา",
+        "id": "Safari mengacu pada perjalanan darat yang bertujuan mengamati satwa liar Afrika, terutama satwa liar di sabana."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 38270,
       "ja": "象やキリンなど、一部の動物は車に近寄ってくる傾向があるので、標準的な機器を利用すればはっきりと観察できます。",
       "rubyHtml": "<ruby>象<rt>ぞう</rt></ruby>やキリンなど、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>車<rt>くるま</rt></ruby>に<ruby>近寄<rt>ちかよ</rt></ruby>ってくる<ruby>傾向<rt>けいこう</rt></ruby>があるので、<ruby>標準的<rt>ひょうじゅんてき</rt></ruby>な<ruby>機器<rt>きき</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>すればはっきりと<ruby>観察<rt>かんさつ</rt></ruby>できます。",
-      "translation": "大象和长颈鹿等部分动物有靠近车辆的习性，因此使用常规器材就能清晰地观察到它们。"
+      "translation": "大象和长颈鹿等部分动物有靠近车辆的习性，因此使用常规器材就能清晰地观察到它们。",
+      "translations": {
+        "zh-Hans": "大象和长颈鹿等部分动物有靠近车辆的习性，因此使用常规器材就能清晰地观察到它们。",
+        "zh-Hant": "大象和長頸鹿等部分動物有靠近車輛的習性，因此使用常規器材就能清晰地觀察到牠們。",
+        "en": "Some animals, such as elephants and giraffes, tend to approach vehicles, so you can observe them clearly with standard equipment.",
+        "ja": "象やキリンなどの一部の動物は車に近づいてくることがあるので、ふつうのカメラや双眼鏡でもはっきり見ることができます。",
+        "ko": "코끼리나 기린 같은 일부 동물은 차량 가까이 다가오는 경향이 있어, 일반적인 장비만으로도 또렷하게 관찰할 수 있습니다.",
+        "vi": "Một số loài động vật như voi và hươu cao cổ có xu hướng tiến lại gần xe, nên chỉ cần dùng thiết bị thông thường cũng có thể quan sát chúng rất rõ.",
+        "th": "สัตว์บางชนิด เช่น ช้างและยีราฟ มักจะเดินเข้ามาใกล้รถ จึงสามารถสังเกตเห็นได้อย่างชัดเจนด้วยอุปกรณ์มาตรฐานทั่วไป",
+        "id": "Beberapa hewan seperti gajah dan jerapah cenderung mendekati kendaraan, sehingga Anda dapat mengamatinya dengan jelas menggunakan peralatan standar."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 53620,
       "ja": "クルーガー国立公園（KNP）は、南アフリカの北東部に位置し、東はモザンビーク、北はジンバブエとの国境に沿って走り、南の国境はクロコダイル川になっています。",
       "rubyHtml": "クルーガー<ruby>国立公園<rt>こくりつこうえん</rt></ruby>（KNP）は、<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>北東部<rt>ほくとうぶ</rt></ruby>に<ruby>位置<rt>いち</rt></ruby>し、<ruby>東<rt>ひがし</rt></ruby>はモザンビーク、<ruby>北<rt>きた</rt></ruby>はジンバブエとの<ruby>国境<rt>こっきょう</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>って<ruby>走<rt>はし</rt></ruby>り、<ruby>南<rt>みなみ</rt></ruby>の<ruby>国境<rt>こっきょう</rt></ruby>はクロコダイル<ruby>川<rt>がわ</rt></ruby>になっています。",
-      "translation": "克鲁格国家公园（KNP）位于南非东北部，东接莫桑比克、北邻津巴布韦边境，南界为鳄鱼河。"
+      "translation": "克鲁格国家公园（KNP）位于南非东北部，东接莫桑比克、北邻津巴布韦边境，南界为鳄鱼河。",
+      "translations": {
+        "zh-Hans": "克鲁格国家公园（KNP）位于南非东北部，东接莫桑比克、北邻津巴布韦边境，南界为鳄鱼河。",
+        "zh-Hant": "克魯格國家公園（KNP）位於南非東北部，東接莫三比克、北鄰辛巴威邊境，南界為鱷魚河。",
+        "en": "Kruger National Park (KNP) is located in northeastern South Africa, running along the borders with Mozambique to the east and Zimbabwe to the north, with the Crocodile River forming its southern boundary.",
+        "ja": "クルーガー国立公園（KNP）は南アフリカの北東にあり、東はモザンビーク、北はジンバブエの国境にそって広がり、南の境はクロコダイル川です。",
+        "ko": "크루거 국립공원(KNP)은 남아프리카 북동부에 위치하며, 동쪽으로는 모잠비크, 북쪽으로는 짐바브웨 국경을 따라 이어지고 남쪽 경계는 크로커다일강입니다.",
+        "vi": "Vườn quốc gia Kruger (KNP) nằm ở phía đông bắc Nam Phi, trải dọc theo biên giới với Mozambique ở phía đông, Zimbabwe ở phía bắc, và lấy sông Crocodile làm ranh giới phía nam.",
+        "th": "อุทยานแห่งชาติครูเกอร์ (KNP) ตั้งอยู่ทางตะวันออกเฉียงเหนือของแอฟริกาใต้ ทอดยาวตามพรมแดนติดกับโมซัมบิกทางตะวันออกและซิมบับเวทางเหนือ โดยมีแม่น้ำคร็อกโคไดล์เป็นแนวเขตทางใต้",
+        "id": "Taman Nasional Kruger (KNP) terletak di timur laut Afrika Selatan, membentang di sepanjang perbatasan Mozambik di timur dan Zimbabwe di utara, dengan Sungai Crocodile sebagai batas selatannya."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 66750,
       "ja": "公園の面積は19,500km2にわたり、14の生態圏に分かれており、各圏に異なる野生生物が生息しています。",
       "rubyHtml": "<ruby>公園<rt>こうえん</rt></ruby>の<ruby>面積<rt>めんせき</rt></ruby>は19,500km2にわたり、14の<ruby>生態圏<rt>せいたいけん</rt></ruby>に<ruby>分<rt>わ</rt></ruby>かれており、<ruby>各圏<rt>かくけん</rt></ruby>に<ruby>異<rt>こと</rt></ruby>なる<ruby>野生生物<rt>やせいせいぶつ</rt></ruby>が<ruby>生息<rt>せいそく</rt></ruby>しています。",
-      "translation": "该公园面积达 19,500 平方公里，划分为 14 个生态区，每个区域都栖息着不同的野生生物。"
+      "translation": "该公园面积达 19,500 平方公里，划分为 14 个生态区，每个区域都栖息着不同的野生生物。",
+      "translations": {
+        "zh-Hans": "该公园面积达 19,500 平方公里，划分为 14 个生态区，每个区域都栖息着不同的野生生物。",
+        "zh-Hant": "該公園面積達 19,500 平方公里，劃分為 14 個生態區，每個區域都棲息著不同的野生生物。",
+        "en": "Covering an area of 19,500 square kilometers, the park is divided into 14 ecozones, each home to different wildlife.",
+        "ja": "公園の広さは19,500平方キロメートルもあり、14の自然エリアに分かれていて、それぞれの場所に違う生き物がすんでいます。",
+        "ko": "공원의 면적은 19,500제곱킬로미터에 달하며 14개의 생태권으로 나뉘어 있고, 각 구역마다 서로 다른 야생 생물이 서식하고 있습니다.",
+        "vi": "Công viên có diện tích lên tới 19.500 km², được chia thành 14 vùng sinh thái, mỗi vùng là nơi sinh sống của những loài sinh vật hoang dã khác nhau.",
+        "th": "อุทยานแห่งนี้มีพื้นที่ถึง 19,500 ตารางกิโลเมตร แบ่งออกเป็น 14 เขตนิเวศ ซึ่งแต่ละเขตมีสัตว์ป่าและสิ่งมีชีวิตอาศัยอยู่แตกต่างกันไป",
+        "id": "Taman ini mencakup luas 19.500 km² dan terbagi menjadi 14 zona ekologi, yang masing-masing dihuni oleh satwa liar yang berbeda."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 78790,
       "ja": "ここは南アフリカの主な観光地の1つであり、南アフリカ国立公園（SANParks）の目玉とされています。",
       "rubyHtml": "ここは<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>主<rt>おも</rt></ruby>な<ruby>観光地<rt>かんこうち</rt></ruby>の1つであり、<ruby>南<rt>みなみ</rt></ruby>アフリカ<ruby>国立公園<rt>こくりつこうえん</rt></ruby>（SANParks）の<ruby>目玉<rt>めだま</rt></ruby>とされています。",
-      "translation": "这里是南非主要的旅游胜地之一，被视为南非国家公园管理局（SANParks）的招牌景点。"
+      "translation": "这里是南非主要的旅游胜地之一，被视为南非国家公园管理局（SANParks）的招牌景点。",
+      "translations": {
+        "zh-Hans": "这里是南非主要的旅游胜地之一，被视为南非国家公园管理局（SANParks）的招牌景点。",
+        "zh-Hant": "這裡是南非主要的旅遊勝地之一，被視為南非國家公園管理局（SANParks）的招牌景點。",
+        "en": "It is one of South Africa's premier tourist destinations and is regarded as the flagship park of South African National Parks (SANParks).",
+        "ja": "ここは南アフリカの代表的な観光地の一つで、南アフリカ国立公園（SANParks）の看板スポットとされています。",
+        "ko": "이곳은 남아프리카의 주요 관광지 중 하나이며, 남아프리카 국립공원 관리청(SANParks)의 대표 명소로 꼽힙니다.",
+        "vi": "Đây là một trong những điểm du lịch trọng điểm của Nam Phi và được xem là niềm tự hào hàng đầu của hệ thống Vườn quốc gia Nam Phi (SANParks).",
+        "th": "ที่นี่เป็นหนึ่งในแหล่งท่องเที่ยวสำคัญของแอฟริกาใต้ และถือเป็นจุดหมายเด่นขององค์การอุทยานแห่งชาติแอฟริกาใต้ (SANParks)",
+        "id": "Tempat ini merupakan salah satu destinasi wisata utama Afrika Selatan dan dianggap sebagai unggulan dari Taman Nasional Afrika Selatan (SANParks)."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 89370,
       "ja": "南アフリカにあるすべての国立公園と同様に、この公園には毎日保護費と入園料がかかります。",
       "rubyHtml": "<ruby>南<rt>みなみ</rt></ruby>アフリカにあるすべての<ruby>国立公園<rt>こくりつこうえん</rt></ruby>と<ruby>同様<rt>どうよう</rt></ruby>に、この<ruby>公園<rt>こうえん</rt></ruby>には<ruby>毎日<rt>まいにち</rt></ruby><ruby>保護費<rt>ほごひ</rt></ruby>と<ruby>入園料<rt>にゅうえんりょう</rt></ruby>がかかります。",
-      "translation": "与南非所有的国家公园一样，进入这座公园每天都需要缴纳生态保护费和门票费。"
+      "translation": "与南非所有的国家公园一样，进入这座公园每天都需要缴纳生态保护费和门票费。",
+      "translations": {
+        "zh-Hans": "与南非所有的国家公园一样，进入这座公园每天都需要缴纳生态保护费和门票费。",
+        "zh-Hant": "與南非所有的國家公園一樣，進入這座公園每天都需要繳納生態保護費和門票費。",
+        "en": "As with all national parks in South Africa, daily conservation and entrance fees are charged to visit this park.",
+        "ja": "南アフリカのすべての国立公園と同じように、この公園でも毎日自然を守るためのお金と入場料がかかります。",
+        "ko": "남아프리카의 모든 국립공원과 마찬가지로, 이 공원에도 매일 자연 보호비와 입장료가 부과됩니다.",
+        "vi": "Giống như mọi vườn quốc gia khác ở Nam Phi, khi vào công viên này du khách phải trả phí bảo tồn và vé vào cửa hằng ngày.",
+        "th": "เช่นเดียวกับอุทยานแห่งชาติทุกแห่งในแอฟริกาใต้ อุทยานแห่งนี้มีการเก็บค่าธรรมเนียมการอนุรักษ์และค่าเข้าชมแบบรายวัน",
+        "id": "Seperti halnya semua taman nasional di Afrika Selatan, taman ini mengenakan biaya konservasi dan tiket masuk harian."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 104520,
       "ja": "ワイルドカードを購入するとお得な場合があります。南アフリカの主な公園または南アフリカのすべての国立公園に入場できます。",
       "rubyHtml": "ワイルドカードを<ruby>購入<rt>こうにゅう</rt></ruby>するとお<ruby>得<rt>とく</rt></ruby>な<ruby>場合<rt>ばあい</rt></ruby>があります。<ruby>南<rt>みなみ</rt></ruby>アフリカの<ruby>主<rt>おも</rt></ruby>な<ruby>公園<rt>こうえん</rt></ruby>または<ruby>南<rt>みなみ</rt></ruby>アフリカのすべての<ruby>国立公園<rt>こくりつこうえん</rt></ruby>に<ruby>入場<rt>にゅうじょう</rt></ruby>できます。",
-      "translation": "购买 Wild Card 通票有时非常划算，凭此卡可畅游南非主要公园乃至全国所有国家公园。"
+      "translation": "购买 Wild Card 通票有时非常划算，凭此卡可畅游南非主要公园乃至全国所有国家公园。",
+      "translations": {
+        "zh-Hans": "购买 Wild Card 通票有时非常划算，凭此卡可畅游南非主要公园乃至全国所有国家公园。",
+        "zh-Hant": "購買 Wild Card 通票有時非常划算，憑此卡可暢遊南非主要公園乃至全國所有國家公園。",
+        "en": "Purchasing a Wild Card can be a great value, granting admission to South Africa's major parks or all national parks across the country.",
+        "ja": "ワイルドカードを買うとお得になることがあり、南アフリカの主な公園やすべての国立公園に入ることができます。",
+        "ko": "와일드카드를 구매하면 더 알뜰할 수 있으며, 남아프리카의 주요 공원이나 전국의 모든 국립공원에 입장할 수 있습니다.",
+        "vi": "Mua thẻ Wild Card đôi khi rất tiết kiệm, cho phép bạn vào tham quan các công viên chính hoặc toàn bộ các vườn quốc gia trên khắp Nam Phi.",
+        "th": "การซื้อบัตร Wild Card อาจช่วยให้คุ้มค่ามากขึ้น โดยสามารถใช้เข้าชมอุทยานหลักๆ หรืออุทยานแห่งชาติทุกแห่งในแอฟริกาใต้ได้",
+        "id": "Membeli Wild Card terkadang jauh lebih hemat karena memberikan akses masuk ke taman-taman utama atau seluruh taman nasional di Afrika Selatan."
+      }
     }
   ],
   "vocab": [
@@ -95,31 +175,101 @@
       "word": "観光名所",
       "reading": "かんこうめいしょ",
       "meaning": "旅游胜地",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "旅游胜地",
+        "zh-Hant": "旅遊勝地",
+        "en": "famous tourist spot, sightseeing attraction",
+        "ja": "旅行者によく知られている有名な場所",
+        "ko": "관광 명소",
+        "vi": "danh lam thắng cảnh, điểm du lịch nổi tiếng",
+        "th": "สถานที่ท่องเที่ยวที่มีชื่อเสียง",
+        "id": "tempat wisata terkenal"
+      }
     },
     {
       "word": "野生動物",
       "reading": "やせいどうぶつ",
       "meaning": "野生动物",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "野生动物",
+        "zh-Hant": "野生動物",
+        "en": "wild animal, wildlife",
+        "ja": "人に飼われず自然の中で生きている動物",
+        "ko": "야생동물",
+        "vi": "động vật hoang dã",
+        "th": "สัตว์ป่า",
+        "id": "satwa liar, hewan liar"
+      }
     },
     {
       "word": "観察",
       "reading": "かんさつ",
       "meaning": "观察",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "观察",
+        "zh-Hant": "觀察",
+        "en": "observation, watching closely",
+        "ja": "様子をよく見て調べること",
+        "ko": "관찰",
+        "vi": "quan sát",
+        "th": "การสังเกต",
+        "id": "pengamatan, observasi"
+      }
     },
     {
       "word": "国境",
       "reading": "こっきょう",
       "meaning": "国境、边界",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "国境、边界",
+        "zh-Hant": "國境、邊界",
+        "en": "national border, frontier",
+        "ja": "国と国のさかいめ",
+        "ko": "국경",
+        "vi": "biên giới, ranh giới quốc gia",
+        "th": "พรมแดน, ชายแดน",
+        "id": "perbatasan negara"
+      }
     },
     {
       "word": "入園料",
       "reading": "にゅうえんりょう",
       "meaning": "入园门票费",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "入园门票费",
+        "zh-Hant": "入園門票費",
+        "en": "park admission fee, entrance fee",
+        "ja": "公園などに入るためのお金",
+        "ko": "입장료",
+        "vi": "phí vào cửa, vé vào cổng",
+        "th": "ค่าเข้าชม, ค่าบัตรผ่านประตู",
+        "id": "biaya masuk taman, tiket masuk"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 游记：南非克鲁格国家公园游猎指南",
+    "zh-Hant": "N3 遊記：南非克魯格國家公園遊獵指南",
+    "en": "N3 Travelogue: South Africa's Kruger National Park Safari Guide",
+    "ja": "南アフリカ・クルーガー国立公園サファリ案内",
+    "ko": "N3 여행기: 남아프리카 크루거 국립공원 사파리 안내",
+    "vi": "N3 Du ký: Cẩm nang safari tại Vườn quốc gia Kruger, Nam Phi",
+    "th": "N3 บันทึกการเดินทาง: คู่มือซาฟารีอุทยานแห่งชาติครูเกอร์ แอฟริกาใต้",
+    "id": "N3 Catatan Perjalanan: Panduan Safari Taman Nasional Kruger, Afrika Selatan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "8 句同源非洲游记：从非洲游猎的定义、近距离观赏大象长颈鹿，到克鲁格公园地理、14 个生态圈与 Wild Card 通票攻略。",
+    "zh-Hant": "8 句同源非洲遊記：從非洲遊獵的定義、近距離觀賞大象長頸鹿，到克魯格公園地理、14 個生態圈與 Wild Card 通票攻略。",
+    "en": "An 8-sentence Africa travelogue: from what a safari is and spotting elephants and giraffes up close, to Kruger National Park's geography, 14 ecozones, and Wild Card pass tips.",
+    "ja": "アフリカの旅行記8文を収録。サファリの定義や象・キリンの観察から、クルーガー国立公園の地理、14の生態圏、お得なワイルドカードまで紹介します。",
+    "ko": "아프리카 여행기 8문장: 사파리의 정의와 코끼리·기린 관찰부터 크루거 국립공원의 지리, 14개 생태권, 와일드카드 패스 활용법까지 소개합니다.",
+    "vi": "8 câu du ký châu Phi: từ định nghĩa về safari và ngắm voi, hươu cao cổ ở cự ly gần, đến vị trí địa lý, 14 vùng sinh thái của Vườn quốc gia Kruger và mẹo mua thẻ thông hành Wild Card.",
+    "th": "บันทึกการเดินทางแอฟริกา 8 ประโยค: ตั้งแต่ความหมายของซาฟารีและการชมช้างกับยีราฟอย่างใกล้ชิด ไปจนถึงภูมิศาสตร์ของอุทยานแห่งชาติครูเกอร์ 14 เขตนิเวศ และเคล็ดลับบัตรผ่าน Wild Card",
+    "id": "8 kalimat catatan perjalanan Afrika: mulai dari definisi safari dan mengamati gajah serta jerapah dari dekat, hingga geografi Taman Nasional Kruger, 14 zona ekologi, dan tips kartu pas Wild Card."
+  }
 }

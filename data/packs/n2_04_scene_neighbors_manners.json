@@ -31,7 +31,17 @@
       "endMs": 8350,
       "ja": "隣人たちは毎晩騒騒しいパーティーを開いて、私たちの睡眠を妨げている。本当にうんざりだ。",
       "rubyHtml": "<ruby>隣人<rt>りんじん</rt></ruby>たちは<ruby>毎晩<rt>まいばん</rt></ruby><ruby>騒騒<rt>そうぞう</rt></ruby>しいパーティーを<ruby>開<rt>ひら</rt></ruby>いて、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>睡眠<rt>すいみん</rt></ruby>を<ruby>妨<rt>さまた</rt></ruby>げている。<ruby>本当<rt>ほんとう</rt></ruby>にうんざりだ。",
-      "translation": "邻居们每晚都开吵闹的派对，吵得我们根本睡不着。真是烦透了。"
+      "translation": "邻居们每晚都开吵闹的派对，吵得我们根本睡不着。真是烦透了。",
+      "translations": {
+        "zh-Hans": "邻居们每晚都开吵闹的派对，吵得我们根本睡不着。真是烦透了。",
+        "zh-Hant": "鄰居們每晚都開吵鬧的派對，吵得我們根本睡不著。真是煩透了。",
+        "en": "The neighbors throw loud parties every night and keep us from sleeping. I'm completely fed up with it.",
+        "ja": "近所の人たちが毎晩うるさいパーティーを開いて、私たちが眠るのを邪魔しています。本当に嫌になります。",
+        "ko": "이웃들이 매일 밤 시끄러운 파티를 열어서 우리 수면을 방해하고 있어. 정말 지긋지긋해.",
+        "vi": "Hàng xóm đêm nào cũng mở tiệc ầm ĩ, làm ảnh hưởng đến giấc ngủ của chúng tôi. Thật sự quá ngán ngẩm rồi.",
+        "th": "เพื่อนบ้านจัดปาร์ตี้เสียงดังทุกคืนจนรบกวนการนอนของเรา น่าเบื่อหน่ายชะมัดเลย",
+        "id": "Para tetangga mengadakan pesta berisik setiap malam dan mengganggu tidur kami. Aku benar-benar muak."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 12728,
       "ja": "この音楽、騒がしすぎて集中できないよ。",
       "rubyHtml": "この<ruby>音楽<rt>おんがく</rt></ruby>、<ruby>騒<rt>さわ</rt></ruby>がしすぎて<ruby>集中<rt>しゅうちゅう</rt></ruby>できないよ。",
-      "translation": "这音乐太吵了，根本没法集中精力啊。"
+      "translation": "这音乐太吵了，根本没法集中精力啊。",
+      "translations": {
+        "zh-Hans": "这音乐太吵了，根本没法集中精力啊。",
+        "zh-Hant": "這音樂太吵了，根本沒法集中精力啊。",
+        "en": "This music is way too loud—I can't concentrate at all.",
+        "ja": "この音楽はうるさすぎて、作業や勉強に集中できません。",
+        "ko": "이 음악 너무 시끄러워서 집중이 안 돼.",
+        "vi": "Nhạc này ồn quá mức, tôi không thể nào tập trung được.",
+        "th": "เพลงนี้เสียงดังเกินไปจนไม่มีสมาธิเลยนะ",
+        "id": "Musik ini terlalu berisik, aku jadi tidak bisa berkonsentrasi."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 20877,
       "ja": "あんなにたくさんの人がいる人ごみに入るなんて嫌です。息苦しくて動けないし、汗でベタベタして不快感しかありません。",
       "rubyHtml": "あんなにたくさんの<ruby>人<rt>ひと</rt></ruby>がいる<ruby>人<rt>ひと</rt></ruby>ごみに<ruby>入<rt>はい</rt></ruby>るなんて<ruby>嫌<rt>いや</rt></ruby>です。<ruby>息苦<rt>いきぐる</rt></ruby>しくて<ruby>動<rt>うご</rt></ruby>けないし、<ruby>汗<rt>あせ</rt></ruby>でベタベタして<ruby>不快感<rt>ふかいかん</rt></ruby>しかありません。",
-      "translation": "我可不想挤进那么多人的大队伍里。既憋闷得动弹不得，又浑身黏糊糊的，只觉得难受。"
+      "translation": "我可不想挤进那么多人的大队伍里。既憋闷得动弹不得，又浑身黏糊糊的，只觉得难受。",
+      "translations": {
+        "zh-Hans": "我可不想挤进那么多人的大队伍里。既憋闷得动弹不得，又浑身黏糊糊的，只觉得难受。",
+        "zh-Hant": "我可不想擠進那麼多人的大隊伍裡。既憋悶得動彈不得，又渾身黏糊糊的，只覺得難受。",
+        "en": "I hate going into a crowd with that many people. It's stifling, you can barely move, and you get all sticky with sweat—it's nothing but miserable.",
+        "ja": "あんなに人が集まっている混雑した場所に入るのは嫌です。息が詰まりそうで動けないし、汗でべたついて不快な気分にしかなりません。",
+        "ko": "저렇게 사람이 많은 인파 속으로 들어가는 건 싫어요. 숨이 막혀서 움직이지도 못하고 땀 때문에 끈적거려서 불쾌하기만 합니다.",
+        "vi": "Tôi thật chẳng muốn chen vào đám đông nghịt người như thế chút nào. Vừa ngột ngạt không nhúc nhích nổi, lại vừa nhớp nháp mồ hôi, chỉ thấy khó chịu vô cùng.",
+        "th": "ฉันไม่อยากเข้าไปในฝูงชนที่คนเยอะขนาดนั้นเลย ทั้งอึดอัดหายใจไม่ออก ขยับตัวก็ไม่ได้ แถมยังเหนียวตัวเพราะเหงื่อ มีแต่ความรู้สึกไม่สบายตัวทั้งนั้น",
+        "id": "Saya tidak mau masuk ke keramaian dengan orang sebanyak itu. Rasanya pengap sampai tidak bisa bergerak, dan lengket karena keringat—benar-benar tidak nyaman."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 26803,
       "ja": "何でこんなに人が多いんだよ！もう一歩も動けないじゃないか！",
       "rubyHtml": "<ruby>何<rt>なん</rt></ruby>でこんなに<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いんだよ！もう<ruby>一歩<rt>いっぽ</rt></ruby>も<ruby>動<rt>うご</rt></ruby>けないじゃないか！",
-      "translation": "为什么人这么多啊！简直寸步难行了！"
+      "translation": "为什么人这么多啊！简直寸步难行了！",
+      "translations": {
+        "zh-Hans": "为什么人这么多啊！简直寸步难行了！",
+        "zh-Hant": "為什麼人這麼多啊！簡直寸步難行了！",
+        "en": "Why are there so many people here?! You can't even move a single step!",
+        "ja": "どうしてこんなに人がたくさんいるんですか！もう一歩も前へ進めませんよ！",
+        "ko": "왜 이렇게 사람이 많은 거야! 이제 한 발짝도 움직일 수가 없잖아!",
+        "vi": "Sao mà đông người thế này chứ! Không nhích nổi lấy một bước luôn rồi!",
+        "th": "ทำไมคนเยอะขนาดนี้เนี่ย! ขยับไม่ได้แม้แต่ก้าวเดียวแล้วนะ!",
+        "id": "Kenapa orangnya sebanyak ini sih?! Sampai tidak bisa melangkah sedikit pun!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 30950,
       "ja": "最低な態度だよ。もう少しマナーを守れよ。",
       "rubyHtml": "<ruby>最低<rt>さいてい</rt></ruby>な<ruby>態度<rt>たいど</rt></ruby>だよ。もう<ruby>少<rt>すこ</rt></ruby>しマナーを<ruby>守<rt>まも</rt></ruby>れよ。",
-      "translation": "这态度太差劲了。稍微讲点礼貌规矩吧。"
+      "translation": "这态度太差劲了。稍微讲点礼貌规矩吧。",
+      "translations": {
+        "zh-Hans": "这态度太差劲了。稍微讲点礼貌规矩吧。",
+        "zh-Hant": "這態度太差勁了。稍微講點禮貌規矩吧。",
+        "en": "That's a terrible attitude. Show a little manners, will you?",
+        "ja": "ひどい態度ですね。もう少し公共のルールや礼儀を守ってください。",
+        "ko": "최악의 태도네. 매너 좀 지키라고.",
+        "vi": "Thái độ tệ hại thật đấy. Làm ơn giữ chút phép lịch sự đi chứ.",
+        "th": "มารยาทแย่ที่สุดเลย หัดรักษามารยาทบ้างสิ",
+        "id": "Sikap yang parah sekali. Tolong jaga sopan santun sedikit dong."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 35538,
       "ja": "私のプライバシーを侵害するなんて、どういうつもりだ？",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>のプライバシーを<ruby>侵害<rt>しんがい</rt></ruby>するなんて、どういうつもりだ？",
-      "translation": "侵犯我的隐私，你到底是什么意思？"
+      "translation": "侵犯我的隐私，你到底是什么意思？",
+      "translations": {
+        "zh-Hans": "侵犯我的隐私，你到底是什么意思？",
+        "zh-Hant": "侵犯我的隱私，你到底是什麼意思？",
+        "en": "What do you think you're doing, invading my privacy like that?",
+        "ja": "私の個人的な秘密や私生活を勝手に侵害するなんて、どういう考えなのですか？",
+        "ko": "내 사생활을 침해하다니 도대체 무슨 생각이야?",
+        "vi": "Xâm phạm quyền riêng tư của tôi như vậy, rốt cuộc anh có ý gì đây?",
+        "th": "มาละเมิดความเป็นส่วนตัวของฉันแบบนี้ หมายความว่ายังไงกัน",
+        "id": "Apa maksudmu melanggar privasiku seperti ini?"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "隣人",
       "reading": "りんじん",
       "meaning": "邻居",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "邻居",
+        "zh-Hant": "鄰居",
+        "en": "neighbor",
+        "ja": "隣の家や近くに住んでいる人",
+        "ko": "이웃",
+        "vi": "hàng xóm, láng giềng",
+        "th": "เพื่อนบ้าน",
+        "id": "tetangga"
+      }
     },
     {
       "word": "妨げる",
       "reading": "さまたげる",
       "meaning": "妨碍、阻碍",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "妨碍、阻碍",
+        "zh-Hant": "妨礙、阻礙",
+        "en": "to disturb, to hinder, to obstruct",
+        "ja": "順調に進むのを邪魔する",
+        "ko": "방해하다, 저해하다",
+        "vi": "cản trở, quấy rầy",
+        "th": "ขัดขวาง, รบกวน",
+        "id": "mengganggu, menghalangi"
+      }
     },
     {
       "word": "息苦しい",
       "reading": "いきぐるしい",
       "meaning": "憋闷、透不过气",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "憋闷、透不过气",
+        "zh-Hant": "憋悶、透不過氣",
+        "en": "stifling, suffocating, hard to breathe",
+        "ja": "空気が薄かったり混んでいたりして息がしにくい感じ",
+        "ko": "숨이 막히다, 답답하다",
+        "vi": "ngột ngạt, khó thở",
+        "th": "อึดอัด, หายใจไม่ออก",
+        "id": "pengap, sesak napas"
+      }
     },
     {
       "word": "マナー",
       "reading": "まなー",
       "meaning": "礼仪、规矩",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "礼仪、规矩",
+        "zh-Hant": "禮儀、規矩",
+        "en": "manners, etiquette",
+        "ja": "人前で守るべき礼儀や行儀",
+        "ko": "매너, 예의",
+        "vi": "phép lịch sự, quy tắc ứng xử",
+        "th": "มารยาท",
+        "id": "etika, sopan santun"
+      }
     },
     {
       "word": "侵害",
       "reading": "しんがい",
       "meaning": "侵害、侵犯",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "侵害、侵犯",
+        "zh-Hant": "侵害、侵犯",
+        "en": "infringement, invasion, violation",
+        "ja": "他人の権利や領域を勝手に傷つけること",
+        "ko": "침해",
+        "vi": "xâm phạm, xâm hại",
+        "th": "การละเมิด, การรุกล้ำ",
+        "id": "pelanggaran, penyerobotan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 场景：邻里生活与公共礼仪吐槽",
+    "zh-Hant": "N2 場景：鄰里生活與公共禮儀吐槽",
+    "en": "N2 Scene: Noise Troubles, Crowds, and Public Manners",
+    "ja": "騒音トラブル・人ごみと公共マナー",
+    "ko": "N2 상황: 이웃 소음, 인파와 공공 매너 불만",
+    "vi": "N2 Tình huống: Rắc rối tiếng ồn, đám đông và phép lịch sự nơi công cộng",
+    "th": "N2 สถานการณ์: ปัญหาเสียงรบกวน ฝูงชน และมารยาทในที่สาธารณะ",
+    "id": "N2 Situasi: Gangguan Kebisingan, Keramaian, dan Etika Publik"
+  },
+  "summary_i18n": {
+    "zh-Hans": "邻居深夜开吵闹派对影响睡眠、音乐太吵难集中、拥挤人群寸步难行，以及维护公共礼仪与个人隐私边界。",
+    "zh-Hant": "鄰居深夜開吵鬧派對影響睡眠、音樂太吵難集中、擁擠人群寸步難行，以及維護公共禮儀與個人隱私邊界。",
+    "en": "Expressing frustration over noisy late-night neighbor parties, loud music that ruins focus, suffocating crowds, poor public manners, and invasions of personal privacy.",
+    "ja": "毎晩の隣人の騒音パーティー、うるさすぎる音楽、身動きが取れない人ごみへの不満や、公共マナー・プライバシーを守るための表現を学びます。",
+    "ko": "밤마다 시끄러운 파티를 여는 이웃, 집중을 방해하는 시끄러운 음악, 발 디딜 틈 없는 인파에 대한 불만과 공공 매너·사생활 보호 표현을 익힙니다.",
+    "vi": "Luyện cách bày tỏ bức xúc trước những bữa tiệc ồn ào ban đêm của hàng xóm, nhạc quá to gây mất tập trung, đám đông chen chúc nghẹt thở, cũng như việc bảo vệ phép lịch sự công cộng và quyền riêng tư.",
+    "th": "ฝึกสำนวนระบายความหงุดหงิดเรื่องเพื่อนบ้านจัดปาร์ตี้เสียงดังยามดึก เพลงดังจนไม่มีสมาธิ ฝูงชนแออัดจนขยับตัวไม่ได้ ตลอดจนการทวงถามมารยาทสาธารณะและความเป็นส่วนตัว",
+    "id": "Berlatih ungkapan kekesalan terhadap pesta berisik tetangga di malam hari, musik terlalu keras yang mengganggu konsentrasi, keramaian yang sesak, serta menjaga etika publik dan batas privasi."
+  }
 }

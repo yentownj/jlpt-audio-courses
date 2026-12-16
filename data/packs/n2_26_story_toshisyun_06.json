@@ -31,7 +31,17 @@
       "endMs": 8000,
       "ja": "その声に気がついて見ると、杜子春はやはり夕日を浴びて、洛陽の西の門の下に、ぼんやり佇んでいるのでした。",
       "rubyHtml": "その<ruby>声<rt>こえ</rt></ruby>に<ruby>気<rt>き</rt></ruby>がついて<ruby>見<rt>み</rt></ruby>ると、<ruby>杜子春<rt>とししゅん</rt></ruby>はやはり<ruby>夕日<rt>ゆうひ</rt></ruby>を<ruby>浴<rt>あ</rt></ruby>びて、<ruby>洛陽<rt>らくよう</rt></ruby>の<ruby>西<rt>にし</rt></ruby>の<ruby>門<rt>もん</rt></ruby>の<ruby>下<rt>した</rt></ruby>に、ぼんやり<ruby>佇<rt>たたず</rt></ruby>んでいるのでした。",
-      "translation": "循声回过神来，杜子春发现自己依然沐浴在夕阳余晖中，茫然伫立在洛阳西门之下。"
+      "translation": "循声回过神来，杜子春发现自己依然沐浴在夕阳余晖中，茫然伫立在洛阳西门之下。",
+      "translations": {
+        "zh-Hans": "循声回过神来，杜子春发现自己依然沐浴在夕阳余晖中，茫然伫立在洛阳西门之下。",
+        "zh-Hant": "循聲回過神來，杜子春發現自己依然沐浴在夕陽餘暉中，茫然佇立在洛陽西門之下。",
+        "en": "Coming to his senses at the sound of that voice, Toshishun found himself still standing dazed beneath the West Gate of Luoyang, bathed in the evening sun.",
+        "ja": "その声で我に返ってみると、杜子春はやはり夕日に照らされながら、洛陽の西の門の下でぼんやり立っていました。",
+        "ko": "그 소리에 정신을 차려 보니, 두자춘은 여전히 석양빛을 받으며 낙양의 서쪽 문 아래에 멍하니 서 있었습니다.",
+        "vi": "Nghe tiếng gọi mà sực tỉnh lại, Đỗ Tử Xuân thấy mình vẫn đang đứng ngẩn ngơ dưới cửa tây thành Lạc Dương trong ánh nắng chiều.",
+        "th": "เมื่อได้สติจากเสียงนั้น โทชิชุนก็พบว่าตัวเองยังคงยืนเหม่อลอยอยู่ใต้ประตูทิศตะวันตกของเมืองลั่วหยาง ท่ามกลางแสงอาทิตย์ยามเย็น",
+        "id": "Saat tersadar oleh suara itu, Toshishun mendapati dirinya masih berdiri termenung di bawah Gerbang Barat Luoyang sambil bermandikan sinar matahari senja."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 16180,
       "ja": "霞んだ空、白い三日月、絶え間ない人や車の波、――すべてがまだ峨眉山へ、行かない前と同じことです。",
       "rubyHtml": "<ruby>霞<rt>かす</rt></ruby>んだ<ruby>空<rt>そら</rt></ruby>、<ruby>白<rt>しろ</rt></ruby>い<ruby>三日月<rt>みかづき</rt></ruby>、<ruby>絶<rt>た</rt></ruby>え<ruby>間<rt>ま</rt></ruby>ない<ruby>人<rt>ひと</rt></ruby>や<ruby>車<rt>くるま</rt></ruby>の<ruby>波<rt>なみ</rt></ruby>、――すべてがまだ<ruby>峨眉山<rt>がびさん</rt></ruby>へ、<ruby>行<rt>い</rt></ruby>かない<ruby>前<rt>まえ</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じことです。",
-      "translation": "薄雾氤氲的天空、苍白的新月、熙熙攘攘的车水马龙——一切都与去峨眉山之前毫无二致。"
+      "translation": "薄雾氤氲的天空、苍白的新月、熙熙攘攘的车水马龙——一切都与去峨眉山之前毫无二致。",
+      "translations": {
+        "zh-Hans": "薄雾氤氲的天空、苍白的新月、熙熙攘攘的车水马龙——一切都与去峨眉山之前毫无二致。",
+        "zh-Hant": "薄霧氤氳的天空、蒼白的新月、熙熙攘攘的車水馬龍——一切都與去峨眉山之前毫無二致。",
+        "en": "The hazy sky, the pale crescent moon, the ceaseless flow of people and carriages—everything was just the same as before he went to Mount Emei.",
+        "ja": "かすんだ空も、白い三日月も、途切れない人や車の列も、すべて峨眉山へ行く前と同じままでした。",
+        "ko": "안개 낀 하늘, 하얀 초승달, 끊임없이 오가는 사람과 수레의 물결까지—모든 것이 아미산에 가기 전과 똑같았습니다.",
+        "vi": "Bầu trời bảng lảng sương mờ, vầng trăng lưỡi liềm trắng nhạt, dòng người xe nối đuôi nhau không ngớt—tất cả vẫn y hệt như trước khi lên núi Nga Mi.",
+        "th": "ท้องฟ้าที่มีหมอกจางๆ พระจันทร์เสี้ยวสีขาว และผู้คนกับรถม้าที่สัญจรไปมาไม่ขาดสาย ทุกสิ่งทุกอย่างยังคงเหมือนเดิมกับก่อนที่จะไปภูเขาเอ๋อเหมย",
+        "id": "Langit yang berkabut tipis, bulan sabit berwarna putih, serta arus orang dan kereta yang tak henti-hentinya—semuanya persis sama seperti sebelum ia pergi ke Gunung Emei."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 21320,
       "ja": "「どうだな。おれの弟子になったところが、とても仙人にはなれはすまい」",
       "rubyHtml": "「どうだな。おれの<ruby>弟子<rt>でし</rt></ruby>になったところが、とても<ruby>仙人<rt>せんにん</rt></ruby>にはなれはすまい」",
-      "translation": "“如何？就算拜在我门下，你终究也成不了仙吧。”"
+      "translation": "“如何？就算拜在我门下，你终究也成不了仙吧。”",
+      "translations": {
+        "zh-Hans": "“如何？就算拜在我门下，你终究也成不了仙吧。”",
+        "zh-Hant": "「如何？就算拜在我門下，你終究也成不了仙吧。」",
+        "en": "\"Well now? Even if you become my disciple, it seems you could never become an immortal after all.\"",
+        "ja": "「どうだ。私の弟子になっても、とても仙人にはなれないだろう。」",
+        "ko": "“어떠냐. 내 제자가 된들 도저히 신선은 될 수 없을 테지.”",
+        "vi": "\"Sao nào? Dù có làm đệ tử của ta, ngươi cũng chẳng thể nào thành tiên nổi đâu.\"",
+        "th": "\"ว่าไงล่ะ ต่อให้เป็นลูกศิษย์ของข้า เจ้าก็คงไม่มีทางเป็นเซียนได้หรอกนะ\"",
+        "id": "\"Bagaimana? Meskipun menjadi muridku, rupanya kau tetap tidak akan bisa menjadi makhluk abadi, bukan?\""
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 25000,
       "ja": "片目眇の老人は微笑を含みながら言いました。",
       "rubyHtml": "<ruby>片目<rt>かため</rt></ruby><ruby>眇<rt>すがめ</rt></ruby>の<ruby>老人<rt>ろうじん</rt></ruby>は<ruby>微笑<rt>びしょう</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>みながら<ruby>言<rt>い</rt></ruby>いました。",
-      "translation": "斜眼老人含笑说道。"
+      "translation": "斜眼老人含笑说道。",
+      "translations": {
+        "zh-Hans": "斜眼老人含笑说道。",
+        "zh-Hant": "斜眼老人含笑說道。",
+        "en": "The squint-eyed old man spoke with a gentle smile.",
+        "ja": "片目が細い老人は、ほほえみながら言いました。",
+        "ko": "한쪽 눈이 사팔뜨기인 노인이 미소를 머금으며 말했습니다.",
+        "vi": "Ông lão mắt lác khẽ mỉm cười nói.",
+        "th": "ชายชราตาเขเอ่ยขึ้นพร้อมรอยยิ้มบางๆ",
+        "id": "Pria tua bermata juling itu berkata sambil tersenyum."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 31880,
       "ja": "「なれません。なれませんが、しかし私はなれなかったことも、反って嬉しい気がするのです」",
       "rubyHtml": "「なれません。なれませんが、しかし<ruby>私<rt>わたし</rt></ruby>はなれなかったことも、<ruby>反<rt>かえ</rt></ruby>って<ruby>嬉<rt>うれ</rt></ruby>しい<ruby>気<rt>き</rt></ruby>がするのです」",
-      "translation": "“成不了了。虽然没能成仙，但我心里反倒觉得庆幸而欢喜。”"
+      "translation": "“成不了了。虽然没能成仙，但我心里反倒觉得庆幸而欢喜。”",
+      "translations": {
+        "zh-Hans": "“成不了了。虽然没能成仙，但我心里反倒觉得庆幸而欢喜。”",
+        "zh-Hant": "「成不了了。雖然沒能成仙，但我心裡反倒覺得慶幸而歡喜。」",
+        "en": "\"I cannot. I cannot become one, yet somehow I actually feel glad that I failed.\"",
+        "ja": "「なれません。でも、仙人になれなかったことを、かえってうれしく感じているんです。」",
+        "ko": "“될 수 없습니다. 될 수는 없지만, 오히려 되지 못한 것이 기쁘다는 생각이 듭니다.”",
+        "vi": "\"Con không thể thành tiên được. Nhưng không thành tiên được, con lại thấy vui và nhẹ nhõm hơn.\"",
+        "th": "\"เป็นไม่ได้ครับ ถึงจะเป็นไม่ได้ แต่ผมกลับรู้สึกดีใจเสียอีกที่ไม่ได้เป็นเซียน\"",
+        "id": "\"Tidak bisa. Memang tidak bisa, tetapi entah mengapa saya justru merasa senang karena gagal menjadi makhluk abadi.\""
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 37180,
       "ja": "杜子春はまだ眼に涙を浮べたまま、思わず老人の手を握りました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>はまだ<ruby>眼<rt>め</rt></ruby>に<ruby>涙<rt>なみだ</rt></ruby>を<ruby>浮<rt>うか</rt></ruby>べたまま、<ruby>思<rt>おも</rt></ruby>わず<ruby>老人<rt>ろうじん</rt></ruby>の<ruby>手<rt>て</rt></ruby>を<ruby>握<rt>にぎ</rt></ruby>りました。",
-      "translation": "杜子春眼眶里还噙着泪花，情不自禁握住了老人的手。"
+      "translation": "杜子春眼眶里还噙着泪花，情不自禁握住了老人的手。",
+      "translations": {
+        "zh-Hans": "杜子春眼眶里还噙着泪花，情不自禁握住了老人的手。",
+        "zh-Hant": "杜子春眼眶裡還噙著淚花，情不自禁握住了老人的手。",
+        "en": "With tears still glistening in his eyes, Toshishun involuntarily grasped the old man's hand.",
+        "ja": "杜子春はまだ目に涙をためたまま、思わず老人の手を握りました。",
+        "ko": "두자춘은 아직 눈에 눈물이 고인 채 무심코 노인의 손을 꼭 잡았습니다.",
+        "vi": "Đôi mắt vẫn còn ngấn lệ, Đỗ Tử Xuân bất giác nắm lấy tay ông lão.",
+        "th": "โทชิชุนเผลอจับมือชายชราไว้แน่นทั้งที่ยังมีน้ำตาคลอเบ้า",
+        "id": "Dengan air mata yang masih menggenang di matanya, Toshishun tanpa sadar menggenggam tangan pria tua itu."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 46620,
       "ja": "「いくら仙人になれたところが、私はあの地獄の森羅殿の前に、鞭を受けている父母を見ては、黙っている訳には行きません」",
       "rubyHtml": "「いくら<ruby>仙人<rt>せんにん</rt></ruby>になれたところが、<ruby>私<rt>わたし</rt></ruby>はあの<ruby>地獄<rt>じごく</rt></ruby>の<ruby>森羅殿<rt>しんらでん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>鞭<rt>むち</rt></ruby>を<ruby>受<rt>う</rt></ruby>けている<ruby>父母<rt>ふぼ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ては、<ruby>黙<rt>だま</rt></ruby>っている<ruby>訳<rt>わけ</rt></ruby>には<ruby>行<rt>い</rt></ruby>きません」",
-      "translation": "“纵使能修成神仙，看到父母在地狱森罗殿前惨遭鞭笞，我也绝不能袖手旁观、默不作声。”"
+      "translation": "“纵使能修成神仙，看到父母在地狱森罗殿前惨遭鞭笞，我也绝不能袖手旁观、默不作声。”",
+      "translations": {
+        "zh-Hans": "“纵使能修成神仙，看到父母在地狱森罗殿前惨遭鞭笞，我也绝不能袖手旁观、默不作声。”",
+        "zh-Hant": "「縱使能修成神仙，看到父母在地獄森羅殿前慘遭鞭笞，我也絕不能袖手旁觀、默不作聲。」",
+        "en": "\"No matter how surely I might become an immortal, I could never stay silent while watching my parents being whipped before the Hall of Enma in Hell.\"",
+        "ja": "「たとえ仙人になれたとしても、地獄の森羅殿の前でむち打たれている両親を見て、黙っているわけにはいきません。」",
+        "ko": "“아무리 신선이 될 수 있다고 해도, 저 지옥 삼라전 앞에서 채찍을 맞는 부모님을 보고서 가만히 입을 다물고 있을 수는 없습니다.”",
+        "vi": "\"Dù có thể tu thành tiên đi nữa, nhìn thấy cha mẹ bị đánh đập bằng roi trước điện Sâm La dưới địa ngục, con tuyệt đối không thể làm thinh được.\"",
+        "th": "\"ต่อให้ได้เป็นเซียนจริง ผมก็ไม่มีวันทนเงียบเฉยได้ เมื่อเห็นพ่อแม่ถูกเฆี่ยนตีอยู่หน้าตำหนักชินราเด็นในนรก\"",
+        "id": "\"Sebesar apa pun kesempatan untuk menjadi makhluk abadi, saya tidak mungkin bisa diam saja melihat ayah dan ibu dicambuk di depan Istana Shinraden di neraka.\""
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 54020,
       "ja": "「もしお前が黙っていたら――」と鉄冠子は急に厳な顔になって、じっと杜子春を見つめました。",
       "rubyHtml": "「もしお<ruby>前<rt>まえ</rt></ruby>が<ruby>黙<rt>だま</rt></ruby>っていたら――」と<ruby>鉄冠子<rt>てっかんし</rt></ruby>は<ruby>急<rt>きゅう</rt></ruby>に<ruby>厳<rt>おごそか</rt></ruby>な<ruby>顔<rt>かお</rt></ruby>になって、じっと<ruby>杜子春<rt>とししゅん</rt></ruby>を<ruby>見<rt>み</rt></ruby>つめました。",
-      "translation": "“倘若那时你竟默不作声——”铁冠子骤然神色肃穆，直直凝视着杜子春。"
+      "translation": "“倘若那时你竟默不作声——”铁冠子骤然神色肃穆，直直凝视着杜子春。",
+      "translations": {
+        "zh-Hans": "“倘若那时你竟默不作声——”铁冠子骤然神色肃穆，直直凝视着杜子春。",
+        "zh-Hant": "「倘若那時你竟默不作聲——」鐵冠子驟然神色肅穆，直直凝視著杜子春。",
+        "en": "\"If you had stayed silent—\" Tekkanshi's expression suddenly turned solemn as he gazed intently at Toshishun.",
+        "ja": "「もしお前が黙っていたら……」鉄冠子は急にまじめで厳しい顔になり、杜子春をじっと見つめました。",
+        "ko": "“만약 네가 그때 입을 다물고 있었다면……” 철관자는 갑자기 엄숙한 표정이 되어 두자춘을 뚫어지게 바라보았습니다.",
+        "vi": "\"Nếu lúc ấy ngươi thật sự im lặng—\" Thiết Quán Tử bỗng trở nên nghiêm nghị, nhìn chằm chằm vào Đỗ Tử Xuân.",
+        "th": "\"ถ้าตอนนั้นเจ้าเงียบอยู่ได้ล่ะก็...\" เท็กคันชิพลันทำสีหน้าเคร่งขรึมแล้วจ้องมองโทชิชุนเขม็ง",
+        "id": "\"Seandainya saat itu kau tetap diam—\" raut wajah Tekkanshi tiba-tiba berubah serius sambil menatap Toshishun lekat-lekat."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 59560,
       "ja": "「もしお前が黙っていたら、おれは即座にお前の命を絶ってしまおうと思っていたのだ。",
       "rubyHtml": "「もしお<ruby>前<rt>まえ</rt></ruby>が<ruby>黙<rt>だま</rt></ruby>っていたら、おれは<ruby>即座<rt>そくざ</rt></ruby>にお<ruby>前<rt>まえ</rt></ruby>の<ruby>命<rt>いのち</rt></ruby>を<ruby>絶<rt>た</rt></ruby>ってしまおうと<ruby>思<rt>おも</rt></ruby>っていたのだ。",
-      "translation": "“倘若你当真无动于衷，我原打算当场便取了你的性命。"
+      "translation": "“倘若你当真无动于衷，我原打算当场便取了你的性命。",
+      "translations": {
+        "zh-Hans": "“倘若你当真无动于衷，我原打算当场便取了你的性命。",
+        "zh-Hant": "「倘若你當真無動於衷，我原打算當場便取了你的性命。",
+        "en": "\"If you had remained silent, I had intended to end your life on the spot.",
+        "ja": "「もしお前が黙っていたら、私はその場でお前の命を奪うつもりだったのだ。",
+        "ko": "“만약 네가 입을 다물고 있었다면, 나는 그 자리에서 당장 네 목숨을 끊어 버릴 생각이었다.",
+        "vi": "\"Nếu ngươi thực sự im lặng, ta đã định lấy mạng ngươi ngay tại chỗ rồi.",
+        "th": "\"ถ้าตอนนั้นเจ้าเงียบเฉยได้จริง ข้าก็ตั้งใจจะปลิดชีพเจ้าทิ้งเสียตรงนั้นเลย",
+        "id": "\"Jika kau benar-benar tetap diam, aku sebenarnya berniat menghabisi nyawamu seketika itu juga."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 63260,
       "ja": "――お前はもう仙人になりたいという望も持っていまい。",
       "rubyHtml": "――お<ruby>前<rt>まえ</rt></ruby>はもう<ruby>仙人<rt>せんにん</rt></ruby>になりたいという<ruby>望<rt>のぞみ</rt></ruby>も<ruby>持<rt>も</rt></ruby>っていまい。",
-      "translation": "——如今你大概也不再存有成仙的念头了吧。"
+      "translation": "——如今你大概也不再存有成仙的念头了吧。",
+      "translations": {
+        "zh-Hans": "——如今你大概也不再存有成仙的念头了吧。",
+        "zh-Hant": "——如今你大概也不再存有成仙的念頭了吧。",
+        "en": "—Now you probably no longer have any desire to become an immortal.",
+        "ja": "……お前はもう、仙人になりたいという気持ちはなくなっただろう。",
+        "ko": "……너는 이제 신선이 되고 싶다는 바람도 품고 있지 않겠지.",
+        "vi": "—Giờ chắc ngươi cũng chẳng còn nuôi ý định thành tiên nữa rồi.",
+        "th": "—ตอนนี้เจ้าคงไม่ได้อยากเป็นเซียนอีกแล้วสินะ",
+        "id": "—Sekarang kau pasti sudah tidak punya keinginan lagi untuk menjadi makhluk abadi."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 66840,
       "ja": "大金持になることは、元より愛想がつきた筈だ。",
       "rubyHtml": "<ruby>大金持<rt>おおがねもち</rt></ruby>になることは、<ruby>元<rt>もと</rt></ruby>より<ruby>愛想<rt>あいそ</rt></ruby>がつきた<ruby>筈<rt>はず</rt></ruby>だ。",
-      "translation": "做大富豪一事，你自然早就厌倦了。"
+      "translation": "做大富豪一事，你自然早就厌倦了。",
+      "translations": {
+        "zh-Hans": "做大富豪一事，你自然早就厌倦了。",
+        "zh-Hant": "做大富豪一事，你自然早就厭倦了。",
+        "en": "And of course, you have long since grown sick of being a great millionaire.",
+        "ja": "大金持ちになることには、とっくにうんざりしているはずだ。",
+        "ko": "큰 부자가 되는 일은 애초에 진절머리가 났을 테고.",
+        "vi": "Còn chuyện làm đại phú ông thì hẳn ngươi đã chán ngấy từ lâu rồi.",
+        "th": "ส่วนเรื่องเป็นมหาเศรษฐี เจ้าก็คงเบื่อหน่ายไปนานแล้วเช่นกัน",
+        "id": "Untuk menjadi orang kaya raya, kau tentu sudah lama merasa muak."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 70960,
       "ja": "ではお前はこれから後、何になったら好いと思うな」",
       "rubyHtml": "ではお<ruby>前<rt>まえ</rt></ruby>はこれから<ruby>後<rt>のち</rt></ruby>、<ruby>何<rt>なに</rt></ruby>になったら<ruby>好<rt>い</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>うな」",
-      "translation": "那么你今后打算成为什么样的人呢？”"
+      "translation": "那么你今后打算成为什么样的人呢？”",
+      "translations": {
+        "zh-Hans": "那么你今后打算成为什么样的人呢？”",
+        "zh-Hant": "那麼你今後打算成為什麼樣的人呢？」",
+        "en": "Then what do you think you would like to become from now on?\"",
+        "ja": "では、これから先、お前は何になりたいと思うのだ。」",
+        "ko": "그렇다면 너는 앞으로 무엇이 되면 좋겠느냐?”",
+        "vi": "Vậy từ nay về sau, ngươi định sẽ làm gì, trở thành người như thế nào?\"",
+        "th": "ถ้าอย่างนั้น ต่อจากนี้ไป เจ้าอยากจะเป็นอะไรล่ะ\"",
+        "id": "Kalau begitu, mulai sekarang kau ingin menjadi apa?\""
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 75700,
       "ja": "「何になっても、人間らしい、正直な暮しをするつもりです」",
       "rubyHtml": "「<ruby>何<rt>なに</rt></ruby>になっても、<ruby>人間<rt>にんげん</rt></ruby>らしい、<ruby>正直<rt>しょうじき</rt></ruby>な<ruby>暮<rt>くら</rt></ruby>しをするつもりです」",
-      "translation": "“无论做什么，我都打算像个真正的人一样，踏踏实实、正直地生活下去。”"
+      "translation": "“无论做什么，我都打算像个真正的人一样，踏踏实实、正直地生活下去。”",
+      "translations": {
+        "zh-Hans": "“无论做什么，我都打算像个真正的人一样，踏踏实实、正直地生活下去。”",
+        "zh-Hant": "「無論做什麼，我都打算像個真正的人一樣，踏踏實實、正直地生活下去。」",
+        "en": "\"Whatever I become, I intend to live an honest, truly human life.\"",
+        "ja": "「何になっても、人間らしく正直に暮らしていこうと思います。」",
+        "ko": "“무엇이 되든 인간답고 정직하게 살아갈 생각입니다.”",
+        "vi": "\"Dù làm gì đi nữa, con cũng sẽ sống một cuộc đời chân chính, ngay thẳng và ra dáng một con người.\"",
+        "th": "\"ไม่ว่าจะเป็นอะไร ผมก็ตั้งใจว่าจะใช้ชีวิตอย่างซื่อสัตย์และสมกับความเป็นมนุษย์ครับ\"",
+        "id": "\"Menjadi apa pun, saya berniat menjalani hidup yang jujur dan layak sebagai manusia.\""
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 80720,
       "ja": "杜子春の声には今までにない晴れ晴れした調子が罩っていました。",
       "rubyHtml": "<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>には<ruby>今<rt>いま</rt></ruby>までにない<ruby>晴<rt>は</rt></ruby>れ<ruby>晴<rt>ば</rt></ruby>れした<ruby>調子<rt>ちょうし</rt></ruby>が<ruby>罩<rt>こも</rt></ruby>っていました。",
-      "translation": "杜子春的语调中洋溢着前所未有的明朗与豁达。"
+      "translation": "杜子春的语调中洋溢着前所未有的明朗与豁达。",
+      "translations": {
+        "zh-Hans": "杜子春的语调中洋溢着前所未有的明朗与豁达。",
+        "zh-Hant": "杜子春的語調中洋溢著前所未有的明朗與豁達。",
+        "en": "Toshishun's voice was filled with a bright, clear warmth it had never held before.",
+        "ja": "杜子春の声には、これまでにない明るくすっきりとした響きがこもっていました。",
+        "ko": "두자춘의 목소리에는 전에 없던 환하고 후련한 기운이 담겨 있었습니다.",
+        "vi": "Giọng nói của Đỗ Tử Xuân ánh lên vẻ tươi sáng và thanh thản chưa từng có.",
+        "th": "น้ำเสียงของโทชิชุนเปี่ยมไปด้วยความแจ่มใสและปลอดโปร่งอย่างที่ไม่เคยมีมาก่อน",
+        "id": "Suara Toshishun dipenuhi nada cerah dan lega yang belum pernah terdengar sebelumnya."
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 86640,
       "ja": "「その言葉を忘れるなよ。ではおれは今日限り、二度とお前には遇わないから」",
       "rubyHtml": "「その<ruby>言葉<rt>ことば</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れるなよ。ではおれは<ruby>今日<rt>きょう</rt></ruby><ruby>限<rt>かぎ</rt></ruby>り、<ruby>二度<rt>にど</rt></ruby>とお<ruby>前<rt>まえ</rt></ruby>には<ruby>遇<rt>あ</rt></ruby>わないから」",
-      "translation": "“切莫忘了今日之言。自此一别，我再也不会与你相见了。”"
+      "translation": "“切莫忘了今日之言。自此一别，我再也不会与你相见了。”",
+      "translations": {
+        "zh-Hans": "“切莫忘了今日之言。自此一别，我再也不会与你相见了。”",
+        "zh-Hant": "「切莫忘了今日之言。自此一別，我再也不會與你相見了。」",
+        "en": "\"Do not forget those words. Now then, from this day on, I shall never see you again.\"",
+        "ja": "「その言葉を忘れるなよ。では、私は今日かぎりで二度とお前には会わないからな。」",
+        "ko": "“그 말을 잊지 말거라. 그럼 나는 오늘을 끝으로 다시는 너와 만나지 않을 테니.”",
+        "vi": "\"Đừng bao giờ quên lời nói ấy. Vậy từ hôm nay trở đi, ta sẽ không bao giờ gặp lại ngươi nữa.\"",
+        "th": "\"อย่าลืมคำพูดนั้นเสียล่ะ เอาล่ะ ตั้งแต่วันนี้ไปข้าจะไม่มาพบเจ้าอีกแล้วนะ\"",
+        "id": "\"Jangan pernah lupakan kata-katamu itu. Kalau begitu, mulai hari ini aku tidak akan pernah menemuimu lagi.\""
+      }
     },
     {
       "index": 15,
@@ -151,7 +301,17 @@
       "endMs": 100900,
       "ja": "鉄冠子はこう言う内に、もう歩き出していましたが、急に又足を止めて、杜子春の方を振り返ると、「おお、幸、今思い出したが、おれは泰山の南の麓に一軒の家を持っている。",
       "rubyHtml": "<ruby>鉄冠子<rt>てっかんし</rt></ruby>はこう<ruby>言<rt>い</rt></ruby>う<ruby>内<rt>うち</rt></ruby>に、もう<ruby>歩<rt>ある</rt></ruby>き<ruby>出<rt>だ</rt></ruby>していましたが、<ruby>急<rt>きゅう</rt></ruby>に<ruby>又<rt>また</rt></ruby><ruby>足<rt>あし</rt></ruby>を<ruby>止<rt>と</rt></ruby>めて、<ruby>杜子春<rt>とししゅん</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>を<ruby>振<rt>ふ</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>ると、「おお、<ruby>幸<rt>さいわい</rt></ruby>、<ruby>今<rt>いま</rt></ruby><ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>したが、おれは<ruby>泰山<rt>たいざん</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>麓<rt>ふもと</rt></ruby>に<ruby>一軒<rt>いっけん</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている。",
-      "translation": "铁冠子边说边迈步离去，却又忽然停住脚步，回头望向杜子春说：“哦，正好刚想起来，我在泰山南麓还有一栋房子。"
+      "translation": "铁冠子边说边迈步离去，却又忽然停住脚步，回头望向杜子春说：“哦，正好刚想起来，我在泰山南麓还有一栋房子。",
+      "translations": {
+        "zh-Hans": "铁冠子边说边迈步离去，却又忽然停住脚步，回头望向杜子春说：“哦，正好刚想起来，我在泰山南麓还有一栋房子。",
+        "zh-Hant": "鐵冠子邊說邊邁步離去，卻又忽然停住腳步，回頭望向杜子春說：「哦，正好剛想起來，我在泰山南麓還有一棟房子。",
+        "en": "Even as he spoke, Tekkanshi had begun walking away, but he suddenly stopped, turned back toward Toshishun, and said, \"Oh, lucky I just remembered—I own a house at the southern foot of Mount Taishan.",
+        "ja": "鉄冠子はそう言いながらすでに歩き出していましたが、急に立ち止まって杜子春を振り返り、「おお、ちょうど今思い出したが、私は泰山の南のふもとに一軒の家を持っている。",
+        "ko": "철관자는 이렇게 말하며 이미 발걸음을 옮기고 있었는데, 문득 다시 걸음을 멈추고 두자춘 쪽을 돌아보며 말했습니다. “오, 마침 지금 생각났는데, 내가 태산 남쪽 기슭에 집을 한 채 가지고 있단다.",
+        "vi": "Thiết Quán Tử vừa nói vừa cất bước đi, nhưng bỗng dừng lại, ngoái đầu nhìn Đỗ Tử Xuân bảo: \"À, may quá vừa mới nhớ ra, ta có một ngôi nhà ở chân phía nam núi Thái Sơn.",
+        "th": "ขณะพูด เท็กคันชิก็เริ่มเดินออกไปแล้ว แต่จู่ๆ เขาก็หยุดฝีเท้าแล้วหันกลับมามองโทชิชุนพลางกล่าวว่า \"อ้อ โชคดีที่เพิ่งนึกขึ้นได้ ข้ามีบ้านอยู่หลังหนึ่งที่เชิงเขาไท่ซานทางทิศใต้",
+        "id": "Sambil berkata demikian Tekkanshi sudah mulai melangkah pergi, namun ia tiba-tiba berhenti dan menoleh ke arah Toshishun seraya berkata, \"Oh, untung baru ingat, aku punya sebuah rumah di kaki selatan Gunung Taishan."
+      }
     },
     {
       "index": 16,
@@ -159,7 +319,17 @@
       "endMs": 105500,
       "ja": "その家を畑ごとお前にやるから、早速行って住まうが好い。",
       "rubyHtml": "その<ruby>家<rt>いえ</rt></ruby>を<ruby>畑<rt>はたけ</rt></ruby>ごとお<ruby>前<rt>まえ</rt></ruby>にやるから、<ruby>早速<rt>さっそく</rt></ruby><ruby>行<rt>い</rt></ruby>って<ruby>住<rt>す</rt></ruby>まうが<ruby>好<rt>い</rt></ruby>い。",
-      "translation": "连房带田一并送给你了，赶紧去那儿安家住下吧。"
+      "translation": "连房带田一并送给你了，赶紧去那儿安家住下吧。",
+      "translations": {
+        "zh-Hans": "连房带田一并送给你了，赶紧去那儿安家住下吧。",
+        "zh-Hant": "連房帶田一併送給你了，趕緊去那兒安家住下吧。",
+        "en": "I will give you that house along with its fields, so go and live there right away.",
+        "ja": "その家を畑といっしょにお前にあげるから、すぐに行って住むといい。",
+        "ko": "그 집을 밭과 함께 너에게 줄 테니, 어서 가서 살도록 하거라.",
+        "vi": "Ta tặng ngươi cả ngôi nhà lẫn mảnh ruộng đó, hãy mau đến đó mà sinh sống đi.",
+        "th": "ข้ายกบ้านหลังนั้นพร้อมกับไร่นาให้เจ้าทั้งหมด รีบไปอยู่ที่นั่นเสียเถอะ",
+        "id": "Rumah itu beserta ladangnya kuberikan kepadamu, jadi segeralah pergi dan tinggallah di sana."
+      }
     },
     {
       "index": 17,
@@ -167,7 +337,17 @@
       "endMs": 112740,
       "ja": "今頃は丁度家のまわりに、桃の花が一面に咲いているだろう」と、さも愉快そうにつけ加えました。",
       "rubyHtml": "<ruby>今頃<rt>いまごろ</rt></ruby>は<ruby>丁度<rt>ちょうど</rt></ruby><ruby>家<rt>いえ</rt></ruby>のまわりに、<ruby>桃<rt>もも</rt></ruby>の<ruby>花<rt>はな</rt></ruby>が<ruby>一面<rt>いちめん</rt></ruby>に<ruby>咲<rt>さ</rt></ruby>いているだろう」と、さも<ruby>愉快<rt>ゆかい</rt></ruby>そうにつけ<ruby>加<rt>くわ</rt></ruby>えました。",
-      "translation": "眼下屋子四周，想必正开满漫山遍野的桃花呢。”他兴致勃勃地补充道。"
+      "translation": "眼下屋子四周，想必正开满漫山遍野的桃花呢。”他兴致勃勃地补充道。",
+      "translations": {
+        "zh-Hans": "眼下屋子四周，想必正开满漫山遍野的桃花呢。”他兴致勃勃地补充道。",
+        "zh-Hant": "眼下屋子四周，想必正開滿漫山遍野的桃花呢。」他興致勃勃地補充道。",
+        "en": "Right about now, peach blossoms must be blooming all around the house,\" he added cheerfully.",
+        "ja": "今ごろはちょうど家のまわりに、桃の花がいっぱいに咲いているだろう。」と、とても楽しそうに付け加えました。",
+        "ko": "지금쯤이면 딱 집 둘레에 복숭아꽃이 온통 피어 있을 게다.” 하고 무척 유쾌한 듯 덧붙였습니다.",
+        "vi": "Tầm này quanh nhà chắc đang nở rộ hoa đào khắp nơi đấy,\" ông vui vẻ nói thêm.",
+        "th": "ป่านนี้รอบๆ บ้านคงกำลังมีดอกท้อบานสะพรั่งอยู่เต็มไปหมดแน่ๆ\" เขากล่าวเสริมอย่างอารมณ์ดี",
+        "id": "Saat ini pasti bunga persik sedang bermekaran penuh di sekeliling rumah itu,\" tambahnya dengan tampak sangat gembira."
+      }
     }
   ],
   "vocab": [
@@ -175,31 +355,101 @@
       "word": "絶え間ない",
       "reading": "たえまない",
       "meaning": "络绎不绝，接连不断",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "络绎不绝，接连不断",
+        "zh-Hant": "絡繹不絕、接連不斷",
+        "en": "ceaseless, continuous, uninterrupted",
+        "ja": "途切れることなくずっと続くこと",
+        "ko": "끊임없다, 연이어 계속되다",
+        "vi": "không ngớt, liên tục không ngừng",
+        "th": "ไม่ขาดสาย, ต่อเนื่องไม่หยุดหย่อน",
+        "id": "tak henti-hentinya, terus-menerus"
+      }
     },
     {
       "word": "反って",
       "reading": "かえって",
       "meaning": "反而，倒",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "反而，倒",
+        "zh-Hant": "反而、倒",
+        "en": "on the contrary, rather, instead",
+        "ja": "予想とは反対に、むしろ",
+        "ko": "오히려, 도리어",
+        "vi": "ngược lại, trái lại, lại còn",
+        "th": "กลับกลายเป็น, ตรงกันข้าม, เสียอีก",
+        "id": "sebaliknya, justru, malah"
+      }
     },
     {
       "word": "厳か",
       "reading": "おごそか",
       "meaning": "庄严，肃穆",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "庄严，肃穆",
+        "zh-Hant": "莊嚴、肅穆",
+        "en": "solemn, grave, dignified",
+        "ja": "きびしく重々しく、気品があるさま",
+        "ko": "엄숙하다, 장엄하다",
+        "vi": "trang nghiêm, nghiêm nghị",
+        "th": "เคร่งขรึม, ขลัง, สง่างาม",
+        "id": "khidmat, serius, berwibawa"
+      }
     },
     {
       "word": "即座に",
       "reading": "そくざに",
       "meaning": "当场，立刻",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "当场，立刻",
+        "zh-Hant": "當場、立刻",
+        "en": "on the spot, immediately, instantly",
+        "ja": "その場ですぐに、ただちに",
+        "ko": "즉석에서, 그 자리에서 즉시",
+        "vi": "ngay lập tức, ngay tại chỗ",
+        "th": "ในทันที, ทันควัน, ตรงนั้นเลย",
+        "id": "seketika, langsung di tempat"
+      }
     },
     {
       "word": "麓",
       "reading": "ふもと",
       "meaning": "山脚，山麓",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "山脚，山麓",
+        "zh-Hant": "山腳、山麓",
+        "en": "foot of a mountain, base of a hill",
+        "ja": "山のいちばん下の部分、山すそ",
+        "ko": "산기슭, 산자락",
+        "vi": "chân núi",
+        "th": "เชิงเขา, ตีนเขา",
+        "id": "kaki gunung, lereng bawah gunung"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N2 名著故事《杜子春》第六章 · 重归人间与泰山桃花",
+    "zh-Hant": "N2 名著故事《杜子春》第六章・重歸人間與泰山桃花",
+    "en": "N2 Classic Story: Toshishun (Ch. 6) – Returning to Humanity and Taishan's Peach Blossoms",
+    "ja": "杜子春（六）人間らしい暮しと桃の花",
+    "ko": "N2 명작 이야기 《두자춘》 제6장 · 인간다운 삶과 태산의 복숭아꽃",
+    "vi": "N2 Truyện kinh điển \"Đỗ Tử Xuân\" (Chương 6) – Trở về nhân gian và hoa đào núi Thái Sơn",
+    "th": "N2 วรรณกรรมคลาสสิก 'โทชิชุน' บทที่ 6 – หวนคืนสู่โลกมนุษย์และดอกท้อแห่งเขาไท่ซาน",
+    "id": "N2 Kisah Klasik \"Toshishun\" Bab 6 – Kembali ke Kehidupan Manusia dan Bunga Persik Gunung Taishan"
+  },
+  "summary_i18n": {
+    "zh-Hans": "《杜子春》温暖收尾：呼唤母亲后梦醒回到洛阳西门，杜子春庆幸自己守住了人情、立志堂堂正正做人，铁冠子欣然赠他泰山脚下桃花掩映的小屋与田园。",
+    "zh-Hant": "《杜子春》溫暖收尾：呼喚母親後夢醒回到洛陽西門，杜子春慶幸自己守住了人情、立志堂堂正正做人，鐵冠子欣然贈他泰山腳下桃花掩映的小屋與田園。",
+    "en": "The heartwarming finale of Toshishun: awakening back at the West Gate of Luoyang after crying out for his mother, Toshishun is glad he kept his humanity and vows to live an honest life. Pleased, Tekkanshi gifts him a cottage and fields surrounded by peach blossoms at the foot of Mount Taishan.",
+    "ja": "『杜子春』の心温まる最終章です。母を呼んだ瞬間に夢から覚めて洛陽の西門へ戻った杜子春は、人間の心を失わずに済んだことを喜び、正直に生きていくと決意します。鉄冠子は喜び、泰山のふもとにある桃の花に囲まれた家と畑を彼に贈ります。",
+    "ko": "《두자춘》의 따뜻한 결말: 어머니를 부른 뒤 꿈에서 깨어 낙양 서문으로 돌아온 두자춘은 인간다운 마음을 지킨 것을 다행으로 여기며 정직하게 살겠다고 다짐하고, 철관자는 기쁜 마음으로 태산 기슭의 복숭아꽃이 만발한 집과 밭을 그에게 선물합니다.",
+    "vi": "Hồi kết ấm áp của \"Đỗ Tử Xuân\": sau khi gọi mẹ, chàng tỉnh mộng trở lại cửa tây thành Lạc Dương, mừng vì giữ được tình người và quyết tâm sống ngay thẳng; Thiết Quán Tử vui vẻ tặng chàng ngôi nhà cùng mảnh ruộng rợp bóng hoa đào dưới chân núi Thái Sơn.",
+    "th": "บทสรุปอันอบอุ่นของ 'โทชิชุน': หลังร้องเรียกแม่ เขาก็ตื่นจากฝันกลับมาอยู่ใต้ประตูทิศตะวันตกเมืองลั่วหยาง โทชิชุนดีใจที่ยังคงรักษาหัวใจความเป็นมนุษย์ไว้ได้และตั้งใจจะใช้ชีวิตอย่างซื่อสัตย์ เท็กคันชิจึงมอบบ้านพร้อมไร่นาท่ามกลางดอกท้อที่เชิงเขาไท่ซานให้ด้วยความยินดี",
+    "id": "Akhir yang hangat dari \"Toshishun\": terbangun kembali di Gerbang Barat Luoyang setelah memanggil ibunya, Toshishun bersyukur tetap menjaga rasa kemanusiaannya dan bertekad hidup jujur, lalu Tekkanshi dengan senang hati menghadiahinya rumah beserta ladang di kaki Gunung Taishan yang dikelilingi bunga persik."
+  }
 }

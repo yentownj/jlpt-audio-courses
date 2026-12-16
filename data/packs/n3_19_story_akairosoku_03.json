@@ -31,7 +31,17 @@
       "endMs": 6720,
       "ja": "娘は、大きくなりましたけれど、姿が変わっているので、恥ずかしがって顔を外へ出しませんでした。",
       "rubyHtml": "<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>大<rt>おお</rt></ruby>きくなりましたけれど、<ruby>姿<rt>すがた</rt></ruby>が<ruby>変<rt>か</rt></ruby>わっているので、<ruby>恥<rt>は</rt></ruby>ずかしがって<ruby>顔<rt>かお</rt></ruby>を<ruby>外<rt>そと</rt></ruby>へ<ruby>出<rt>だ</rt></ruby>しませんでした。",
-      "translation": "姑娘渐渐长大了，但因为自己的模样异于常人，总是害羞，不肯在外人面前露面。"
+      "translation": "姑娘渐渐长大了，但因为自己的模样异于常人，总是害羞，不肯在外人面前露面。",
+      "translations": {
+        "zh-Hans": "姑娘渐渐长大了，但因为自己的模样异于常人，总是害羞，不肯在外人面前露面。",
+        "zh-Hant": "姑娘漸漸長大了，但因為自己的模樣異於常人，總是害羞，不肯在外人面前露面。",
+        "en": "The girl grew up, yet because her form was different from ordinary people, she felt shy and never showed her face outside.",
+        "ja": "娘は大きくなりましたが、ほかの人と姿が違うので、恥ずかしがって外へ出ませんでした。",
+        "ko": "소녀는 자랐지만 모습이 남달라 부끄러워하며 밖으로 얼굴을 내밀지 않았습니다.",
+        "vi": "Cô gái dần lớn lên, nhưng vì dáng vẻ khác với người thường nên cô hay xấu hổ và không chịu lộ mặt ra ngoài.",
+        "th": "หญิงสาวเติบโตขึ้น แต่เพราะรูปร่างแตกต่างจากคนทั่วไป เธอจึงเขินอายและไม่ยอมออกไปพบหน้าใคร",
+        "id": "Gadis itu tumbuh besar, tetapi karena wujudnya berbeda dari manusia biasa, ia merasa malu dan tidak mau menampakkan wajahnya di luar."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 18960,
       "ja": "けれど、一目その娘を見た人は、みんなびっくりするような美しい器量でありましたから、中にはどうかしてその娘を見たいと思って、ろうそくを買いにきたものもありました。",
       "rubyHtml": "けれど、<ruby>一目<rt>ひとめ</rt></ruby>その<ruby>娘<rt>むすめ</rt></ruby>を<ruby>見<rt>み</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、みんなびっくりするような<ruby>美<rt>うつく</rt></ruby>しい<ruby>器量<rt>きりょう</rt></ruby>でありましたから、<ruby>中<rt>なか</rt></ruby>にはどうかしてその<ruby>娘<rt>むすめ</rt></ruby>を<ruby>見<rt>み</rt></ruby>たいと<ruby>思<rt>おも</rt></ruby>って、ろうそくを<ruby>買<rt>か</rt></ruby>いにきたものもありました。",
-      "translation": "不过，凡是见过姑娘一面的人，无不惊叹于她出众的美貌，因此其中甚至有人一心想见她一面，特意前来买蜡烛。"
+      "translation": "不过，凡是见过姑娘一面的人，无不惊叹于她出众的美貌，因此其中甚至有人一心想见她一面，特意前来买蜡烛。",
+      "translations": {
+        "zh-Hans": "不过，凡是见过姑娘一面的人，无不惊叹于她出众的美貌，因此其中甚至有人一心想见她一面，特意前来买蜡烛。",
+        "zh-Hant": "不過，凡是見過姑娘一面的人，無不驚歎於她出眾的美貌，因此其中甚至有人一心想見她一面，特意前來買蠟燭。",
+        "en": "However, everyone who caught even a single glimpse of her was astonished by her extraordinary beauty, so some people even came to buy candles hoping somehow to see her.",
+        "ja": "でも、一度でも娘を見た人はみんな驚くほど美しかったので、どうにかして娘を見たいと思い、ろうそくを買いに来る人もいました。",
+        "ko": "하지만 그 소녀를 한 번이라도 본 사람들은 모두 깜짝 놀랄 만큼 아름다운 미모였기에, 어떻게든 소녀를 한 번 보려고 양초를 사러 오는 사람도 있었습니다.",
+        "vi": "Thế nhưng, bất cứ ai từng thoáng nhìn thấy cô đều kinh ngạc trước nhan sắc tuyệt đẹp ấy, nên có cả những người cố tình đến mua nến chỉ để mong được gặp cô một lần.",
+        "th": "อย่างไรก็ตาม ใครก็ตามที่ได้เห็นหญิงสาวเพียงครั้งเดียวต่างก็ตกตะลึงในความงดงามของเธอ จนมีบางคนตั้งใจมาซื้อเทียนเพราะหวังว่าจะได้เห็นหน้าเธอสักครั้ง",
+        "id": "Namun, siapa pun yang pernah melihatnya sekali saja pasti terpesona oleh kecantikannya yang luar biasa, sehingga ada pula orang yang sengaja datang membeli lilin demi berharap bisa melihatnya."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 28160,
       "ja": "おじいさんや、おばあさんは、「うちの娘は、内気で恥ずかしがりやだから、人さまの前には出ないのです。」といっていました。",
       "rubyHtml": "おじいさんや、おばあさんは、「うちの<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>内気<rt>うちき</rt></ruby>で<ruby>恥<rt>は</rt></ruby>ずかしがりやだから、<ruby>人<rt>ひと</rt></ruby>さまの<ruby>前<rt>まえ</rt></ruby>には<ruby>出<rt>で</rt></ruby>ないのです。」といっていました。",
-      "translation": "老爷爷和老奶奶总是说道：“我家姑娘性子内向又怕生，不肯在人前露面呢。”"
+      "translation": "老爷爷和老奶奶总是说道：“我家姑娘性子内向又怕生，不肯在人前露面呢。”",
+      "translations": {
+        "zh-Hans": "老爷爷和老奶奶总是说道：“我家姑娘性子内向又怕生，不肯在人前露面呢。”",
+        "zh-Hant": "老爺爺和老奶奶總是說道：「我家姑娘性子內向又怕生，不肯在人前露面呢。」",
+        "en": "The old man and old woman would say, \"Our daughter is shy and bashful, so she doesn't come out in front of people.\"",
+        "ja": "おじいさんとおばあさんは、「うちの娘は恥ずかしがり屋なので、人の前には出ないのです」と言っていました。",
+        "ko": "할아버지와 할머니는 “우리 딸은 내성적이고 부끄러움을 많이 타서 남들 앞에는 나오지 않는답니다.”라고 말하곤 했습니다.",
+        "vi": "Ông lão và bà lão vẫn thường bảo: \"Con gái nhà chúng tôi tính tình nhút nhát hay ngại ngùng nên không chịu ra trước mặt mọi người đâu.\"",
+        "th": "คุณตาและคุณยายมักจะพูดว่า \"ลูกสาวบ้านเราขี้อายและเก็บตัว ก็เลยไม่ออกมาเจอผู้คนหรอกนะ\"",
+        "id": "Kakek dan nenek selalu berkata, \"Anak perempuan kami pemalu dan tertutup, jadi ia tidak mau tampil di depan orang lain.\""
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 32500,
       "ja": "奥の間でおじいさんは、せっせとろうそくを造っていました。",
       "rubyHtml": "<ruby>奥<rt>おく</rt></ruby>の<ruby>間<rt>ま</rt></ruby>でおじいさんは、せっせとろうそくを<ruby>造<rt>つく</rt></ruby>っていました。",
-      "translation": "在里屋，老爷爷正埋头不停地做着蜡烛。"
+      "translation": "在里屋，老爷爷正埋头不停地做着蜡烛。",
+      "translations": {
+        "zh-Hans": "在里屋，老爷爷正埋头不停地做着蜡烛。",
+        "zh-Hant": "在裡屋，老爺爺正埋頭不停地做著蠟燭。",
+        "en": "In the back room, the old man was busily making candles.",
+        "ja": "奥の部屋で、おじいさんは一生懸命にろうそくを作っていました。",
+        "ko": "안쪽 방에서 할아버지는 부지런히 양초를 만들고 있었습니다.",
+        "vi": "Ở gian phòng phía trong, ông lão đang miệt mài làm nến.",
+        "th": "ในห้องด้านใน คุณตากำลังขะมักเขม้นทำเทียนอย่างไม่หยุดมือ",
+        "id": "Di ruangan belakang, sang kakek sibuk membuat lilin dengan tekun."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 46540,
       "ja": "娘は、自分の思いつきで、きれいな絵を描いたら、みんなが喜んで、ろうそくを買うだろうと思いましたから、そのことをおじいさんに話しますと、そんならおまえの好きな絵を、ためしにかいてみるがいいと答えました。",
       "rubyHtml": "<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>思<rt>おも</rt></ruby>いつきで、きれいな<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたら、みんなが<ruby>喜<rt>よろこ</rt></ruby>んで、ろうそくを<ruby>買<rt>か</rt></ruby>うだろうと<ruby>思<rt>おも</rt></ruby>いましたから、そのことをおじいさんに<ruby>話<rt>はな</rt></ruby>しますと、そんならおまえの<ruby>好<rt>す</rt></ruby>きな<ruby>絵<rt>え</rt></ruby>を、ためしにかいてみるがいいと<ruby>答<rt>こた</rt></ruby>えました。",
-      "translation": "姑娘灵机一动，心想如果在蜡烛上画些漂亮的图案，大家一定会很高兴地来买吧；她把想法告诉老爷爷后，老爷爷回答说：“既然如此，你就试着画些自己喜欢的图案看看吧。”"
+      "translation": "姑娘灵机一动，心想如果在蜡烛上画些漂亮的图案，大家一定会很高兴地来买吧；她把想法告诉老爷爷后，老爷爷回答说：“既然如此，你就试着画些自己喜欢的图案看看吧。”",
+      "translations": {
+        "zh-Hans": "姑娘灵机一动，心想如果在蜡烛上画些漂亮的图案，大家一定会很高兴地来买吧；她把想法告诉老爷爷后，老爷爷回答说：“既然如此，你就试着画些自己喜欢的图案看看吧。”",
+        "zh-Hant": "姑娘靈機一動，心想如果在蠟燭上畫些漂亮的圖案，大家一定會很高興地來買吧；她把想法告訴老爺爺後，老爺爺回答說：「既然如此，你就試著畫些自己喜歡的圖案看看吧。」",
+        "en": "The girl came up with the idea that if she painted pretty pictures on the candles, everyone would gladly buy them; when she told the old man, he replied, \"In that case, go ahead and try painting whatever pictures you like.\"",
+        "ja": "娘は、きれいな絵を描けばみんなが喜んでろうそくを買うだろうと思いつき、おじいさんに話しました。するとおじいさんは「それなら好きな絵をためしに描いてごらん」と答えました。",
+        "ko": "소녀는 예쁜 그림을 그리면 사람들이 기뻐하며 양초를 살 것이라는 생각이 떠올라 할아버지께 말씀드렸고, 할아버지는 그렇다면 네가 좋아하는 그림을 한번 그려 보라고 대답했습니다.",
+        "vi": "Cô gái chợt nảy ra ý nghĩ rằng nếu vẽ những hình ảnh xinh đẹp lên nến thì mọi người hẳn sẽ rất vui vẻ mua chúng; khi cô nói điều đó với ông lão, ông đáp rằng: \"Nếu vậy cháu cứ thử vẽ những hình cháu thích xem sao.\"",
+        "th": "หญิงสาวนึกขึ้นมาได้ว่าถ้าวาดภาพสวยๆ ลงไป ทุกคนคงจะดีใจและพากันมาซื้อเทียน พอเธอนำเรื่องนี้ไปบอกคุณตา คุณตาก็ตอบว่าถ้างั้นก็ลองวาดภาพที่ชอบดูสิ",
+        "id": "Gadis itu mendapat gagasan bahwa jika ia melukis gambar yang indah pada lilin, orang-orang pasti akan senang membelinya; ketika ia menyampaikannya kepada kakek, sang kakek menjawab, \"Kalau begitu, cobalah melukis gambar yang kau sukai.\""
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 58180,
       "ja": "娘は、赤い絵の具で、白いろうそくに、魚や、貝や、または海草のようなものを、産まれつきで、だれにも習ったのではないが上手に描きました。",
       "rubyHtml": "<ruby>娘<rt>むすめ</rt></ruby>は、<ruby>赤<rt>あか</rt></ruby>い<ruby>絵<rt>え</rt></ruby>の<ruby>具<rt>ぐ</rt></ruby>で、<ruby>白<rt>しろ</rt></ruby>いろうそくに、<ruby>魚<rt>さかな</rt></ruby>や、<ruby>貝<rt>かい</rt></ruby>や、または<ruby>海草<rt>かいそう</rt></ruby>のようなものを、<ruby>産<rt>う</rt></ruby>まれつきで、だれにも<ruby>習<rt>なら</rt></ruby>ったのではないが<ruby>上手<rt>じょうず</rt></ruby>に<ruby>描<rt>えが</rt></ruby>きました。",
-      "translation": "姑娘用红色颜料在白色蜡烛上画起了鱼儿、贝壳还有海草之类的图案，虽从未向任何人学过，却凭着天分画得格外精妙。"
+      "translation": "姑娘用红色颜料在白色蜡烛上画起了鱼儿、贝壳还有海草之类的图案，虽从未向任何人学过，却凭着天分画得格外精妙。",
+      "translations": {
+        "zh-Hans": "姑娘用红色颜料在白色蜡烛上画起了鱼儿、贝壳还有海草之类的图案，虽从未向任何人学过，却凭着天分画得格外精妙。",
+        "zh-Hant": "姑娘用紅色顏料在白色蠟燭上畫起了魚兒、貝殼還有海草之類的圖案，雖從未向任何人學過，卻憑著天分畫得格外精妙。",
+        "en": "Using red paint on the white candles, the girl painted fish, shells, and seaweed; though she had never been taught by anyone, she painted them skillfully by natural gift.",
+        "ja": "娘は赤い絵の具を使って、白いろうそくに魚や貝、海草などを描きました。だれにも習ったことがないのに、生まれつきとても上手でした。",
+        "ko": "소녀는 붉은 물감으로 흰 양초에 물고기와 조개, 해초 같은 것을 그렸는데, 누구에게도 배운 적이 없었지만 타고난 재능으로 매우 능숙하게 그려 냈습니다.",
+        "vi": "Cô gái dùng màu đỏ vẽ lên những cây nến trắng hình cá, vỏ sò và rong biển; dù chưa từng học qua ai nhưng bằng năng khiếu bẩm sinh, cô vẽ vô cùng khéo léo.",
+        "th": "หญิงสาวใช้สีแดงวาดรูปปลา เปลือกหอย และสาหร่ายทะเลลงบนเทียนสีขาว แม้จะไม่เคยเรียนมาจากใครเลย แต่ด้วยพรสวรรค์แต่กำเนิด เธอก็วาดได้อย่างงดงามยิ่งนัก",
+        "id": "Dengan cat merah, gadis itu melukis ikan, kerang, dan rumput laut pada lilin putih; meski tidak pernah belajar dari siapa pun, ia melukisnya dengan sangat mahir berkat bakat alaminya."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 61900,
       "ja": "おじいさんは、それを見るとびっくりいたしました。",
       "rubyHtml": "おじいさんは、それを<ruby>見<rt>み</rt></ruby>るとびっくりいたしました。",
-      "translation": "老爷爷见了，不禁大吃一惊。"
+      "translation": "老爷爷见了，不禁大吃一惊。",
+      "translations": {
+        "zh-Hans": "老爷爷见了，不禁大吃一惊。",
+        "zh-Hant": "老爺爺見了，不禁大吃一驚。",
+        "en": "Seeing them, the old man was utterly amazed.",
+        "ja": "おじいさんはそれを見て、とても驚きました。",
+        "ko": "할아버지는 그것을 보고 깜짝 놀랐습니다.",
+        "vi": "Nhìn thấy chúng, ông lão vô cùng kinh ngạc.",
+        "th": "เมื่อคุณตาได้เห็นก็ตกใจเป็นอย่างมาก",
+        "id": "Melihat hasil lukisan itu, sang kakek sangat terkejut."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 70580,
       "ja": "だれでも、その絵を見ると、ろうそくがほしくなるように、その絵には、不思議な力と、美しさとがこもっていたのであります。",
       "rubyHtml": "だれでも、その<ruby>絵<rt>え</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、ろうそくがほしくなるように、その<ruby>絵<rt>え</rt></ruby>には、<ruby>不思議<rt>ふしぎ</rt></ruby>な<ruby>力<rt>ちから</rt></ruby>と、<ruby>美<rt>うつく</rt></ruby>しさとがこもっていたのであります。",
-      "translation": "那画作中蕴含着一种奇异的力量与美感，任谁看了都忍不住想要买下这蜡烛。"
+      "translation": "那画作中蕴含着一种奇异的力量与美感，任谁看了都忍不住想要买下这蜡烛。",
+      "translations": {
+        "zh-Hans": "那画作中蕴含着一种奇异的力量与美感，任谁看了都忍不住想要买下这蜡烛。",
+        "zh-Hant": "那畫作中蘊含著一種奇異的力量與美感，任誰看了都忍不住想要買下這蠟燭。",
+        "en": "The paintings held a mysterious power and beauty that made anyone who saw them long to have a candle.",
+        "ja": "その絵には、見た人がだれでもろうそくをほしくなるような、不思議な力と美しさがありました。",
+        "ko": "누구든지 그 그림을 보면 양초를 갖고 싶어질 만큼, 그림 속에는 신비로운 힘과 아름다움이 담겨 있었습니다.",
+        "vi": "Trong những bức vẽ ấy ẩn chứa một sức mạnh và vẻ đẹp kỳ diệu khiến bất cứ ai nhìn thấy cũng đều muốn sở hữu cây nến đó.",
+        "th": "ในภาพวาดนั้นแฝงไปด้วยพลังและความงดงามอันน่าอัศจรรย์ จนใครที่ได้เห็นก็อดอยากได้เทียนเล่มนั้นไม่ได้",
+        "id": "Lukisan itu menyimpan kekuatan dan keindahan yang ajaib, sehingga siapa pun yang melihatnya langsung ingin memiliki lilin tersebut."
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 79140,
       "ja": "「うまいはずだ。人間ではない、人魚が描いたのだもの。」と、おじいさんは感嘆して、おばあさんと話し合いました。",
       "rubyHtml": "「うまいはずだ。<ruby>人間<rt>にんげん</rt></ruby>ではない、<ruby>人魚<rt>にんぎょ</rt></ruby>が<ruby>描<rt>か</rt></ruby>いたのだもの。」と、おじいさんは<ruby>感嘆<rt>かんたん</rt></ruby>して、おばあさんと<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いました。",
-      "translation": "“画得这么好也是理所当然啊，毕竟不是凡人，而是人鱼画的呀。”老爷爷赞叹着，与老奶奶聊了起来。"
+      "translation": "“画得这么好也是理所当然啊，毕竟不是凡人，而是人鱼画的呀。”老爷爷赞叹着，与老奶奶聊了起来。",
+      "translations": {
+        "zh-Hans": "“画得这么好也是理所当然啊，毕竟不是凡人，而是人鱼画的呀。”老爷爷赞叹着，与老奶奶聊了起来。",
+        "zh-Hant": "「畫得這麼好也是理所當然啊，畢竟不是凡人，而是人魚畫的呀。」老爺爺讚歎著，與老奶奶聊了起來。",
+        "en": "\"No wonder it's so good—it wasn't painted by a human, after all, it was painted by a mermaid,\" the old man marveled as he spoke with the old woman.",
+        "ja": "「上手なはずだよ。人間ではなく、人魚が描いたのだからね」と、おじいさんは感心しておばあさんと話しました。",
+        "ko": "“잘 그릴 수밖에 없지. 사람이 아니라 인어가 그린 것이니까.”라며 할아버지는 감탄하며 할머니와 이야기를 나누었습니다.",
+        "vi": "\"Đẹp thế là phải thôi. Không phải người thường mà là tiên cá vẽ cơ mà\", ông lão trầm trồ nói chuyện cùng bà lão.",
+        "th": "\"ก็สมควรที่จะวาดเก่งอยู่หรอก เพราะไม่ใช่คนธรรมดา แต่เป็นเงือกที่วาดนี่นา\" คุณตาเอ่ยชื่นชมพลางคุยกับคุณยาย",
+        "id": "\"Pantas saja bagus. Bukan manusia yang melukisnya, melainkan putri duyung,\" ujar sang kakek penuh kekaguman sambil berbincang dengan nenek."
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 87000,
       "ja": "「絵を描いたろうそくをおくれ。」といって、朝から晩まで、子供や、大人がこの店頭へ買いにきました。",
       "rubyHtml": "「<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたろうそくをおくれ。」といって、<ruby>朝<rt>あさ</rt></ruby>から<ruby>晩<rt>ばん</rt></ruby>まで、<ruby>子供<rt>こども</rt></ruby>や、<ruby>大人<rt>おとな</rt></ruby>がこの<ruby>店頭<rt>みせさき</rt></ruby>へ<ruby>買<rt>か</rt></ruby>いにきました。",
-      "translation": "“给我拿根画着图案的蜡烛吧。”从早到晚，大人和孩子都纷纷来到店门前抢购。"
+      "translation": "“给我拿根画着图案的蜡烛吧。”从早到晚，大人和孩子都纷纷来到店门前抢购。",
+      "translations": {
+        "zh-Hans": "“给我拿根画着图案的蜡烛吧。”从早到晚，大人和孩子都纷纷来到店门前抢购。",
+        "zh-Hant": "「給我拿根畫著圖案的蠟燭吧。」從早到晚，大人和孩子都紛紛來到店門前搶購。",
+        "en": "\"Give me a painted candle!\" From morning till night, children and adults alike came to the storefront to buy them.",
+        "ja": "「絵の描いてあるろうそくをください」と言って、朝から晩まで子どもも大人もお店の前に買いに来ました。",
+        "ko": "“그림이 그려진 양초를 주세요.”라며 아침부터 밤까지 아이들과 어른들이 가게 앞으로 사러 몰려들었습니다.",
+        "vi": "\"Bán cho tôi một cây nến có vẽ tranh nhé\", từ sáng đến tối, cả trẻ con lẫn người lớn đều kéo đến trước cửa tiệm để mua.",
+        "th": "\"ขอซื้อเทียนที่วาดภาพหน่อย\" ตั้งแต่เช้าจรดค่ำ ทั้งเด็กและผู้ใหญ่ต่างพากันมาซื้อที่หน้าร้านไม่ขาดสาย",
+        "id": "\"Beli lilin yang ada lukisannya, dong.\" Dari pagi hingga malam, anak-anak maupun orang dewasa berdatangan ke depan toko untuk membelinya."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 91400,
       "ja": "はたして、絵を描いたろうそくは、みんなに受けたのであります。",
       "rubyHtml": "はたして、<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたろうそくは、みんなに<ruby>受<rt>う</rt></ruby>けたのであります。",
-      "translation": "果然，彩绘蜡烛大受大家的欢迎。"
+      "translation": "果然，彩绘蜡烛大受大家的欢迎。",
+      "translations": {
+        "zh-Hans": "果然，彩绘蜡烛大受大家的欢迎。",
+        "zh-Hant": "果然，彩繪蠟燭大受大家的歡迎。",
+        "en": "Sure enough, the painted candles proved a huge hit with everyone.",
+        "ja": "思ったとおり、絵を描いたろうそくはみんなにとても人気が出ました。",
+        "ko": "과연 그림을 그린 양초는 모두에게 큰 인기를 끌었습니다.",
+        "vi": "Quả nhiên, những cây nến vẽ tay ấy đã được mọi người vô cùng ưa chuộng.",
+        "th": "และก็เป็นไปตามคาด เทียนวาดลวดลายได้รับความนิยมอย่างล้นหลามจากทุกคน",
+        "id": "Benar saja, lilin berlukis itu sangat disukai oleh semua orang."
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 94840,
       "ja": "すると、ここに不思議な話がありました。",
       "rubyHtml": "すると、ここに<ruby>不思議<rt>ふしぎ</rt></ruby>な<ruby>話<rt>はなし</rt></ruby>がありました。",
-      "translation": "紧接着，便传出了一个神奇的说法。"
+      "translation": "紧接着，便传出了一个神奇的说法。",
+      "translations": {
+        "zh-Hans": "紧接着，便传出了一个神奇的说法。",
+        "zh-Hant": "緊接著，便傳出了一個神奇的說法。",
+        "en": "Then, a mysterious story began to circulate.",
+        "ja": "すると、ある不思議な話が広まりました。",
+        "ko": "그러자 여기에 신비로운 이야기가 하나 생겨났습니다.",
+        "vi": "Thế rồi, một câu chuyện kỳ lạ bắt đầu xuất hiện.",
+        "th": "แล้วก็มีเรื่องราวน่าอัศจรรย์เรื่องหนึ่งเกิดขึ้น",
+        "id": "Kemudian, muncul sebuah kisah yang ajaib."
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 112180,
       "ja": "この絵を描いたろうそくを山の上のお宮にあげて、その燃えさしを身につけて、海に出ると、どんな大暴風雨の日でも、けっして、船が転覆したり、おぼれて死ぬような災難がないということが、いつからともなく、みんなの口々に、うわさとなって上りました。",
       "rubyHtml": "この<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>か</rt></ruby>いたろうそくを<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>のお<ruby>宮<rt>みや</rt></ruby>にあげて、その<ruby>燃<rt>も</rt></ruby>えさしを<ruby>身<rt>み</rt></ruby>につけて、<ruby>海<rt>うみ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ると、どんな<ruby>大暴風雨<rt>だいぼうふうう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>でも、けっして、<ruby>船<rt>ふね</rt></ruby>が<ruby>転覆<rt>てんぷく</rt></ruby>したり、おぼれて<ruby>死<rt>し</rt></ruby>ぬような<ruby>災難<rt>さいなん</rt></ruby>がないということが、いつからともなく、みんなの<ruby>口々<rt>くちぐち</rt></ruby>に、うわさとなって<ruby>上<rt>のぼ</rt></ruby>りました。",
-      "translation": "不知从何时起，人们口耳相传着这样一则传闻：把这彩绘蜡烛供奉到山顶神社，再将燃剩的蜡烛头带在身上出海，即便遇上多么猛烈的狂风暴雨，船也绝不会倾覆，更不会遭遇溺水身亡的灾祸。"
+      "translation": "不知从何时起，人们口耳相传着这样一则传闻：把这彩绘蜡烛供奉到山顶神社，再将燃剩的蜡烛头带在身上出海，即便遇上多么猛烈的狂风暴雨，船也绝不会倾覆，更不会遭遇溺水身亡的灾祸。",
+      "translations": {
+        "zh-Hans": "不知从何时起，人们口耳相传着这样一则传闻：把这彩绘蜡烛供奉到山顶神社，再将燃剩的蜡烛头带在身上出海，即便遇上多么猛烈的狂风暴雨，船也绝不会倾覆，更不会遭遇溺水身亡的灾祸。",
+        "zh-Hant": "不知從何時起，人們口耳相傳著這樣一則傳聞：把這彩繪蠟燭供奉到山頂神社，再將燃剩的蠟燭頭帶在身上出海，即便遇上多麼猛烈的狂風暴雨，船也絕不會傾覆，更不會遭遇溺水身亡的災禍。",
+        "en": "Before long, a rumor spread from mouth to mouth that if you offered one of these painted candles at the shrine atop the mountain and carried the leftover stub with you out to sea, no matter how fierce a storm struck, your boat would never capsize and you would never suffer the calamity of drowning.",
+        "ja": "この絵ろうそくを山の上の神社にお供えして、燃え残りを身につけて海へ出れば、どんなひどい嵐の日でも船がひっくり返ったりおぼれたりしないといううわさが、いつのまにかみんなの間に広まりました。",
+        "ko": "이 그림 양초를 산 위의 신사에 바치고 그 타고 남은 조각을 몸에 지닌 채 바다로 나가면, 아무리 거센 폭풍우가 몰아쳐도 결코 배가 뒤집히거나 물에 빠져 죽는 재난을 당하지 않는다는 소문이 어느새 사람들의 입에서 입으로 퍼져 나갔습니다.",
+        "vi": "Không biết từ lúc nào, người ta truyền tai nhau lời đồn rằng nếu đem cây nến vẽ tranh này dâng lên ngôi đền trên đỉnh núi, rồi mang mẩu nến cháy dở theo mình khi ra khơi, thì dù gặp bão tố dữ dội đến đâu, thuyền cũng tuyệt đối không bị lật và không bao giờ gặp tai họa chết đuối.",
+        "th": "ไม่รู้ตั้งแต่เมื่อไรที่ผู้คนต่างร่ำลือกันปากต่อปากว่า หากนำเทียนวาดภาพนี้ไปถวายที่ศาลเจ้าบนยอดเขา แล้วพกเศษเทียนที่เหลือติดตัวออกทะเลไป ต่อให้เจอพายุฝนรุนแรงเพียงใด เรือก็จะไม่มีวันล่มหรือประสบภัยจมน้ำเสียชีวิตอย่างเด็ดขาด",
+        "id": "Entah sejak kapan, beredar desas-desus dari mulut ke mulut bahwa jika lilin berlukis ini dipersembahkan ke kuil di puncak gunung lalu sisa bakarnya dibawa melaut, seganas apa pun badai yang menerjang, perahu takkan pernah terbalik maupun ditimpa malapetaka tenggelam."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 123180,
       "ja": "「海の神さまを祭ったお宮さまだもの、きれいなろうそくをあげれば、神さまもお喜びなさるのにきまっている。」と、その町の人々はいいました。",
       "rubyHtml": "「<ruby>海<rt>うみ</rt></ruby>の<ruby>神<rt>かみ</rt></ruby>さまを<ruby>祭<rt>まつ</rt></ruby>ったお<ruby>宮<rt>みや</rt></ruby>さまだもの、きれいなろうそくをあげれば、<ruby>神<rt>かみ</rt></ruby>さまもお<ruby>喜<rt>よろこ</rt></ruby>びなさるのにきまっている。」と、その<ruby>町<rt>まち</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>はいいました。",
-      "translation": "“毕竟那是供奉海神的神社，献上这么漂亮的蜡烛，神明自然也会欢喜的。”镇上的人们这样说道。"
+      "translation": "“毕竟那是供奉海神的神社，献上这么漂亮的蜡烛，神明自然也会欢喜的。”镇上的人们这样说道。",
+      "translations": {
+        "zh-Hans": "“毕竟那是供奉海神的神社，献上这么漂亮的蜡烛，神明自然也会欢喜的。”镇上的人们这样说道。",
+        "zh-Hant": "「畢竟那是供奉海神的神社，獻上這麼漂亮的蠟燭，神明自然也會歡喜的。」鎮上的人們這樣說道。",
+        "en": "\"After all, it's a shrine dedicated to the god of the sea—if you offer such beautiful candles, the god is sure to be pleased,\" said the townspeople.",
+        "ja": "「海の神さまをまつっている神社だから、きれいなろうそくをお供えすれば神さまもきっとお喜びになるよ」と、町の人たちは言いました。",
+        "ko": "“바다의 신을 모신 신사니까 예쁜 양초를 바치면 신께서도 틀림없이 기뻐하실 거야.”라고 마을 사람들은 말했습니다.",
+        "vi": "\"Đó là ngôi đền thờ thần biển mà, dâng những cây nến đẹp thế này thì chắc chắn thần linh cũng sẽ vui lòng\", người dân trong thị trấn bảo nhau như vậy.",
+        "th": "\"ก็เป็นศาลเจ้าที่บูชาเทพเจ้าแห่งท้องทะเลนี่นา ถ้าถวายเทียนสวยๆ แบบนี้ เทพเจ้าก็ต้องทรงพอพระทัยแน่นอน\" ชาวเมืองต่างพากันพูดเช่นนั้น",
+        "id": "\"Bagaimanapun itu kuil pemujaan dewa laut, kalau dipersembahkan lilin seindah itu, dewa pasti akan berkenan,\" kata penduduk kota."
+      }
     }
   ],
   "vocab": [
@@ -143,31 +283,101 @@
       "word": "器量",
       "reading": "きりょう",
       "meaning": "容貌，姿色；才干",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "容貌，姿色；才干",
+        "zh-Hant": "容貌，姿色；才幹",
+        "en": "looks, beauty; personal caliber, ability",
+        "ja": "顔立ちの美しさ。また、人の能力や度量",
+        "ko": "미모, 용모; 도량, 그릇",
+        "vi": "nhan sắc, dung mạo; tài năng, khí lượng",
+        "th": "รูปร่างหน้าตา, ความงดงาม; ความสามารถ",
+        "id": "paras, kecantikan; kemampuan, kaliber diri"
+      }
     },
     {
       "word": "内気",
       "reading": "うちき",
       "meaning": "内向，羞怯",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "内向，羞怯",
+        "zh-Hant": "內向，羞怯",
+        "en": "shy, bashful, introverted",
+        "ja": "恥ずかしがり屋で、控えめな性格",
+        "ko": "내성적임, 수줍음이 많음",
+        "vi": "nhút nhát, hướng nội, hay e thẹn",
+        "th": "ขี้อาย, เก็บตัว, ไม่กล้าแสดงออก",
+        "id": "pemalu, tertutup, introver"
+      }
     },
     {
       "word": "感嘆",
       "reading": "かんたん",
       "meaning": "感叹，赞叹",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "感叹，赞叹",
+        "zh-Hant": "感歎，讚歎",
+        "en": "admiration, marveling, exclamation of wonder",
+        "ja": "すばらしさに深く感心すること",
+        "ko": "감탄, 찬탄",
+        "vi": "cảm thán, trầm trồ khen ngợi",
+        "th": "ความชื่นชม, การอุทานด้วยความทึ่ง",
+        "id": "kekaguman, takjub"
+      }
     },
     {
       "word": "転覆",
       "reading": "てんぷく",
       "meaning": "倾覆，翻船",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "倾覆，翻船",
+        "zh-Hant": "傾覆，翻船",
+        "en": "capsizing, overturning",
+        "ja": "船や車などがひっくり返ること",
+        "ko": "전복, 배나 차가 뒤집힘",
+        "vi": "bị lật úp, lật thuyền",
+        "th": "การล่ม, การพลิกคว่ำ",
+        "id": "terbalik, karam (perahu/kendaraan)"
+      }
     },
     {
       "word": "災難",
       "reading": "さいなん",
       "meaning": "灾难，灾祸",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "灾难，灾祸",
+        "zh-Hant": "災難，災禍",
+        "en": "calamity, disaster, misfortune",
+        "ja": "思いがけない不幸や悪い出来事",
+        "ko": "재난, 재앙",
+        "vi": "tai họa, tai nạn, thảm họa",
+        "th": "ภัยพิบัติ, เคราะห์ร้าย",
+        "id": "bencana, malapetaka, musibah"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 名著故事《红蜡烛与人鱼》第三章 · 人鱼手绘的红蜡烛",
+    "zh-Hant": "N3 名著故事《紅蠟燭與人魚》第三章 · 人魚手繪的紅蠟燭",
+    "en": "N3 Classic Story: Red Candles and the Mermaid (Ch. 3) · The Mermaid's Painted Candles",
+    "ja": "N3 名作物語『赤いろうそくと人魚』（三）人魚の描いた絵ろうそく",
+    "ko": "N3 명작 동화 《붉은 양초와 인어》 제3장 · 인어가 그린 그림 양초",
+    "vi": "N3 Truyện kinh điển \"Ngọn nến đỏ và nàng tiên cá\" (Chương 3) · Nến vẽ tay của nàng tiên cá",
+    "th": "N3 วรรณกรรมคลาสสิก \"เทียนสีแดงกับเงือกสาว\" บทที่ 3 · เทียนวาดลวดลายของเงือกสาว",
+    "id": "N3 Cerita Klasik \"Lilin Merah dan Putri Duyung\" (Bab 3) · Lilin Lukis Karya Putri Duyung"
+  },
+  "summary_i18n": {
+    "zh-Hans": "小川未明经典童话《红蜡烛与人鱼》节选：长大后容貌绝美却性格内向的人鱼姑娘用红色颜料在白蜡烛上绘制海洋图案，画作充满神奇魅力，更在镇上传出能保出海平安的传说。",
+    "zh-Hant": "小川未明經典童話《紅蠟燭與人魚》節選：長大後容貌絕美卻性格內向的人魚姑娘用紅色顏料在白蠟燭上繪製海洋圖案，畫作充滿神奇魅力，更在鎮上傳出能保出海平安的傳說。",
+    "en": "An excerpt from Mimei Ogawa's classic tale \"Red Candles and the Mermaid\": now grown into a shy yet breathtakingly beautiful girl, the mermaid paints sea motifs in red on white candles—creations so enchanting that rumors spread across town that they protect sailors at sea.",
+    "ja": "小川未明の名作童話『赤いろうそくと人魚』より。美しく成長した内気な人魚の娘が白いろうそくに赤い絵の具で海の絵を描くと、その不思議な魅力が評判となり、海での災難を防ぐといううわさまで広がります。",
+    "ko": "오가와 미메이의 명작 동화 《붉은 양초와 인어》 발췌편입니다. 아름답게 자랐지만 내성적인 인어 소녀가 흰 양초에 붉은 물감으로 바다 그림을 그리자, 신비로운 매력이 입소문을 타며 바다의 재난을 막아 준다는 소문까지 퍼집니다.",
+    "vi": "Trích đoạn truyện cổ tích kinh điển \"Ngọn nến đỏ và nàng tiên cá\" của Ogawa Mimei: Cô gái tiên cá trưởng thành với vẻ đẹp tuyệt trần nhưng tính tình rụt rè đã dùng màu đỏ vẽ họa tiết biển lên nến trắng; những bức vẽ đầy sức hút kỳ diệu ấy còn làm dấy lên lời đồn giúp người đi biển bình an.",
+    "th": "คัดตอนจากนิทานคลาสสิกเรื่อง \"เทียนสีแดงกับเงือกสาว\" ของโองาวะ มิเมอิ: เงือกสาวที่เติบโตขึ้นอย่างงดงามแต่ขี้อายใช้สีแดงวาดลวดลายท้องทะเลลงบนเทียนสีขาว ภาพวาดนั้นเปี่ยมด้วยมนต์เสน่ห์อันน่าอัศจรรย์ จนเกิดข่าวลือไปทั่วเมืองว่าช่วยคุ้มครองให้เดินเรืออย่างปลอดภัย",
+    "id": "Cuplikan dongeng klasik karya Mimei Ogawa \"Lilin Merah dan Putri Duyung\": Gadis duyung yang tumbuh jelita namun pemalu melukis motif laut dengan cat merah di atas lilin putih; lukisannya memancarkan pesona ajaib hingga beredar desas-desus di kota bahwa lilin itu melindungi pelaut dari bahaya."
+  }
 }

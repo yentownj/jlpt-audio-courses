@@ -31,7 +31,17 @@
       "endMs": 7140,
       "ja": "馬子にも衣裳というが、ことに女は、その装い一つで、何が何やらわけのわからぬくらいに変る。",
       "rubyHtml": "<ruby>馬子<rt>まご</rt></ruby>にも<ruby>衣裳<rt>いしょう</rt></ruby>というが、ことに<ruby>女<rt>おんな</rt></ruby>は、その<ruby>装<rt>よそお</rt></ruby>い<ruby>一<rt>ひと</rt></ruby>つで、<ruby>何<rt>なに</rt></ruby>が<ruby>何<rt>なに</rt></ruby>やらわけのわからぬくらいに<ruby>変<rt>かわ</rt></ruby>る。",
-      "translation": "俗话说人靠衣装，尤其是女人，单凭一身打扮，就能变得教人摸不着头脑。"
+      "translation": "俗话说人靠衣装，尤其是女人，单凭一身打扮，就能变得教人摸不着头脑。",
+      "translations": {
+        "zh-Hans": "俗话说人靠衣装，尤其是女人，单凭一身打扮，就能变得教人摸不着头脑。",
+        "zh-Hant": "俗話說人靠衣裝，尤其是女人，單憑一身打扮，就能變得教人摸不著頭腦。",
+        "en": "They say fine feathers make fine birds, and women especially can change beyond all recognition with just a change of outfit.",
+        "ja": "「馬子にも衣装」ということわざがあるけれど、特に女性は服装ひとつで、誰だかわからないほど印象が変わるものだ。",
+        "ko": "옷이 날개라고 하지만, 특히 여자는 옷차림 하나만으로 도무지 알 수 없을 만큼 달라진다.",
+        "vi": "Tục ngữ có câu người đẹp vì lụa, nhất là phụ nữ, chỉ cần thay một bộ trang phục thôi cũng đủ biến đổi đến mức chẳng nhận ra nổi.",
+        "th": "โบราณว่าไก่งามเพราะขน คนงามเพราะแต่ง โดยเฉพาะผู้หญิง แค่เปลี่ยนเครื่องแต่งกายก็เปลี่ยนไปจนแทบจำไม่ได้เลยทีเดียว",
+        "id": "Ada pepatah pakaian membuat orang tampak rupawan, dan terutama wanita, hanya lewat satu setelan busana saja bisa berubah sampai sulit dikenali."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 10000,
       "ja": "元来、化け物なのかも知れない。",
       "rubyHtml": "<ruby>元来<rt>がんらい</rt></ruby>、<ruby>化<rt>ば</rt></ruby>け<ruby>物<rt>もの</rt></ruby>なのかも<ruby>知<rt>し</rt></ruby>れない。",
-      "translation": "或许她们生来就是些妖怪变的。"
+      "translation": "或许她们生来就是些妖怪变的。",
+      "translations": {
+        "zh-Hans": "或许她们生来就是些妖怪变的。",
+        "zh-Hant": "或許她們生來就是些妖怪變的。",
+        "en": "Perhaps they are shapeshifting monsters by nature.",
+        "ja": "もともと人間ではなく、化け物なのかもしれない。",
+        "ko": "원래부터 요괴 같은 존재일지도 모른다.",
+        "vi": "Biết đâu vốn dĩ họ là yêu quái hóa thành cũng nên.",
+        "th": "บางทีพวกเธออาจเป็นปีศาจจำแลงมาแต่กำเนิดก็ได้",
+        "id": "Barangkali sejak semula mereka memang makhluk jadi-jadian."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 16400,
       "ja": "しかし、この女（永井キヌ子という）のように、こんなに見事に変身できる女も珍らしい。",
       "rubyHtml": "しかし、この<ruby>女<rt>おんな</rt></ruby>（<ruby>永井<rt>ながい</rt></ruby>キヌ<ruby>子<rt>こ</rt></ruby>という）のように、こんなに<ruby>見事<rt>みごと</rt></ruby>に<ruby>変身<rt>へんしん</rt></ruby>できる<ruby>女<rt>おんな</rt></ruby>も<ruby>珍<rt>めず</rt></ruby>らしい。",
-      "translation": "不过，像眼前这个女人（名叫永井绢子）这般能变身得如此判若两人的，倒也着实少见。"
+      "translation": "不过，像眼前这个女人（名叫永井绢子）这般能变身得如此判若两人的，倒也着实少见。",
+      "translations": {
+        "zh-Hans": "不过，像眼前这个女人（名叫永井绢子）这般能变身得如此判若两人的，倒也着实少见。",
+        "zh-Hant": "不過，像眼前這個女人（名叫永井絹子）這般能變身得如此判若兩人的，倒也著實少見。",
+        "en": "Still, it is rare indeed to find a woman who can pull off as remarkable a transformation as this one (named Kinuko Nagai).",
+        "ja": "けれども、この女性（永井キヌ子という）のように、ここまで見事に別人に変われる人も珍しい。",
+        "ko": "하지만 이 여자(나가이 기누코라고 한다)처럼 이렇게까지 멋지게 변신할 수 있는 여자도 드물다.",
+        "vi": "Thế nhưng, một người phụ nữ có thể lột xác ngoạn mục như người đàn bà này (tên là Nagai Kinuko) thì quả thật rất hiếm thấy.",
+        "th": "แต่ผู้หญิงที่แปลงโฉมได้อย่างน่าทึ่งขนาดนี้ อย่างผู้หญิงคนนี้ (ชื่อนากาอิ คินุโกะ) ก็หาได้ยากนัก",
+        "id": "Namun, wanita yang sanggup berubah rupa sehebat wanita ini (namanya Kinuko Nagai) memang tergolong langka."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 21080,
       "ja": "「さては、相当ため込んだね。いやに、りゅうとしてるじゃないか。」",
       "rubyHtml": "「さては、<ruby>相当<rt>そうとう</rt></ruby>ため<ruby>込<rt>こ</rt></ruby>んだね。いやに、りゅうとしてるじゃないか。」",
-      "translation": "“看来你攒了不少钱嘛，打扮得这么气派体面。”"
+      "translation": "“看来你攒了不少钱嘛，打扮得这么气派体面。”",
+      "translations": {
+        "zh-Hans": "“看来你攒了不少钱嘛，打扮得这么气派体面。”",
+        "zh-Hant": "「看來你攢了不少錢嘛，打扮得這麼氣派體面。」",
+        "en": "\"Looks like you've saved up quite a bundle. You're dressed awfully smart today.\"",
+        "ja": "「どうやら、ずいぶんお金をため込んだようだね。いやに立派でおしゃれな格好じゃないか。」",
+        "ko": "\"보아하니 꽤나 돈을 모아 두었군. 유난히 말쑥하게 차려입었잖아.\"",
+        "vi": "\"Xem ra cô tích cóp được kha khá rồi nhỉ. Ăn diện bảnh bao ra phết đấy chứ.\"",
+        "th": "\"ดูท่าคงเก็บเงินไว้ได้ไม่น้อยเลยสินะ แต่งตัวดูดีมีราศีเชียว\"",
+        "id": "\"Rupanya kau sudah menabung cukup banyak ya. Penampilanmu kelihatan mentereng sekali.\""
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 22300,
       "ja": "「あら、いやだ。」",
       "rubyHtml": "「あら、いやだ。」",
-      "translation": "“哎呀，讨厌啦。”"
+      "translation": "“哎呀，讨厌啦。”",
+      "translations": {
+        "zh-Hans": "“哎呀，讨厌啦。”",
+        "zh-Hant": "「哎呀，討厭啦。」",
+        "en": "\"Oh, stop it, you.\"",
+        "ja": "「まあ、いやだわ。」",
+        "ko": "\"어머, 싫어라.\"",
+        "vi": "\"Ôi, ghét ghê cơ.\"",
+        "th": "\"แหม พูดอะไรก็ไม่รู้\"",
+        "id": "\"Ih, apaan sih.\""
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 23580,
       "ja": "どうも、声が悪い。",
       "rubyHtml": "どうも、<ruby>声<rt>こえ</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>い。",
-      "translation": "偏偏嗓音实在难听。"
+      "translation": "偏偏嗓音实在难听。",
+      "translations": {
+        "zh-Hans": "偏偏嗓音实在难听。",
+        "zh-Hant": "偏偏嗓音實在難聽。",
+        "en": "Her voice, unfortunately, is dreadful.",
+        "ja": "どうしても、声がよくない。",
+        "ko": "아무래도 목소리가 영 별로다.",
+        "vi": "Hiềm một nỗi giọng nói lại quá khó nghe.",
+        "th": "ติดตรงที่เสียงของเธอนี่สิ ช่างไม่น่าฟังเอาเสียเลย",
+        "id": "Sayangnya, suaranya benar-benar tidak enak didengar."
+      }
     },
     {
       "index": 6,
@@ -79,7 +139,17 @@
       "endMs": 25940,
       "ja": "高貴性も何も、一ぺんに吹き飛ぶ。",
       "rubyHtml": "<ruby>高貴性<rt>こうきせい</rt></ruby>も<ruby>何<rt>なに</rt></ruby>も、<ruby>一<rt>いっ</rt></ruby>ぺんに<ruby>吹<rt>ふ</rt></ruby>き<ruby>飛<rt>と</rt></ruby>ぶ。",
-      "translation": "什么高贵气质，顿时全都烟消云散。"
+      "translation": "什么高贵气质，顿时全都烟消云散。",
+      "translations": {
+        "zh-Hans": "什么高贵气质，顿时全都烟消云散。",
+        "zh-Hant": "什麼高貴氣質，頓時全都煙消雲散。",
+        "en": "Every trace of nobility vanishes in an instant.",
+        "ja": "上品さや気品などは、一瞬ですべて消え去ってしまう。",
+        "ko": "고귀함이고 뭐고 단번에 싹 날아가 버린다.",
+        "vi": "Bao nhiêu vẻ cao quý thanh tao lập tức tan biến sạch trơn.",
+        "th": "ความสูงส่งอะไรนั่นมลายหายไปในพริบตาเดียว",
+        "id": "Segala kesan anggun dan mulia langsung sirna seketika."
+      }
     },
     {
       "index": 7,
@@ -87,7 +157,17 @@
       "endMs": 28500,
       "ja": "「君に、たのみたい事があるのだがね。」",
       "rubyHtml": "「<ruby>君<rt>きみ</rt></ruby>に、たのみたい<ruby>事<rt>こと</rt></ruby>があるのだがね。」",
-      "translation": "“我有件事想拜托你。”"
+      "translation": "“我有件事想拜托你。”",
+      "translations": {
+        "zh-Hans": "“我有件事想拜托你。”",
+        "zh-Hant": "「我有件事想拜託你。」",
+        "en": "\"There's a favor I'd like to ask of you.\"",
+        "ja": "「君にお願いしたいことがあるんだ。」",
+        "ko": "\"자네에게 부탁할 일이 하나 있는데 말이야.\"",
+        "vi": "\"Tôi có chuyện này muốn nhờ cô.\"",
+        "th": "\"ฉันมีเรื่องอยากจะขอร้องเธอหน่อยน่ะ\"",
+        "id": "\"Ada satu hal yang ingin kuminta tolong padamu.\""
+      }
     },
     {
       "index": 8,
@@ -95,7 +175,17 @@
       "endMs": 31200,
       "ja": "「あなたは、ケチで値切ってばかりいるから、……」",
       "rubyHtml": "「あなたは、ケチで<ruby>値切<rt>ねぎ</rt></ruby>ってばかりいるから、……」",
-      "translation": "“你那么抠门，老爱拼命杀价……”"
+      "translation": "“你那么抠门，老爱拼命杀价……”",
+      "translations": {
+        "zh-Hans": "“你那么抠门，老爱拼命杀价……”",
+        "zh-Hant": "「你那麼摳門，老愛拼命殺價……」",
+        "en": "\"You're such a tightwad, always haggling me down...\"",
+        "ja": "「あなたはけちで、いつも値段を安くしようとしてばかりいるから……」",
+        "ko": "\"당신은 짠돌이라서 늘 값만 깎으려고 하니까……\"",
+        "vi": "\"Anh keo kiệt lắm, lúc nào cũng chỉ chực mặc cả bớt giá...\"",
+        "th": "\"คุณมันขี้เหนียว เอาแต่ต่อราคาอยู่เรื่อย...\"",
+        "id": "\"Kamu kan pelit, kerjaannya menawar terus...\""
+      }
     },
     {
       "index": 9,
@@ -103,7 +193,17 @@
       "endMs": 36600,
       "ja": "「いや、商売の話じゃない。ぼくはもう、そろそろ足を洗うつもりでいるんだ。",
       "rubyHtml": "「いや、<ruby>商売<rt>しょうばい</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>じゃない。ぼくはもう、そろそろ<ruby>足<rt>あし</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うつもりでいるんだ。",
-      "translation": "“不，不是谈买卖的事。我已经打算金盆洗手、退出这行了。"
+      "translation": "“不，不是谈买卖的事。我已经打算金盆洗手、退出这行了。",
+      "translations": {
+        "zh-Hans": "“不，不是谈买卖的事。我已经打算金盆洗手、退出这行了。",
+        "zh-Hant": "「不，不是談買賣的事。我已經打算金盆洗手、退出這行了。",
+        "en": "\"No, it's not about business. I'm planning to wash my hands of that trade soon.",
+        "ja": "「いや、商売の話ではないんだ。ぼくはもう、そろそろこの世界から手を引くつもりなんだよ。",
+        "ko": "\"아니, 장사 이야기가 아니야. 나는 이제 슬슬 이 바닥에서 손을 씻을 생각이거든.",
+        "vi": "\"Không, không phải chuyện buôn bán đâu. Tôi cũng sắp sửa rửa tay gác kiếm, bỏ nghề này rồi.",
+        "th": "\"ไม่ใช่อย่างนั้น ไม่ใช่เรื่องค้าขาย ฉันเองก็ตั้งใจว่าจะวางมือจากวงการนี้เร็วๆ นี้แล้ว",
+        "id": "\"Bukan, ini bukan soal dagang. Aku sendiri sebentar lagi berniat cuci tangan dari pekerjaan ini."
+      }
     },
     {
       "index": 10,
@@ -111,7 +211,17 @@
       "endMs": 39520,
       "ja": "君は、まだ相変らず、かついでいるのか。」",
       "rubyHtml": "<ruby>君<rt>きみ</rt></ruby>は、まだ<ruby>相変<rt>あいかわ</rt></ruby>らず、かついでいるのか。」",
-      "translation": "你如今还照旧在干扛货倒卖的活儿吗？”"
+      "translation": "你如今还照旧在干扛货倒卖的活儿吗？”",
+      "translations": {
+        "zh-Hans": "你如今还照旧在干扛货倒卖的活儿吗？”",
+        "zh-Hant": "你如今還照舊在幹扛貨倒賣的活兒嗎？」",
+        "en": "Are you still hauling black-market goods as usual?\"",
+        "ja": "君は今も変わらず、荷物をかついで運ぶ仕事をしているのかい？」",
+        "ko": "자네는 아직도 예전처럼 물건을 짊어지고 나르는 일을 하고 있나?\"",
+        "vi": "Cô vẫn cứ đi vác hàng như trước à?\"",
+        "th": "เธอยังแบกของขายเหมือนเดิมอยู่หรือเปล่า\"",
+        "id": "Apa kau masih saja memanggul barang dagangan seperti biasa?\""
+      }
     },
     {
       "index": 11,
@@ -119,7 +229,17 @@
       "endMs": 43400,
       "ja": "「あたりまえよ。かつがなきゃおまんまが食べられませんからね。」",
       "rubyHtml": "「あたりまえよ。かつがなきゃおまんまが<ruby>食<rt>た</rt></ruby>べられませんからね。」",
-      "translation": "“那当然啦，不扛货就没饭吃嘛。”"
+      "translation": "“那当然啦，不扛货就没饭吃嘛。”",
+      "translations": {
+        "zh-Hans": "“那当然啦，不扛货就没饭吃嘛。”",
+        "zh-Hant": "「那當然啦，不扛貨就沒飯吃嘛。」",
+        "en": "\"Of course! If I don't haul goods, I don't eat.\"",
+        "ja": "「当たり前ですよ。荷物をかつがなければ、ごはんが食べられませんからね。」",
+        "ko": "\"당연하죠. 짐을 나르지 않으면 밥을 먹고살 수가 없으니까요.\"",
+        "vi": "\"Đương nhiên rồi. Không đi vác hàng thì lấy gì mà bỏ vào mồm chứ.\"",
+        "th": "\"แน่อยู่แล้วสิ ไม่แบกของก็ไม่มีข้าวกินกันพอดี\"",
+        "id": "\"Ya iyalah. Kalau tidak memanggul barang, mana bisa saya makan.\""
+      }
     },
     {
       "index": 12,
@@ -127,7 +247,17 @@
       "endMs": 45700,
       "ja": "言うことが、いちいちゲスである。",
       "rubyHtml": "<ruby>言<rt>い</rt></ruby>うことが、いちいちゲスである。",
-      "translation": "她说出口的每一句话都粗俗不堪。"
+      "translation": "她说出口的每一句话都粗俗不堪。",
+      "translations": {
+        "zh-Hans": "她说出口的每一句话都粗俗不堪。",
+        "zh-Hant": "她說出口的每一句話都粗俗不堪。",
+        "en": "Every single thing she says is thoroughly vulgar.",
+        "ja": "口にする言葉が、どれもこれも下品だ。",
+        "ko": "하는 말마다 하나같이 천박하기 짝이 없다.",
+        "vi": "Từng lời từng chữ cô ta nói ra đều thô tục hết chỗ nói.",
+        "th": "คำพูดแต่ละคำที่เธอเอ่ยออกมาช่างหยาบคายไร้รสนิยมเสียจริง",
+        "id": "Setiap kata yang keluar dari mulutnya terdengar sangat kasar dan kampungan."
+      }
     },
     {
       "index": 13,
@@ -135,7 +265,17 @@
       "endMs": 48320,
       "ja": "「でも、そんな身なりでも無いじゃないか。」",
       "rubyHtml": "「でも、そんな<ruby>身<rt>み</rt></ruby>なりでも<ruby>無<rt>な</rt></ruby>いじゃないか。」",
-      "translation": "“可你这身行头看着可一点不像啊。”"
+      "translation": "“可你这身行头看着可一点不像啊。”",
+      "translations": {
+        "zh-Hans": "“可你这身行头看着可一点不像啊。”",
+        "zh-Hant": "「可你這身行頭看著可一點不像啊。」",
+        "en": "\"You sure don't look the part in that outfit, though.\"",
+        "ja": "「でも、そんな仕事をしているような服装には見えないよ。」",
+        "ko": "\"하지만 지금 옷차림은 전혀 그래 보이지 않는데.\"",
+        "vi": "\"Nhưng nhìn bộ quần áo trên người cô đâu có giống thế chút nào.\"",
+        "th": "\"แต่ดูจากชุดที่ใส่ก็ไม่เห็นเหมือนคนทำงานแบบนั้นเลยนี่\"",
+        "id": "\"Tapi dari penampilanmu sama sekali tidak kelihatan begitu.\""
+      }
     },
     {
       "index": 14,
@@ -143,7 +283,17 @@
       "endMs": 52340,
       "ja": "「そりゃ、女性ですもの。たまには、着飾って映画も見たいわ。」",
       "rubyHtml": "「そりゃ、<ruby>女性<rt>じょせい</rt></ruby>ですもの。たまには、<ruby>着飾<rt>きかざ</rt></ruby>って<ruby>映画<rt>えいが</rt></ruby>も<ruby>見<rt>み</rt></ruby>たいわ。」",
-      "translation": "“那当然，人家毕竟是女人嘛。偶尔也想打扮得漂漂亮亮去看看电影呀。”"
+      "translation": "“那当然，人家毕竟是女人嘛。偶尔也想打扮得漂漂亮亮去看看电影呀。”",
+      "translations": {
+        "zh-Hans": "“那当然，人家毕竟是女人嘛。偶尔也想打扮得漂漂亮亮去看看电影呀。”",
+        "zh-Hant": "「那當然，人家畢竟是女人嘛。偶爾也想打扮得漂漂亮亮去看看電影呀。」",
+        "en": "\"Well, I am a woman, after all. Every now and then I want to dress up nicely and go see a movie.\"",
+        "ja": "「それはそうですよ、私も女性ですから。たまにはきれいに着飾って映画も観たいんです。」",
+        "ko": "\"그야 저도 여자인걸요. 가끔은 예쁘게 차려입고 영화도 보고 싶단 말이에요.\"",
+        "vi": "\"Thì dù sao tôi cũng là phụ nữ mà. Thỉnh thoảng cũng muốn ăn diện đẹp đẽ đi xem phim chứ.\"",
+        "th": "\"ก็ฉันเป็นผู้หญิงนี่นา นานๆ ทีก็อยากแต่งตัวสวยๆ ไปดูหนังบ้างเหมือนกัน\"",
+        "id": "\"Ya iyalah, saya kan perempuan. Sesekali saya juga ingin berdandan cantik lalu pergi menonton film.\""
+      }
     }
   ],
   "vocab": [
@@ -151,31 +301,101 @@
       "word": "馬子にも衣裳",
       "reading": "まごにもいしょう",
       "meaning": "人靠衣装，佛靠金装",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "人靠衣装，佛靠金装",
+        "zh-Hant": "人靠衣裝，佛靠金裝",
+        "en": "fine feathers make fine birds; clothes make the man",
+        "ja": "どんな人でも立派な服を着れば素敵に見えるということわざ",
+        "ko": "옷이 날개다",
+        "vi": "người đẹp vì lụa",
+        "th": "ไก่งามเพราะขน คนงามเพราะแต่ง",
+        "id": "pakaian membuat seseorang tampak rupawan"
+      }
     },
     {
       "word": "値切る",
       "reading": "ねぎる",
       "meaning": "杀价，讨价还价",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "杀价，讨价还价",
+        "zh-Hant": "殺價，討價還價",
+        "en": "to haggle, to bargain down the price",
+        "ja": "値段をもっと安くするように交渉すること",
+        "ko": "값을 깎다, 흥정하다",
+        "vi": "mặc cả, trả giá",
+        "th": "ต่อราคา",
+        "id": "menawar harga"
+      }
     },
     {
       "word": "足を洗う",
       "reading": "あしをあらう",
       "meaning": "金盆洗手，改邪归正",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "金盆洗手，改邪归正",
+        "zh-Hant": "金盆洗手，改邪歸正",
+        "en": "to wash one's hands of (a shady trade), to go straight",
+        "ja": "悪い仕事や世界から完全に手を引くこと",
+        "ko": "손을 씻다, 나쁜 일에서 발을 빼다",
+        "vi": "rửa tay gác kiếm, hoàn lương",
+        "th": "วางมือ, เลิกทำอาชีพไม่สุจริต",
+        "id": "cuci tangan, berhenti dari dunia gelap"
+      }
     },
     {
       "word": "身なり",
       "reading": "みなり",
       "meaning": "衣着打扮",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "衣着打扮",
+        "zh-Hant": "衣著打扮",
+        "en": "attire, dress, personal appearance",
+        "ja": "服装や外見の整え方",
+        "ko": "옷차림, 행색",
+        "vi": "trang phục, cách ăn mặc",
+        "th": "การแต่งกาย, เสื้อผ้าหน้าผม",
+        "id": "penampilan, pakaian"
+      }
     },
     {
       "word": "着飾る",
       "reading": "きかざる",
       "meaning": "盛装打扮",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "盛装打扮",
+        "zh-Hant": "盛裝打扮",
+        "en": "to dress up finely, to deck oneself out",
+        "ja": "華やかで美しい服を着ておしゃれをすること",
+        "ko": "화려하게 차려입다",
+        "vi": "ăn diện, chưng diện lộng lẫy",
+        "th": "แต่งตัวหรูหรา, แต่งองค์ทรงเครื่อง",
+        "id": "berdandan mewah, berbusana indah"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N1 名著故事《グッド・バイ》第四章 · 华丽变身的永井绢子",
+    "zh-Hant": "N1 名著故事《グッド・バイ》第四章 · 華麗變身的永井絹子",
+    "en": "N1 Classic Story: Goodbye Ch. 4 — Kinuko Nagai's Stunning Transformation",
+    "ja": "N1 名作物語『グッド・バイ』（四）見事に変身した永井キヌ子",
+    "ko": "N1 명작 이야기 『굿바이』 제4장 · 멋지게 변신한 나가이 기누코",
+    "vi": "N1 Truyện kinh điển \"Goodbye\" Chương 4 · Màn lột xác ngoạn mục của Nagai Kinuko",
+    "th": "N1 วรรณกรรมคลาสสิก \"กู๊ดบาย\" บทที่ 4 · การแปลงโฉมอันน่าทึ่งของนากาอิ คินุโกะ",
+    "id": "N1 Cerita Klasik \"Goodbye\" Bab 4 · Transformasi Memukau Kinuko Nagai"
+  },
+  "summary_i18n": {
+    "zh-Hans": "太宰治《グッド・バイ》节选：平时靠扛黑市货谋生的永井绢子一换上盛装竟判若天仙，令田岛叹为观止，可惜一开口那粗嘎的嗓音与市井言谈便瞬间打破了所有高贵幻象。",
+    "zh-Hant": "太宰治《グッド・バイ》節選：平時靠扛黑市貨謀生的永井絹子一換上盛裝竟判若天仙，令田島嘆為觀止，可惜一開口那粗嘎的嗓音與市井言談便瞬間打破了所有高貴幻象。",
+    "en": "An excerpt from Osamu Dazai's \"Goodbye\": Kinuko Nagai, who usually earns a living hauling black-market goods, looks breathtakingly refined once dressed up—leaving Tajima amazed, until her harsh voice and vulgar banter instantly shatter the noble illusion.",
+    "ja": "太宰治『グッド・バイ』からの抜粋。普段は闇物資を担いで暮らす永井キヌ子が、着飾った途端に別人のように美しく変身して田島を驚かせます。しかし、ひとたび口を開くと悪声と下品な言葉遣いで、高貴な印象は一瞬で吹き飛んでしまいます。",
+    "ko": "다자이 오사무의 『굿바이』 발췌: 평소 암시장 물건을 나르며 생계를 잇는 나가이 기누코가 화려하게 차려입자 딴사람처럼 변신해 다지마를 놀라게 하지만, 입을 여는 순간 거친 목소리와 천박한 말투가 모든 고귀한 환상을 단숨에 깨뜨립니다.",
+    "vi": "Trích đoạn \"Goodbye\" của Dazai Osamu: Nagai Kinuko, người thường ngày kiếm sống bằng nghề vác hàng chợ đen, khi diện đồ sang trọng lại hóa thành mỹ nhân khiến Tajima kinh ngạc; tiếc thay vừa mở miệng, giọng nói khó nghe cùng lời ăn tiếng nói thô tục đã phá tan mọi ảo tưởng cao quý.",
+    "th": "คัดตอนจากเรื่อง \"กู๊ดบาย\" ของดาไซ โอซามุ: นากาอิ คินุโกะ หญิงสาวที่ปกติหาเลี้ยงชีพด้วยการแบกสินค้าตลาดมืด พอแต่งตัวหรูหรากลับแปลงโฉมราวกับคนละคนจนทาจิมะตะลึง ทว่าทันทีที่เธอเอ่ยปาก เสียงแหบห้าวและคำพูดหยาบโลนก็ทำลายภาพลักษณ์สูงส่งจนหมดสิ้นในพริบตา",
+    "id": "Cuplikan \"Goodbye\" karya Osamu Dazai: Kinuko Nagai yang biasa menyambung hidup dengan memanggul barang pasar gelap tampil memukau bak bangsawan begitu berdandan rapi hingga membuat Tajima kagum, sayang begitu membuka mulut, suara serak dan ucapan kasarnya langsung membuyarkan semua kesan anggun."
+  }
 }

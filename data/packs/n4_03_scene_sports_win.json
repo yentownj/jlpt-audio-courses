@@ -31,7 +31,17 @@
       "endMs": 7018,
       "ja": "最近、ジョギングを始めてから毎日の生活に活力が湧いている！もっと早くから始めればよかった！",
       "rubyHtml": "<ruby>最近<rt>さいきん</rt></ruby>、ジョギングを<ruby>始<rt>はじ</rt></ruby>めてから<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>活力<rt>かつりょく</rt></ruby>が<ruby>湧<rt>わ</rt></ruby>いている！もっと<ruby>早<rt>はや</rt></ruby>くから<ruby>始<rt>はじ</rt></ruby>めればよかった！",
-      "translation": "最近开始慢跑后，每天的生活都充满了活力！真该早点开始的！"
+      "translation": "最近开始慢跑后，每天的生活都充满了活力！真该早点开始的！",
+      "translations": {
+        "zh-Hans": "最近开始慢跑后，每天的生活都充满了活力！真该早点开始的！",
+        "zh-Hant": "最近開始慢跑後，每天的生活都充滿了活力！真該早點開始的！",
+        "en": "Ever since I started jogging recently, my daily life has been bursting with energy! I wish I had started sooner!",
+        "ja": "最近ジョギングを始めてから、毎日元気が出ています！もっと早く始めればよかったです！",
+        "ko": "최근 조깅을 시작한 뒤로 매일 생활에 활력이 넘쳐! 진작 시작할 걸 그랬어!",
+        "vi": "Từ lúc bắt đầu chạy bộ gần đây, cuộc sống mỗi ngày đều tràn đầy năng lượng! Giá mà mình bắt đầu sớm hơn!",
+        "th": "ตั้งแต่เริ่มวิ่งจ็อกกิ้งเมื่อไม่นานมานี้ ชีวิตประจำวันก็เต็มไปด้วยพลังเลย! รู้งี้เริ่มตั้งนานแล้ว!",
+        "id": "Sejak mulai joging belakangan ini, hidupku setiap hari terasa penuh semangat! Seharusnya aku memulainya lebih awal!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 14834,
       "ja": "昨日から筋力トレーニングを始めたんだけど、もう今日は筋肉痛！これからも頑張って鍛えるぞ！",
       "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>筋力<rt>きんりょく</rt></ruby>トレーニングを<ruby>始<rt>はじ</rt></ruby>めたんだけど、もう<ruby>今日<rt>きょう</rt></ruby>は<ruby>筋肉痛<rt>きんにくつう</rt></ruby>！これからも<ruby>頑張<rt>がんば</rt></ruby>って<ruby>鍛<rt>きた</rt></ruby>えるぞ！",
-      "translation": "昨天刚开始练力量训练，今天就肌肉酸痛了！以后也要继续努力锻炼！"
+      "translation": "昨天刚开始练力量训练，今天就肌肉酸痛了！以后也要继续努力锻炼！",
+      "translations": {
+        "zh-Hans": "昨天刚开始练力量训练，今天就肌肉酸痛了！以后也要继续努力锻炼！",
+        "zh-Hant": "昨天剛開始練力量訓練，今天就肌肉痠痛了！以後也要繼續努力鍛鍊！",
+        "en": "I just started strength training yesterday, and I'm already sore today! I'm going to keep working out hard from now on!",
+        "ja": "昨日から筋トレを始めたけれど、今日もう体が痛いです！これからも頑張って体を鍛えます！",
+        "ko": "어제부터 근력 운동을 시작했는데 오늘 벌써 근육통이 왔어! 앞으로도 열심히 단련할 거야!",
+        "vi": "Hôm qua mình mới bắt đầu tập thể lực mà hôm nay đã đau nhức cơ rồi! Sau này mình vẫn sẽ cố gắng rèn luyện tiếp!",
+        "th": "เพิ่งเริ่มเล่นเวทเทรนนิ่งเมื่อวาน แต่วันนี้ก็ปวดกล้ามเนื้อแล้ว! ต่อจากนี้ก็จะตั้งใจฝึกต่อไปให้ได้!",
+        "id": "Baru kemarin aku mulai latihan otot, hari ini badanku sudah pegal semua! Ke depannya aku akan terus berlatih keras!"
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 20241,
       "ja": "今日のマラソン大会で、私は自分の全力を出し切って、1位になったんだ！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のマラソン<ruby>大会<rt>たいかい</rt></ruby>で、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>全力<rt>ぜんりょく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し<ruby>切<rt>き</rt></ruby>って、1<ruby>位<rt>い</rt></ruby>になったんだ！",
-      "translation": "在今天的马拉松比赛中，我拼尽全力拿了第一名！"
+      "translation": "在今天的马拉松比赛中，我拼尽全力拿了第一名！",
+      "translations": {
+        "zh-Hans": "在今天的马拉松比赛中，我拼尽全力拿了第一名！",
+        "zh-Hant": "在今天的馬拉松比賽中，我拚盡全力拿了第一名！",
+        "en": "In today's marathon, I gave it everything I had and won first place!",
+        "ja": "今日のマラソン大会で、力いっぱい走って1番になりました！",
+        "ko": "오늘 마라톤 대회에서 나는 전력을 다해 1등을 했어!",
+        "vi": "Trong giải chạy marathon hôm nay, mình đã dốc hết sức lực và giành hạng nhất đấy!",
+        "th": "ในการแข่งวิ่งมาราธอนวันนี้ ฉันทุ่มสุดกำลังจนคว้าอันดับ 1 มาได้!",
+        "id": "Di lomba maraton hari ini, aku mengerahkan seluruh tenagaku dan berhasil meraih juara pertama!"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 25923,
       "ja": "私たちのチームが先制ゴールを決めたよ！私たちは勝つことができるはずだ！",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>先制<rt>せんせい</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めたよ！<ruby>私<rt>わたし</rt></ruby>たちは<ruby>勝<rt>か</rt></ruby>つことができるはずだ！",
-      "translation": "我们队率先破门得分啦！我们一定能赢！"
+      "translation": "我们队率先破门得分啦！我们一定能赢！",
+      "translations": {
+        "zh-Hans": "我们队率先破门得分啦！我们一定能赢！",
+        "zh-Hant": "我們隊率先破門得分啦！我們一定能贏！",
+        "en": "Our team scored the first goal! We're sure to win!",
+        "ja": "私たちのチームが最初に点を入れました！きっと勝てます！",
+        "ko": "우리 팀이 선제골을 넣었어! 우리가 분명 이길 수 있을 거야!",
+        "vi": "Đội chúng ta ghi bàn mở tỷ số rồi! Chắc chắn chúng ta sẽ thắng!",
+        "th": "ทีมของเราทำประตูขึ้นนำได้ก่อนแล้ว! พวกเราต้องชนะได้แน่!",
+        "id": "Tim kita mencetak gol pembuka! Kita pasti bisa menang!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 34078,
       "ja": "最後のピッチャー交代が功を奏して、我がチームは逆転勝利を手にした！感動的な瞬間だったな。",
       "rubyHtml": "<ruby>最後<rt>さいご</rt></ruby>のピッチャー<ruby>交代<rt>こうたい</rt></ruby>が<ruby>功<rt>こう</rt></ruby>を<ruby>奏<rt>そう</rt></ruby>して、<ruby>我<rt>わ</rt></ruby>がチームは<ruby>逆転勝利<rt>ぎゃくてんしょうり</rt></ruby>を<ruby>手<rt>て</rt></ruby>にした！<ruby>感動的<rt>かんどうてき</rt></ruby>な<ruby>瞬間<rt>しゅんかん</rt></ruby>だったな。",
-      "translation": "最后的换投奏效了，我们队拿下了逆转胜利！真是令人激动的瞬间啊。"
+      "translation": "最后的换投奏效了，我们队拿下了逆转胜利！真是令人激动的瞬间啊。",
+      "translations": {
+        "zh-Hans": "最后的换投奏效了，我们队拿下了逆转胜利！真是令人激动的瞬间啊。",
+        "zh-Hant": "最後的換投奏效了，我們隊拿下了逆轉勝利！真是令人激動的瞬間啊。",
+        "en": "The final pitching change paid off, and our team pulled off a comeback victory! What a thrilling moment.",
+        "ja": "最後にピッチャーを代えたのがうまくいって、私たちのチームが逆転して勝ちました！とても感動する瞬間でした。",
+        "ko": "마지막 투수 교체가 효과를 발휘해서 우리 팀이 역전승을 거뒀어! 정말 감동적인 순간이었어.",
+        "vi": "Pha thay cầu thủ ném bóng cuối cùng đã phát huy tác dụng, giúp đội mình giành chiến thắng lội ngược dòng! Thật là khoảnh khắc xúc động.",
+        "th": "การเปลี่ยนตัวพิชเชอร์ในช่วงท้ายได้ผลดีเยี่ยม จนทีมของเราพลิกกลับมาชนะได้! ช่างเป็นช่วงเวลาที่น่าประทับใจจริง ๆ",
+        "id": "Pergantian pelempar terakhir membuahkan hasil dan tim kita meraih kemenangan balik! Sungguh momen yang mengharukan."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 42769,
       "ja": "私たちのチームが決勝ゴールを決めた瞬間は、本当に感動的だったよ。みんなで喜びの声を上げたね。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>たちのチームが<ruby>決勝<rt>けっしょう</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めた<ruby>瞬間<rt>しゅんかん</rt></ruby>は、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>感動的<rt>かんどうてき</rt></ruby>だったよ。みんなで<ruby>喜<rt>よろこ</rt></ruby>びの<ruby>声<rt>こえ</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げたね。",
-      "translation": "我们队踢进制胜球的那一瞬间，真的太令人感动了。大家一起发出了欢呼声呢。"
+      "translation": "我们队踢进制胜球的那一瞬间，真的太令人感动了。大家一起发出了欢呼声呢。",
+      "translations": {
+        "zh-Hans": "我们队踢进制胜球的那一瞬间，真的太令人感动了。大家一起发出了欢呼声呢。",
+        "zh-Hant": "我們隊踢進致勝球的那一瞬間，真的太令人感動了。大家一起發出了歡呼聲呢。",
+        "en": "The moment our team scored the winning goal was truly moving. We all let out a big cheer together.",
+        "ja": "私たちのチームが勝利を決めるゴールを入れた瞬間は、本当に感動しました。みんなで大きな声を出して喜びましたね。",
+        "ko": "우리 팀이 결승골을 넣은 순간은 정말 감동적이었어. 다 같이 환호성을 질렀지.",
+        "vi": "Khoảnh khắc đội chúng ta ghi bàn thắng quyết định thực sự vô cùng xúc động. Mọi người đều cùng nhau reo hò vang dội.",
+        "th": "วินาทีที่ทีมของเราทำประตูชัยได้นั้นน่าประทับใจมากจริง ๆ ทุกคนต่างส่งเสียงโห่ร้องด้วยความดีใจพร้อมกันเลยนะ",
+        "id": "Momen ketika tim kita mencetak gol penentu kemenangan sungguh sangat mengharukan. Kita semua bersorak gembira bersama."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "活力",
       "reading": "かつりょく",
       "meaning": "活力",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "活力",
+        "zh-Hant": "活力",
+        "en": "vitality; energy; vigor",
+        "ja": "生き生きと活動する元気な力",
+        "ko": "활력, 생기",
+        "vi": "sức sống, sinh lực",
+        "th": "พลังชีวิต, ความกระปรี้กระเปร่า",
+        "id": "vitalitas; semangat hidup"
+      }
     },
     {
       "word": "筋肉痛",
       "reading": "きんにくつう",
       "meaning": "肌肉酸痛",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "肌肉酸痛",
+        "zh-Hant": "肌肉痠痛",
+        "en": "muscle soreness; sore muscles",
+        "ja": "運動などのあとで筋肉が痛くなること",
+        "ko": "근육통",
+        "vi": "đau nhức cơ bắp",
+        "th": "อาการปวดกล้ามเนื้อ",
+        "id": "nyeri otot; pegal otot"
+      }
     },
     {
       "word": "全力",
       "reading": "ぜんりょく",
       "meaning": "全力",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "全力",
+        "zh-Hant": "全力",
+        "en": "all one's strength; full effort",
+        "ja": "持っている力のすべて",
+        "ko": "전력, 온 힘",
+        "vi": "toàn lực, hết sức",
+        "th": "สุดกำลัง, เต็มกำลัง",
+        "id": "segenap tenaga; kekuatan penuh"
+      }
     },
     {
       "word": "逆転勝利",
       "reading": "ぎゃくてんしょうり",
       "meaning": "逆转取胜",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "逆转取胜",
+        "zh-Hant": "逆轉取勝",
+        "en": "comeback victory; come-from-behind win",
+        "ja": "負けていた状態からひっくり返して勝つこと",
+        "ko": "역전승",
+        "vi": "chiến thắng lội ngược dòng",
+        "th": "ชัยชนะจากการพลิกสถานการณ์",
+        "id": "kemenangan balik"
+      }
     },
     {
       "word": "決勝",
       "reading": "けっしょう",
       "meaning": "决赛",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "决赛",
+        "zh-Hant": "決賽",
+        "en": "final match; decisive match",
+        "ja": "優勝や勝敗を決める最後の試合",
+        "ko": "결승, 결승전",
+        "vi": "chung kết, trận quyết định",
+        "th": "รอบชิงชนะเลิศ, การตัดสินชี้ขาด",
+        "id": "babak final; penentu kemenangan"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N4 场景：运动健身与球赛逆转（热血篇）",
+    "zh-Hant": "N4 場景：運動健身與球賽逆轉（熱血篇）",
+    "en": "N4 Scenario: Workout Training and a Dramatic Comeback Victory",
+    "ja": "トレーニングと劇的な逆転勝利",
+    "ko": "N4 상황: 트레이닝과 극적인 역전승",
+    "vi": "N4 Tình huống: Luyện tập thể thao và màn lội ngược dòng kịch tính",
+    "th": "N4 สถานการณ์: การออกกำลังกายและชัยชนะพลิกล็อกสุดเร้าใจ",
+    "id": "N4 Situasi: Latihan Olahraga dan Kemenangan Balik yang Dramatis"
+  },
+  "summary_i18n": {
+    "zh-Hans": "从开始慢跑和力量训练、马拉松夺冠，到球场先拔头筹、换投手逆转、决赛绝杀欢呼的热血体育时刻。",
+    "zh-Hant": "從開始慢跑和力量訓練、馬拉松奪冠，到球場先拔頭籌、換投手逆轉、決賽絕殺歡呼的熱血體育時刻。",
+    "en": "Passionate sports moments spanning jogging and strength training, winning a marathon, scoring the opening goal, a clutch pitching change comeback, and cheering a game-winning goal.",
+    "ja": "ジョギングや筋トレの開始、マラソン優勝から、先制ゴール、ピッチャー交代による逆転勝利、決勝ゴールの歓喜までを描く熱いスポーツ場面。",
+    "ko": "조깅과 근력 운동 시작, 마라톤 우승부터 선제골, 투수 교체로 이뤄낸 역전승, 결승골의 환호까지 열정적인 스포츠 순간들을 담았습니다.",
+    "vi": "Những khoảnh khắc thể thao đầy nhiệt huyết: từ bắt đầu chạy bộ, tập thể lực, vô địch marathon đến ghi bàn mở tỷ số, thay cầu thủ ném bóng lội ngược dòng và vỡ òa với bàn thắng quyết định.",
+    "th": "ช่วงเวลากีฬาสุดเร้าใจ ตั้งแต่การเริ่มวิ่งจ็อกกิ้งและฝึกกล้ามเนื้อ คว้าแชมป์มาราธอน ไปจนถึงการทำประตูขึ้นนำ การเปลี่ยนพิชเชอร์จนพลิกกลับมาชนะ และเสียงเฮจากประตูชัย",
+    "id": "Momen olahraga penuh semangat mulai dari memulai joging dan latihan beban, menjuarai maraton, mencetak gol pembuka, pergantian pelempar yang membalikkan keadaan, hingga sorak-sorai gol penentu kemenangan."
+  }
 }

@@ -31,7 +31,17 @@
       "endMs": 7691,
       "ja": "今日から有休をとって、ハワイ旅行に行くぞ！泳いで、日光浴して、最高のリフレッシュをするんだ！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>から<ruby>有休<rt>ゆうきゅう</rt></ruby>をとって、ハワイ<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くぞ！<ruby>泳<rt>およ</rt></ruby>いで、<ruby>日光浴<rt>にっこうよく</rt></ruby>して、<ruby>最高<rt>さいこう</rt></ruby>のリフレッシュをするんだ！",
-      "translation": "从今天起休年假去夏威夷旅游啦！游泳、晒日光浴，好好放松一下！"
+      "translation": "从今天起休年假去夏威夷旅游啦！游泳、晒日光浴，好好放松一下！",
+      "translations": {
+        "zh-Hans": "从今天起休年假去夏威夷旅游啦！游泳、晒日光浴，好好放松一下！",
+        "zh-Hant": "從今天起休年假去夏威夷旅遊啦！游泳、曬日光浴，好好放鬆一下！",
+        "en": "Starting today, I'm taking paid leave and heading to Hawaii! I'll swim, sunbathe, and get the ultimate refresh!",
+        "ja": "今日から有給休暇をとってハワイへ旅行します。泳いだり日光浴をしたりして、最高にリフレッシュするつもりです。",
+        "ko": "오늘부터 연차를 쓰고 하와이 여행을 간다! 수영하고 일광욕하면서 최고로 리프레시해야지!",
+        "vi": "Từ hôm nay mình nghỉ phép đi du lịch Hawaii đây! Bơi lội, tắm nắng và thư giãn thật đã đời!",
+        "th": "ตั้งแต่วันนี้จะลาพักร้อนไปเที่ยวฮาวายล่ะ! ว่ายน้ำ อาบแดด ผ่อนคลายให้เต็มที่ไปเลย!",
+        "id": "Mulai hari ini aku ambil cuti dan liburan ke Hawaii! Berenang, berjemur, dan menyegarkan diri sepuasnya!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 16137,
       "ja": "このリゾートホテルのプールは本当に心地よい。水の温度もちょうどいいし、景色も最高だよ。",
       "rubyHtml": "このリゾートホテルのプールは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>心地<rt>ここち</rt></ruby>よい。<ruby>水<rt>みず</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>もちょうどいいし、<ruby>景色<rt>けしき</rt></ruby>も<ruby>最高<rt>さいこう</rt></ruby>だよ。",
-      "translation": "这家度假酒店的泳池真舒服。水温刚刚好，风景也绝佳。"
+      "translation": "这家度假酒店的泳池真舒服。水温刚刚好，风景也绝佳。",
+      "translations": {
+        "zh-Hans": "这家度假酒店的泳池真舒服。水温刚刚好，风景也绝佳。",
+        "zh-Hant": "這家度假飯店的泳池真舒服。水溫剛剛好，風景也絕佳。",
+        "en": "The pool at this resort hotel feels amazing. The water temperature is just right, and the view is incredible too.",
+        "ja": "このリゾートホテルのプールはとても気持ちがいいです。水温もちょうどよくて、景色も素晴らしいですよ。",
+        "ko": "이 리조트 호텔 수영장은 정말 기분이 좋네. 물 온도도 딱 맞고 경치도 최고야.",
+        "vi": "Hồ bơi của khách sạn nghỉ dưỡng này thật dễ chịu. Nhiệt độ nước vừa vặn mà khung cảnh cũng tuyệt vời nữa.",
+        "th": "สระว่ายน้ำของโรงแรมรีสอร์ตแห่งนี้สบายจริงๆ อุณหภูมิน้ำกำลังดี แถมวิวก็สวยสุดยอดเลย",
+        "id": "Kolam renang hotel resor ini benar-benar nyaman. Suhu airnya pas sekali dan pemandangannya juga luar biasa."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 19946,
       "ja": "アウトドア派の人にはたまらないキャンプ場を見つけたんです！",
       "rubyHtml": "アウトドア<ruby>派<rt>は</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にはたまらないキャンプ<ruby>場<rt>じょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけたんです！",
-      "translation": "我找到了一个让户外爱好者欲罢不能的露营地！"
+      "translation": "我找到了一个让户外爱好者欲罢不能的露营地！",
+      "translations": {
+        "zh-Hans": "我找到了一个让户外爱好者欲罢不能的露营地！",
+        "zh-Hant": "我找到了一個讓戶外愛好者欲罷不能的露營地！",
+        "en": "I found a campsite that outdoor lovers won't be able to resist!",
+        "ja": "外遊びが好きな人には最高に魅力的なキャンプ場を見つけました。",
+        "ko": "아웃도어를 좋아하는 사람이라면 반할 수밖에 없는 캠핑장을 찾았어요!",
+        "vi": "Tôi đã tìm thấy một khu cắm trại khiến những người mê hoạt động ngoài trời không thể bỏ qua!",
+        "th": "ฉันเจอลานกางเต็นท์ที่สายเอาต์ดอร์ต้องหลงรักจนอดใจไม่ไหวเลยค่ะ!",
+        "id": "Saya menemukan tempat berkemah yang pasti bikin para pecinta aktivitas luar ruangan jatuh hati!"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 26560,
       "ja": "もうチケットが売り切れてしまったの？あのアーティストのコンサートは本当に人気があるんだね。",
       "rubyHtml": "もうチケットが<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れてしまったの？あのアーティストのコンサートは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>があるんだね。",
-      "translation": "门票已经卖光了吗？那位艺人的演唱会真是太有人气了啊。"
+      "translation": "门票已经卖光了吗？那位艺人的演唱会真是太有人气了啊。",
+      "translations": {
+        "zh-Hans": "门票已经卖光了吗？那位艺人的演唱会真是太有人气了啊。",
+        "zh-Hant": "門票已經賣光了嗎？那位藝人的演唱會真是太有人氣了啊。",
+        "en": "Are the tickets already sold out? That artist's concert really is super popular.",
+        "ja": "チケットはもう全部売れてしまったのですか。あのアーティストのコンサートは本当に人気が高いですね。",
+        "ko": "벌써 티켓이 매진돼 버렸어? 그 아티스트 콘서트는 정말 인기가 많구나.",
+        "vi": "Vé đã bán hết sạch rồi sao? Buổi hòa nhạc của nghệ sĩ đó đúng là nổi tiếng thật đấy.",
+        "th": "บัตรขายหมดเกลี้ยงแล้วเหรอเนี่ย คอนเสิร์ตของศิลปินคนนั้นได้รับความนิยมมากจริงๆ นะ",
+        "id": "Tiketnya sudah habis terjual ya? Konser artis itu memang sangat populer."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 32401,
       "ja": "今日のコンサートは最高だった！あの歌手は本当に才能があるね。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のコンサートは<ruby>最高<rt>さいこう</rt></ruby>だった！あの<ruby>歌手<rt>かしゅ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>才能<rt>さいのう</rt></ruby>があるね。",
-      "translation": "今天的演唱会太棒了！那位歌手真的很有才华呢。"
+      "translation": "今天的演唱会太棒了！那位歌手真的很有才华呢。",
+      "translations": {
+        "zh-Hans": "今天的演唱会太棒了！那位歌手真的很有才华呢。",
+        "zh-Hant": "今天的演唱會太棒了！那位歌手真的很有才華呢。",
+        "en": "Today's concert was awesome! That singer is truly talented.",
+        "ja": "今日のコンサートはとてもよかったです。あの歌手には本当に素晴らしい才能がありますね。",
+        "ko": "오늘 콘서트 정말 최고였어! 그 가수는 진짜 재능이 넘치네.",
+        "vi": "Buổi hòa nhạc hôm nay tuyệt vời quá! Ca sĩ đó thật sự rất có tài năng.",
+        "th": "คอนเสิร์ตวันนี้สุดยอดไปเลย! นักร้องคนนั้นมีพรสวรรค์จริงๆ นะ",
+        "id": "Konser hari ini luar biasa sekali! Penyanyi itu benar-benar berbakat."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 39324,
       "ja": "私の友達が有名なアーティストと一緒に写真を撮ってくれたんだ！これで私も有名人と写真が撮れた！",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>なアーティストと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってくれたんだ！これで<ruby>私<rt>わたし</rt></ruby>も<ruby>有名人<rt>ゆうめいじん</rt></ruby>と<ruby>写真<rt>しゃしん</rt></ruby>が<ruby>撮<rt>と</rt></ruby>れた！",
-      "translation": "我朋友帮我和著名艺人拍了合照！这下我也和名人合上影啦！"
+      "translation": "我朋友帮我和著名艺人拍了合照！这下我也和名人合上影啦！",
+      "translations": {
+        "zh-Hans": "我朋友帮我和著名艺人拍了合照！这下我也和名人合上影啦！",
+        "zh-Hant": "我朋友幫我和著名藝人拍了合照！這下我也和名人合上影啦！",
+        "en": "My friend took a photo of me with a famous artist! Now I've finally gotten a picture with a celebrity too!",
+        "ja": "友達が私と有名なアーティストが一緒に写る写真を撮ってくれました。これで私も有名人と記念写真が撮れました。",
+        "ko": "내 친구가 유명한 아티스트와 함께 사진을 찍어 줬어! 이제 나도 유명인과 사진을 찍었네!",
+        "vi": "Bạn mình đã chụp giúp mình một tấm ảnh cùng nghệ sĩ nổi tiếng! Thế là mình cũng có ảnh chụp chung với người nổi tiếng rồi!",
+        "th": "เพื่อนช่วยถ่ายรูปฉันคู่กับศิลปินชื่อดังให้ด้วย! เท่านี้ฉันก็ได้ถ่ายรูปกับคนดังแล้ว!",
+        "id": "Temanku memotretku bersama artis terkenal! Akhirnya aku juga berhasil berfoto dengan orang terkenal!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "有休",
       "reading": "ゆうきゅう",
       "meaning": "带薪年假",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "带薪年假",
+        "zh-Hant": "帶薪年假",
+        "en": "paid leave, paid vacation",
+        "ja": "給料がもらえる休み（有給休暇の略）",
+        "ko": "유급 휴가, 연차",
+        "vi": "nghỉ phép có lương",
+        "th": "วันลาพักร้อนแบบได้รับค่าจ้าง",
+        "id": "cuti berbayar"
+      }
     },
     {
       "word": "心地よい",
       "reading": "ここちよい",
       "meaning": "舒适惬意的",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "舒适惬意的",
+        "zh-Hant": "舒適愜意的",
+        "en": "comfortable, pleasant",
+        "ja": "気持ちがよくてリラックスできる様子",
+        "ko": "기분 좋다, 쾌적하다",
+        "vi": "dễ chịu, thoải mái",
+        "th": "สบาย, น่ารื่นรมย์",
+        "id": "nyaman, menyenangkan"
+      }
     },
     {
       "word": "売り切れる",
       "reading": "うりきれる",
       "meaning": "售罄、卖完",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "售罄、卖完",
+        "zh-Hant": "售罄、賣完",
+        "en": "to sell out",
+        "ja": "品物やチケットが全部売れてなくなること",
+        "ko": "매진되다, 다 팔리다",
+        "vi": "bán hết sạch, cháy vé",
+        "th": "ขายหมดเกลี้ยง",
+        "id": "habis terjual"
+      }
     },
     {
       "word": "才能",
       "reading": "さいのう",
       "meaning": "才能、天赋",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "才能、天赋",
+        "zh-Hant": "才能、天賦",
+        "en": "talent, gift, ability",
+        "ja": "物事を上手にこなす生まれつきの能力",
+        "ko": "재능, 소질",
+        "vi": "tài năng, năng khiếu",
+        "th": "พรสวรรค์, ความสามารถ",
+        "id": "bakat, talenta"
+      }
     },
     {
       "word": "有名人",
       "reading": "ゆうめいじん",
       "meaning": "名人",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "名人",
+        "zh-Hant": "名人",
+        "en": "celebrity, famous person",
+        "ja": "世間で広く名前を知られている人",
+        "ko": "유명인",
+        "vi": "người nổi tiếng",
+        "th": "คนดัง, ผู้มีชื่อเสียง",
+        "id": "orang terkenal, selebritas"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N5 场景：假期度假与演唱会追星",
+    "zh-Hant": "N5 場景：假期度假與演唱會追星",
+    "en": "N5 Scene: Resort Vacation and Favorite Concert",
+    "ja": "N5 シーン：有休リゾートと大好きなコンサート",
+    "ko": "N5 상황: 휴가 리조트 여행과 좋아하는 콘서트",
+    "vi": "N5 Tình huống: Kỳ nghỉ dưỡng và buổi hòa nhạc yêu thích",
+    "th": "N5 สถานการณ์: พักร้อนที่รีสอร์ตและคอนเสิร์ตสุดโปรด",
+    "id": "N5 Situasi: Liburan di Resor dan Konser Favorit"
+  },
+  "summary_i18n": {
+    "zh-Hans": "请年假去夏威夷度假、泳池放松、发现宝藏露营地，再到演唱会抢票、沉浸现场与偶像合影的假日体验。",
+    "zh-Hant": "請年假去夏威夷度假、泳池放鬆、發現寶藏露營地，再到演唱會搶票、沉浸現場與偶像合影的假日體驗。",
+    "en": "Holiday experiences from taking paid leave for Hawaii, relaxing by a resort pool, and finding a hidden-gem campsite, to chasing concert tickets, enjoying the live show, and taking a photo with a famous artist.",
+    "ja": "有給休暇でハワイ旅行へ出かけたり、リゾートプールやおすすめのキャンプ場を楽しんだり、大好きなアーティストのコンサートや記念写真まで味わう休日の表現集です。",
+    "ko": "연차를 내고 하와이 여행을 떠나 리조트 수영장에서 쉬거나 멋진 캠핑장을 찾고, 인기 콘서트 티켓과 공연 감상, 유명 아티스트와의 기념사진까지 즐기는 휴일 표현 모음입니다.",
+    "vi": "Trải nghiệm kỳ nghỉ từ việc xin nghỉ phép đi Hawaii, thư giãn bên hồ bơi khu nghỉ dưỡng, khám phá khu cắm trại lý tưởng cho đến săn vé hòa nhạc, thưởng thức buổi diễn và chụp ảnh cùng nghệ sĩ nổi tiếng.",
+    "th": "ประสบการณ์วันหยุดตั้งแต่การลาพักร้อนไปเที่ยวฮาวาย ผ่อนคลายในสระว่ายน้ำรีสอร์ต ค้นพบลานกางเต็นท์สุดพิเศษ ไปจนถึงการจองบัตรคอนเสิร์ต ดื่มด่ำกับโชว์สด และถ่ายรูปคู่กับศิลปินชื่อดัง",
+    "id": "Pengalaman liburan mulai dari mengambil cuti berbayar ke Hawaii, bersantai di kolam resor, menemukan lokasi berkemah idaman, hingga berburu tiket konser, menikmati pertunjukan, dan berfoto bersama artis terkenal."
+  }
 }

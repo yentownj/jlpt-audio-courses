@@ -31,7 +31,17 @@
       "endMs": 3729,
       "ja": "今日は手頃な価格で美味しい食事を楽しめたんだ！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>手頃<rt>てごろ</rt></ruby>な<ruby>価格<rt>かかく</rt></ruby>で<ruby>美味<rt>おい</rt></ruby>しい<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しめたんだ！",
-      "translation": "今天用实惠的价格享受到了一顿美味的餐点！"
+      "translation": "今天用实惠的价格享受到了一顿美味的餐点！",
+      "translations": {
+        "zh-Hans": "今天用实惠的价格享受到了一顿美味的餐点！",
+        "zh-Hant": "今天用實惠的價格享受到了一頓美味的餐點！",
+        "en": "I got to enjoy a delicious meal at a very reasonable price today!",
+        "ja": "今日はちょうどいい安い値段で、おいしいごはんを楽しめたよ！",
+        "ko": "오늘은 합리적인 가격으로 맛있는 식사를 즐겼어!",
+        "vi": "Hôm nay mình đã được thưởng thức một bữa ăn ngon lành với mức giá rất phải chăng!",
+        "th": "วันนี้ได้กินอาหารอร่อยๆ ในราคาสบายกระเป๋าด้วยล่ะ!",
+        "id": "Hari ini aku bisa menikmati makanan enak dengan harga yang terjangkau!"
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 13644,
       "ja": "今日の夕飯は最高だった！手作りのピザとデザートがあって、お腹も心も満たされた感じがして最高に満足感があるよ。",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕飯<rt>ゆうはん</rt></ruby>は<ruby>最高<rt>さいこう</rt></ruby>だった！<ruby>手作<rt>てづく</rt></ruby>りのピザとデザートがあって、お<ruby>腹<rt>なか</rt></ruby>も<ruby>心<rt>こころ</rt></ruby>も<ruby>満<rt>み</rt></ruby>たされた<ruby>感<rt>かん</rt></ruby>じがして<ruby>最高<rt>さいこう</rt></ruby>に<ruby>満足感<rt>まんぞくかん</rt></ruby>があるよ。",
-      "translation": "今天的晚饭太棒了！有手工披萨和甜点，胃和心都被填满了，超有满足感。"
+      "translation": "今天的晚饭太棒了！有手工披萨和甜点，胃和心都被填满了，超有满足感。",
+      "translations": {
+        "zh-Hans": "今天的晚饭太棒了！有手工披萨和甜点，胃和心都被填满了，超有满足感。",
+        "zh-Hant": "今天的晚飯太棒了！有手工披薩和甜點，胃和心都被填滿了，超有滿足感。",
+        "en": "Today's dinner was amazing! There was homemade pizza and dessert—both my stomach and my heart feel so full and deeply satisfied.",
+        "ja": "今日の晩ごはんは最高だった！家で作ったピザと甘いデザートがあって、おなかも気持ちもいっぱいになって大満足だよ。",
+        "ko": "오늘 저녁은 정말 최고였어! 수제 피자에 디저트까지 있어서 배도 마음도 든든하게 채워진 느낌이라 만족감이 엄청나.",
+        "vi": "Bữa tối hôm nay tuyệt vời quá! Có cả pizza tự làm và món tráng miệng, cả bụng lẫn lòng đều thấy no nê và cực kỳ thỏa mãn.",
+        "th": "มื้อเย็นวันนี้สุดยอดมาก! มีทั้งพิซซ่าทำเองกับของหวาน รู้สึกอิ่มทั้งท้องอิ่มทั้งใจ ฟินสุดๆ ไปเลย",
+        "id": "Makan malam hari ini luar biasa! Ada piza buatan sendiri dan makanan penutup, rasanya perut dan hati sama-sama terisi penuh dan sangat puas."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 18579,
       "ja": "今日のディナーはとっても美味しかった！お腹いっぱいで満足だよ！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>のディナーはとっても<ruby>美味<rt>おい</rt></ruby>しかった！お<ruby>腹<rt>なか</rt></ruby>いっぱいで<ruby>満足<rt>まんぞく</rt></ruby>だよ！",
-      "translation": "今天的晚餐太好吃了！吃得饱饱的，真满足！"
+      "translation": "今天的晚餐太好吃了！吃得饱饱的，真满足！",
+      "translations": {
+        "zh-Hans": "今天的晚餐太好吃了！吃得饱饱的，真满足！",
+        "zh-Hant": "今天的晚餐太好吃了！吃得飽飽的，真滿足！",
+        "en": "Today's dinner was so delicious! I'm completely full and happy!",
+        "ja": "今日の夜ごはんはすごくおいしかった！おなかいっぱいでうれしいよ！",
+        "ko": "오늘 저녁 식사는 정말 맛있었어! 배가 빵빵해서 만족스러워!",
+        "vi": "Bữa tối hôm nay ngon tuyệt cú mèo! No căng bụng, thật sự rất hài lòng!",
+        "th": "มื้อค่ำวันนี้อร่อยมากเลย! อิ่มแปล้และฟินสุดๆ!",
+        "id": "Makan malam hari ini enak sekali! Perutku kenyang dan puas banget!"
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 24014,
       "ja": "今夜の晩御飯は豪勢に牛ステーキを食べたんだ！贅沢すぎる！",
       "rubyHtml": "<ruby>今夜<rt>こんや</rt></ruby>の<ruby>晩御飯<rt>ばんごはん</rt></ruby>は<ruby>豪勢<rt>ごうせい</rt></ruby>に<ruby>牛<rt>ぎゅう</rt></ruby>ステーキを<ruby>食<rt>た</rt></ruby>べたんだ！<ruby>贅沢<rt>ぜいたく</rt></ruby>すぎる！",
-      "translation": "今晚的晚饭奢侈地吃了牛排！太享受了！"
+      "translation": "今晚的晚饭奢侈地吃了牛排！太享受了！",
+      "translations": {
+        "zh-Hans": "今晚的晚饭奢侈地吃了牛排！太享受了！",
+        "zh-Hant": "今晚的晚飯奢侈地吃了牛排！太享受了！",
+        "en": "For dinner tonight, I treated myself to a lavish beef steak! It was pure luxury!",
+        "ja": "今夜の晩ごはんはごうかに牛ステーキを食べたんだ！すごくぜいたくだよ！",
+        "ko": "오늘 저녁은 호화롭게 소고기 스테이크를 먹었어! 너무 사치스러워!",
+        "vi": "Bữa tối nay mình đã ăn hẳn một bữa bít tết bò thịnh soạn! Quá đỗi xa hoa luôn!",
+        "th": "มื้อเย็นคืนนี้จัดเต็มกินสเต็กเนื้ออย่างหรูเลย! ฟุ่มเฟือยสุดๆ ไปเลย!",
+        "id": "Makan malam ini aku makan mewah steik daging sapi! Benar-benar terasa spesial banget!"
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 30226,
       "ja": "私の料理のレパートリーが増えたよ！新しいレシピを試してみたら、美味しくできたんだ。",
       "rubyHtml": "<ruby>私<rt>わたし</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>のレパートリーが<ruby>増<rt>ふ</rt></ruby>えたよ！<ruby>新<rt>あたら</rt></ruby>しいレシピを<ruby>試<rt>ため</rt></ruby>してみたら、<ruby>美味<rt>おい</rt></ruby>しくできたんだ。",
-      "translation": "我的拿手菜谱又增加了！试着做了新食谱，做得很美味。"
+      "translation": "我的拿手菜谱又增加了！试着做了新食谱，做得很美味。",
+      "translations": {
+        "zh-Hans": "我的拿手菜谱又增加了！试着做了新食谱，做得很美味。",
+        "zh-Hant": "我的拿手菜譜又增加了！試著做了新食譜，做得很美味。",
+        "en": "My cooking repertoire just grew! I tried a new recipe, and it turned out delicious.",
+        "ja": "私が作れる料理の種類が増えたよ！新しい作り方を試したら、おいしくできたんだ。",
+        "ko": "내가 할 줄 아는 요리 목록이 늘었어! 새로운 레시피에 도전해 봤는데 맛있게 잘 됐어.",
+        "vi": "Danh sách món tủ của mình lại tăng thêm rồi! Mình thử làm theo công thức mới và kết quả ngon lắm luôn.",
+        "th": "เมนูอาหารที่ฉันทำเป็นเพิ่มขึ้นอีกแล้ว! ลองทำตามสูตรใหม่ดูแล้วออกมาอร่อยมากเลย",
+        "id": "Daftar masakan andalanku bertambah lagi! Aku mencoba resep baru dan hasilnya enak sekali."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 38102,
       "ja": "今日はフランス料理のお店で、デュパンのクロワッサンを食べたよ！あんな美味しいクロワッサンは初めてだった！",
       "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>はフランス<ruby>料理<rt>りょうり</rt></ruby>のお<ruby>店<rt>みせ</rt></ruby>で、デュパンのクロワッサンを<ruby>食<rt>た</rt></ruby>べたよ！あんな<ruby>美味<rt>おい</rt></ruby>しいクロワッサンは<ruby>初<rt>はじ</rt></ruby>めてだった！",
-      "translation": "今天在一家法国餐厅吃了牛角包！头一次吃到那么美味的牛角包！"
+      "translation": "今天在一家法国餐厅吃了牛角包！头一次吃到那么美味的牛角包！",
+      "translations": {
+        "zh-Hans": "今天在一家法国餐厅吃了牛角包！头一次吃到那么美味的牛角包！",
+        "zh-Hant": "今天在一家法國餐廳吃了可頌！頭一次吃到那麼美味的可頌！",
+        "en": "Today I had a Du Pain croissant at a French restaurant! It was the first time I'd ever tasted a croissant that delicious!",
+        "ja": "今日はフランス料理のお店でクロワッサンを食べたよ！あんなにおいしいクロワッサンは生まれて初めてだった！",
+        "ko": "오늘은 프랑스 요리점에서 뒤팽 크루아상을 먹었어! 그렇게 맛있는 크루아상은 처음 먹어 봤어!",
+        "vi": "Hôm nay mình đã ăn bánh sừng bò Du Pain ở một nhà hàng Pháp! Đây là lần đầu tiên mình được ăn chiếc bánh sừng bò ngon đến thế!",
+        "th": "วันนี้ไปกินครัวซองต์ดูแปงที่ร้านอาหารฝรั่งเศสมาล่ะ! เพิ่งเคยกินครัวซองต์ที่อร่อยขนาดนี้เป็นครั้งแรกเลย!",
+        "id": "Hari ini aku makan croissant Du Pain di restoran Prancis! Baru pertama kali ini aku makan croissant seenak itu!"
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "手頃",
       "reading": "てごろ",
       "meaning": "实惠、适中",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "实惠、适中",
+        "zh-Hant": "實惠、適中",
+        "en": "affordable, reasonable, moderate",
+        "ja": "値段や大きさがちょうどよいこと",
+        "ko": "알맞음, 적당함, 합리적임",
+        "vi": "phải chăng, hợp lý, vừa tầm",
+        "th": "พอเหมาะ, ราคาย่อมเยา",
+        "id": "terjangkau, pas, wajar"
+      }
     },
     {
       "word": "手作り",
       "reading": "てづくり",
       "meaning": "手工制作",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "手工制作",
+        "zh-Hant": "手工製作",
+        "en": "handmade, homemade",
+        "ja": "機械ではなく自分の手で作ること",
+        "ko": "수제, 직접 만듦",
+        "vi": "tự làm, thủ công",
+        "th": "ทำเอง, ทำด้วยมือ",
+        "id": "buatan sendiri, buatan tangan"
+      }
     },
     {
       "word": "満足",
       "reading": "まんぞく",
       "meaning": "满足",
-      "level": "N4"
+      "level": "N4",
+      "meaning_i18n": {
+        "zh-Hans": "满足",
+        "zh-Hant": "滿足",
+        "en": "satisfaction, contentment",
+        "ja": "心が満ち足りてうれしい気持ち",
+        "ko": "만족",
+        "vi": "hài lòng, thỏa mãn",
+        "th": "ความพอใจ, ความอิ่มเอมใจ",
+        "id": "puas, kepuasan"
+      }
     },
     {
       "word": "晩御飯",
       "reading": "ばんごはん",
       "meaning": "晚饭",
-      "level": "N5"
+      "level": "N5",
+      "meaning_i18n": {
+        "zh-Hans": "晚饭",
+        "zh-Hant": "晚飯",
+        "en": "dinner, evening meal",
+        "ja": "夜に食べる食事、夕飯",
+        "ko": "저녁밥, 저녁 식사",
+        "vi": "bữa tối, cơm tối",
+        "th": "อาหารเย็น, มื้อค่ำ",
+        "id": "makan malam"
+      }
     },
     {
       "word": "贅沢",
       "reading": "ぜいたく",
       "meaning": "奢侈、豪华享受",
-      "level": "N3"
+      "level": "N3",
+      "meaning_i18n": {
+        "zh-Hans": "奢侈、豪华享受",
+        "zh-Hant": "奢侈、豪華享受",
+        "en": "luxury, indulgence, extravagant treat",
+        "ja": "ふだんよりお金をかけて特別に楽しむこと",
+        "ko": "사치, 호화로운 누림",
+        "vi": "xa xỉ, hưởng thụ sang trọng",
+        "th": "ความหรูหรา, ความฟุ่มเฟือย",
+        "id": "kemewahan, kenikmatan istimewa"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N5 场景：美食与晚餐时光",
+    "zh-Hant": "N5 場景：美食與晚餐時光",
+    "en": "N5 Scene: Delicious Food & Dinner Time",
+    "ja": "おいしい食事と晩ごはんの時間",
+    "ko": "N5 상황: 맛있는 식사와 저녁 시간",
+    "vi": "N5 Tình huống: Ẩm thực ngon miệng và giờ ăn tối",
+    "th": "N5 สถานการณ์: อาหารอร่อยและมื้อค่ำแสนสุข",
+    "id": "N5 Situasi: Makanan Lezat dan Waktu Makan Malam"
+  },
+  "summary_i18n": {
+    "zh-Hans": "围绕晚餐聚餐、手工披萨、牛排大餐与解锁新菜谱的 6 句真人声优口语，连贯练透美食评价表达。",
+    "zh-Hant": "圍繞晚餐聚餐、手工披薩、牛排大餐與解鎖新菜譜的 6 句真人聲優口語，連貫練透美食評價表達。",
+    "en": "Six natural voice-acted spoken sentences about dinner meals, homemade pizza, a steak feast, and trying new recipes to help you master food-review expressions.",
+    "ja": "晩ごはん、手作りピザ、牛ステーキ、新しいレシピへの挑戦などをテーマにした6文の会話表現で、おいしい食事の感想を自然に言えるよう練習します。",
+    "ko": "저녁 식사, 수제 피자, 스테이크 만찬, 새로운 레시피 도전 등을 주제로 한 6개의 자연스러운 구어 문장으로 음식 감상 표현을 집중 연습합니다.",
+    "vi": "6 câu khẩu ngữ tự nhiên xoay quanh bữa tối, pizza tự làm, bít tết thịnh soạn và thử công thức nấu ăn mới, giúp bạn luyện nhuần nhuyễn cách khen ngợi món ngon.",
+    "th": "ฝึกพูดภาษาญี่ปุ่นอย่างเป็นธรรมชาติจาก 6 ประโยคเกี่ยวกับมื้อเย็น พิซซ่าทำเอง สเต็กมื้อพิเศษ และการลองสูตรอาหารใหม่ เพื่อใช้ชมความอร่อยได้อย่างคล่องแคล่ว",
+    "id": "Enam kalimat percakapan alami bertema makan malam, piza buatan sendiri, hidangan steik mewah, dan mencoba resep baru untuk melatih ungkapan memuji makanan."
+  }
 }

@@ -31,7 +31,17 @@
       "endMs": 19050,
       "ja": "エジプトの死者の谷に広がるギザ高原（ギザの墓地遺跡）には、何基ものピラミッド（その最大がギザの大ピラミッド）、いくつもの小さい墓、神殿、そして偉大なスフィンクスがあります。",
       "rubyHtml": "エジプトの<ruby>死者<rt>ししゃ</rt></ruby>の<ruby>谷<rt>たに</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がるギザ<ruby>高原<rt>こうげん</rt></ruby>（ギザの<ruby>墓地遺跡<rt>ぼちいせき</rt></ruby>）には、<ruby>何基<rt>なんき</rt></ruby>ものピラミッド（その<ruby>最大<rt>さいだい</rt></ruby>がギザの<ruby>大<rt>だい</rt></ruby>ピラミッド）、いくつもの<ruby>小<rt>ちい</rt></ruby>さい<ruby>墓<rt>はか</rt></ruby>、<ruby>神殿<rt>しんでん</rt></ruby>、そして<ruby>偉大<rt>いだい</rt></ruby>なスフィンクスがあります。",
-      "translation": "延伸在埃及谷地的吉萨高原（吉萨墓葬遗址）上，矗立着多座金字塔（其中最大的是吉萨大金字塔）、众多小型墓葬、神庙以及宏伟的狮身人面像。"
+      "translation": "延伸在埃及谷地的吉萨高原（吉萨墓葬遗址）上，矗立着多座金字塔（其中最大的是吉萨大金字塔）、众多小型墓葬、神庙以及宏伟的狮身人面像。",
+      "translations": {
+        "zh-Hans": "延伸在埃及谷地的吉萨高原（吉萨墓葬遗址）上，矗立着多座金字塔（其中最大的是吉萨大金字塔）、众多小型墓葬、神庙以及宏伟的狮身人面像。",
+        "zh-Hant": "延伸在埃及谷地的吉薩高原（吉薩墓葬遺址）上，矗立著多座金字塔（其中最大的是吉薩大金字塔）、眾多小型墓葬、神廟以及宏偉的獅身人面像。",
+        "en": "On the Giza Plateau (the Giza Necropolis), stretching across Egypt's valley, stand multiple pyramids—the largest being the Great Pyramid of Giza—along with numerous smaller tombs, temples, and the Great Sphinx.",
+        "ja": "エジプトのギザ高原（古いお墓の遺跡）には、一番大きいギザの大ピラミッドをはじめ、いくつものピラミッドや小さなお墓、神殿、そして大きなスフィンクスがあります。",
+        "ko": "이집트의 계곡에 펼쳐진 기자 고원(기자 묘지 유적)에는 가장 큰 기자 대피라미드를 비롯한 여러 피라미드와 수많은 작은 무덤, 신전, 그리고 거대한 스핑크스가 있습니다.",
+        "vi": "Trên cao nguyên Giza (quần thể di tích lăng mộ Giza) trải dài nơi thung lũng Ai Cập có nhiều kim tự tháp—lớn nhất là Đại kim tự tháp Giza—cùng vô số lăng mộ nhỏ, đền thờ và tượng Nhân sư vĩ đại.",
+        "th": "บนที่ราบสูงกิซา (แหล่งโบราณสถานสุสานแห่งกิซา) ของอียิปต์ มีพีระมิดหลายองค์โดยองค์ที่ใหญ่ที่สุดคือมหาพีระมิดแห่งกิซา รวมถึงสุสานขนาดเล็กหลายแห่ง วิหาร และมหาสฟิงซ์อันยิ่งใหญ่",
+        "id": "Di Dataran Tinggi Giza (situs pemakaman Giza) yang membentang di Mesir, terdapat sejumlah piramida—yang terbesar adalah Piramida Agung Giza—serta banyak makam kecil, kuil, dan Sphinx yang megah."
+      }
     },
     {
       "index": 1,
@@ -39,7 +49,17 @@
       "endMs": 27950,
       "ja": "ギザの大ピラミッドは、七不思議の中で唯一現存しているものです。",
       "rubyHtml": "ギザの<ruby>大<rt>だい</rt></ruby>ピラミッドは、<ruby>七不思議<rt>ななふしぎ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>唯一<rt>ゆいいつ</rt></ruby><ruby>現存<rt>げんそん</rt></ruby>しているものです。",
-      "translation": "吉萨大金字塔是古代世界七大奇迹中唯一现存的一座。"
+      "translation": "吉萨大金字塔是古代世界七大奇迹中唯一现存的一座。",
+      "translations": {
+        "zh-Hans": "吉萨大金字塔是古代世界七大奇迹中唯一现存的一座。",
+        "zh-Hant": "吉薩大金字塔是古代世界七大奇蹟中唯一現存的一座。",
+        "en": "The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World that still exists today.",
+        "ja": "ギザの大ピラミッドは、世界の七不思議の中で今も残っているただ一つのものです。",
+        "ko": "기자의 대피라미드는 세계 7대 불가사의 가운데 유일하게 현존하는 것입니다.",
+        "vi": "Đại kim tự tháp Giza là kỳ quan duy nhất trong bảy kỳ quan cổ đại còn tồn tại đến ngày nay.",
+        "th": "มหาพีระมิดแห่งกิซาเป็นเพียงแห่งเดียวในเจ็ดสิ่งมหัศจรรย์ยุคโบราณที่ยังคงเหลืออยู่จนถึงปัจจุบัน",
+        "id": "Piramida Agung Giza adalah satu-satunya dari Tujuh Keajaiban Dunia yang masih tersisa hingga kini."
+      }
     },
     {
       "index": 2,
@@ -47,7 +67,17 @@
       "endMs": 37190,
       "ja": "ピラミッドの音と光のショーは、この観光地で特に子供たちが楽しめる催しの1つです。",
       "rubyHtml": "ピラミッドの<ruby>音<rt>おと</rt></ruby>と<ruby>光<rt>ひかり</rt></ruby>のショーは、この<ruby>観光地<rt>かんこうち</rt></ruby>で<ruby>特<rt>とく</rt></ruby>に<ruby>子供<rt>こども</rt></ruby>たちが<ruby>楽<rt>たの</rt></ruby>しめる<ruby>催<rt>もよお</rt></ruby>しの1つです。",
-      "translation": "金字塔声光秀是这个旅游景点中尤其受孩子们喜爱的活动之一。"
+      "translation": "金字塔声光秀是这个旅游景点中尤其受孩子们喜爱的活动之一。",
+      "translations": {
+        "zh-Hans": "金字塔声光秀是这个旅游景点中尤其受孩子们喜爱的活动之一。",
+        "zh-Hant": "金字塔聲光秀是這個旅遊景點中尤其受孩子們喜愛的活動之一。",
+        "en": "The Pyramid Sound and Light Show is one of the attractions at this sightseeing spot that children especially enjoy.",
+        "ja": "ピラミッドの音と光のショーは、この観光地で特に子どもたちに人気のあるイベントの一つです。",
+        "ko": "피라미드 음향·조명 쇼는 이 관광지에서 특히 아이들이 즐겨 보는 행사 중 하나입니다.",
+        "vi": "Màn trình diễn âm thanh và ánh sáng tại kim tự tháp là một trong những hoạt động được trẻ em đặc biệt yêu thích ở điểm du lịch này.",
+        "th": "การแสดงแสงสีเสียงที่พีระมิดเป็นหนึ่งในกิจกรรมของแหล่งท่องเที่ยวแห่งนี้ที่เด็ก ๆ ชื่นชอบเป็นพิเศษ",
+        "id": "Pertunjukan suara dan cahaya piramida adalah salah satu acara di tempat wisata ini yang sangat dinikmati oleh anak-anak."
+      }
     },
     {
       "index": 3,
@@ -55,7 +85,17 @@
       "endMs": 47350,
       "ja": "暗闇の中にピラミッドが見え、開演前には沈黙の中でピラミッドを見学できます。",
       "rubyHtml": "<ruby>暗闇<rt>くらやみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にピラミッドが<ruby>見<rt>み</rt></ruby>え、<ruby>開演前<rt>かいえんまえ</rt></ruby>には<ruby>沈黙<rt>ちんもく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でピラミッドを<ruby>見学<rt>けんがく</rt></ruby>できます。",
-      "translation": "在夜色中可以望见金字塔，开演前还能在静谧之中参观金字塔。"
+      "translation": "在夜色中可以望见金字塔，开演前还能在静谧之中参观金字塔。",
+      "translations": {
+        "zh-Hans": "在夜色中可以望见金字塔，开演前还能在静谧之中参观金字塔。",
+        "zh-Hant": "在夜色中可以望見金字塔，開演前還能在靜謐之中參觀金字塔。",
+        "en": "The pyramids can be seen against the darkness, and before the show begins, visitors can view them in quiet stillness.",
+        "ja": "暗い夜の中にピラミッドが見えて、ショーが始まる前は静かな雰囲気の中でピラミッドを見ることができます。",
+        "ko": "어둠 속에 피라미드가 보이고, 공연 시작 전에는 고요함 속에서 피라미드를 관람할 수 있습니다.",
+        "vi": "Giữa màn đêm tối có thể nhìn thấy các kim tự tháp, và trước giờ khai diễn du khách còn có thể chiêm ngưỡng chúng trong sự tĩnh lặng.",
+        "th": "สามารถมองเห็นพีระมิดท่ามกลางความมืดมิด และก่อนการแสดงจะเริ่มขึ้นก็สามารถชมพีระมิดท่ามกลางความเงียบสงบได้",
+        "id": "Piramida terlihat di tengah kegelapan, dan sebelum pertunjukan dimulai, kita dapat melihat-lihat piramida dalam keheningan."
+      }
     },
     {
       "index": 4,
@@ -63,7 +103,17 @@
       "endMs": 57250,
       "ja": "夜空の下でピラミッドに映像が浮かび、ピラミッドが次々とライトアップされます。",
       "rubyHtml": "<ruby>夜空<rt>よぞら</rt></ruby>の<ruby>下<rt>した</rt></ruby>でピラミッドに<ruby>映像<rt>えいぞう</rt></ruby>が<ruby>浮<rt>う</rt></ruby>かび、ピラミッドが<ruby>次々<rt>つぎつぎ</rt></ruby>とライトアップされます。",
-      "translation": "夜空下影像浮现在金字塔表面，一座座金字塔接连被灯光点亮。"
+      "translation": "夜空下影像浮现在金字塔表面，一座座金字塔接连被灯光点亮。",
+      "translations": {
+        "zh-Hans": "夜空下影像浮现在金字塔表面，一座座金字塔接连被灯光点亮。",
+        "zh-Hant": "夜空下影像浮現在金字塔表面，一座座金字塔接連被燈光點亮。",
+        "en": "Beneath the night sky, images appear across the pyramids as they are illuminated one after another.",
+        "ja": "夜空の下でピラミッドに映像が映し出され、ピラミッドが次々に光で照らされます。",
+        "ko": "밤하늘 아래 피라미드 위로 영상이 떠오르고, 피라미드들이 차례차례 조명으로 밝혀집니다.",
+        "vi": "Dưới bầu trời đêm, những hình ảnh hiện lên trên bề mặt kim tự tháp và từng kim tự tháp lần lượt được thắp sáng rực rỡ.",
+        "th": "ใต้ท้องฟ้ายามค่ำคืน ภาพฉายจะปรากฏขึ้นบนผิวพีระมิด และพีระมิดแต่ละองค์จะค่อย ๆ สว่างไสวขึ้นด้วยแสงไฟทีละองค์",
+        "id": "Di bawah langit malam, gambar-gambar muncul di permukaan piramida dan piramida-piramida itu diterangi cahaya satu demi satu."
+      }
     },
     {
       "index": 5,
@@ -71,7 +121,17 @@
       "endMs": 67520,
       "ja": "通常、ここではいつも観光客や業者たちが発する音が聞こえてきます。音と光が織りなす物語はまるで絵本のようです。",
       "rubyHtml": "<ruby>通常<rt>つうじょう</rt></ruby>、ここではいつも<ruby>観光客<rt>かんこうきゃく</rt></ruby>や<ruby>業者<rt>ぎょうしゃ</rt></ruby>たちが<ruby>発<rt>はっ</rt></ruby>する<ruby>音<rt>おと</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえてきます。<ruby>音<rt>おと</rt></ruby>と<ruby>光<rt>ひかり</rt></ruby>が<ruby>織<rt>お</rt></ruby>りなす<ruby>物語<rt>ものがたり</rt></ruby>はまるで<ruby>絵本<rt>えほん</rt></ruby>のようです。",
-      "translation": "平日里这里总是回荡着游客与商贩的声音，声与光交织出的故事宛如一本绘本。"
+      "translation": "平日里这里总是回荡着游客与商贩的声音，声与光交织出的故事宛如一本绘本。",
+      "translations": {
+        "zh-Hans": "平日里这里总是回荡着游客与商贩的声音，声与光交织出的故事宛如一本绘本。",
+        "zh-Hant": "平日裡這裡總是迴盪著遊客與商販的聲音，聲與光交織出的故事宛如一本繪本。",
+        "en": "Normally, the voices of tourists and vendors can always be heard here; the story woven from sound and light feels just like a picture book.",
+        "ja": "普段ここはいつも観光客やお店の人の声が聞こえますが、音と光が作り出す物語はまるで絵本のようです。",
+        "ko": "평소 이곳에서는 늘 관광객들과 상인들이 내는 소리가 들려옵니다. 소리와 빛이 어우러져 만들어 내는 이야기는 마치 한 권의 그림책 같습니다.",
+        "vi": "Thông thường nơi đây luôn vang lên âm thanh của du khách và người bán hàng; câu chuyện dệt nên từ âm thanh và ánh sáng tựa như một cuốn sách tranh.",
+        "th": "โดยปกติที่นี่มักได้ยินเสียงของนักท่องเที่ยวและพ่อค้าแม่ค้าอยู่เสมอ ส่วนเรื่องราวที่ถักทอขึ้นจากเสียงและแสงนั้นช่างงดงามราวกับหนังสือนิทานภาพ",
+        "id": "Biasanya di sini selalu terdengar suara para wisatawan dan pedagang. Kisah yang terjalin dari suara dan cahaya itu bagaikan sebuah buku bergambar."
+      }
     }
   ],
   "vocab": [
@@ -79,31 +139,101 @@
       "word": "遺跡",
       "reading": "いせき",
       "meaning": "遗迹",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "遗迹",
+        "zh-Hant": "遺蹟",
+        "en": "ruins; historical remains; archaeological site",
+        "ja": "昔の建物や暮らしのあとが残っている場所",
+        "ko": "유적, 유적지",
+        "vi": "di tích",
+        "th": "โบราณสถาน, ซากปรักหักพังทางประวัติศาสตร์",
+        "id": "situs bersejarah; reruntuhan kuno"
+      }
     },
     {
       "word": "現存",
       "reading": "げんそん",
       "meaning": "现存",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "现存",
+        "zh-Hant": "現存",
+        "en": "existing; still extant",
+        "ja": "今でも壊れずに残っていること",
+        "ko": "현존, 현재까지 남아 있음",
+        "vi": "hiện còn tồn tại",
+        "th": "ยังคงหลงเหลืออยู่จนถึงปัจจุบัน",
+        "id": "masih ada; masih tersisa hingga kini"
+      }
     },
     {
       "word": "催し",
       "reading": "もよおし",
       "meaning": "活动、演出",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "活动、演出",
+        "zh-Hant": "活動、演出",
+        "en": "event; show; gathering",
+        "ja": "人が集まって行うイベントや行事",
+        "ko": "행사, 공연",
+        "vi": "sự kiện, buổi biểu diễn",
+        "th": "งานกิจกรรม, การแสดง",
+        "id": "acara; pertunjukan"
+      }
     },
     {
       "word": "沈黙",
       "reading": "ちんもく",
       "meaning": "沉默、寂静",
-      "level": "N2"
+      "level": "N2",
+      "meaning_i18n": {
+        "zh-Hans": "沉默、寂静",
+        "zh-Hant": "沉默、寂靜",
+        "en": "silence; stillness",
+        "ja": "音や声がなく静かなこと",
+        "ko": "침묵, 고요함",
+        "vi": "sự im lặng, tĩnh lặng",
+        "th": "ความเงียบ, ความเงียบสงบ",
+        "id": "keheningan; kesunyian"
+      }
     },
     {
       "word": "織りなす",
       "reading": "おりなす",
       "meaning": "交织而成",
-      "level": "N1"
+      "level": "N1",
+      "meaning_i18n": {
+        "zh-Hans": "交织而成",
+        "zh-Hant": "交織而成",
+        "en": "to weave together; to intertwine",
+        "ja": "いろいろな要素が組み合わさって一つを作ること",
+        "ko": "어우러져 만들어 내다, 엮어 내다",
+        "vi": "dệt nên, hòa quyện tạo thành",
+        "th": "ถักทอ, ผสมผสานเข้าด้วยกัน",
+        "id": "menjalin; merangkai bersama"
+      }
     }
-  ]
+  ],
+  "title_i18n": {
+    "zh-Hans": "N3 游记：埃及吉萨金字塔与夜间声光秀",
+    "zh-Hant": "N3 遊記：埃及吉薩金字塔與夜間聲光秀",
+    "en": "N3 Travelogue: The Great Pyramid of Giza and the Night Sound and Light Show",
+    "ja": "ギザの大ピラミッドと夜の音と光のショー",
+    "ko": "N3 여행기: 이집트 기자 대피라미드와 야간 음향·조명 쇼",
+    "vi": "N3 Du ký: Đại kim tự tháp Giza và màn trình diễn âm thanh ánh sáng ban đêm",
+    "th": "N3 บันทึกการเดินทาง: มหาพีระมิดแห่งกิซาและการแสดงแสงสีเสียงยามค่ำคืน",
+    "id": "N3 Catatan Perjalanan: Piramida Agung Giza dan Pertunjukan Suara dan Cahaya Malam"
+  },
+  "summary_i18n": {
+    "zh-Hans": "6 句同源埃及游记：走近世界七大奇迹中唯一现存的吉萨大金字塔，体验夜幕下如绘本般梦幻的声光秀。",
+    "zh-Hant": "6 句同源埃及遊記：走近世界七大奇蹟中唯一現存的吉薩大金字塔，體驗夜幕下如繪本般夢幻的聲光秀。",
+    "en": "A 6-sentence Egypt travelogue exploring the Great Pyramid of Giza—the only surviving Wonder of the Ancient World—and experiencing its storybook-like sound and light show under the night sky.",
+    "ja": "エジプトを巡る6文の旅行記。世界の七不思議の中で唯一現存するギザの大ピラミッドを訪ね、夜空の下で絵本のように広がる音と光のショーを体感する。",
+    "ko": "세계 7대 불가사의 중 유일하게 현존하는 기자의 대피라미드를 찾아가고, 밤하늘 아래 그림책처럼 펼쳐지는 음향·조명 쇼를 체험하는 6문장의 이집트 여행기.",
+    "vi": "Bài du ký Ai Cập gồm 6 câu: khám phá Đại kim tự tháp Giza—kỳ quan cổ đại duy nhất còn tồn tại—và trải nghiệm màn trình diễn âm thanh ánh sáng huyền ảo như sách tranh dưới màn đêm.",
+    "th": "บันทึกการเดินทางอียิปต์ 6 ประโยค พาไปชมมหาพีระมิดแห่งกิซา หนึ่งเดียวในเจ็ดสิ่งมหัศจรรย์ยุคโบราณที่ยังคงหลงเหลืออยู่ พร้อมสัมผัสการแสดงแสงสีเสียงยามค่ำคืนอันงดงามราวกับหนังสือนิทานภาพ",
+    "id": "Catatan perjalanan Mesir 6 kalimat: menyambangi Piramida Agung Giza—satu-satunya dari Tujuh Keajaiban Dunia Kuno yang masih berdiri—serta menikmati pertunjukan suara dan cahaya malam yang memukau bak buku bergambar."
+  }
 }
